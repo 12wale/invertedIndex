@@ -1,0 +1,2 @@
+https://az.wikipedia.org/wiki/T%C3%BCrinq_testi
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

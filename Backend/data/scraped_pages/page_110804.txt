@@ -1,0 +1,594 @@
+https://web.archive.org/web/20160812221212/http://www.wpi.edu:80/academics/robotics
+Robotics Engineering - WPI
+Worcester Polytechnic Institute
+About WPI
+Academics
+Admissions
+Research
+Campus Life
+Athletics
+Skip to Additional Navigation
+Home
+>
+Academics
+>
+Departments, Programs & Initiatives
+>
+Robotics Engineering
+Robotics Engineering
+Built with Future Robotics Professionals in Mind
+Whether the goal is to relieve human workers of exhausting and repetitive tasks, increase productivity and efficiency, or take people out of harm’s way, robotics today plays an integral role in all aspects of manufacturing, medicine, and more. And it will take on even greater importance in the future.
+In fact, the demand for qualified robotics engineers is poised to grow by as much as 13 percent through 2018 (US Bureau of Labor Statistics). As the first university in the nation to offer a bachelor's degree program in Robotics Engineering--and first to offer MS and PhD degrees--WPI is committed to providing hands-on, practical education to tomorrow’s robotics engineers.
+WPI is Part of a National Team That Will Develop a Robot That Can Go Where Humans Fear to Tread
+Learn more about WPI's DRC Team
+>
+Robotics Research at WPI
+Ongoing research keeps WPI at the forefront of robotics engineering advances. Focus areas include human-robot interaction, artificial intelligence, medical robotics, kinematics and control systems, sensors, manipulation and navigation, and more.
+News
+RSS
+WPI Professor to Highlight Surgical Robotics at Robotica 2016
+Gregory Fischer will address advances in patient-treatment robotics systems, including MRI-guided surgical robots.
+>
+WPI to Hold Forum on Innovations in Healthcare and Medical Robotics on April 8
+WPI celebrates National Robotics Week by bringing together experts at the intersection of new technologies and healthcare.
+>
+WPI Software in Play at FIRST Robotics Competitions
+FRC teams from across the world, including 40 teams competing here this weekend, are using tools that WPI helped develop.
+>
+Intel, Segway build a transformer that goes from hoverboard to robot
+Segway to build personal robots with Intel, Xiaomi
+The Rise of Robotics
+AI Rising: Boston Tech Dives Into Robot Cars With New Toyota Lab
+Drone Regulations Should Focus on Safety and Privacy
+Factory Jobs and Robots
+Alphabet Shakes Up Its Robotics Division
+Intel Joins Robotics Investing Boom, Backing Startup Savioke
+Robots will be all the Rage at Davos this Year
+WPI Robotics Team to Train Firefighting Humanoid Robot
+Office of Naval Research awards Dmitry Berenson and his team nearly $600,000 to develop motion planning software.
+>
+WPI Receives Clare Boothe Luce Research Scholar Award to Support Women in STEM
+Will support eight research scholarships a year for three years.
+>
+WPI Welcomes More Than 40 New Full-time Faculty Members
+WPI Marks 15th Anniversary as host of Massachusetts FIRST LEGO League State Championship
+Teams from across the state and from Jamaica will participate.
+>
+NASA and WPI Partner Again for Two Levels of Competition as the 2016 Sample Return Robot Centennial Challenge Expands
+NASA will return to WPI for the 5th year of the challenge.
+>
+The Robotics Engineering Program has Moved to 85 Prescott Street
+85P is the New Location for the Robotics Engineering Program
+>
+Needed: Soft Robots to Solve Hard Problems
+NSF funds groundbreaking research at WPI with potential applications in medicine, disaster response, and manufacturing.
+>
+Award Winning Robot Designer Returns to WPI
+2015 BattleBots champion Paul Ventimiglia '12 will share highlights of his nationally televised victory at a Sept. 8 event.
+>
+BattleBot Bite Force designer and WPI grad Paul Ventimiglia talks building 'bots
+WPI continues to attract online and print coverage for WPI grad Paul Ventimiglia and his winning BattleBot in ABC’s "BattleBots" competition
+>
+MassMutual brings 'Girls Who Code' to Springfield, offering girls chance to excel at computer technology
+Meagan Hiatt, a WPI graduate student in robotics engineering, is teaching those girl
+>
+Video Friday: Atlas Kicked, Tea-Brewing Robot, and Rodney Brooks's Giant Brains
+WPI-Sponsored Team Wins ABC's BattleBots
+The team, which includes two WPI graduates, proves it has the strongest robot in a nationally televised competition.
+>
+Inside an MRI, A Non-Metallic Robot Performs Prostrate Surgery
+Now researchers at Worcester Polytechnic Institute (WPI) are developing a MRI-compatible robotic surgery tool that can overcome the problem of space inside MRI scanners.
+>
+States Battle in the Race to Win the US Robotics War
+CNBC features an article about Massachusetts becoming a national robotics hub that highlights WPI’s strong robotics engineering program and notes the WPI launched the first undergraduate degree in robotics in the nation, in States battle in the race to win the US robotics war.
+>
+WPI Joins The White House "Nation of Makers" Initiative
+The university pledges to help to develop a workforce oriented toward innovation, invention, design, and manufacturing.
+>
+We are a Crowd Pleaser
+The 2015 DARPA Robotics Challenge (DRC) has come to a close with South Korea's Team KAIST and its DRC-HUBO robot taking first prize in the US$3.5 million competition.
+>
+WPI-CMU, MIT Robots Outperformed in DARPA Competition
+Team MIT took sixth place. Team WPI-CMU, a joint effort of WPI and Carnegie Mellon, ranked seventh. But the leaders of the WPI-CMU and MIT teams hardly sounded like losers.
+>
+Gearing Up For the Finals
+WPI-CMU’s participation in the DARPA Robotics Challenge—which officially begins today in Pomona, California—is continuing to make news.
+>
+WPI to Compete in DARPA Robotics Challenge June 5-6
+WPI-CMU Robot WARNER is one of 24 to compete in grueling tests of robots designed to help humans in disasters.
+>
+Robots Need Your Brain Power to Get Smarter
+WPI assistant professor of computer science Sonia Chernova that enables remote users to teach robots how to function in physical space
+>
+Its Now or Never
+It's now or never to speed up robots for DARPA challenge, focuses on the robot’s need for speed, and the important role that the cloud is playing in this initiative.
+>
+Awards for Excellence in Teaching, Research, Advising, and Community Service Presented at Honors Convocation
+Five faculty members and one graduate student are honored.
+>
+Vecna's Robot Race featuring WPI's WALRUS Rover
+WPI to Host 'Recycle Rush' — a FIRST District Robotics Event
+Sixty high school student teams will participate in the New England District Championship.
+>
+Robot Racing Sparks Scientific Enthusiasm in U.S. Students
+Pitching In: WPI to Develop New Technologies for Mobile Treatment Tents to Help in the Fight Against Ebola
+NSF RAPID grants will support WPI research on robotics in response to Ebola and other infectious diseases.
+>
+WPI to Host 2014 FIRST LEGO League Robotics Competition
+Students ages 9 to 14 will participate in the 14th Annual RoboNautica tournament on Saturday, Dec. 20.
+>
+Timely robotics research receives coverage by the BBC
+Sessions will focus on telemedicine and surveillance, decontamination, and other technologies.
+>
+The Co-Robots in "Interstellar" are Gorgeous--And Silly
+Popular Science posted an article on a unique robot that works alongside humans in the new space movie Interstellar and includes comments from Dmitry Berenson, assistant professor of computer science at WPI.
+>
+Scientists Consider Repurposing Robots for Ebola
+The New York Times today reports about the prospect of using robotic technologies to fight the Ebola crisis, and WPI is prominently included in the piece.
+>
+Clinical Trial Begins in Boston for MRI-Compatible Robot
+Developed by WPI, Johns Hopkins, and Brigham and Women's Hospital, the system is designed to improve prostate biopsies.
+>
+Changes Afoot as DARPA Challenge Robots Prep for Upgrade
+As researchers at (WPI) make progress in efforts to give their humanoid robot more autonomy, they're getting ready to get their hands on an upgrade robot this fall.
+>
+Science Campers at WPI Set Sights on Mars
+Sometimes the most out-of-this-world ideas begin as a pile of pipe cleaners and bubble wrap.
+>
+WPI Developing Intuitive, Robotic Wheelchair
+WPI is developing a robotic wheelchair to provide independent mobility to people with physical disabilities.
+>
+How WPI is Shaping the Future of Robotics
+Founded in 1865, WPI is one of the nation’s oldest engineering and technology universities.
+>
+WPI Demonstrates Potential Life-Saving Robot Technologies During the SmartAmerica Expo Today
+WPI President Laurie Leshin is among those attending.
+>
+WPI Student Team Captures First Place at Cornell Cup
+Four undergraduates win $10,000 prize for development of a smart robotic prosthetic hand.
+>
+WPI To Host 15th Annual BattleCry Competition
+Nearly 60 high school robotics teams from the Northeast set to participate in “Aerial Assist”
+>
+WPI to Demo Humanoid Robot Technologies as Part of Disaster Response Team
+Smart technology will be used to save lives and rescue people.
+>
+Haptic Navigation and Telerobotics
+Professor Howard Jay Chizeck
+Friday, May 2nd, 2014
+>
+RBE Professor Sonia Chernova Receives Young Investigator Award from the Office of Naval Research
+This award is for untenured faculty who show exceptional promise for doing creative research.
+>
+Learning Semantic Maps from Natural Language Descriptions
+Matthew Walter
+Friday, April 25th, 2014
+>
+Director of Robotics Engineering Mike Gennert Featured in the Fiscal Times Article
+The Fiscal Times features Mike Gennert
+>
+WPI Robotics Program Appears in Boston Globe for its Rescue Robots
+Featuring Director of Robotics Engineering Mike Gennert
+>
+Contacting the World with Mechanical and Data-Driven Intelligence
+Professor Alberto Rodriguez
+Friday, April 11th, 2014
+>
+Monitoring a Dynamic Environment with a Group of Sensing Robots
+Mac Schwager
+Friday, March 28th, 2014
+>
+Robust Motion Planning for Dynamic Robots
+Russ Tedrake
+Friday, March 21st, 2014
+>
+WPI Hosts FIRST District Robotics Competition
+2,000 High School Students Compete in a Robotics Competition
+>
+RBE Professor Cagdas Onal on Research Team Developing Robotic Fish
+Algorithmic Approaches to Atomic Force Microscopy
+Autonomous Underwater Data Muling Using Wireless Optical Communication and Agile AUV Control
+Robotics Enginnering PhD Candidate Velin Dimitrov Featured on Novinite.com for Robotics Prizes
+Bulgarian News Website Features Velin Dimitrov
+>
+WPI Researchers Tackle the Challenges of Putting Robots on the Shop Floor and in Our Homes
+Work funded by grants from the National Science Foundation.
+>
+WPI Will Compete in Robotics Challenge in 2015, Pulse Article
+Article by R.J. Linton published on The Pulse
+>
+GRAD 2014 Registration Deadline is Feb. 24
+Sign up now for this annual graduate research poster celebration and competition.
+>
+Professor Mike Gennert Featured on The Verge in video About Military Robots
+"Should a Robot Decide When to Kill?"
+>
+WPI Professor, Doctoral Candidate Win Kalenian Award
+Professor Taşkin Padir and PhD student Velin Dimitrov secure $25,000 award
+>
+Professor Taskin Padir and PhD Candidate Velin Dimitrov Receive Kalenian Award
+Awarded for their project "Electromyography Input Interface: Enabling Intuitive Operation of Assistive Robotic Platforms"
+>
+WPI Robotics Team Finishes in Seventh Place in National Competition
+Squad has chance to move on to DARPA DRC Finals in 2014
+>
+Google Buys Major Military Robotics company, Boston Dynamic
+WPI students and Atlas robot featured in the NBC article about Google's recent purchase of a major robotics company
+>
+A Robotics Showdown: WPI Sends Two Squads to National Competition in Florida
+Seventeen teams will do battle in DARPA Robotics Challenge.
+>
+Design, Manufacturing, and Locomotion Studies of a 1.27 Gram Ambulatory Microrobot - December 13th, 2013
+17th Annual Savage Soccer Robotics Tournament Set to Kick Off
+More than three dozen teams and clubs from the Northeast will participate in the contest, which is set for Nov. 23.
+>
+Atlas Robot Featured on Discovery Channel
+Team leader Matt DeDonato gives an inside glimpse into training the Atlas robot
+>
+Developing Robot Capabilities for the Real World
+WPI Featured in Kiplinger's Top Valued Private Colleges in New England
+WPI ranked #27 out of 100 private colleges in New England.
+>
+Youtube2Text: Natural Language Description Generation for Diverse Activities in Video
+WPI's Atlas Robot Featured in The New York Times
+Learn about WPI's amazing Atlas robot and the team of engineers that are bringing it to life.
+>
+Mechanisms as Minds: Unconventional Methods of Control in Tensegrity Robots
+WPI Appears in WCVB-TV “Chronicle” Program
+The program discussed the robotics movement happening in Massachusetts
+>
+Economy of motion: three problems of efficient robotic locomotion and manipulation
+Context Aware Shared Autonomy for Robotic Manipulation Tasks
+WPI Featured in the Boston Business Journal for Receiving $125K NSF Award to Make a Robot
+WPI research team receives award to build robot to assist elderly with a collaboration between the Robotics Engineering Program and the Social Science and Policy Studies Department.
+>
+A Robot for Grandma, Minus the Stigma
+WPI receives $125,000 National Science Foundation award to develop new robotic technologies for the elderly.
+>
+Torque Controlled Humanoid Robots
+Using a Robot to Significantly Improve the Treatment of Brain Cancer Is the Aim of a $3 Million NIH Award
+System will destroy tumors and spare surrounding tissue.
+>
+The Challenge is On
+Registration Opens for the 2014 NASA-WPI Sample Return Robot Challenge
+>
+WPI Robotics Team Takes 2nd in First Stage of DARPA Robotics Competition
+Will receive an Atlas robot and advance to next stage.
+>
+WPI Team Competing in DARPA Virtual Robotics Challenge
+Up to six competitors will receive an Atlas humanoid robot and funds to continue in the DARPA Robotics Challenge.
+>
+NASA-WPI Centennial Challenge to be Held June 5-7
+Eleven teams will vie for a $1.5 million prize purse; WPI is serving as host site for the second straight year.
+>
+WPI Launches Pioneering Online Master's Program in Robotics Engineering
+Geared to professionals working in the field of robotics.
+>
+WPI To Host 14th Annual BattleCry Competition
+More than 50 robotics teams from high schools throughout the Northeast will compete May 17-18.
+>
+WPI Robotics Teams to Square off at Cornell Cup USA
+Thirty college teams will compete for a $10,000 grand prize during the two-day event.
+>
+MQP Team Takes 2nd Place at Cornell Cup USA
+Mutual Information-based Gradient-Ascent Control for Distributed Robotics
+Robotic Lunar Landing and Hopping
+Project Presentation Day 2013
+Cheap and Easy: Sensitive and Robust Tactile Arrays from COTS Components
+Using Human-Robot Interactions to Study Human-Human Social Behavior
+Interactive Robots and Systems
+Coordinated Autonomy for Mobile Fulfillment: The Kiva Systems Solution
+WPI To Host FIRST Regional Robotics Event
+More than 40 teams from the Northeast and Great Britain to participate in the fourth annual tournament.
+>
+Development of the MEMS Tactile Sensor for Haptic Interface in our Life
+Robots Getting Better, Every Day and In Every Way
+Mass. Emerging as Robotics Leader
+GRAD 2013 registration deadline is February 25, 2013
+Through two annual events, the university celebrates students' accomplishments, encourages them to share their work with the greater WPI community, and helps them take their research to the next level.
+>
+Perception R&D for Unmanned Systems at iRobot
+WPI to Host FIRST LEGO League Robotics State Championship
+Students ages 9-14 to participate in 12th Annual RoboNautica tournament
+>
+Why Is Dynamic Robotic Simulation So Bad, And When Will It Get Better?
+Robotics in Minimally Invasive Surgery: Planning, Training and Intervention
+A New Class of Industrial Robot (Introduction to Baxter)
+WPI is Part of a National Team That Will Develop a Robot That Can Go Where Humans Fear to Tread
+NASA-WPI 2013 ROBOT PRIZE COMPETITION REGISTRATION OPEN
+Success of WPI's Robotics Program Inspires Other Universities
+The success of the nation’s first undergrad robotics engineering program has inspired at least two universities that are now experiencing the very same challenges.
+>
+Robotics Job Opportunities Rise
+U.S. Robotics Job Opportunities Rise 29% in 2012.
+>
+For Second Straight Year, a Team of WPI Students Wins the NASA Robo-Ops Robotics Competition
+The winning Oryx 2.0 rover will be on display during an upcoming NASA Centennial Challenge at WPI.
+>
+WPI to Host 13th Annual BattleCry Competition
+Autonomous and remote-controlled robots built by 48 high-school robotics teams from around the Northeast will compete in this high-energy showcase of innovation.
+>
+WPI to Host NASA Sample Return Robot Challenge
+Teams from across the country will compete for a purse of $1.5 million from June 14 to 17.
+>
+A Festival of Science, Technology...and Robots!
+TouchTomorrow, set for Saturday, June 16, will help celebrate WPI's hosting of the Sample Return Robot Challenge.
+>
+WPI Connection:  Ken Stafford Takes Woodie Flowers Award in Robotics Competition
+Ken Stafford Takes Woodie Flowers Award in Robotics Competition. The Woodie Flowers Award celebrates effective communication in the art and science of engineering and design.
+>
+Velin Dimitrov, Robotics Engineering PhD student takes 3rd place at GRAD 2012
+PhD Robotics Engineering student, Velin Dimitrov, won 3rd place at GRAD 2012: The Innovation Exchange with his project, Human-in-the-Loop Control of a Wheelchair Mounted Robot Arm.
+>
+High School Roboticists to Converge on WPI
+Teams from around the Northeast and the United Kingdom will compete in the third annual WPI FIRST Regional robotics competition; winners advance to the World Championship.
+>
+WPI Announces Faculty Promotions and Tenure Awards
+The awards recognize 12 distinguished members of the WPI faculty for their teaching, scholarship, and service.
+>
+WPI Announces Faculty Promotions and Tenure Awards
+The awards recognize 12 distinguished members of the WPI faculty for their teaching, scholarship, and service.
+>
+Eduardo Torres-Jara Receives NASA Tech Briefs Award for Technology that Gives Robots the Sense of Touch
+Inspired by nature, he has developed flexible tactile sensors than enable a robot to gently grip and manipulate objects.
+>
+Eduardo Torres-Jara Receives NASA Tech Briefs Award for Technology that Gives Robots the Sense of Touch
+Inspired by nature, he has developed flexible tactile sensors than enable a robot to gently grip and manipulate objects.
+>
+WPI Receives Accreditation for First-in-the-Nation Robotics Engineering Undergraduate Degree Program
+WPI is the only university in the nation with bachelor's, master's, and doctoral programs in this burgeoning field.
+>
+WPI Receives Accreditation for First-in-the-Nation Robotics Engineering Undergraduate Degree Program
+WPI is the only university in the nation with bachelor's, master's, and doctoral programs in this burgeoning field.
+>
+The Challenge is On: Registration Opens for Robot Prize Competition
+NASA and WPI seek teams to compete in the Sample Return Robot Challenge, which offers winners a $1.5 million prize.
+>
+The Challenge is On: Registration Opens for Robot Prize Competition
+NASA and WPI seek teams to compete in the Sample Return Robot Challenge, which offers winners a $1.5 million prize.
+>
+WPI Welcomes the Class of 2015
+The university's 'Sesquicentennial Class' breaks records with its size, diversity, and academic achievement.
+>
+More News
+Competitions
+FIRST District Robotics Competition
+The competition was composed of 2,000 high school students from 40 teams in New England hosted at WPI. The students were challenged to build a robot capable of certain tasks.
+Learn more...
+Defense Advanced Research Projects Agency (DARPA) Robotics Challenge (DRC)
+Team excels in five mobility and motion tasks and secures “Best in Task Vehicle Award”; Squad has chance to move on to DARPA DRC Finals in 2014.
+Learn more...
+CompNASA Sample Return Robot Challenge
+Teams compete for up to $1.5 million in prizes by demonstrating a robot that can locate and retrieve geologic samples without human control.
+Learn more...
+Savage Soccer: VEX Robotics Tournament
+Each year, WPI students work to develop a new game for the Savage Soccer competitors and organize a large tournament on campus.
+Learn more...
+FIRST Robotics Competition
+The
+FIRST
+® Robotics Competition (FRC®) stages short games played by robots, and game rules are a surprise every year.
+Learn more...
+RoboNautica
+Teams competing at RoboNautica are among the top performers at the qualifying tournaments held throughout the state.
+Learn more...
+Robotics Innovations Competition and Conference (RICC)
+Challenges university-level students to engineer robotic solutions to real-world problems by focusing on innovation, technical approach, and professionalism.
+Learn more...
+Colloquia
+The Synergy of Human and Robotic Systems
+Zhi (Jane) Li, Duke University, Friday, April 8, 2016
+>
+Origami in Design, Function and Fabrication
+Sam Felton, Harvard University, Friday, February 19, 2016
+>
+Perception for Robust, Autonomous Robotic Manipulation - A Question of the Right Trade-off between Prior Knowledge and Learning from Data
+Jeannette Bohg, Max Planck Institute for Intelligent Systems, Tubingen, Germany, Friday, February 12, 2016
+>
+Analysis, Identification and Control of Rhythmic Dynamical Systems: From Robots to Humans
+M. Mert Ankarali, John Hopkins University, Friday, February 5, 2016
+>
+Software for Complex Robot Swarms
+Carlo Pinciroli, Researcher, MIST, Ecole Polytechnique de Montreal, Friday, January 29, 2016
+>
+High-Performance Power-Efficient Embedded Vision Computing
+Hamed Tabkhi, Northeastern University, Friday, January 22, 2016
+>
+Algorithms for Charismatic Robots
+Heather Knight, Carnegie Mellon University, Friday, January 15, 2016
+>
+MIT Cheetah: New Design Paradigm Shift Toward Mobile Robots
+Sangbae Kim, Massachusetts Institute of Technology, Friday, December 11, 2015
+>
+Assistive Robotics for a Better Life
+Wei Shi, University of Wisconsin - Stout, Thursday, December 10, 2015
+>
+Multi-Robot Coordination under Uncertainty with Limited Communication
+Christopher Amato, University of New Hampshire, Monday, December 7, 2015
+>
+Behavioral Modeling of Electric Machines and Electronic Power Converters
+David Torrey, GE Global Research, Friday, November 20, 2015
+>
+Robotic Assistive Steppers for Locomotor Training: Trotting Back to the Starting Gate
+Hermano Igo Krebs, Massachusetts Institute of Technology, Friday, November 13, 2015
+>
+Robot Animator and ROBOscreen
+Andy Flessas, Robotic Arts Consulting Service, Thursday, November 5, 2015
+>
+Temporal Logic Control for Autonomous Robots under Uncertainty
+Jie Fu, WPI, Friday, October 30, 2015
+>
+Collaborative Human/Robotic Exploration of the Deep Sea
+Dana Yoerger, Woods Hole Oceanographic Institution, Friday, October 2, 2015
+>
+At the Intersection of Physics, Biomedical Engineering, Biomechanics and Robotics or "How to Make Better Robots"
+Marko Popovic, WPI, Friday, September 18, 2015
+>
+THE DARPA ROBOTICS CHALLENGE
+Michael Gennert, WPI, Friday, September 4, 2015
+>
+Adaptive Yet Provably Correct Autonomous Systems
+Jie Fu, University of Pennsylvania, Tuesday, May 5, 2015
+>
+Efficient Lifelong Machine Learning
+Eric Eaton, University of Pennsylvania, Monday May 4, 2015
+>
+Towards Open-World Human-Robot Interactions
+Matthias Scheutz, Tufts University, Friday April 24, 2015
+>
+Robotics System Toolbox from MathWorks
+Yanliang Zhang, MathWorks, Friday March 27, 2015
+>
+Contractile Electroactive Polymeric Materials and Actuators for Prosthetics and Robotics
+Lenore Rasmussen, Ras Labs, Friday, March 20, 2015
+>
+Steerable Needles, Actuated Structures and Geometric Estimators & Control in Robotics
+John Swensen, Yale University, Wednesday March 11, 2015
+>
+Collaborative Intelligence: Building Multi-Agent Systems to Solve Complex Problems
+Chongjie Zhang, Massachusetts Institute of Technology, Friday, March 6, 2015
+>
+System, Algorithms and Applications for Robotic Sensing
+Pratap Tokekar, University of Pennsylvania, Tuesday, March 3, 2015
+>
+Real-time Optimization Algorithms for Dynamic Walking, Running and Manipulating Robots
+Scott Kuindersma, Massachusetts Institute of Technology, Friday, Feb. 27, 2015
+>
+Improving Amputee Walking Gait using Ideas from Underactuated Robot control
+Anne Martin
+University of Texas Dallas, Friday, Feb. 13, 2015
+>
+Discovering Structure in Robotics Tasks via Demonstrations and Active Learning
+Scott Niekum, Carnegie Mellon University, Friday, Feb. 6, 2015
+>
+Robotic Manipulation with Physics-Based Skills
+Mehmet Dogar, MIT Distributed Robotics Group, Friday January 16th, 2015
+>
+On High-Performance Motion in Stochastic Environments
+Professor Sertac Karaman
+MIT, Laboratory for Information and Decision Systems
+Friday, Dec.12th, 2014
+>
+Robot - Assisted Retinal Microsurgery: Current Challenges and Future Perspectives
+Iulian I. Iordachita
+Johns Hopkins University, Mechanical Engineering Dept.
+Friday, December 5th, 2014
+>
+Hierarchical Networks for Task Planning in Human-Robot Teaming
+Bradley Hayes
+Yale, Department of Computer Science
+Friday, November 21st, 2014
+>
+Optimal and Reliable Motion-Planning and Control for Autonomous Motor Vehicles
+Professor Raghyendra V. Cowlagi, Friday October 31st, 2014
+>
+Task-Relevant Perception for Robot Grasping and Manipulation
+Professor Robert Platt
+Friday, October 3rd, 2014
+>
+Inheriting and Evolving Humanoid Robotics
+Dr. Masayuki Inaba
+Friday, September 19th, 2014
+>
+Haptic Navigation and Telerobotics
+Professor Howard Jay Chizeck
+Friday, May 2nd, 2014
+>
+Learning Semantic Maps from Natural Language Descriptions
+Matthew Walter
+Friday, April 25th, 2014
+>
+Contacting the World with Mechanical and Data-Driven Intelligence
+Professor Alberto Rodriguez
+Friday, April 11th, 2014
+>
+Monitoring a Dynamic Environment with a Group of Sensing Robots
+Mac Schwager
+Friday, March 28th, 2014
+>
+Robust Motion Planning for Dynamic Robots
+Russ Tedrake
+Friday, March 21st, 2014
+>
+Algorithmic Approaches to Atomic Force Microscopy
+Autonomous Underwater Data Muling Using Wireless Optical Communication and Agile AUV Control
+Design, Manufacturing, and Locomotion Studies of a 1.27 Gram Ambulatory Microrobot - December 13th, 2013
+Developing Robot Capabilities for the Real World
+Youtube2Text: Natural Language Description Generation for Diverse Activities in Video
+Mechanisms as Minds: Unconventional Methods of Control in Tensegrity Robots
+Economy of motion: three problems of efficient robotic locomotion and manipulation
+Context Aware Shared Autonomy for Robotic Manipulation Tasks
+Torque Controlled Humanoid Robots
+Robotic Lunar Landing and Hopping
+Mutual Information-based Gradient-Ascent Control for Distributed Robotics
+Cheap and Easy: Sensitive and Robust Tactile Arrays from COTS Components
+Using Human-Robot Interactions to Study Human-Human Social Behavior
+Interactive Robots and Systems
+Coordinated Autonomy for Mobile Fulfillment: The Kiva Systems Solution
+Development of the MEMS Tactile Sensor for Haptic Interface in our Life
+Robots Getting Better, Every Day and In Every Way
+Perception R&D for Unmanned Systems at iRobot
+Why Is Dynamic Robotic Simulation So Bad, And When Will It Get Better?
+Robotics in Minimally Invasive Surgery: Planning, Training and Intervention
+A New Class of Industrial Robot (Introduction to Baxter)
+More Colloquia
+ABET ACCREDITATION: LEADING THE WAY
+WPI’s Robotics Engineering was the first such program in the nation to receive accreditation from the Engineering Accreditation Commission of ABET.
+Learn More >
+Upcoming Events
+RSS Feed
+Currently there are no upcoming events.
+View More Events
+>
+WPI Blogs:
+View all Posts >
+Academics
+Robotics Engineering
+About the Program
+Undergraduate Programs
+Graduate Programs
+Faculty
+Research
+Facilities
+News & Events
+Student Projects
+Student Resources
+Career Outlook
+Related Sites
+Computer Science
+Electrical & Computer Engineering
+Interactive Media & Game Development
+Mechanical Engineering
+FIRST Robotics Resource Center
+Contact
+Robotics Engineering
+85 Prescott Street
+Worcester, MA 01609-2280
+Phone: +1-508-831-6665 or +1-508-831-4681
+Fax: +1-508-831-6598
+rbe@wpi.edu
+Students
+Parents
+Alumni
+Media
+Corporate Partners
+Give to WPI
+Worcester Polytechnic Institute
+100 Institute Road, Worcester, MA 01609-2280
+Ph: +1-508-831-5000
+Contact Us
+|
+Directions
+Resources:
+Academic Calendars
+Campus Maps
+Human Resources
+Copyright
+Directories
+Gordon Library
+myWPI
+Bookstore
+Offices & Services
+~
+Feedback & Questions
+~

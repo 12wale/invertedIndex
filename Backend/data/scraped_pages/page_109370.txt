@@ -1,0 +1,2 @@
+https://ca.wikipedia.org/wiki/Detecci%C3%B3_de_cantonades
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

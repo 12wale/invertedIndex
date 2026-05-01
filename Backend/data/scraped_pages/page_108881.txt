@@ -1,0 +1,123 @@
+https://web.archive.org/web/20170131210315/http://robots.net/article/1943.html
+robots.net - New Tactile Sensor for Robots
+All the news that's fit to assimilate
+[
+Home
+|
+Blogs
+|
+Events
+|
+Robots
+|
+Humans
+|
+Projects
+|
+Podcasts
+|
+About
+|
+Account
+]
+New Tactile Sensor for Robots
+Posted 9 Jun 2006 at 18:36 UTC by
+steve
+Several readers submitted links to a
+CNN
+story
+and
+BBC story
+about a new tactile sensor that is so sensitive it can read the text on a
+coin by touch. The skin-like sensor technology was developed by
+Ravi Saraf
+and
+Vivek Maheshwari of the University of Nebraska at Lincoln
+Mesoscale
+Engineering Lab
+. The Electronic Skin uses tunneling
+phenomena within a nanodevice to convert pressure into light and
+current. They claim it provides a 100 fold improvement in spatial
+resolution over similar existing sensors and can sense texture at a
+level comparable to the human finger. The sensor is being hailed as an
+important advance in robotics because of its relatively simple
+construction and high resolution.
+See more of the latest robot news!
+Recent blogs
+24 Jan 2017
+steve
+(Master)
+22 Jan 2017
+mwaibel
+(Master)
+17 Jan 2017
+shimniok
+(Journeyer)
+27 Aug 2016
+AI4U
+(Observer)
+16 Aug 2016
+Flanneltron
+(Journeyer)
+9 Jul 2016
+evilrobots
+(Observer)
+27 Jun 2016
+Petar.Kormushev
+(Master)
+2 May 2016
+motters
+(Master)
+6 Nov 2015
+wedesoft
+(Master)
+10 Sep 2015
+svo
+(Master)
+Popular Stories
+2012 Top 10 Robot Christmas Gift Ideas
+DARPA Robotics Challenge Kick Off
+2012 ASABE Robot Contest Photos
+Interview with David L. Heiserman
+David Anderson on Subsumption Robots
+Review: Apocalyptic AI by Robert M. Geraci
+Raspberry Pi Interview with Eben Upton
+2012 VEX Robotics World Championship
+Giant Dallas Robot Cited as Best Public Art
+There's More Than One Way to Skin a Robot
+Day of the Androids at Hanson Robotics
+Book & Product Reviews
+Apocalyptic AI by Robert M. Geraci
+Robotics Programming 101
+Pololu 3pi: the 10,000 Mile Review
+Unofficial LEGO Mindstorms NXT Guide
+Machinima Review: Stolen Life
+i-ROBOT Poetry by Jason Christie
+The Definitive Guide to Building Java Robots
+Microbric Viper Kit
+Scribbler Robot
+Competitive MINDSTORMS
+Introduction to Autonomous Mobile Robots
+User Cert Key
+Observer
+Apprentice
+Journeyer
+Master
+Website design and hosting by NCC
+All content copyright by author. Unless otherwise noted, original content is licensed under
+Creative Commons Attribution, Share-Alike v3.0 license
+. See the
+about page
+for details.
+X
+Share this page
+del.icio.us
+Digg
+Google bookmark
+reddit
+Simpy
+StumbleUpon
+Furl
+Newsvine
+Technorati
+Tailrank

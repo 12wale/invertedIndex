@@ -1,0 +1,185 @@
+https://web.archive.org/web/20190120101639/https://www.theregister.co.uk/2011/10/11/oak_ridge_cray_nvidia_titan
+Oak Ridge changes Jaguar's spots from CPUs to GPUs • The Register
+Serverless
+M³
+CLL
+Events
+Whitepapers
+The Next Platform
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+Lectures
+Servers
+HPC
+Cloud
+Storage
+Networks
+Virtualization
+BOFH
+IBM HR made me lie to US govt, says axed VP in age-discrim legal row: I was ordered to cover up layoffs of older workers
+Veritas bowls two for Tooley, not out: Northern Europe role split
+WD you like to know the damage? Analyst predicts sales dip ahead for Western Digital
+Black Horse slowed down: Lloyds Banking Group confirms problem with 'Faster' payments
+Tens to be disappointed as Windows 10 Mobile death date set: Doomed phone OS won't see 2020
+Red Hat gets heebie-jeebies over MongoDB's T&Cs squeeze: NoSQL database dropped from RHEL 8B over license
+It’s baaack – Microsoft starts pushing out the Windows 10 October 2018 Update
+Oracle exec: Open-source vendors locking down licences proves 'they were never really open'
+DDoS sueball, felonious fonts, leaky Android file manager, blundering building security, etc etc
+The Iceman cometh, his smartwatch told the cops: Hitman jailed after gizmo links him to Brit gangland slayings
+US midterms barely over when Russians came knocking on our servers (again), Democrats claim
+Microsoft partner portal 'exposes 'every' support request filed worldwide' today
+Atlassian barges into the billion dollar club with a cheery G'Day!
+The DevOps Salary Report is in, and is great news for American men
+Non-profit? Into DevOps, CI/CD, Containers? There’s a CLL ticket with your name on it
+Kubernetes co-founder Joe Beda to kick off our Continuous Lifecycle London conference
+Policy
+The Channel
+Protestors beg Google not to build censored Project Dragonfly search engine
+Say GDP-aaaRrrgh, streamers: Max Schrems is coming for you, Netflix and Amazon
+Vodafone signs $550m deal with IBM to offload cloud biz
+Tech giant to spend $500m dealing with housing crisis caused by tech giants
+Most munificent Apple killed itself with kindness. Oh. Really?
+Three quarters of US Facebook users unaware their online behavior gets tracked
+US prosecutors: Hey, you know how we said 'net gambling was OK? LMAO, we were wrong
+FCC's answer to scandal of AT&T, Sprint, T-Mobile US selling people's location data: Burying its head in the ground
+Geek's Guide
+Friday fun fact: If Stegosauruses had space telescopes, they wouldn't have seen any rings around Saturn
+RIP 2019-2019: The first plant to grow on the Moon? Yeah, it's dead already, Chinese admit
+Iran satellite fails: ICBM test drive or microsat test? Opinion is divided...
+The Large Hadron Collider is small beer. Give us billions more for bigger kit, say boffins
+Artificial Intelligence
+Internet of Things
+Amazon shareholders revolt on Rekognition, Nvidia opens robotics lab, and hot AI chips on Google Cloud
+DNAaaahahaha: Twins' 23andMe, Ancestry, etc genetic tests vary wildly, surprising no one
+Watch an AI robot program itself to, er, pick things up and push them around
+Having AI assistants ruling our future lives? That's so sad. Alexa play Despacito
+Verity Stob
+Oracle boss's Brexit Britain trip shutdown due to US government shutdown
+Fake news? More like ache news. Grandma, grampa 'more likely' to share made-up articles during US election
+Smartphones gateway drug to the Antichrist, says leader of Russian Orthodox Church
+Reg Standards Bureau introduces the Devon fatberg as coastal town menaced by oily blob
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+BOFH
+Lectures
+Business
+Policy
+Oak Ridge changes Jaguar's spots from CPUs to GPUs
+Nuke lab's super upgraded to a 20-petaflops Titan
+By
+Timothy Prickett Morgan
+11 Oct 2011 at 15:03
+6
+SHARE
+▼
+The mystery surrounding the architecture of the future "Titan" supercomputer to be installed at Oak Ridge National Laboratories and funded by the US Department of Energy is over.
+Oak Ridge, which is the US nuke lab most associated with open (rather than classified and often military) science,
+has been working with Cray and Nvidia on future hybrid CPU-GPU designs
+for several years and is Cray's keystone HPC customer. So it is no surprise that the Titan supercomputer will marry Cray's Opteron-based supers with Nvidia's GPU coprocessors to make a more energy-efficient super – weighing in at a top speed of 20 petaflops when (and if) it is fully extended with GPUs.
+Rather than just throwing out the existing "Jaguar" supercomputer, Oak Ridge is doing what it has done in the past – and what the Cray supercomputers are designed to undergo – a timely upgrade. Oak Ridge did a two-step upgrade from XT3 to Xt4 systems for around $200m to get to the initial Jaguar configuration, which was rated at 263 teraflops of sustained performance on the Linpack Fortran benchmark test commonly used to rank the performance.
+The current Jaguar machine consists of a mix of Cray XT4 and XT5 cabinets using six-core Opteron HE processors with a total of 224,256 cores and 362TB of main memory. The Jaguar server nodes are linked by the "SeaStar2+" XT interconnect and deliver 2.33 peak theoretical petaflops and 1.76 petaflops sustained on the Linpack test. This machine has 18,688 nodes, each with two Opteron processors.
+The Titan system, also known as the OLCF-3 system in Oak Ridge-ese, will be based on the Cray XK6
+ceepie-geepie
+,
+announced
+in May. The XK6 swaps out one of the Opteron processor sockets on the four-node XE system blade and puts in four of Nvidia's Tesla X2090 GPU coprocessors and a chipset that implements a PCI-Express 2.0 link between the Opteron G34 sockets and the Nvidia GPUs.
+Each Opteron socket has four memory slots sporting DDR3 main memory. (Cray currently supports 2GB and 4GB sticks, but can use fatter memory if customers wish to do so.) Cray is not shipping the XK6 machines with the existing 12-core "Magny-Cours" Opteron 6100 processors, but is rather waiting for Advanced Micro Devices to get the 16-core "Interlagos" Opteron 6200 chips out the door. AMD has begun shipping them to OEM customers (and presumably Cray is at the front of the line), but the Opteron 6200s have not been formally announced yet.
+Cray's Tesla X2090-equipped XK6 system board
+The XK6 is based on the "Gemini" XE interconnect, just like the XE6 Opteron-only supers upon which they are based. That interconnect, which debuted in May 2010, is the heart of the XE6 and XE6m supers, implemented in 3D torus and 2D torus interconnects respectively on those two families of machines.
+The Gemini interconnect has a lot more bandwidth than the SeaStar2+ interconnect and with about one-third the latency for hops between adjacent nodes, which results in the XE6 machine being able to pass about 100 times the messages between nodes. This is key for the message passing interface (MPI) protocol underlying most parallel supercomputer apps. And as you can now see, it will be key for the XK6
+ceepie-geepie
+machines, since the GPUs are going to be able to do more math than the CPUs they are lashed to. A lot more messages are going to be flying around as calculations get done more quickly.
+Under the plan Oak Ridge has put together to upgrade the Jaguar system to the Titan machine, the first thing that will be done is that all of those 18,688 two-socket nodes will be replaced with 4,672 four-socket hybrid XK6 blade servers. The net result will be a machine with 299,008 Opteron cores and – depending on the clock speeds AMD can deliver – probably somewhere between 25 and 30 per cent more raw x86 flops in the system ... and presumably better performance given the faster interconnect. The machine will also have 600TB of main memory, which will not hurt performance, either.
+Before the end of this year, 960 of the current Tesla X2090 GPUs will be added to the Titan system (in about one-twentieth of the system nodes). Eventually the future GPU coprocessors from Nvidia based on the "Kepler" GPUs – due later this year if all goes well – will also be added to the machine, according to Steve Scott, who is
+the new CTO of the Tesla GPU line
+at Nvidia.
+Next page:
+GPU will use one-eighth the juice of a CPU to deliver each flop
+Page:
+1
+2
+Next →
+Tips and corrections
+6
+Comments
+MORE
+Nvidia
+Gpu
+Cray
+Tesla
+Most read
+IBM HR made me lie to US govt, says axed VP in age-discrim legal row: I was ordered to cover up layoffs of older workers
+I used to be a dull John Doe. Thanks to Huawei, I'm now James Bond!
+Microsoft partner portal 'exposes 'every' support request filed worldwide' today
+Black Horse slowed down: Lloyds Banking Group confirms problem with 'Faster' payments
+DNAaaahahaha: Twins' 23andMe, Ancestry, etc genetic tests vary wildly, surprising no one
+Whitepapers
+Planning for Office 365 Gaps
+Plan your risk management strategy - don’t just hope your email and data is protected in the cloud.
+Gartner Report: State of the Operational DBMS Market, 2018
+Learn how Gartner evaluates the major trends in operational database management systems. We believe you’ll find out how to assess vendors for innovative data management features and exploit database platform as a service (dbPaaS) offerings.
+Managing All Devices with Unified Endpoint Management (UEM)
+The evolution of UEM and the most useful characteristics in a UEM product. Ideas on unifying endpoint management for all devices in their organizations.
+NetOps meets DevOps: The state of Network Automation
+opportunities where NetOps teams can learn from DevOps.
+More from The Register
+Nvidia just can't grab a break. Revenues up, profit nearly doubles... and stock down 20%
+Ongoing Bitcoin woes left the channel holding all the cards, and that's not a good thing
+Like the Architect in the Matrix... but not: Nvidia trains neural network to generate cityscapes
+GPU biz also open sources PhysX and teases beefy graphics card
+Nvidia adds nine nifty AI supercomputing containers to the cloud
+Now you can splash out on tons of GPUs if you really need to
+AI caramba! Nvidia devs get a host of new kit to build smart systems
+Kubernetes for GPUs, a PyTorch extension, TensorRT 4, and much, much more
+'Self learning' Intel chips glimpsed, Nvidia emits blueprints, AMD and Tesla rumors, and more
+AI roundup
+A quick guide to this week's reveals
+Google ramping up AI in China, Nvidia's Titan V, Intel's hip-hop misstep
+Roundup
+And more in your machine-learning news summary
+AMD, Intel hate Nvidia so much they're building a laptop chip to spite it
+Analysis
+Just months after Chipzilla trashed its new best friend as an 'unreliable supplier'
+AI, AI, Pure: Nvidia cooks deep learning GPU server chips with NetApp
+Pure Storage's AIRI reference architecture probably a bit jelly
+Sponsored links
+Get The Register's Headlines in your inbox daily - quick signup!
+About us
+Who we are
+Under the hood
+Contact us
+Advertise with us
+More content
+Week’s headlines
+Top 20 stories
+Alerts
+Whitepapers
+Situation Publishing
+The Next Platform
+Continuous Lifecycle London
+M-cubed
+Webinars
+The Register
+- Independent news and views for the tech community. Part of Situation Publishing
+Sign up to our Newsletters
+Join our daily or weekly newsletters, subscribe to a specific section or set
+News alerts
+Subscribe
+Biting the hand that feeds IT © 1998–2019
+Cookies
+Privacy
+Ts&Cs

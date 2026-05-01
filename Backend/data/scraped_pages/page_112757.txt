@@ -1,0 +1,29 @@
+https://authority.bibsys.no/authority/rest/authorities/html/90250430
+Field
+Value
+System control number
+90250430
+autid
+x90250430
+handle
+http://hdl.handle.net/11250/2108738
+scn
+90250430
+viaf
+https://viaf.org/viaf/34570690
+isni
+https://isni.org/isni/0000000110530599
+Status
+kat2
+Authority type
+PERSON
+Created date
+Fri Sep 01 00:00:00 CEST 1995
+Last update date
+Mon Apr 22 08:17:27 CEST 2024
+Deleted
+false
+Personal name
+Brooks, Frederick P.
+Personal name (See From Tracing)
+Brooks, Frederick Phillips

@@ -1,0 +1,301 @@
+https://www.datacenterknowledge.com:443/archives/2010/11/18/ibm-system-clear-winner-in-green-500
+IBM Research A Clear Winner in Green 500
+TechTarget and Informa Tech’s Digital Business Combine.
+TechTarget and Informa
+TechTarget and Informa Tech’s Digital Business Combine.
+Together, we power an unparalleled network of 220+ online properties covering 10,000+ granular topics, serving an audience of 50+ million professionals with original, objective content from trusted sources. We help you gain critical insights and make more informed decisions across your business priorities.
+Data Center Knowledge Resource Library
+Data Center World
+Online Events
+Advertise
+Newsletter Sign-Up
+Newsletter Sign-Up
+Infrastructure
+Related Topics
+Hardware
+Networking
+Cooling
+Data Storage
+Recent in
+Infrastructure
+See All Infrastructure
+Infrastructure
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+by
+Shane Snider
+Apr 29, 2026
+5 Min Read
+Investing
+Rethinking Infrastructure Investments for the AI Era
+Rethinking Infrastructure Investments for the AI Era
+by
+David Colman
+,
+Industry Perspectives
+Apr 28, 2026
+4 Min Read
+Build & Design
+Related Topics
+Construction
+Site Selection
+Energy & Power Supply
+Modular Data Centers
+Recent in
+Build & Design
+See All Build & Design
+Deals
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+by
+James Walker
+Apr 29, 2026
+4 Min Read
+Build & Design
+Oracle’s Project Jupiter Ditches Gas Turbines for Bloom Fuel Cells
+Oracle’s Project Jupiter Ditches Gas Turbines for Bloom Fuel Cells
+by
+Shane Snider
+Apr 29, 2026
+5 Min Read
+Ops & Mgmt
+Related Topics
+Data Center Software
+Hyperscalers
+Cloud
+Colocation
+Management
+Observability
+Supply Chain
+Uptime
+Career Development
+DEI
+Training & Certs
+Recent in
+Ops & Mgmt
+See All Ops & Mgmt
+Regulations
+Wisconsin’s Data Center Tariff Signals a New Regulatory Baseline
+Wisconsin’s Data Center Tariff Signals a New Regulatory Baseline
+by
+Shane Snider
+Apr 28, 2026
+3 Min Read
+Networking
+The Breaking Points: Networking Strains Under AI’s Scale Demands
+The Breaking Points: Networking Strains Under AI’s Scale Demands
+by
+Shane Snider
+Apr 28, 2026
+6 Min Read
+Business
+Related Topics
+Regulations
+Compliance
+Investing
+Deals
+Recent in
+Business
+See All Business
+Deals
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+by
+James Walker
+Apr 29, 2026
+4 Min Read
+Regulations
+Maine Vetoes Data Center Moratorium, but Pressure Continues
+Maine Vetoes Data Center Moratorium, but Pressure Continues
+by
+Nathan Eddy
+,
+James Walker
+Apr 29, 2026
+6 Min Read
+Security
+Related Topics
+Physical Security
+Cybersecurity
+Outages
+Data Breaches
+Recent in
+Security
+See all Security & Risk Mgmt
+Cybersecurity
+Anthropic’s Project Glasswing Tackles AI Security Challenges in Data Centers
+Anthropic’s Project Glasswing Tackles AI Security Challenges in Data Centers
+by
+Shane Snider
+Apr 17, 2026
+5 Min Read
+Regulations
+How UK Data Centers Can Navigate Privacy and Cybersecurity Pressures
+How UK Data Centers Can Navigate Privacy and Cybersecurity Pressures
+by
+Sophie Ashcroft
+,
+Beverley Flynn
+and
+1
+more
+Apr 13, 2026
+5 Min Read
+Next-Gen
+Related Topics
+Supercomputers
+AI
+Edge
+IoT
+Automation
+Recent in
+Next-Gen
+See All Next-Gen
+Infrastructure
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+by
+Shane Snider
+Apr 29, 2026
+5 Min Read
+Build & Design
+Oracle’s Project Jupiter Ditches Gas Turbines for Bloom Fuel Cells
+Oracle’s Project Jupiter Ditches Gas Turbines for Bloom Fuel Cells
+by
+Shane Snider
+Apr 29, 2026
+5 Min Read
+Sustainability
+Related Topics
+Green Materials
+Recent in
+Sustainability
+See All Sustainability
+Infrastructure
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+by
+Shane Snider
+Apr 29, 2026
+5 Min Read
+Sustainability
+Riding the Wave: The Rise of Floating Data Centers
+Riding the Wave: The Rise of Floating Data Centers
+by
+Nathan Eddy
+Apr 27, 2026
+6 Min Read
+More
+Related Topics
+Newsletters
+How To
+Industry Perspectives
+Reports/Research
+Online Events
+Live Events
+AFCOM Leaders Lab
+Podcasts
+White Papers
+FastChats
+Advertise With Us
+About Us
+Resource Library
+Sustainability
+News
+IBM Research A Clear Winner in Green 500
+A system from IBM Research is the most energy efficient supercomputer in the world, finishing atop the Green 500 list released today at the SC10 supercomputing conference in New Orleans.
+Rich Miller
+November 18, 2010
+2 Min Read
+A system from
+IBM Research
+is the most energy efficient supercomputer in the world, finishing atop the
+Green 500
+list released today at the SC10 supercomputing conference in New Orleans. The Green 500 list recognizes the systems with the best performance-per-watt to raise awareness about the power consumption of high-performance clusters and "ensure that supercomputers only simulate climate change, not create it."
+The IBM Research system proved more efficient than the more powerful Tsubame 2.0 from the Tokyo Institute of Technology, which placed second. The Chinese Tianhe-1A system, which took the top spot in the Top 500 rankings for overall supercomputing power, finished 10th in the Green 500. IBM's system had a Linpack benchmark of 653 teraflops, but got 1,684 mflops of performance from every watt, easily outdistance Tsubame 2.0's efficiency of 948Mflops per watt.
+The winning system is a prototype of IBM’s next generation Blue Gene supercomputer. It will be deployed in 2012 by Lawrence Livermore National Laboratory (LLNL) and Argonne National Laboratory (ANL), both of which collaborated closely with IBM on the design of Blue Gene. Columbia University and the University of Edinburgh also contributed to the next generation Blue Gene’s processor chip design.
+“IBM’s next generation Blue Gene provides a glimpse of the discipline needed to improve power efficiency in order to allow the industry to build exascale-class systems capable of solving highly complex challenges,” said Rick Stevens, associate laboratory director for computing at Argonne National Laboratory. “Running such a powerful computer so efficiently shows that we can balance the demands of the advanced simulation and modeling community with environmental concerns.”
+Here's the rest of the top 10.
+1.
+IBM Research
+, 1,684 Mflops/watt
+2.
+Tokyo Tech (Tsubame 2.0)
+, 948 Mflops/watt
+3.
+NCSA
+, 933 Mflops/watt
+4.
+RIKEN AICS
+, 828 Mflops/watt
+5.
+Forschungszentrum Juelich
+, 773 Mflops/watt
+6.
+Universitaet Regensburg
+, 773 Mflops/watt
+7.
+Universitaet Wuppertal
+, 773 Mflops/watt
+8.
+Universitaet Frankfurt
+, 741 Mflops/watt
+9.
+Georgia Institute of Technology
+, 677 Mflops/watt
+10.
+NSC Tianjin (Tianhe-1A)
+, 635 Mflops/watt
+The Green 500 web site has not yet been updated with the new list, which is currently being announced at the SC10 conference. A summary of the top finishers was released by NVIDIA in a
+press release
+. We'll update with additional details and a link once the full list is release online.
+About the Author
+Rich Miller
+See more from
+Rich Miller
+Want more Data Center Knowledge stories in your Google search results?
+Add Us Now
+Subscribe to the Data Center Knowledge Newsletter
+Get analysis and expert insight on the latest in data center business and technology delivered to your inbox daily.
+Newsletter Sign-Up
+Editor's Choice
+See all
+Regulations
+Maine Vetoes Data Center Moratorium, but Pressure Continues
+Maine Vetoes Data Center Moratorium, but Pressure Continues
+Apr 29, 2026
+2026 Data Trends & Outlooks
+AI Data Centers
+The AI Infrastructure Revolution: Predictions for 2026
+Jan 5, 2026
+|
+5 Min Read
+Outages
+Outsmarting Data Center Outage Risks in 2026
+Jan 13, 2026
+|
+6 Min Read
+Compliance
+Data Center Compliance in 2026: What Changed, What’s Next, and How to Prepare
+Jan 8, 2026
+|
+6 Min Read
+Colocation
+Power, Not Space: The Colocation Battleground in 2026
+Jan 14, 2026
+|
+6 Min Read
+Download the Collection
+Want more Data Center Knowledge stories in your Google search results?
+Subscribe to the Data Center Knowledge Newsletter
+Get analysis and expert insight on the latest in data center business and technology delivered to your inbox daily.
+Newsletter Sign-Up
+Industry Voices
+Deals
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+Elea Founder: Brazil Expansion to Accelerate After I Squared Deal
+Apr 29, 2026
+Infrastructure
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+Ferveret CEO on Cooling, Power Pains, and ‘Waterless’ Compute Gains
+Apr 29, 2026

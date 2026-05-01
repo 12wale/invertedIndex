@@ -1,0 +1,109 @@
+https://catalogue.bnf.fr/ark:/12148/cb11983019n
+Aller au contenu
+Tout
+Gallica
+Haut-de-jardin
+Salle Ovale
+Lancer la recherche
+Recherche avancée
+Recherches ciblées
+Autres recherches
+Recherches ciblées
+Auteurs A-Z
+Sujets A-Z
+Périodiques
+Cote
+Notices d'autorité
+dans univers
+Dans les univers
+jeunesse
+images et cartes
+musique
+Accueil
+Univers musique
+Rameau
+Notice RAMEAU
+Notice
+Au format public
+Au format Intermarc
+Au format Unimarc
+Robotique
+Vedette matière nom commun.
+S'emploie en tête de vedette.
+Sous cette vedette, on trouve les ouvrages concernant la conception, la mise en oeuvre,
+etc. des robots
+<Employé pour :
+Génie robotique
+<<Terme(s) générique(s) :
+Technologie de l'information
+>><<Terme(s) associé(s) :
+Théorie des automates mathématiques
+Automatisation
+Voir aussi la subdivision Automatisation aux industries et sujets noms communs appropriés
+(usines, procédés, systèmes, etc.)
+>>Terme(s) spécifique(s) :
+Odométrie visuelle
+Robotique molle
+Robotique en médecine
+Interaction homme-robot
+Automates
+LERMA (langage de programmation)
+LMAD (langage de programmation)
+Robots
+Robots -- Systèmes de commande
+Robots industriels
+Vision artificielle (robotique)
+ROS (système d'exploitation des ordinateurs)
+Domaine(s) :
+600
+Correspondance(s) :
+- LCSH
+(Library of Congress Subject Headings) :
+Robotics
+http://id.loc.gov/authorities/subjects/sh85114628
+Correspondance(s) exacte(s) :
+- RVMLaval
+(Répertoire Vedettes-Matière de l'Université Laval (Québec)) :
+Robotique
+Identifiant de la notice  :
+ark:/12148/cb11983019n
+Notice n° :
+FRBNF11983019
+Création :
+85/07/08
+Mise à jour :
+99/10/14
+Fermer ce volet Outils
+Ouvrir ce volet Outils
+Outils
+Citer
+la notice :
+Voir la notice dans le catalogue actuel
+Télécharger/Imprimer
+Envoyer par courriel
+Exporter dans un tableau
+Transférer pour un SGB
+Ajouter à mes références
+Signaler une erreur sur cette notice
+Notices bibliographiques liées
+Voir les notices liées en tant que :
+sujet (634)
+Voir toutes les notices liées (634)
+Transférer pour un SGB
+Vous allez obtenir un fichier au format d'échange ISO2709 à importer dans votre catalogue de bibliothèque informatisé.
+Format bibliographique :
+Unimarc
+Intermarc
+Encodage des caractères :
+Unicode-UTF8
+:
+jeu de caractères pour tous les systèmes d'écriture
+ISO 5426
+:
+jeu de caractères latins
+Ajouter à mes références
+La sélection a bien été ajoutée.
+> Accéder à mes références
+Information
+Veuillez sélectionner au moins une notice dans la liste de résultats.
+Haut de page

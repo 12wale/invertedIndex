@@ -1,0 +1,1540 @@
+https://www.w3schools.com/vue/vue_examples.php
+Vue Examples
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+SWIFT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+HTML & CSS
+BASH
+RUST
+TOOLS
+Vue
+Tutorial
+Vue HOME
+Vue Intro
+Vue Directives
+Vue v-bind
+Vue v-if
+Vue v-show
+Vue v-for
+Vue Events
+Vue v-on
+Vue Methods
+Vue Event Modifiers
+Vue Forms
+Vue v-model
+Vue CSS Binding
+Vue Computed Properties
+Vue Watchers
+Vue Templates
+Scaling
+Up
+Vue Why, How and Setup
+Vue First SFC Page
+Vue Components
+Vue Props
+Vue v-for Components
+Vue $emit()
+Vue Fallthrough Attributes
+Vue Scoped Styling
+Vue Local Components
+Vue Slots
+Vue v-slot
+Vue Scoped Slots
+Vue Dynamic Components
+Vue Teleport
+Vue HTTP Request
+Vue Template Refs
+Vue Lifecycle Hooks
+Vue Provide/Inject
+Vue Routing
+Vue Form Inputs
+Vue Animations
+Vue Animations with v-for
+Vue Build
+Vue Composition API
+Vue Cert
+Vue Certificate
+Vue Reference
+Vue Built-in Attributes
+Vue Built-in Attributes
+Vue 'is' Attribute
+Vue 'key' Attribute
+Vue 'ref' Attribute
+Vue Built-in Components
+Vue Built-in Components
+<KeepAlive>
+<Teleport>
+<Transition>
+<TransitionGroup>
+Vue Built-in Elements
+Vue Built-in Elements
+<component>
+<slot>
+<template>
+Vue Component Instance
+Vue Component Instance
+$attrs
+$data
+$el
+$parent
+$props
+$refs
+$root
+$slots
+$emit()
+$forceUpdate()
+$nextTick()
+$watch()
+Vue Directives
+Vue Directives
+v-bind
+v-cloak
+v-for
+v-html
+v-if
+v-else-if
+v-else
+v-memo
+v-model
+v-on
+v-once
+v-pre
+v-show
+v-slot
+v-text
+Vue Instance Options
+Vue Instance Options
+data
+methods
+computed
+watch
+props
+emits
+expose
+Vue Lifecycle Hooks
+Vue Lifecycle Hooks
+beforeCreate
+created
+beforeMount
+mounted
+beforeUpdate
+updated
+beforeUnmount
+unmounted
+errorCaptured
+renderTracked
+renderTriggered
+activated
+deactivated
+serverPrefetch
+Vue Examples
+Vue Examples
+Vue Editor
+Vue Exercises
+Vue Quiz
+Vue Syllabus
+Vue Study Plan
+Vue Server
+Vue
+Examples
+❮ Previous
+Next ❯
+Introduction to Vue
+Create a simple "Hello World" program
+Create a program with text interpolation
+Vue Basics Explained
+The
+v-bind
+Directive
+Bind a
+<div>
+element to a class
+Bind an
+<img>
+element to an image file
+Change the font size
+Change the font size in a different way
+Change the font size in yet a different way
+Change the background color
+Use
+v-bind
+and a JavaScript condition to change the background color
+Bind a
+<div>
+element to a class
+Bind a
+<div>
+element to a class, conditionally
+Bind a
+<div>
+element to a class, conditionally, with a data property
+Use the
+v-bind
+short hand
+Change opacity to reveal an image using an input range element
+Assign a class when images created with
+v-for
+are clicked
+We see that CSS rules set with
+class
+and
+v-bind:class
+are merged
+More than one class can be set with
+v-bind:class
+, with comma separation
+CSS rules are defined with
+v-bind:style
+, using both camel case and kebab case notation
+Classes are assigned with array syntax
+v-bind Explained
+The
+v-if
+Directive
+Display text conditionally, based on a data property
+Display text conditionally, based on a comparison
+Display text conditionally, with
+v-if
+,
+v-else-if
+and
+v-else
+Display a message if a certain text contains the word 'pizza'
+Display a message and an image if a certain text contains the word 'pizza'
+Display different messages and images if a certain text contains the word 'pizza' or 'burrito'
+v-if Explained
+The
+v-show
+Directive
+Show or hide a
+<div>
+element based on a data property
+Explore the differences between
+v-show
+and
+v-if
+v-show Explained
+The
+v-for
+Directive
+Render a list based on an array
+Render images based on an array
+Render images and text based on an array
+Get the index when rendering text based on an array
+Get the index when rendering text based on objects in an array
+v-for Explained
+The
+v-on
+Directive
+Click a button to increment a counter
+Click a button to switch a light on and off
+A counter increments every time a text input event is registered
+A random background color is generated every time a mouse pointer movement event is registered
+Click event is set up with
+v-on:click
+for elements generated with
+v-for
+The
+v-on
+shorthand
+@
+is used
+v-on Explained
+Methods
+A method writes "Hello World!"
+A method gets the mouse pointer position from the event object
+A method changes background color based on the mouse pointer position
+A method writes text from an input field onto an image of a notebook page
+A method is called with different argument values when different buttons are clicked
+A method is called with both a text and the event object as arguments
+Many buttons call the same method with different arguments
+Methods Explained
+Event Modifiers
+The
+.once
+modifier makes the alert only appear once when a button is clicked
+The
+keydown
+keyboard event calls a method that writes the key to the screen
+The
+.s
+modifier triggers an alert when the 'S' key is pressed
+The
+.s
+and
+.ctrl
+modifiers trigger an alert when the 'S' and 'ctrl' keys are pressed simultaneously
+The background color changes when the
+<div>
+element is right clicked
+The background color changes when the
+<div>
+element is right clicked as the 'ctrl' key is pressed
+The right click drop down menu is prevented with the
+.prevent
+modifier
+The left click changes image when the 'shift' key is pressed
+Event Modifiers Explained
+The
+v-model
+Directive
+New shopping items can be added to the shopping list using
+v-model
+Explore the two-way binding feature provided by
+v-model
+A checkbox changes a boolean data property
+A shopping list
+A shopping list where items can be marked as found
+A dynamic restaurant order form
+Choose a favorite animal with radio buttons,
+<input type="radio">
+Choose food you like with checkboxes,
+<input type="checkbox">
+Choose a car from a drop-down list,
+<select>
+Select multiple cars,
+<select multiple>
+Read only form input,
+<input type="file">
+Register height,
+<input type="range">
+Choose a color,
+<input type="color">
+Write a product review,
+<textarea>
+v-model Explained
+Computed Properties
+An checkbox is made dynamic so that the text reflects the current status
+The current checkbox status text is 'yes' or 'no'
+Computed Properties Explained
+Watchers
+A watcher is used so that values between 20 and 60 are not possible to choose
+A watcher takes the new and old values as input arguments
+New and old values are used to confirm correct e-mail address
+Watchers Explained
+Templates
+"Hello World!" is displayed using the template configuration option
+Templates Explained
+SFC Pages
+A very basic SFC page
+SFC Pages Explained
+Components
+A component is used three times
+Every component has its own counter
+Components with props are created with
+v-for
+Components with props are created with
+v-for
+and the
+key
+attribute
+This faulty example demonstrates that the
+key
+attribute is needed
+This example demonstrates that the
+key
+attribute can fix problems
+Components Explained
+Props
+Props are defined in the component, as an array
+Two prop attributes are defined in the component
+A boolean prop is used to define whether a food is a favorite or not
+The props configuration option is defined as an object
+The 'foodIsFavorite' data property can be toggled with a button
+Props Explained
+Emit
+The component emits the boolean favorite status
+The emitted boolean favorite status is received by App.vue
+The emitted boolean favorite status is received and updated in App.vue
+Emit Explained
+Fallthrough Attributes
+The
+style
+attribute falls through to the component
+The
+style
+attribute falls through to the component, and is merged with the inline styling
+The
+$attrs
+object is used to define where the fallthrough attributes belong
+Fallthrough Attributes Explained
+Scoped Styling
+The style defined is global unless defined otherwise
+The style is defined to be local, with the
+scoped
+attribute
+Scoped Styling Explained
+Local Components
+Components defined in main.js are globally available
+Components can be defined inside another component to be only locally available
+Local Components Explained
+Slots
+"Hello World!" is received inside a components' slot
+A components' slot is used to create a card-like wrapping
+A components' slot is used to create another card-like wrapping
+A slot is used with fallback content
+Two slots are used in the same component
+Slots are named to direct content to the right place
+If a slot has no name, that will be the default slot
+A slot is explicitly defined to be the default slot
+The
+v-slot
+directive is used to direct content to a specific slot
+The
+v-slot
+shorthand is
+#
+Receive data from a scoped slot
+Scoped slots created with
+v-for
+send data to its parent
+Scoped slots created from an array of object send data to its parent
+A text is sent from a scoped slot without the
+v-bind
+directive
+Scoped slots are named
+Named scoped slots send different data to App.vue.
+Slots Explained
+Dynamic Components
+App.vue switches between which component to show
+Without the
+<KeepAlive>
+component the components are not cached
+The
+<KeepAlive>
+component caches the components
+Only the specified component is cached with the
+<KeepAlive include="CompOne">
+code
+The specified component is NOT cached with the
+<KeepAlive exclude="CompOne">
+code
+Two components are specified to be cached with the
+<KeepAlive>
+component
+The last two visited components are specified to be cached with the
+<KeepAlive>
+component
+Dynamic Components Explained
+Teleport
+A
+<div>
+element is moved to the root of the
+<body>
+element in the DOM
+Scoped styling and script still works for teleported
+<div>
+element
+Teleport Explained
+HTTP Requests
+A GET request is sent for a text file, and a promise object is received
+A GET request is sent for a text file, and a response object is received
+A GET request is sent for a text file, and the actual file is received
+A GET request is sent for a JSON file, and information about big land mammals is received
+A GET request is sent for a JSON file, and a random big land mammals is shown
+A random user is fetched from the random-data-api.com API
+A random user is fetched from the random-data-api.com API, and displayed with title, name and image
+A random user is fetched from the random-data-api.com API, using the axios library
+HTTP Requests Explained
+Template Refs
+The
+$refs
+object is used to replace text in a
+<p>
+element
+The
+$refs
+object is used to replace text from one
+<p>
+element into another
+The
+$refs
+object is used to put the value from an
+<input>
+element into a
+<p>
+element
+<li>
+elements with the ref attribute, created with
+v-for
+, are collected in the
+$refs
+object as an array
+Template Refs Explained
+Lifecycle Hooks
+The
+beforeCreate
+lifecycle hook
+The
+created
+lifecycle hook
+The
+beforeMount
+lifecycle hook
+The
+mounted
+lifecycle hook
+The
+mounted
+lifecycle hook is used to put the cursor inside an
+<input>
+element
+The
+beforeUpdate
+lifecycle hook
+The
+updated
+lifecycle hook
+The
+updated
+lifecycle hook generates an infinite loop
+The
+beforeUnmount
+lifecycle hook
+The
+unmounted
+lifecycle hook
+The
+errorCaptured
+lifecycle hook
+The
+errorCaptured
+lifecycle hook retrieves information about the error
+The
+renderTracked
+lifecycle hook
+The
+activated
+lifecycle hook
+The
+activated
+,
+deactivated
+, and other lifecycle hooks
+Lifecycle Hooks Explained
+Provide/Inject
+Information provided in App.vue is injected and displayed in a component
+Provide/Inject Explained
+Routing
+Components are switched between using a dynamic component
+Components are switched between using routing
+Routing Explained
+Animations
+A
+<div>
+element is rotated with the CSS
+transition
+property
+A circular
+<div>
+element bounces left-to-right with the CSS
+@keyframes
+property
+A
+<p>
+element is toggled with a button
+A
+<p>
+element inside the
+<Transition>
+component fades out when it is removed
+A
+<p>
+element slides in and out when it is toggled
+A
+<p>
+element has separate background colors during 'enter' and 'leave'
+<p>
+elements are animated differently, using the
+name
+prop to differentiate the
+<Transition>
+components
+The
+after-enter
+event triggers a
+<div>
+element to be displayed
+A toggle button triggers the
+enter-cancelled
+event
+The
+appear
+prop starts the
+<p>
+element animation right after the page is loaded
+Flip through images with animation on 'enter' and 'leave'. A new image is added before the old image is removed
+Flip through images with animation on 'enter' and 'leave'. The
+mode="out-in"
+prevents new images to be added until the old image is removed
+Switching between components is animated
+Animations Explained
+Animations with
+v-for
+New list items are added to a list rendered with
+v-for
+, using
+<TransitionGroup>
+Dice can be added or removed, added dice are animated using
+<TransitionGroup>
+Dice can be added or removed, both added and removed dice are animated using
+<TransitionGroup>
+Dice can be added, removed shuffled or sorted, all animated using
+<TransitionGroup>
+Animations with v-for Explained
+The Composition API
+Written with Composition API: The storage count of typewriters can be reduced by clicking a button
+Written with Options API: The storage count of typewriters can be reduced by clicking a button
+Composition API Explained
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.

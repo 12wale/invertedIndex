@@ -1,0 +1,18 @@
+http://id.worldcat.org/fast/1159286
+1159286
+Turing test
+Turing test
+Artificial intelligence
+Machine theory
+CAPTCHA (Challenge-response test)
+Turing test
+http://en.wikipedia.org/wiki/Turing_test
+This identifier is deprecated. See the rdfs:seeAlso link for the new identifier.
+application/rdf+xml
+2004-10-24T00:00:00.0
+2020-11-06T10:41:49.0
+Cataloged by agency: OCoLC
+Transcribed by agency: OCoLC
+FAST (Faceted Application of Subject Terminology) Data
+Open Data Commons Attribution License (ODC-By) v1.0
+This is OCLC's "local copy" of the ODC-By license

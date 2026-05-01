@@ -1,0 +1,2 @@
+https://en.wikipedia.org/wiki/Wikipedia:Graphics_Lab/Images_to_improve/Archive/Dec_2006
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

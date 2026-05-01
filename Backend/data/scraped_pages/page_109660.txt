@@ -1,0 +1,3 @@
+http://web.archive.org/web/20131027220938/http://www-stat.stanford.edu/%7Etibs/ElemStatLearn
+Elements of Statistical Learning: data mining, inference, and prediction.
+2nd Edition.

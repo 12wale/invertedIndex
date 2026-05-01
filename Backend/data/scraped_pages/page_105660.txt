@@ -1,0 +1,102 @@
+https://id.loc.gov/authorities/sh00003585
+Bioinformatics - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Bioinformatics
+URI(s)
+http://id.loc.gov/authorities/subjects/sh00003585
+http://id.loc.gov/authorities/sh00003585#concept
+Variants
+Bio-informatics
+Biological informatics
+Broader Terms
+Biology--Data processing
+Information science
+Narrower Terms
+Immunoinformatics
+Libraries--Special collections--Bioinformatics
+Structural bioinformatics
+Related Terms
+Computational biology
+Systems biology
+Exact Matching Concepts from Other Schemes
+bioinformatics
+Closely Matching Concepts from Other Schemes
+Bioinformatica
+Bioinformática
+bioinformatics
+Label from public data source Wikidata
+Bioinformatics
+bioinformatiikka
+Bioinformatik
+Bioinformatique
+バイオインフォマティクス
+Broader Concepts from Other Schemes
+Bioinformatics--Methodology
+Sources
+found
+:
+Work cat.: Bioinformatics, 1998
+("Bioinformatics is a new field of science that utilizes data from the biological sciences and many ancillary disciplines. A formal definition of bioinformatics has been given as 'the systematic development and application of computing systems and computational solution techniques analyzing data obtained by experiments, modeling, database search, and instrumentation regarding biological aspects.' We have broadened and extended this definition to include 'the delivery of the data and its synthesis to potential users.'")
+found
+:
+Bioinformatics, museums, and society, 1998
+("Bioinformatics is an emerging field of science that integrates biological with geographical, climatological, health related, and economic databases to provide a framework for understanding biocomplexity within the context of significant societal issues. Bioinformatics is a systems approach that allows for retrospective analysis of past events, real-time analysis of complex contemporary data sets, and, ideally, positioning for an unpredictable future.")
+found
+:
+LC database, Apr. 29, 2000
+(bioinformatics; computational biology)
+found
+:
+MESH
+(Computational Biology x Bio-informatics, Bioinformatics)
+found
+:
+The dict. of cell and molecular biol., via WWW, Apr. 29, 2000
+(bioinformatics: The discipline of using computers to collate and form datasets of interest to biologists. Usually used to refer to databases of DNA and protein sequences, and of mutations, disease and gene functions, in the context of genome projects.)
+found
+:
+Life science dict., via WWW, Apr. 29, 2000
+(bioinformatics: The use of computers in solving information problems in the life sciences; mainly, it involves the creation of extensive electronic databases on genomes, protein sequences, etc. Secondarily, it involves techniques such as the three-dimensional modeling of biomolecules and biologic systems.)
+notfound
+:
+Web. 3;Random House;McGraw-Hill dict. sci. tech.
+LC Classification
+QH324.2-QH324.25
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+2003-09-03
+:
+new
+2008-05-29
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

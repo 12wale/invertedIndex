@@ -1,0 +1,66 @@
+https://web.archive.org/web/20170226184349/http://fah-web.stanford.edu/cgi-bin/main.py?qtype=osstats2
+Folding@home team stats pages
+Client statistics by OS
+OS Type
+Native TFLOPS*
+x86 TFLOPS*
+Active CPUs
+Active Cores
+Total CPUs
+Windows
+793
+793
+62440
+177128
+5931439
+Mac OS X
+94
+94
+8416
+74946
+227329
+Linux
+110
+110
+8089
+40187
+891750
+ATI GPU
+9875
+20836
+6920
+6920
+434717
+NVIDIA GPU
+0
+0
+2
+2
+348010
+NVIDIA Fermi GPU
+34562
+72926
+20671
+20671
+652279
+Total
+45434
+94759
+106538
+319854
+8485524
+1869820 people have non-anonymously contributed to Folding@home.
+Table last updated at Sat, 25 Feb 2017 23:02:32
+DB date 2017-02-25 23:00:01
+Active CPUS are defined as those which have returned WUs within 50 days.  The FLOPS per core was last updated based on a FAH core performance report run on Wed May 11 11:56:35 PDT 2016.
+*TFLOPS is the actual teraflops from the software cores,
+not
+the peak values from CPU/GPU specs.   Please see our
+main FAQ
+,
+FLOPS FAQ
+,
+NVIDIA GPU FAQ
+, or
+ATI GPU FAQ
+for more details on specific platforms.

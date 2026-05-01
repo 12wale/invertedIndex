@@ -1,0 +1,2 @@
+https://af.wikipedia.org/wiki/Humano%C3%AFde_robot
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

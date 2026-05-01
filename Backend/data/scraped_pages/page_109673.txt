@@ -1,0 +1,106 @@
+https://id.loc.gov/authorities/sh97002073
+Data mining - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Data mining
+URI(s)
+http://id.loc.gov/authorities/subjects/sh97002073
+http://id.loc.gov/authorities/sh97002073#concept
+Variants
+Algorithmic knowledge discovery
+Factual data analysis
+KDD (Information retrieval)
+Knowledge discovery in data
+Knowledge discovery in databases
+Mining, Data
+Broader Terms
+Database searching
+Narrower Terms
+Association rule mining
+Attribute focusing (Data mining)
+Audio data mining
+Classification rule mining
+Contrast data mining
+Image data mining
+Multimedia data mining
+OLAP technology
+Process mining
+Sentiment analysis
+Sequential pattern mining
+Spatial data mining
+Text data mining
+Web usage mining
+Closely Matching Concepts from Other Schemes
+data mining
+Label from public data source Wikidata
+Data mining
+Data mining
+Data mining
+Data Mining
+Exploration de données
+tiedonlouhinta
+Wissensextraktion
+データマイニング
+Broader Concepts from Other Schemes
+Data mining--Mathematics
+Data mining--Social aspects
+Sources
+found
+:
+Adriaans, P. Data mining, 1996:
+p. 5 (there is confusion about the exact meaning of the terms "data mining" and "KDD" (knowledge in databases) with many authors regarding them as synonymous; KDD is def. as the non-trivial extraction of implicit, previously unknown and potentially useful knowledge from data; KDD is a multi-disciplinary field of research with machine learning, statistics, database technology, expert systems and data visualization all making a contribution)
+found
+:
+Penguin dict. of information technology, 1994
+(Data mining: deriving useful information from large databases, using techniques such as statistical and sensitivity analysis)
+found
+:
+U.S. Cong. House Comm. on Govt. Reform. Subcomm. on Technology, Info. Policy, Intergovernmental Relations, and the Census. Can the use of factual data analysis strengthen national security?, part one, hearing, 2004:
+p. 2 (data mining or factual data analysis)
+found
+:
+Knowledge discovery for terrorism and law enforcement, c2009:
+p. xv (algorithmic knowledge discovery, sometimes called knowledge discovery in data (KDD) or data mining)
+found
+:
+Data mining WWW site, Feb. 11, 2009
+(data mining; sometimes called: knowledge discovery in data)
+LC Classification
+QA76.9.D343
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+2004-04-02
+:
+new
+2009-03-12
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

@@ -1,0 +1,21 @@
+http://www.ai.mit.edu/projects/humanoid-robotics-group/index.html
+index.html
+Humanoid Robotics Group
+MIT Artificial Intelligence Laboratory, 545 Technology Square, Cambridge, MA 02139 USA
+[Coco]
+,
+[Cog]
+,
+[Kismet]
+,
+[Macaco]
+,
+[Papers]
+,
+[People]
+,
+[Retired Robots]
+,
+[Site Index]
+webmaster:
+annika

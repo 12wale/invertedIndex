@@ -1,0 +1,84 @@
+https://id.loc.gov/authorities/sh85000800
+Adaptation (Biology) - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Adaptation (Biology)
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85000800
+http://id.loc.gov/authorities/sh85000800#concept
+Variants
+Environmental adaptation
+Adaptation, Environmental
+Broader Terms
+Biology
+Self-organizing systems
+Variation (Biology)
+Narrower Terms
+Acclimatization
+Adaptive radiation (Evolution)
+Animals--Adaptation
+Bergmann's rule
+Cold adaptation
+Crops--Adaptation
+Heat adaptation
+Plants--Adaptation
+Stress (Physiology)
+Thermal adaptation
+Related Terms
+Biological fitness
+Genetics
+Closely Matching Concepts from Other Schemes
+Adaptación (Biología)
+adaptation
+Label from public data source Wikidata
+Adaptation (biologie)
+Adaptation (Biology)
+Adaptation (physiologie)
+Adattamento
+適応 (生物)
+Broader Concepts from Other Schemes
+Adaptation (Biology)--Computer simulation
+Adaptation (Biology)--Mathematical models
+Adaptation (Biology)--Mathematics
+Adaptation (Biology)--Philosophy
+Adaptation (Biology)--Study and teaching
+Adaptation (Biology)--Study and teaching (Elementary)
+LC Classification
+QH546
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2022-03-09
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

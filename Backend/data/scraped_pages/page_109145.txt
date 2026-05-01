@@ -1,0 +1,96 @@
+https://id.loc.gov/authorities/sh85114637
+Robots - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Robots
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85114637
+http://id.loc.gov/authorities/sh85114637#concept
+Variants
+Automata
+Automatons
+Broader Terms
+Robotics
+Narrower Terms
+Androids
+Automaton chess players
+Autonomous robots
+Microrobots
+Military robots
+Mobile robots
+Parallel robots
+Robot hands
+Robotic animals
+Robotic pets
+Robotic sailboats
+Robots, Industrial
+Related Terms
+Manipulators (Mechanism)
+Mecha (Vehicles)
+Closely Matching Concepts from Other Schemes
+Automat
+Automates
+Automi
+robot
+Label from public data source Wikidata
+Roboter
+robotit
+Robots
+Robots
+Robots
+ロボット
+Broader Concepts from Other Schemes
+Robots--Automatic control
+Robots--Collectors and collecting
+Robots--Computer simulation
+Robots--Control
+Robots--Data processing
+Robots--Design
+Robots--Design and construction
+Robots--Mathematical models
+Robots--Power supply
+Robots--Purchasing
+Robots--Safety measures
+Robots--Social aspects
+Robots--Study and teaching (Elementary)
+Robots--Testing
+Robots--Vibration
+LC Classification
+TJ210.2-TJ211.45 -- Assigner: DLC
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2019-02-28
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

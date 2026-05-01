@@ -1,0 +1,2 @@
+https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EC%84%B8%EC%84%9C_(%EC%BB%B4%ED%93%A8%ED%8C%85)
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

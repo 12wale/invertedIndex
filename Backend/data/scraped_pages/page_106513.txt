@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/Rozhodov%C3%A1n%C3%AD
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

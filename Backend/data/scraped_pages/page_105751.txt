@@ -1,0 +1,175 @@
+https://www.microsoft.com/en-us/research/publication/hotmap-looking-at-geographic-attention/?from=http%3A%2F%2Fresearch.microsoft.com%2Fapps%2Fpubs%2Fdefault.aspx%3Fid%3D69446
+Skip to main content
+Research
+Publications
+Code & data
+People
+Microsoft Research blog
+Artificial intelligence
+Audio & acoustics
+Computer vision
+Graphics & multimedia
+Human-computer interaction
+Human language technologies
+Search & information retrieval
+Data platforms and analytics
+Hardware & devices
+Programming languages & software engineering
+Quantum computing
+Security, privacy & cryptography
+Systems & networking
+Algorithms
+Mathematics
+Ecology & environment
+Economics
+Medical, health & genomics
+Social sciences
+Technology for emerging markets
+Academic programs
+Events & academic conferences
+Microsoft Research Forum
+Behind the Tech podcast
+Microsoft Research blog
+Microsoft Research Forum
+Microsoft Research podcast
+About Microsoft Research
+Careers & internships
+People
+Emeritus program
+News & awards
+Microsoft Research newsletter
+Africa
+AI for Science
+AI Frontiers
+Asia-Pacific
+Cambridge
+Health Futures
+India
+Montreal
+New England
+New York City
+Redmond
+Applied Sciences
+Mixed Reality & AI - Cambridge
+Mixed Reality & AI - Zurich
+Register: Research Forum
+Microsoft Security
+Azure
+Dynamics 365
+Microsoft 365
+Microsoft Teams
+Windows 365
+Microsoft AI
+Azure Space
+Mixed reality
+Microsoft HoloLens
+Microsoft Viva
+Quantum computing
+Sustainability
+Education
+Automotive
+Financial services
+Government
+Healthcare
+Manufacturing
+Retail
+Find a partner
+Become a partner
+Partner Network
+Microsoft Marketplace
+Marketplace Rewards
+Software development companies
+Blog
+Microsoft Advertising
+Developer Center
+Documentation
+Events
+Licensing
+Microsoft Learn
+Microsoft Research
+View Sitemap
+Hotmap: Looking at Geographic Attention
+Danyel Fisher
+November 2007
+Published by IEEE Computer Society
+Demo at http://hotmap.msresearch.us
+Publication
+Download BibTex
+Online interactive mapping systems are growing in popularity: Microsoft, Google, and Yahoo all offer interactive maps, with varying features and qualities of aerial photography. For the maintainers and designers of such systems, the behavior of users can provide critical cues on how both to improve their offerings and understand how users are now interacting with the system. The tools needed to track user data for these systems are different from the traditional tools of log file analysis. Maps have the advantage of being tied to common-sense geography: a world map. In contrast, many log-file analysis tools must create an abstract space in which to situate a node-link diagram representing the website. Mapping systems lack hyperlinks: while other online systems logically lead users between pages, online maps can be scrolled and navigated without clicking links. Applying a log-file analysis tool to these systems fails to represent the relevant dimensions of a mapping system: reconstructing a path between pages by examining referrer logs, for example, cannot apply. A simple reporting of the most-requested page requires substantial interpretation: presenting the filenames for individual map images is far from intuitive. Instead, the understanding of geography can be harnessed to build meaningful log-file visualizations by showing the logs as a map.
+Opens in a new tab
+Copyright © 2007 IEEE. Reprinted from IEEE Computer Society. This material is posted here with permission of the IEEE. Internal or personal use of this material is permitted. However, permission to reprint/republish this material for advertising or promotional purposes or for creating new collective works for resale or redistribution must be obtained from the IEEE by writing to pubs-permissions@ieee.org. By choosing to view this document, you agree to all provisions of the copyright laws protecting it.
+Publication
+Research Areas
+Systems and networking
+Follow us:
+Follow on X
+Like on Facebook
+Follow on LinkedIn
+Subscribe on Youtube
+Follow on Instagram
+Subscribe to our RSS feed
+Share this page:
+Share on X
+Share on Facebook
+Share on LinkedIn
+Share on Reddit
+Surface Pro
+Surface Laptop
+Surface Laptop Studio 2
+Copilot for organizations
+Copilot for personal use
+AI in Windows
+Explore Microsoft products
+Windows 11 apps
+Account profile
+Download Center
+Microsoft Store support
+Returns
+Order tracking
+Certified Refurbished
+Microsoft Store Promise
+Flexible Payments
+Microsoft in education
+Devices for education
+Microsoft Teams for Education
+Microsoft 365 Education
+How to buy for your school
+Educator training and development
+Deals for students and parents
+AI for education
+Microsoft AI
+Microsoft Security
+Dynamics 365
+Microsoft 365
+Microsoft Power Platform
+Microsoft Teams
+Microsoft 365 Copilot
+Small Business
+Azure
+Microsoft Developer
+Microsoft Learn
+Support for AI marketplace apps
+Microsoft Tech Community
+Microsoft Marketplace
+Marketplace Rewards
+Visual Studio
+Careers
+About Microsoft
+Company news
+Privacy at Microsoft
+Investors
+Diversity and inclusion
+Accessibility
+Sustainability
+Your Privacy Choices Opt-Out Icon
+Your Privacy Choices
+Consumer Health Privacy
+Sitemap
+Contact Microsoft
+Privacy
+Manage cookies
+Terms of use
+Trademarks
+Safety & eco
+Recycling
+About our ads

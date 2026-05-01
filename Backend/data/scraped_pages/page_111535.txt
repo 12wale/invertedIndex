@@ -1,0 +1,109 @@
+https://catalogue.bnf.fr/ark:/12148/cb13319620r
+Aller au contenu
+Tout
+Gallica
+Haut-de-jardin
+Salle Ovale
+Lancer la recherche
+Recherche avancée
+Recherches ciblées
+Autres recherches
+Recherches ciblées
+Auteurs A-Z
+Sujets A-Z
+Périodiques
+Cote
+Notices d'autorité
+dans univers
+Dans les univers
+jeunesse
+images et cartes
+musique
+Accueil
+Univers musique
+Rameau
+Notice RAMEAU
+Notice
+Au format public
+Au format Intermarc
+Au format Unimarc
+Microcontrôleurs
+Vedette matière nom commun.
+S'emploie en tête de vedette.
+<Employé pour :
+Micro-contrôleurs
+<<Terme(s) générique(s) :
+Automates programmables
+Circuits intégrés
+Commande automatique
+>><<Terme(s) associé(s) :
+Microprocesseurs
+>>Terme(s) spécifique(s) :
+Nucleo (microcontrôleurs)
+ESP8266 (microcontrôleur)
+Texas Instruments TMS7000 (famille de microprocesseurs)
+Arduino (microcontrôleur)
+Intel 8051 (microprocesseur)
+Matchbox (microprocesseur)
+Microchip Technology PICmicro (famille de microprocesseurs)
+Motorola 6805 (microprocesseur)
+Motorola 68HC11 (microprocesseur)
+SAB-C167 (famille de microprocesseurs)
+ST62 (microcontrôleur)
+PICBASIC (logiciel)
+Source(s) :
+Microcontrôleurs / Chr. Tavernier, 1991
+Domaine(s) :
+621
+. - 600
+Correspondance(s) :
+- LCSH
+(Library of Congress Subject Headings) :
+Programmable controllers
+http://id.loc.gov/authorities/subjects/sh85107305
+Correspondance(s) exacte(s) :
+- RVMLaval
+(Répertoire Vedettes-Matière de l'Université Laval (Québec)) :
+Microcontrôleurs
+Identifiant de la notice  :
+ark:/12148/cb13319620r
+Notice n° :
+FRBNF13319620
+Création :
+91/07/08
+Mise à jour :
+98/08/25
+Fermer ce volet Outils
+Ouvrir ce volet Outils
+Outils
+Citer
+la notice :
+Voir la notice dans le catalogue actuel
+Télécharger/Imprimer
+Envoyer par courriel
+Exporter dans un tableau
+Transférer pour un SGB
+Ajouter à mes références
+Signaler une erreur sur cette notice
+Notices bibliographiques liées
+Voir les notices liées en tant que :
+sujet (55)
+Voir toutes les notices liées (55)
+Transférer pour un SGB
+Vous allez obtenir un fichier au format d'échange ISO2709 à importer dans votre catalogue de bibliothèque informatisé.
+Format bibliographique :
+Unimarc
+Intermarc
+Encodage des caractères :
+Unicode-UTF8
+:
+jeu de caractères pour tous les systèmes d'écriture
+ISO 5426
+:
+jeu de caractères latins
+Ajouter à mes références
+La sélection a bien été ajoutée.
+> Accéder à mes références
+Information
+Veuillez sélectionner au moins une notice dans la liste de résultats.
+Haut de page

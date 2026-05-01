@@ -1,0 +1,11 @@
+https://web.archive.org/web/20200427144132/http://www.springerlink.com/content/h70244371pr727g0
+UltraDNS Client Redirection Service
+HTTP/1.1 404 Not Found
+ORIGIN HOST:
+207.241.226.230
+TARGET HOST:
+www.springerlink.com
+TARGET PAGE:
+/content/h70244371pr727g0/
+Copyright © 2001-2008 NeuStar, Inc.
+All Rights Reserved

@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/Math%C3%A9matiques_appliqu%C3%A9es
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

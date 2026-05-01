@@ -1,0 +1,56 @@
+https://www.ibm.com/history/700
+IBM 700 Series
+Home
+IBM Heritage
+IBM 700 Series
+The IBM 700 Series
+IBM’s first line of business computers established the company’s reputation in the mainframe market — and in the electronics industry at large
+When war broke out on the Korean Peninsula, in June of 1950, IBM CEO
+Thomas J. Watson Sr.
+asked America’s political leaders a simple question. How could the company help? Their answer: Build a computer that could tackle time-consuming calculations — like those behind many military operations — in a matter of minutes.
+So, on the third floor of a tie factory in Poughkeepsie, New York, an IBM design team started development on what Watson would later refer to as “the most advanced, most flexible high-speed computer in the world” — the Defense Calculator, officially known as the IBM Model 701 Electronic Data Processing Machine.
+Some 25 times to 50 times faster than its predecessors, the 701 inaugurated IBM’s 700 series with rapid advancements in computing power, memory capacity and economy of size, making history as the company’s first electronic computer. Unlike IBM’s earlier computing machines, which had been designed with specific functionalities in mind — such as the
+Selective Sequence Electronic Calculator
+— the 701 was built as a general purpose device, with the flexibility and capacity to solve previously insurmountable engineering and scientific problems for a broad range of operations. Over the next decade, this first line of IBM business computers, manufactured in bulk for scientific and commercial applications, helped to establish the company as a market leader both in mainframe computers and in the electronics business at large.
+With rapid advancements in computing power, memory capacity and economy of size, the 701 made history as the company’s first electronic computer
+Shattering the time barrier
+A computer built for modern problem-solving
+Design on the 701 began in early 1951, with a team of more than 150 engineers. First in the Poughkeepsie warehouse and then in the 701’s second home, an abandoned supermarket building, the project offered a unique experience for the IBMers involved: exhilarating, experimental and occasionally frustrating. “Tar leaked down from the roof on hot days,” recalled Clarence Frizzell, one of the project managers. “We had to scrape it off the drawings to keep working.”
+With pressure from both the government and competitors, the usual budgets and schedules that defined IBM production fell by the wayside. “Maybe that’s why we did things so fast,” said Jerrier Haddad, a managing engineer on the 701. “We didn’t have schedules to slow us down.”
+The speed paid off. Just over a year later, in April of 1952, Watson announced the new machine to IBM shareholders. By the next month, 10 governmental and defense customers had placed orders. In a few more months, that number rose to nearly 20. It was at that point,
+Thomas Watson Jr.
+said, that the company “knew that we were in the electronics business, and that we’d better move pretty fast.”
+The 701’s Electronic Analytic Control Unit with operator console and card reader of the IBM 701 in 1952. This unit controls the machine, accepting information stored, discerning if such information is an instruction or otherwise.  The arithmetic unit performs addition, subtraction, multiplication and division. The panel is the means by which the operator can communicate with the machine. To the right is the card reader.
+An engineer works on an IBM 701 cathode ray tube sealing lathe in the Poughkeepsie IBM Tube Laboratory in the mid-1950s
+A component of the IBM 701
+Maybe that’s why we did things so fast. We didn’t have schedules to slow us down.
+Jerrier Haddad
+Managing engineer on the 701
+A foothold in national defense
+According to a press release at the time, the finalized 701 comprised 11 compact and connected units and a trio of electronic storage methods: electrostatic devices called Williams tubes, magnetic drums and magnetic tapes. It was “designed to shatter the time barrier confronting technicians working on vital defense projects,” the release read.
+Although the memory capacity of the 701 would pale in comparison to even the most rudimentary laptop computer, it was a marked improvement from earlier data processing machines. The 701’s electrostatic Williams tubes boasted a storage capacity equivalent to 20,000 digits, while the machine’s magnetic drums — cylindrical devices coated in a ferromagnetic material — held as many as 82,920 digits. Its magnetic tapes, similar to those used in home sound recorders at the time, could house 8 million digits per reel.
+With significant memory upgrades, the 701 was able to perform more than 16,000 addition or subtraction operations and more than 2,000 multiplication or division operations per second — enabling users to execute complex calculations in just a few minutes. This spawned a wide variety of applications, from aerodynamic measurements to rocket engine designs to studies on the nitrogen molecule for customers ranging from the US Department of Defense to the United States Weather Bureau — the former of which received the very last 701 produced, in 1955.
+The 701 was able to perform more than 16,000 addition or subtraction operations and more than 2,000 multiplication or division operations per second
+The decade of innovation on the 700 machines built the foundation for IBM’s strength in the mainframe computer market
+Developing products, launching satellites
+The 700’s next iteration, the 702, designed particularly for business use, entered the market that same year. For this new machine, IBM pivoted away from a focus on governmental clients to a broader spectrum of customers in the commercial sphere.
+Though offering less computational power than the 701, the 702’s speedy input and output functions and its large-capacity electrostatic memory, could, as one
+Time
+article put it,“remember enough information to fill a 1,836-page Manhattan telephone book” and “work the information at the rate of 7,200 unerringly logical operations per second.”
+Chemists at the agrochemical company Monsanto told
+Time
+that the machine could “open up new horizons by rapidly working out complex equations to help discover new products, improve old ones, find out which of dozens of technically ‘correct’ answers to problems are the best.”
+Over the next decade, the 700 mainframes continued to feature more optimized memory devices — and faster processing times. With the 704, for instance, the customary Williams tube storage method was replaced by a high-speed magnetic core storage. This machine also introduced to the series floating-point arithmetic and updated software — advancements that would aid the computer in such applications as tracking the US’s first artificial satellite,
+Vanguard
+, in 1958.
+In the late 1950s, IBM developed the 709 and then the 7090 — which, for the first time, featured transistors instead of vacuum tubes. Though the series was replaced by the release of IBM’s
+System/360
+computers in 1964, the decade of innovation on the 700 machines built the foundation for IBM’s strength in the mainframe computer market.
+A 1954 ad for the 702 Electronic Data Processing Machine
+Related stories
+The Selective Sequence Electronic Calculator
+This ‘electronic brain’ advanced pure science research, mesmerized the public and set up a new future in computers
+Project Vanguard
+IBM provided machines and talent for an unprecedented task: tracking the first US spacecraft in orbit
+The IBM System/360
+The USD 5 billion gamble that changed the trajectory of IBM

@@ -1,0 +1,467 @@
+https://web.archive.org/web/20111001230609/http://www.automationworld.com/news-220
+Fully automated factories approach reality | News | Automation World
+Welcome to AutomationWorld.com
+Home
+|
+Subscribe
+|
+Advertise
+|
+Contact
+NEW! Free iPad app »
+Resources
+News
+Web Exclusives
+Automation Gear
+Newsletters
+Automation Connection Network
+Industrial Networking Insights
+Manufacturing Intelligence
+Totally Integrated Automation
+OPConnect
+China GongKong
+SPS Magazine
+Optimized Automation
+Emerson Exchange 2010
+PROFInews
+OpsManage'10
+See More Connections
+Automation Strategies
+Asset Management
+Automation & Controls
+Batch Automation
+Business Process Integration
+Energy Management
+Functional Safety
+Lean/Six Sigma
+Machine Automation
+Maintenance and Support
+Networks & Connectivity
+Production & Performance Management
+Process Automation
+Product Lifecycle Management
+Quality Management
+Regulatory & Traceability
+Security
+Software Technology
+Staffing & Training
+Wireless
+See All Strategies
+Product Strategies
+Controllers
+Distributed Control Systems
+Instrumentation
+HMI
+I/O
+MES
+ERP
+Historians
+Motion
+Motors
+Power supplies
+RFID
+Robotic
+Sensors
+Vision
+Personal computers
+See All Product Strategies
+Industries
+Automotive
+Chemical
+Food/Beverage
+Machinery
+Petroleum
+Pharmaceutical
+Aerospace
+Computers & Electronics
+Fabricated metals
+Packaging
+Medical
+Plastics & Rubber
+Printing
+Pulp & Paper
+Semiconductor
+Textiles
+Utilities
+Water/Wastewater
+See All Industries
+More Resources
+Digital Edition
+Events
+User Group Content
+Issue Supplements
+Podcasts
+RSS Feed
+Special Reports
+Video
+Webcasts
+White Papers
+Case Applications
+MAGAZINE: September 2011
+Digging for Data
+Current issue
+Digital edition
+Back issues
+Subscribe
+Advertise
+|
+Contact us
+Advertisements
+Related Sponsored Links
+The Latest Developments in PoE Technology: PoE Plus Has Arrived
+2011 PROFIBUS & PROFINET Training
+Best Practices: IT Management for Manufacturing
+Video: Intro to PROFINET
+PLC or PAC? Productivity3000 Programmable Controller  What is a PAC?
+Related Items
+Articles
+Creating Dependable Automation
+Washing Inefficiencies Right Out Of That Plant
+Serving Up Ethernet as I/O Fieldbus
+PACs Gain Momentum
+How to Get a Greener & Blacker Bottom Line
+Most Popular
+Five Critical Factors for Selecting Fieldbus Valve Manifolds
+Powering the World Trade Center Site
+Wago Wind Power Support Reaches New Heights
+Security: Belden Acquires Canadian-Based Byres Security
+Implications of New Functional Safety Standard for Automotive Industry
+Fully automated factories approach reality
+October 2003  (p.62)
+Written by Jim Pinto, Columnist
+The promise of remote-controlled automation is finally making headway in manufacturing.
+The vision of fully automated factories has already existed for some time now. Customers order online, with electronic transactions that negotiate batch size (in some cases as low as one), price, size and color, and intelligent robots and sophisticated machines smoothly and rapidly fabricate a variety of customized products on demand. In an integrated global enterprise, automated factories are installed anywhere in the world, close to the consumer, providing prompt customer-delivery. Automated factories and processes are too expensive to be rebuilt for every modification and design changeso they have to be highly configurable and flexible. To successfully reconfigure an entire production line or process requires direct access to most of its control elementsswitches, valves, motors and drivesdown to a fine level of detail.
+In the real world, situations constantly arise that call for human intervention. When so-called automated machines get thrown off track, or become faulty, experts have to be summoned to step in and troubleshoot the problems. But this expertise is scarce and most often not available when the problems occur.
+As machines grow more autonomous, the kinds of things that can go wrong with them become steadily more exotic, complex and hard to diagnose, especially when more than one thing goes wrong simultaneously. Further, because automated processes tend to run more quickly than manual ones, the cost and related ripples of letting an exception go uncorrected for even a few minutes can be very high.
+Today, industrial automationprogrammable controllers and distributed control systems with remote input/output and supervisory machine interfaceis still relatively in the dark ages as far as total automation is concerned. There is still too much dependency on manual supervision, which is usually too slow to correct real-time problems. When a serious situation occurssuch as nuclear accidents like the Three Mile Island incidentthousands of alarms occur at once, and manual intervention is ineffective.
+With a typical automated production line, or process control system, unexpected failures cause significant and expensive downtimes while technicians scramble to diagnose and correct problems. For example, in a semiconductor product plant, millions of dollars worth of components can quickly become junk.
+By definition, problems arising in automated environments should be detected, diagnosed and fixed automatically. To be really effective, automated systems must include predictive and real-time diagnostics, with error-correction that requires little or no manual intervention. Automatic processes and machines must include self-diagnosis and self-correction.
+Lights out in Texas
+The promise of remote-controlled automation is finally making headway in manufacturing settings and maintenance applications. The original machine-based vision of automationpowerful super-robots without people to tend themunderestimated the importance of communications. Today, this is purely a matter of networked intelligence, now well developed and widely available.
+Communications support of a very high order is now available for automated processes: lots of sensors, very fast networks, quality diagnostic software and flexible interfacesall with high levels of reliability and pervasive access to hierarchical diagnosis and error-correction advisories through centralized operations.
+With technology available today, fully automated factories in a truly realistic sense are quickly becoming an accepted fact. The term lights out has been used to describe fully automated factories. Human hands never touch the products during the manufacturing process. IBM already has a keyboard assembly factory in Texas that is already totally lights out. A few engineers and technicians are on-site to support the machines producing computer keyboards. People drive trucks up to the factory doors, delivering raw materials and picking up finished products. The factory operates 24 hours a day, seven days a week, with down time only for scheduled maintenance or repair.
+You may recall the old automation wisecrack, The fully automated factory of the future employs only one man and a dog. The dog is there to make sure the man doesnt touch anything, and the man is there to feed the dog.
+Jim Pinto is an industry analyst, commentator, writer, technology futurist and angel investor.
+This email address is being protected from spam bots, you need Javascript enabled to view it
+Liked this article?
+Start your subscription to Automation World for FREE:
+Sign up to receive the print magazine monthly and the e-mail newsletter News Insights twice a month.
+First Name
+Email
+Last Name
+Company
+End product / Industry:
+End product / Industry
+Packaging
+Food/Beverage
+Pharmaceutical
+Chemical
+Petroleum
+Consulting/Integration
+Utilities
+Wood Products
+Fabricated Metals
+Pulp & Paper
+Machinery
+Automotive
+Instrumentation and Control
+Semiconductor
+Computer & Electronics
+Printing
+Plastics & Rubber
+Aerospace
+Government & Military
+Medical
+Telecommunications
+Water/Wastewater
+Country:
+Please Choose your country
+United States
+Canada
+Mexico
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Antigua and Barbuda
+Argentina
+Armenia
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia and Herzegovina
+Botswana
+Brazil
+Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Cape Verde
+Central African Rep.
+Chad
+Chile
+China
+Colombia
+Comoros
+Congo
+Congo, The Democratic
+Costa Rica
+Cote D'Ivoire
+Croatia
+Cuba
+Cyprus
+Czech Republic
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+East Timor
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Ethiopia
+Falkland Island
+Fiji
+Finland
+France
+Gabon
+Gambia
+Georgia
+Germany
+Ghana
+Gibraltar
+Greece
+Greenland
+Grenada
+Guadeloupe
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Hungary
+Iceland
+India
+Indonesia
+Iran, Islamic Rep.
+Iraq
+Ireland
+Israel
+Italy
+Jamaica
+Japan
+Jordan
+Kazakstan
+Kenya
+Kiribati
+Korea, Democratic
+Korea, Republic Of
+Kuwait
+Kyrgyzstan
+Lao People's Democratic
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libyan Arab Jamahiriya
+Liechtenstein
+Lithuania
+Luxembourg
+Macau
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Martinique
+Mauritania
+Mauritius
+Micronesia, Fed. States
+Moldova, Republic of
+Monaco
+Mongolia
+Montserrat
+Morocco
+Mozambique
+Myanmar
+Namibia
+Nauru
+Nepal
+Netherlands
+New Zealand
+Nicaragua
+Niger
+Nigeria
+Norway
+Nthland Antille
+Oman
+Pakistan
+Palau
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Poland
+Portugal
+Qatar
+Romania
+Russian Federation
+Rwanda
+Saint Kitts And Nevis
+Saint Lucia
+St. Vincent & Grenadines
+Samoa
+San Marino
+Sao Tome And Principe
+Saudi Arabia
+Senegal
+Seychelles
+Sierra Leone
+Singapore
+Slovakia
+Slovenia
+Solomon Islands
+Somalia
+South Africa
+Spain
+Sri Lanka
+Sudan
+Suriname
+Swaziland
+Sweden
+Switzerland
+Syrian Arab Republic
+Taiwan
+Tajikistan
+Tanzania, United Rep.
+Thailand
+Togo
+Tokelau
+Tonga
+Trinidad And Tobago
+Tunisia
+Turkey
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+United Arab Emirates
+United Kingdom
+Uruguay
+Uzbekistan
+Vanuatu
+Vatican
+Venezuela
+Viet Nam
+Western Sahara
+Yemen
+Yugoslavia
+Zambia
+Zimbabwe
+newsletters
+To
+subscribe
+, select a newsletter from the options below and check the corresponding box.
+Then, click the "
+Sign Me Up
+" button at the bottom of the box.
+News Insights
+News, insights & analysis.
+Product Insights
+The latest innovations in automation products.
+Feed Forward
+Read the blog of Gary Mintchell, Editor In Chief.
+Industrial Ethernet Review
+How to apply Ethernet networking in manufacturing.
+Automation Skills
+Tips and tricks to improve your business, IT and control system skills.
+TalkPoints
+AW columnists address todays hot topics.
+OPConnect
+The Newsletter of the OPC Foundation.
+Automation Catalyst
+Igniting Ideas to Solve Automation Challenges
+Packaging Automation Review
+From the editors of Automation World and Packaging World.
+Process Automation
+Getting Value from Process Automation
+Motion Control
+The Latest in Motion Technologies and Applications.
+Manufacturing Intelligence
+Your Source for Manufacturing Operations Management Trends.
+Totally Integrated Automation
+Your Source for Automation News.
+PROFINEWS
+The official newsletter of the PTO in North America.
+Safety Automation Insights
+Focusing on safety and automation.
+Functional Safety News
+Your source for Functional Safety Standards and Performance Requirements.
+Once monthly. Don't miss intelligence
+crucial to your job and business!
+indicates a sponsored article that was submitted directly to this Web site by the supplier, and was not handled by the AW editorial staff.
+Automation World may share your contact information with our sponsors, as detailed in our Privacy Policy.
+Automation World will not share your information with a sponsor whose content you have not reviewed....
+© Copyright 2003-2011
+Summit Media Group, Inc.
+All Rights Reserved
+Privacy Policy
+Home
+|
+Subscribe
+|
+Advertise
+|
+Contact us
+Please visit these other Summit  Web sites
+PackagingAutomation.net
+-
+Packaging machinery automation
+trends
+On The Edge
+- An independent blog on
+packaging automation
+and leadership featuring Keith Campbell
+Global Package Gallery
+- Gallery of
+package design images
+featuring 7,000+ high-resolution images
+Packworld.com
+- News and information on packaging machinery, packaging materials, and
+packaging suppliers
+Shelf Impact!
+- Strategies for successful
+package design
+and marketing
+Healthcare Packaging
+- News, trends and analysis of
+pharmaceutical packaging
+plus biologics, medical devices, and nutraceuticals
+Greener Package
+- Knowledge exchange for
+sustainable packaging
+PackagingJobsOnline.com
+- Leading place for
+packaging jobs

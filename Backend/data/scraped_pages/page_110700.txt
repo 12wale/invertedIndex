@@ -1,0 +1,42 @@
+https://ui.adsabs.harvard.edu/abs/2005Sci...307.1082C
+Efficient Bipedal Robots Based on Passive-Dynamic Walkers - ADS
+Now on home page
+ads
+Enable full ADS
+view
+Abstract
+Citations
+(215)
+References
+(1)
+Co-Reads
+Similar Papers
+Volume Content
+Graphics
+Metrics
+Export Citation
+ADS
+Efficient Bipedal Robots Based on Passive-Dynamic Walkers
+Collins, Steve
+;
+Ruina, Andy
+;
+Tedrake, Russ
+;
+Wisse, Martijn
+Abstract
+Passive-dynamic walkers are simple mechanical devices, composed of solid parts connected by joints, that walk stably down a slope. They have no motors or controllers, yet can have remarkably humanlike motions. This suggests that these machines are useful models of human locomotion; however, they cannot walk on level ground. Here we present three robots based on passive-dynamics, with small active power sources substituted for gravity, which can walk on level ground. These robots use less control and less energy than other powered robots, yet walk more naturally, further suggesting the importance of passive-dynamics in human locomotion.
+Publication:
+Science
+Pub Date:
+February 2005
+DOI:
+10.1126/science.1107799
+Bibcode:
+2005Sci...307.1082C
+Keywords:
+MATH
+full text sources
+Publisher
+|
+🌓

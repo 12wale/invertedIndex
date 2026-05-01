@@ -1,0 +1,203 @@
+https://www.britannica.com/science/bioinformatics
+Ask the Chatbot
+Games & Quizzes
+History & Society
+Science & Tech
+Biographies
+Animals & Nature
+Geography & Travel
+Arts & Culture
+ProCon
+Money
+Videos
+You have reached Britannica's public website.
+Click here for ad-free access to your Britannica School or Library account.
+bioinformatics
+Introduction
+The data of bioinformatics
+Storage and retrieval of data
+Goals of bioinformatics
+References & Edit History
+Related Topics
+Images
+At a Glance
+bioinformatics summary
+Quizzes
+Biology Bonanza
+Related Questions
+What are mutation hotspots?
+Is mathematics a physical science?
+How is genetic testing done?
+When did science begin?
+Where was science invented?
+Science
+Biology
+Branches of Biology
+print
+Print
+Please select which sections you would like to print:
+Table Of Contents
+CITE
+verified
+Cite
+While every effort has been made to follow citation style rules, there may be some discrepancies.
+Please refer to the appropriate style manual or other sources if you have any questions.
+Select Citation Style
+MLA
+APA
+Chicago Manual of Style
+Copy Citation
+Share
+Share
+Share to social media
+Facebook
+X
+URL
+https://www.britannica.com/science/bioinformatics
+Feedback
+External Websites
+Feedback
+Corrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).
+Feedback Type
+Select a type (Required)
+Factual Correction
+Spelling/Grammar Correction
+Link Correction
+Additional Information
+Other
+Your Feedback
+Submit Feedback
+Thank you for your feedback
+Our editors will review what you’ve submitted and determine whether to revise the article.
+External Websites
+PNNL - Bioinformatics
+International Journal of Novel Research and Development - Unleashing Data-driven Discoveries in Bioinformatics
+Iowa State University Digital Press - Introduction to Bioinformatics
+Internet Archive - "Bioinformatics A Practical Approach"
+Biology LibreTexts - Bioinformatics- Genomics and Proteomics
+National Center for Biotechnology Information - PubMed Central - Bioinformatics
+anthrax protein
+This computerized image of anthrax shows the various structural relationships of seven units within the protein and demonstrates the interaction of a drug (shown in yellow) bound to the protein to block the so-called lethal factor unit. Bioinformatics plays an important role in enabling scientists to predict where a drug molecule will bind within a protein, given the individual structures of the molecules.
+(more)
+bioinformatics
+science
+Ask Anything
+Quick Summary
+Homework Help
+Written by
+Arthur M. Lesk
+Professor of Biochemistry and Molecular Biology, Pennsylvania State University.
+Arthur M. Lesk
+Fact-checked by
+Britannica Editors
+Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....
+Britannica Editors
+Last updated
+Mar. 17, 2026
+•
+History
+Britannica AI
+Ask Anything
+Quick Summary
+Table of Contents
+Table of Contents
+Quick Summary
+Ask Anything
+Top Questions
+What is bioinformatics?
+How does bioinformatics combine biology and computers?
+What types of data do bioinformaticians work with?
+How is bioinformatics used to study DNA and genes?
+What role does bioinformatics play in understanding diseases?
+How has bioinformatics helped make discoveries in medicine and genetics?
+Show more
+Show less
+bioinformatics
+,  a hybrid
+science
+that links biological data with techniques for information storage, distribution, and analysis to support multiple areas of scientific research, including biomedicine. Bioinformatics is fed by high-throughput data-generating experiments, including
+genomic sequence
+determinations and measurements of
+gene
+expression patterns. Database projects
+curate
+and
+annotate
+the data and then distribute it via the
+World Wide Web
+. Mining these data leads to scientific discoveries and to the identification of new clinical applications. In the field of medicine in particular, a number of important applications for bioinformatics have been discovered. For example, it is used to identify correlations between gene sequences and diseases, to predict
+protein
+structures from
+amino acid
+sequences, to aid in the design of novel
+drugs
+, and to tailor treatments to individual patients based on their
+DNA
+sequences (pharmacogenomics).
+The data of bioinformatics
+The classic data of bioinformatics include
+DNA sequences
+of genes or full genomes; amino acid sequences of proteins; and three-dimensional structures of proteins,
+nucleic acids
+and protein–nucleic acid complexes. Additional “-
+omics
+” data streams include:
+transcriptomics, the pattern of
+RNA
+synthesis from DNA;
+proteomics, the distribution of proteins in
+cells
+;
+interactomics, the patterns of protein-protein and protein–nucleic acid interactions; and
+metabolomics
+, the nature and traffic patterns of transformations of small molecules by the biochemical pathways active in cells. In each case there is interest in obtaining
+comprehensive
+, accurate data for particular
+cell
+types and in identifying patterns of variation within the data. For example, data may fluctuate depending on cell type, timing of data collection (during the
+cell cycle
+, or diurnal, seasonal, or annual variations), developmental stage, and various external conditions.
+Metagenomics
+and
+metaproteomics extend these measurements to a comprehensive description of the organisms in an environmental sample, such as in a bucket of ocean water or in a soil sample.
+Bioinformatics has been driven by the great acceleration in data-generation processes in
+biology
+. Genome sequencing methods show perhaps the most dramatic effects. In 1999 the nucleic acid sequence archives contained a total of 3.5 billion
+nucleotides
+, slightly more than the length of a single
+human genome
+; a decade later they contained more than 283 billion nucleotides, the length of about 95 human genomes. The U.S. National Institutes of Health has challenged researchers by setting a goal to reduce the cost of sequencing a human genome to $1,000; this would make
+DNA sequencing
+a more affordable and practical
+tool
+for U.S. hospitals and clinics, enabling it to become a standard component of
+diagnosis
+.
+Storage and retrieval of data
+In bioinformatics, data banks are used to store and organize data. Many of these entities collect DNA and RNA sequences from scientific papers and genome projects. Many databases are in the hands of international
+consortia
+. For example, an advisory committee made up of members of the European Molecular Biology Laboratory Nucleotide Sequence Database (EMBL-Bank) in the United Kingdom, the DNA Data Bank of Japan (DDBJ), and GenBank of the National Center for Biotechnology Information (NCBI) in the
+United States
+oversees the International Nucleotide Sequence Database Collaboration (INSDC). To ensure that sequence data are freely available, scientific journals require that new
+nucleotide
+sequences be deposited in a publicly accessible database as a condition for publication of an article. (Similar conditions apply to nucleic acid and protein structures.) There also exist genome browsers, databases that bring together all the available genomic and molecular information about a particular
+species
+.
+The major database of biological macromolecular structure is the
+worldwide Protein Data Bank (wwPDB), a joint effort of the Research Collaboratory for Structural Bioinformatics (RCSB) in the United States, the Protein Data Bank Europe (PDBe) at the European Bioinformatics Institute in the United Kingdom, and the Protein Data Bank Japan at Ōsaka University. The homepages of the wwPDB partners contain links to the data files themselves, to expository and tutorial material (including news items), to facilities for
+deposition
+of new entries, and to specialized search
+software
+for retrieving structures.
+Related Topics:
+biology
+metabolomics
+computational biology
+genome
+(Show more)
+See all related content
+Britannica Quiz
+Biology Bonanza
+Information retrieval from the data archives utilizes standard tools for identification of data items by keyword; for instance, one can type “aardvark myoglobin” into Google and retrieve the molecule’s amino acid sequence. Other
+algorithms
+search data banks to detect similarities between data items. For example, a standard problem is to probe a sequence database with a gene or protein sequence of interest in order to detect entities with similar sequences.

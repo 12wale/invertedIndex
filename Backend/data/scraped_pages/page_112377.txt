@@ -1,0 +1,110 @@
+https://web.archive.org/web/20090422055948/http://www.sciencedirect.com:80/science?_ob=ArticleURL&_udi=B6VC5-3SWXX64-8&_user=10&_rdoc=1&_fmt=&_orig=search&_sort=d&view=c&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=0a76921c6623fa556491f2dccdf4377e
+ScienceDirect - Computers & Operations Research :
+A new heuristic algorithm for probabilistic optimization
+Home
+Browse
+My Settings
+Alerts
+Help
+Quick Search
+All fields
+Author
+Journal/book title
+Volume
+Issue
+Page
+Computers & Operations Research
+Volume 24, Issue 7
+,
+July 1997,
+Pages 687-697
+Font Size:
+Abstract
+Abstract
+- selected
+References
+References
+- selected
+Purchase PDF (666 K)
+Article Toolbox
+E-mail Article
+Add to my Quick Links
+Cited By in Scopus (1)
+Related Articles in ScienceDirect
+A new approach to stochastic programming problems: Disc...
+European Journal of Operational Research
+A new approach to stochastic programming problems: Discrete model
+European Journal of Operational Research
+,
+Volume 83, Issue 3
+,
+22 June 1995
+,
+Pages 514-529
+Rajani R. Joshi
+Abstract
+A new heuristic approach for Stochastic Programming Problems (SPP) is presented. Here the heuristic idea is based on an analogy of SPP with the problem of determination of the centre of gravity in certain physical systems. A general purpose algorithm is presented for SPPs with discrete random coefficients. An analysis of the efficiency and reliability of this heuristic approach is presented along with computational results on some test problems.
+Purchase PDF (770 K)
+Minimizing makespan in a two
+-
+stage system with flowshop...
+Computers & Industrial Engineering
+Minimizing makespan in a two
+-
+stage system with flowshop and open shop
+Computers & Industrial Engineering
+,
+Volume 49, Issue 4
+,
+December 2005
+,
+Pages 520-536
+Ling-Huey Su, Fuh-Der Chou, Wei-Ching Ting
+Abstract
+This paper studies two models of two-stage processing with flowshop at the first stage followed by open shop at the second stage. The first model involves multiple machines at the first stage and two machines at the second stage, and the other involves multiple machines at both stages. In both models, the objective is to minimize the makespan. This problem is NP-complete, for which an efficient heuristic solution algorithm is constructed and its worst-case performance guarantee is analyzed for both models. An integer programming model and a branch and bound algorithm are proposed for model 1 and a lower bound is developed for model 2 as benchmarks for the heuristic algorithms. Computational experiences show that the heuristic algorithms consistently generate good schedule and the branch and bound algorithm is much efficient than the integer-programming model.
+Purchase PDF (253 K)
+View More Related Articles
+View Record in Scopus
+doi:10.1016/S0305-0548(96)00056-1
+Copyright © 1997 Published by Elsevier Science Ltd.
+A new heuristic algorithm for probabilistic optimization
+References and further reading may be available for this article. To view references and further reading you must
+purchase
+this article.
+Rajani R. Joshi
+,
+‡
+Department of Mathematics and School of Biomedical Engineering, Indian Institute of Technology Powai, Bombay 400 076, India
+Available online  9 June 1998.
+Abstract
+A new heuristic method is presented for solving a class of constrained probabilistic optimization problems where the random coefficients involved in the objective function are continuous. This optimization technique is general purpose and computationally feasible. The heuristic idea here has emanated from an analogy of the expected value function with the centre of gravity of a linear physical system. Theoretical results on the efficiency and reliability of the involved algorithm are presented along with computational results on some standard test problems and a real-world problem of antibody inventory control. The importance and scope of the approach is highlighted.
+Article Outline
+• References
+‡
+Rajani R. Joshi is Associate Professor in the Department of Mathematics and School of Biomedical Engineering, Indian Institute of Technology, Bombay. She has a Ph.D. degree from I.I.T. Bombay and a Doctorate from Univ. de Tech. de Compiégne, France. Her research interests include probabilistic optimization and information processing in biomolecular systems, heuristic algorithms and machine learning. Her research work is published in
+Acta Biotheoretica, Bulletin of Mathematical Biology, Computers and Mathematical Modelling, Computers and Mathematics with Applications, Computers and O.R., European Journal of O.R., Information Sciences, Journal of Computational Biology
+and
+Journal of Theoretical Biology
+.
+Computers & Operations Research
+Volume 24, Issue 7
+,
+July 1997,
+Pages 687-697
+Home
+Browse
+My Settings
+Alerts
+Help
+About ScienceDirect
+|
+Contact Us
+|
+Information for Advertisers
+|
+Terms & Conditions
+|
+Privacy Policy
+Copyright © 2009
+Elsevier B.V.
+All rights reserved. ScienceDirect® is a registered trademark of Elsevier B.V.

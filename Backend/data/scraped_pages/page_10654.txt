@@ -1,0 +1,35 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_ref_sort_html
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<h2>Sort List</h2>
+<p>Click the button to sort the list alphabetically:</p>
+<button onclick="w3.sortHTML('#id01', 'li')">Sort</button>
+<ul id="id01">
+<li>Oslo</li>
+<li>Stockholm</li>
+<li>Helsinki</li>
+<li>Berlin</li>
+<li>Rome</li>
+<li>Madrid</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,254 @@
+https://books.google.com.au/books?id=JS-01OTl9dsC&lpg=PP1
+Computer Architecture: Pipelined and Parallel Processor Design - Michael J. Flynn - Google Books
+Search
+Images
+Maps
+Play
+YouTube
+News
+Gmail
+Drive
+More
+»
+Sign in
+Books
+Try the new Your Library
+Classic My Library will soon be turned off. Visit the new Your Library experience to import your bookshelves.
+Go to Your Library
+Dismiss
+Try the new Your Library
+Try the new Google Books
+My library
+Help
+Advanced Book Search
+Get print book
+No eBook available
+Jones & Bartlett Learning
+Amazon.com.au
+Booktopia.com.au
+Dymocks
+Fishpond.com.au
+Find in a library
+All sellers
+»
+Shop for Books on Google Play
+Browse the world's largest eBookstore and start reading today on the web, tablet, phone, or ereader.
+Go to Google Play Now »
+Computer Architecture
+:
+Pipelined and Parallel Processor Design
+Michael J. Flynn
+Jones & Bartlett Learning
+, 1995 -
+Architecture
+-
+788 pages
+Computer Architecture: Pipeline and Parallel Processor Design was designed for a graduate level course on computer architecture and organization. The book's content, especially the last half of the book, represents the most advanced material that a typical graduate student studies before directly encountering the design process. The text avoids extensive compendiums of current features of various processors or technologies, just as it stresses concepts that underlie these processor designs. It abstracts the essential elements of processor design and emphasizes a design methodology including: design concepts, design target data, and evaluation tools, especially those using basic probability theory and simple queuing theory.
+Preview this book
+»
+Selected pages
+Title Page
+Table of Contents
+Index
+References
+Contents
+Architecture and Machines
+1
+Concurrent Processors
+7
+Shared Memory Multiprocessors
+8
+7
+132
+Pipelined Processor Design
+181
+1
+265
+54
+336
+Memory System Design
+345
+Processor Studies
+663
+Appendix A DTMR Cache Miss Rates
+719
+New DRAM Technologies
+747
+Appendix F Some Details on BusBased Protocols
+755
+Bibliography
+765
+384
+782
+Copyright
+Other editions -
+View all
+Computer Architecture: Pipelined and Parallel Processor Design
+Michael J. Flynn
+Snippet view
+- 1995
+Common terms and phrases
+allocation
+assume
+bandwidth
+bits
+branch prediction
+buffer
+bypass
+bytes
+cache access
+cache miss
+CBWA
+chapter
+chip
+clock
+code density
+complete
+compute
+condition code
+conditional branch
+cost
+cycle
+cycles per instruction
+data cache
+decimal
+decode
+delay
+dependency
+DF DF
+DF EX
+disk
+distribution
+DTMR
+dynamic
+effect
+entry
+environment
+EX EX
+example
+fetch
+Figure
+floating-point
+format
+I-buffer
+I-cache
+implementation
+in-line
+instruction execution
+instruction set
+integer
+interlock
+L/S architecture
+M-ratio
+machine
+memory system
+microprocessor
+MIPS
+miss rate
+multiple
+multiprocessor
+node
+number of instructions
+operand
+operating system
+overhead
+path
+penalty
+pipelined processor
+prefetch
+processor design
+protocols
+queue
+references
+register set
+register windows
+relative
+request rate
+result
+RISC
+run-on
+segment
+sequence
+server
+set associative
+simple
+speedup
+storage
+struction
+Table
+template
+tion
+traffic
+vector processor
+write
+Popular passages
+Page 765
+-
+RH Katz, SJ Eggers, DA Wood, CL Perkins, and RG Sheldon. Implementing a cache consistency protocol.
+Appears in 25 books from 1987-2001
+Page 773
+-
+Two-level adaptive training branch prediction," in Proceedings of the 24th Annual International Symposium on Microarchitecture, pp. 51-61, November 1991. [12] JR Allen, K. Kennedy, C. Porterfield, and J. Warren, "Conversion of control dependence to data dependence," in Proceedings of the 10th ACM Symposium on Principles of Programming Languages, pp.
+Appears in 22 books from 1991-2005
+More
+Page 770
+-
+MS Squillante and ED Lazowska. Using processor-cache affinity in shared-memory multiprocessor scheduling. IEEE Transactions on Parallel and Distributed Systems, 4(2):131143, February 1993.
+Appears in 20 books from 1991-2006
+Page 772
+-
+The best way to design an automatic calculating machine,
+Appears in 10 books from 1974-2002
+Less
+References to this book
+Integrated Circuit and System Design. Power and Timing Modeling ...
+Jorge Juan Chico
+,
+Enrico Macii
+No preview available
+- 2003
+About the author
+(1995)
+Michael J. Flynn, Stanford University, Professor EmeritusProfessor of Electrical Engineering.
+Bibliographic information
+Title
+Computer Architecture: Pipelined and Parallel Processor Design
+Computer Science Series
+Author
+Michael J. Flynn
+Edition
+illustrated
+Publisher
+Jones & Bartlett Learning, 1995
+ISBN
+0867202041, 9780867202045
+Length
+788 pages
+Subjects
+Computers
+›
+Hardware
+›
+Chips & Processors
+Architecture / General
+Computers / Computer Architecture
+Computers / Hardware / Chips & Processors
+Computers / Security / Network Security
+Technology & Engineering / Chemical & Biochemical
+Export Citation
+BiBTeX
+EndNote
+RefMan
+About Google Books
+-
+Privacy Policy
+-
+Terms of Service
+-
+Information for Publishers
+-
+Report an issue
+-
+Help
+-
+Google Home

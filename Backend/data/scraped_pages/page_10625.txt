@@ -1,0 +1,47 @@
+https://www.w3schools.com/appml/tryit.asp?filename=tryappml_ref_messages
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html lang="en-US">
+<title>Customers</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.w3schools.com/appml/2.0.3/appml.js"></script>
+<body>
+<h1>Customers</h1>
+<table appml-data="customers.js" appml-controller="myController">
+<tr>
+<th>Customer</th>
+<th>City</th>
+<th>Country</th>
+</tr>
+<tr appml-repeat="records">
+<td>{{CustomerName}}</td>
+<td>{{City}}</td>
+<td>{{Country}}</td>
+</tr>
+</table>
+<script>
+function myController($appml) {
+if ($appml.message == "display") {
+if ($appml.display.name == "CustomerName") {
+$appml.display.value = $appml.display.value.toUpperCase();
+}
+}
+}
+</script>
+</body>
+</html>

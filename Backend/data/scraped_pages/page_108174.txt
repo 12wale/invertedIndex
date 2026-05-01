@@ -1,0 +1,473 @@
+https://archive.org/details/introductiontoth00sips
+Introduction to the theory of computation : Sipser, Michael : Free Download, Borrow, and Streaming : Internet Archive
+Skip to main content
+Ask the publishers
+to restore access to 500,000+ books.
+Hamburger icon
+An icon used to represent a menu that can be
+toggled by interacting with this icon.
+Internet Archive logo
+A line drawing of the Internet Archive headquarters
+building façade.
+Web icon
+An illustration of a computer
+application window
+Wayback Machine
+Texts icon
+An illustration of an open book.
+Texts
+Video icon
+An illustration of two cells of a film
+strip.
+Video
+Audio icon
+An illustration of an audio speaker.
+Audio
+Software icon
+An illustration of a 3.5" floppy
+disk.
+Software
+Images icon
+An illustration of two photographs.
+Images
+Donate icon
+An illustration of a heart shape
+Donate
+Ellipses icon
+An illustration of text ellipses.
+More
+Donate icon
+An illustration of a heart shape
+"Donate to the archive"
+User icon
+An illustration of a person's head and chest.
+Sign up
+|
+Log in
+Upload icon
+An illustration of a horizontal line over an up
+pointing arrow.
+Upload
+Search icon
+An illustration of a magnifying glass.
+Search the Archive
+Search icon
+An illustration of a magnifying glass.
+Internet Archive Audio
+Live Music
+Archive
+Librivox
+Free Audio
+Featured
+All Audio
+Grateful Dead
+Netlabels
+Old Time Radio
+78 RPMs
+and Cylinder Recordings
+Top
+Audio Books
+& Poetry
+Computers,
+Technology and Science
+Music, Arts
+& Culture
+News &
+Public Affairs
+Spirituality
+& Religion
+Podcasts
+Radio News
+Archive
+Images
+Metropolitan Museum
+Cleveland
+Museum of Art
+Featured
+All Images
+Flickr Commons
+Occupy Wall
+Street Flickr
+Cover Art
+USGS Maps
+Top
+NASA Images
+Solar System
+Collection
+Ames Research
+Center
+Software
+Internet
+Arcade
+Console Living Room
+Featured
+All Software
+Old School
+Emulation
+MS-DOS Games
+Historical
+Software
+Classic PC
+Games
+Software
+Library
+Top
+Kodi
+Archive and Support File
+Vintage
+Software
+APK
+MS-DOS
+CD-ROM
+Software
+CD-ROM
+Software Library
+Software Sites
+Tucows
+Software Library
+Shareware
+CD-ROMs
+Software
+Capsules Compilation
+CD-ROM Images
+ZX Spectrum
+DOOM Level CD
+Texts
+Open Library
+American
+Libraries
+Featured
+All Texts
+Smithsonian
+Libraries
+FEDLINK (US)
+Genealogy
+Lincoln
+Collection
+Top
+American
+Libraries
+Canadian
+Libraries
+Universal
+Library
+Project
+Gutenberg
+Children's
+Library
+Biodiversity
+Heritage Library
+Books by
+Language
+Folkscanomy
+Government Documents
+Video
+TV News
+Understanding
+9/11
+Featured
+All Video
+Prelinger
+Archives
+Democracy Now!
+Occupy Wall
+Street
+TV NSA Clip
+Library
+Top
+Animation
+& Cartoons
+Arts & Music
+Computers
+& Technology
+Cultural
+& Academic Films
+Ephemeral Films
+Movies
+News &
+Public Affairs
+Spirituality
+& Religion
+Sports Videos
+Television
+Videogame
+Videos
+Vlogs
+Youth Media
+Search the history of more than
+1 trillion
+web pages
+.
+Search the Wayback Machine
+Search icon
+An illustration of a magnifying
+glass.
+Mobile Apps
+Wayback Machine (iOS)
+Wayback Machine (Android)
+Browser Extensions
+Chrome
+Firefox
+Safari
+Edge
+Archive-It Subscription
+Explore the Collections
+Learn More
+Build Collections
+Save Page Now
+Capture a web page as it appears now for use as a trusted
+citation in the future.
+Enter a URL to save
+Please enter a valid web address
+About
+Blog
+Events
+Projects
+Help
+Donate
+Contact
+Jobs
+Volunteer
+Sign up for free
+Log in
+Search
+metadata
+Search
+text contents
+Search
+TV news captions
+Search
+radio transcripts
+Search
+archived web sites
+Advanced Search
+About
+Blog
+Events
+Projects
+Help
+Donate
+Donate icon
+An illustration of a heart shape
+Contact
+Jobs
+Volunteer
+Introduction to the theory of computation
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+EMBED
+<iframe src="https://archive.org/embed/introductiontoth00sips" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+EMBED (for Archive.org item Description fields)
+[archiveorg introductiontoth00sips width=560 height=384 frameborder=0 webkitallowfullscreen=true mozallowfullscreen=true]
+Want more?
+Advanced embedding details, examples, and help
+!
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Introduction to the theory of computation
+by
+Sipser, Michael
+Publication date
+1997
+Topics
+Machine theory
+,
+Computational complexity
+Publisher
+Boston : PWS Pub. Co.
+Collection
+internetarchivebooks
+;
+printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+501.3M
+Includes bibliographical references (p. 381-385) and index
+Access-restricted-item
+true
+Addeddate
+2011-10-31 17:31:20
+Boxid
+IA161615
+Boxid_2
+CH108501
+Camera
+Canon EOS 5D Mark II
+City
+Boston [u.a.]
+Donor
+bostonpubliclibrary
+Edition
+[Nachdr.]
+External-identifier
+urn:oclc:record:1035753996
+urn:lcp:introductiontoth00sips:lcpdf:028f15b5-8a7c-49b9-af9b-5f0b05f9b0ab
+urn:lcp:introductiontoth00sips:epub:a308a4fc-6213-40dd-8bf9-fa3a93e2950e
+Extramarc
+Brown University Library
+Foldoutcount
+0
+Identifier
+introductiontoth00sips
+Identifier-ark
+ark:/13960/t41r82t1w
+Isbn
+053494728X
+Lccn
+96035322
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Openlibrary
+OL996653M
+Openlibrary_edition
+OL996653M
+Openlibrary_subject
+textbooks
+Openlibrary_work
+OL2927330W
+Page-progression
+lr
+Page_number_confidence
+98
+Page_number_module_version
+1.0.5
+Pages
+426
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+500
+Related-external-id
+urn:isbn:832043436X
+urn:oclc:316495762
+urn:oclc:833576042
+urn:isbn:8522104999
+urn:oclc:246908272
+urn:isbn:7111173279
+urn:lccn:2006271030
+urn:oclc:660595094
+urn:isbn:9605242435
+urn:oclc:862334836
+urn:isbn:9812402268
+urn:oclc:472671581
+urn:isbn:1133187811
+urn:lccn:2012938665
+urn:oclc:782994277
+urn:oclc:794829631
+urn:oclc:812346903
+urn:oclc:820794570
+urn:oclc:823261244
+urn:oclc:823891550
+urn:oclc:824624817
+urn:oclc:827362720
+urn:oclc:828138359
+urn:oclc:859384511
+urn:oclc:812160300
+urn:isbn:0619217642
+urn:oclc:255438743
+urn:oclc:442472601
+urn:oclc:475057641
+urn:oclc:492167603
+urn:oclc:600134774
+urn:oclc:60600431
+urn:oclc:633301508
+urn:oclc:64006340
+urn:oclc:731337470
+urn:oclc:758077917
+urn:oclc:775066206
+urn:oclc:802976441
+urn:oclc:848978418
+urn:oclc:849469617
+urn:isbn:4320029488
+urn:oclc:54550633
+urn:oclc:676353807
+urn:isbn:8131501620
+urn:oclc:637238028
+urn:isbn:113318779X
+urn:oclc:761858892
+urn:oclc:811603126
+urn:oclc:814441519
+urn:oclc:818296248
+urn:oclc:868311162
+urn:isbn:053495250X
+urn:lccn:95020694
+urn:oclc:33012805
+urn:oclc:474769068
+urn:oclc:613251852
+urn:oclc:717645293
+urn:oclc:807003798
+urn:isbn:0534950973
+urn:oclc:300515623
+urn:oclc:439304411
+urn:oclc:58544333
+urn:oclc:636412444
+urn:oclc:742569183
+urn:oclc:838322862
+urn:oclc:840396362
+urn:oclc:863531932
+urn:oclc:868542772
+Republisher_date
+20121018063221
+Republisher_operator
+scanner-shenzhen-rock@archive.org
+Scandate
+20121017210245
+Scanner
+scribe4.shenzhen.archive.org
+Scanningcenter
+shenzhen
+Source
+removed
+Worldcat (source edition)
+245961185
+Year
+1997
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle
+Add Review
+comment
+Reviews
+(1)
+4,895
+Views
+72
+Favorites
+1
+Review
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+lotu.t
+on
+September 27, 2012
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)

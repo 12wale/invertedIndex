@@ -1,0 +1,63 @@
+https://id.loc.gov/authorities/sh85100346
+Petri nets - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Petri nets
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85100346
+http://id.loc.gov/authorities/sh85100346#concept
+Broader Terms
+Graph theory
+Nets (Mathematics)
+Narrower Terms
+Evaluation nets
+Fuzzy Petri nets
+Stochastic Petri nets
+Closely Matching Concepts from Other Schemes
+Petri net
+Label from public data source Wikidata
+Petri nets
+Petri-Netz
+Redes de Petri
+Réseaux de Petri
+Reti di Petri
+Broader Concepts from Other Schemes
+Petri nets--Computer simulation
+Petri nets--Evaluation
+Petri nets--Industrial applications
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1986-02-11
+:
+new
+2013-04-17
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

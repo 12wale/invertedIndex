@@ -1,0 +1,86 @@
+https://buildmypc.fr/les-composants-pc
+Skip to content
+Publication publiée :
+22 juin 2024
+Post category:
+Hardware
+Dans cet article, nous allons voir ensemble les différents éléments qui composent un PC, du processeur à son système de refroidissement, en passant par la mémoire et le stockage. Chaque composant joue un rôle crucial et c’est uniquement quand tout ce petit monde travaille ensemble que la magie opère. Alors, que vous prévoyiez de monter votre propre PC ou que vous souhaitiez simplement en savoir plus sur celui que vous utilisez, ce guide vous fournira les connaissances nécessaires à la compréhension du fonctionnement d’un ordinateur.
+SOMMAIRE :
+Toggle
+1. Le Processeur (CPU)
+2. La Carte mère
+3. La Mémoire vive (RAM)
+4. Le stockage (SSD et HDD)
+5. La carte graphique (GPU)
+6. L’Alimentation
+7. Le Boîtier
+8. Le Système de Refroidissement
+1. Le Processeur (CPU)
+Le processeur (ou son diminutif CPU) est comme le cerveau de votre ordinateur. C’est lui qui traduit et exécute les instructions afin d’effectuer les calculs nécessaires au fonctionnement des différentes tâches, qu’elles soient applicatives ou gaming.
+La puissance du CPU est définie par son nombre de cœurs : plus celui-ci est élevé, plus il sera rapide. On peut comparer ça à une usine : plus il y a d’employés, plus la production sera rapide.
+Mais ce n’est pas tout, les fréquences, exprimées en GHz, sont aussi à prendre en compte. Cela va définir la rapidité à laquelle les calculs sont faits. (Pour reprendre notre exemple, la vitesse de travail de chaque employé)
+Concernant les marques leaders, on en trouve deux : Intel et AMD. Je ne vais pas rentrer dans les détails ici, mais pour faire simple, de par leurs technologies :
+– Intel est plus destiné pour du logiciel.
+– AMD pour du gaming.
+Même si évidemment les deux marques restent polyvalentes.
+2. La Carte mère
+La carte mère est le squelette de votre PC. C’est sur celle-ci que tous les composants sont rattachés. Elle assure la communication entre le processeur, la RAM, la carte graphique, le stockage et même le RGB !
+Les cartes mères varient en taille (ATX, Micro-ATX, Mini-ITX) et en fonctionnalités, avec des modèles offrant des diversités très variées : des ports USB supplémentaires, carte réseau intégrée, plusieurs slots de stockage, etc.
+D’ailleurs, pour une carte mère, on va plus parler de compatibilité et de fonctionnalité que de performance.
+C’est pour ça que si vous montez votre PC vous-même, faites bien attention : les cartes mères ne sont pas compatibles avec tous les processeurs ! Il faut vérifier que le socket soit identique pour les deux composants.
+3. La Mémoire vive (RAM)
+La RAM est la mémoire à court terme de votre ordinateur. Elle stocke temporairement les données dont votre CPU a besoin pour exécuter les tâches en cours. Pour vous donner un exemple : si vous calculez 14 + 20, vous devez retenir le calcul dans un coin de votre tête afin d’obtenir le résultat. Là, c’est exactement pareil.
+Plus vous avez de RAM, plus votre PC peut gérer de tâches simultanément sans ralentir. Pour un usage lambda, 16 Go de RAM suffisent, mais pour des gros jeux, et surtout pour des tâches professionnelles incluant des logiciels, 32 Go ou plus sont recommandés.
+L’objectif est que la RAM ne soit jamais remplie à 100%, sinon votre PC risque de fortement ralentir.
+4. Le stockage (SSD et HDD)
+Le stockage, c’est là où toutes vos données seront stockées, que ce soit la photo de votre chat Spirou, votre bulletin de paye ou même votre survie Minecraft, tout le monde est logé au même endroit !
+On retrouve deux types de stockage :
+– Les disques durs : ils sont lents, plus fragiles, font du bruit et sont volumineux, mais offrent un prix au Go relativement faible.
+– Les SSD, en revanche, sont beaucoup plus rapides ! Ils améliorent considérablement le temps de démarrage de votre PC ainsi que le temps d’ouverture de vos jeux et applications. De plus, si à l’époque le prix au Go des SSD était élevé, ce n’est plus vraiment le cas aujourd’hui.
+Concrètement, vous l’avez compris, aucun intérêt d’opter encore aujourd’hui pour un disque dur. Surtout que le SSD a un autre avantage, ses différents formats : on a le très connu 2.5” sous forme de boîtier (un peu comme l’HDD) mais surtout maintenant il y a le M.2 sous forme de petite carte à brancher directement sur la carte mère ! Plus de câbles et surtout plus de place occupée inutilement dans votre ordinateur.
+5. La carte graphique (GPU)
+La carte graphique va permettre de gérer l’affichage et les rendus 3D. C’est d’ailleurs le composant le plus important pour le gaming ainsi que pour certains logiciels de modélisation et de création graphique.
+On en retrouve sous deux formes, les GPU intégrés et dédiés :
+– Intégré, la partie graphique (comme son nom l’indique) est directement intégrée dans le processeur. Généralement, les performances sont très largement moindres que celles des cartes dédiées. Mais le prix est relativement faible (quelques dizaines d’euros de plus pour un CPU avec une partie graphique). L’intégré est néanmoins largement suffisant pour des tâches bureautiques basiques car la partie graphique ne sera que très peu sollicitée.
+– Dédiée, c’est un composant à part entière qui ira se greffer à la carte mère. Et c’est vers ce choix que vous devrez aller si vous comptez utiliser des logiciels créatifs et/ou jouer à des jeux vidéo. Vous aurez une large gamme de modèles, avec des performances et des prix très variés.
+6. L’Alimentation
+L’alimentation électrique a pour rôle de fournir l’énergie nécessaire à tous les composants de votre PC.
+Sa puissance, exprimée en watts, va indiquer la charge de courant maximale qu’elle va pouvoir fournir à vos composants.
+Une bonne alimentation doit non seulement fournir suffisamment de puissance, mais aussi être efficace et fiable. Il est crucial de choisir une alimentation adaptée à votre configuration ; dans d’autres cas, vous serez susceptible d’avoir des instabilités, provoquant des freezes et des crashs. (Si vous prenez une alimentation de 600 W et que vos composants en demandent 800, vous comprenez bien que cela va poser problème.)
+7. Le Boîtier
+Le boîtier, c’est la coque externe de votre ordinateur. Il va avoir pour rôle de protéger les composants et de contribuer à la gestion du flux d’air pour le refroidissement. Les boîtiers varient en taille et en design, avec des options pour tous les cas d’usage, des tours imposantes aux boîtiers compacts.
+Lors du choix d’un boîtier, assurez-vous qu’il est compatible avec la taille de votre carte mère et qu’il offre suffisamment d’espace pour tous vos composants.
+Mais en fin de compte, c’est surtout une histoire de goût.
+8. Le Système de Refroidissement
+Concrètement, cela comporte deux choses : plusieurs ventilateurs placés sur les faces du boîtier et un ventirad ou un watercooling (tous deux se placent sur le CPU avec pour objectif de le refroidir).
+Le Ventirad : se compose d’un radiateur et d’un ou plusieurs ventilateurs. Par conduction thermique, la chaleur du processeur se retrouve dans le radiateur, qui est ensuite expulsée par les ventilos. Il s’agit ici d’un refroidissement par air.
+Le Watercooling : à l’inverse du ventirad, ici on est sur un refroidissement à eau (oui comme les voitures) ! Une pompe va faire circuler le liquide entre un radiateur et un dissipateur afin de refroidir votre CPU. Généralement, un Watercooling est plus performant et esthétique qu’un ventirad, mais le prix est plus élevé, il est donc recommandé de faire ce choix si vous avez un processeur puissant et donc qui chauffe beaucoup.
+L’objectif de tout ça, c’est de maintenir les composants sous une certaine température. Un système de refroidissement mauvais ou pas adapté risque de faire monter vos composants à des températures non recommandées, ce qui aura pour effet de réduire les performances et la durée de vie de ceux-ci.
+Conclusion
+Voilà, vous avez maintenant un aperçu des principaux composants d’un PC. Et vous l’avez compris, chaque pièce joue un rôle vital dans le fonctionnement global de votre machine.
+Que vous envisagiez de construire votre propre PC ou simplement de mieux comprendre celui que vous possédez, savoir ce qui se passe à l’intérieur est précieux et peut vous éviter bien des erreurs.
+N’oubliez pas que choisir les bons composants peut améliorer non seulement les performances, mais aussi l’efficacité et la longévité de votre PC. Alors, prenez le temps de choisir et assembler votre config idéale !
+D’ailleurs, BuildMyPc peut vous y aider :
+Découvrez dès maintenant notre générateur de config 🧙
+Générateur de config
+Vous devriez également aimer
+RTX 4060 vs RX 7600 XT : Quelle est la meilleure carte graphique entrée de gamme ?
+9 juillet 2024
+MSI MAG A850GL vs Corsair RM850E : Quelle alimentation choisir ?
+14 août 2025
+X870 vs B850 : Quelle carte mère choisir ?
+27 février 2025
+Laisser un commentaire
+Annuler la réponse
+Comment
+Enter your name or username to comment
+Enter your email address to comment
+Saisir l’URL de votre site (facultatif)
+Découvrez notre Générateur de config
+Répondez à quelques questions et laissez notre algorithme vous générez la config de vos rêves !
+Découvrir
+(100% gratuit)
+Découvrez notre Générateur de config
+Répondez à quelques questions et laissez notre algorithme vous générez la config de vos rêves !
+Découvrir
+(100% gratuit)

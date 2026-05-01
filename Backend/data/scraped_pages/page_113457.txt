@@ -1,0 +1,159 @@
+https://id.ndl.go.jp/auth/ndlna/01003351
+ユビキタスコンピューティング - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+ユビキタスコンピューティング
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+01003351
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+ユビキタスコンピューティング
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+ユビキタスコンピューティング
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Yubikitasukonpyutingu
+同義語
+Variant Term(s)
+ユビキタスネットワーク;
+ユビキタス (コンピュータ);
+ユビキタス環境
+;
+ユビキタス社会
+;
+ユビキタス情報社会
+;
+Ubiquitous computing
+上位語
+Broader Term(s)
+コンピュータネットワーク
+下位語
+Narrower Term(s)
+センサーネットワーク
+関連語
+Related Term(s)
+モバイルコンピューティング
+;
+アドホックネットワーク
+;
+情報化社会
+分類記号
+Classification Number(s)
+007.3
+(NDC10)
+;
+547.48
+(NDC10)
+;
+007.3
+(NDC9)
+;
+547.48
+(NDC9)
+;
+694
+(NDC9)
+;
+DK411
+(NDLC)
+;
+ND633
+(NDLC)
+関連リンク
+Related Links
+sh2002000759
+(LCSH)
+出典
+Sources
+ユビキタス社会のキーテクノロジー / 東倉洋一, 山本毅雄, 上野晴樹, 三浦謙一 著
+goo辞書 (200507)
+作成日
+Date Created
+2005-07-27
+最終更新日
+Last Updated
+2017-04-06T08:19:50
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

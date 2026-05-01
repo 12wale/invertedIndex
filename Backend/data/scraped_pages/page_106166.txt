@@ -1,0 +1,195 @@
+https://web.archive.org/web/20121114233853/http://people.duke.edu/~jme17/Joshua_E._Mendoza-Elias/Research_Interests.html
+Research Interests
+Research
+Interests
+Note:
+PowerPoint presentations
+contain
+notes and reference with each slide.
+EGR
+183 Bow-Tie Presentation.ppt
+EGR
+183 Bow-Tie Presentation.pdf
+Paper-EGR
+183 Modeling Neural Networks in silico.pdf
+EGR
+183 Final Presentation.ppt
+EGR
+183 Final Presentation.pdf
+Code-egr183model2.zip
+Note:
+PDF
+versions of PowerPoint Presentation do not contain annotated notes with
+each slide.
+DNA
+Nanotechnology Presentation.pdf
+DNA
+Nanotechnology Presentation.ppt
+Paper-Biology
+280S-Minireview-Advances in Cancer Detection and Therapeutics.pdf
+Excerpt from
+Minireview:
+Innovative uses of the
+DNA-folding pathway have led to the design of a DNA device that
+performs several diagnostics tests for high or low concentrations of
+certain DNA and RNA structures.  This device, hereto referred as
+DNA diagnostic computer construct (DNAdc), is a simple rudimentary
+computer that uses (is programmed with) “if-then” statements (Boolean
+logic gates) (
+See below
+:
+Figure 5
+).
+Each statement tests for the presence of a gene (e.g., IF gene X is
+present, THEN proceed to next test).  If all the statements test
+positive, then the device releases a nucleic acid sequence that serves
+as a therapeutic drug.  In this way, medical knowledge is
+condensed in the sequences (program) of the DNAdc.  Functioning as
+a molecular automaton [13, 14, 15, 16] the DNAdc scans for the presence
+of mRNA of disease-related genes (e.g., identified by in silico
+searches of DNA expression profiles of prostate cancer biopsies).
+The DNAdc begins in the positive condition (sticky end free) and then
+it scans or probes for the presence of the relevant mRNA.  If the
+mRNA is detected, given the hybridization properties of DNA, a DNA: RNA
+duplex will form.  The formation of the duplex then allows the
+restriction enzyme
+FokI
+to recognize and
+cleave the
+FokI
+restriction sequences
+which are accessible only in the duplex state.  Once the sequence
+is cleaved, the process is repeated with another mRNA until a single
+stranded therapeutic sequence (drug) is released.  In this way,
+the “if-then” statements are able to “guard” the remaining sequences
+from opening and releasing the therapeutic sequence.  Thus, the
+DNAdc only releases the therapeutic sequence if all the “if-then”
+statements are satisfied with diagnosis.
+I am interested in vaccine development. One
+of the topics I am interested in understanding immunomodulatory
+mechanisms and their application in organ transplantation (e.g.,
+diabetes-suppressive dendritic cells and vaccine development). One of
+the research areas that has caught my attention Is the development of a
+computational gene, also known as, as molecular automoton (See:
+Minireview excerpt below). This technology can achieve a higher level
+of specificity to in detection and delivery of therapeutics using the
+knowledge gained from DNA expression profiling. I believe this
+technology has potential as a cancer treatment, but also as a platform
+that can replace adenovirus vectors in gene therapy.
+“Smart Vaccines” -
+The Shape of Things to Come
+Neuroscience - Neural
+Plasticity in neuroregenerative medicine
+I am interested
+in understanding neural plasticity to develop strategies for employing
+stem cells for neuroregeneration and neural implant development. In EGR
+183: Neural Networks in silico, we created a neural network computer
+model. In terms of neuroregenration from stem cells, I believe will
+require an understanding and combination of endocrine,
+juxtracrine, and electrical stimulation.
+The recording or stimulation of neuronal
+ensembles have chiefly relied upon microelectrode arrays (MEAs).
+However, MEAs require manual installation into individual neurons thus
+requiring extensive labor not to mention potential of damage to the
+ensembles being studied.  In the course of our research project
+(EGR 183), we found a new technique that allows the recording of
+neuronal ensembles - light-directed electrical stimulation
+(LDES).  In LDS, initially cultured on silicon wafers, selective
+neuronal stimulation is achieved by pulse laser.  Recording of
+electrical potential of neurons is achieved by detecting changes in
+electrical states on the silicon surface.  This allows for the
+study of much larger networks as manual implantation of MEAs is no
+longer a limiting factor.  In addition, the electrical states of
+the entire network can be determines, instead of specific implanted
+neurons MEAs previously restricted.
+In our
+research (Future Directions), we propose next generation experiments in
+computer modeling for employing the LDES system to statistically
+analyze the behavior of neuronal ensembles. (See: Figure 10, from
+Modeling Neural Networks in silico).
+The greatest
+obstacle is that these diseases are complex and disease model organisms
+are representative of that complexity. We require methodology that
+reduces complexity to an intermediate level, so we can understand it,
+instead of just statistically implicating genes in disease states. I
+believe this intermediate can be achieved by developing “disease model
+organs.”
+My goal is to not only contribute to the
+understanding of disease; but in the meantime, to develop better
+therapeutics. I have filed a patent application for an organoid tissue
+engineering autograft platform that can be applied to different
+tissues, but with a focus on diabetes. Current transplant techniques
+(Edmonton Protocol) for pancreatic islets have many obstacles.
+I looked at “how nature solved the islet
+homeostasis problem,” in order to encourage islet survival. Islets have
+a rich vascular structure which is lost during extraction. As a result
+they suffer from hypoxia and build of up metabolic wastes; then, they
+are infused into the blood stream. On the micro scale, islets are
+flying by at a “thousand miles per hour” and hopefully land in the
+appropriate microenvironment needed for long-term functioning and then
+initiate angiogenesis. They were never “designed” to do this. They were
+designed to sit and analyze blood glucose levels; and the immune system
+is hunting down the starving islets. To me, it’s like taking a
+premature baby and leaving it to fend for itself while vultures are
+circling. What’s needed is an “incubator.”
+In my organoid platform, I seek to address
+these obstacles by encouraging the natural processes that help islets
+thrive. My organoid is completely composed of biological tissue. I
+employ cell culture dishes that have been treated with a material with
+physical properties that enable it to “grab” or “release” cells in a
+temperature dependent manner. Using tissue derived from the host, a 3D
+pancreatic tissue mimetic can be made. Combining other techniques, I am
+able to overcome hypoxia and nutrient/waste build-up by a patterned
+vascular system. I employ a new method of manipulating the tissue
+layers that is less mechanically stressful and enables mechanized
+duplication of the organoid. By using extended release
+immunosuppressant agents to protect the organoid, it can be implanted
+laparoscopically and integrated into systemic circulation.
+(Specifications, methods, new laparoscopic tools, and surgical
+technique are described in my patent application).
+An organoid platform such as this may
+enable a new transplant option that may improve quality of life and
+enable a basic science approach that is better able to study stem cell
+biology and determinants of mitosis in islets in a more realistic
+setting. Because this platform is an organ mimetic, it can be modified
+to function as a “cellular bee trap.” For instance, the cause of Type
+II diabetes is unknown. However, since the platform simulates an organ,
+we can connect it to a mouse disease model that is transgenically
+labelled (GFP). After a period of time, we can harvest the organoid and
+use a FACS cytometer to separate mouse cells/proteins, from organoid
+cells/proteins. This allows us to potentially catch the culprit “red
+handed,” when we screen for cell types (e.g., a new gene expression
+subclass of lymphocytes), and perform DNA expression profiling and
+proteomic screening to probe for candidate cellular mechanisms
+contributing to the disease state. In addition, this data can be used
+to inform systems biology.
+This may
+elucidate the cause of the disease, it may ameliorate the disease and
+becomes a platform to study the cause of disease. Furthermore, it
+relies on technologies that have already been proven and do not need
+development, just adaptation. This platform is versatile and can be
+applied to different tissues and diseases. As a result, a prototype (or
+prototype of parts needed for construction) can be assembled within
+months. More importantly, it helps the natural properties that sustain
+islets to re-establish homeostasis; properties which have already been
+prototype tested by natural evolution.
+Tissue
+Engineering” Vascularized Tissue Autograft Platform
+I am interested
+in biomedical applications of tissue engineering in regenerative
+medicine and genomic applications. Although physicians have always
+tended to be multi-disciplined, the future of medicine relies
+increasingly on the dissolution of barriers separating academic
+disciplines, especially in biology, computer science, and engineering.
+Medicine is at a point where the diseases studied yield less basic
+advances in disease treatment (e.g., diet restriction in PKU, screening
+for antibiotic agents).
+More and
+more, medical science is moving from questions that cannot be answered
+by the simple tests (algorithms) we have already developed. For
+instance, in genetic disease, the Mendelian approach is difficult to
+apply in diseases in which the underlying cause is multigenic such as
+Diabetes, Alzheimer’s Disease, and Crohn’s Disease. As a result, new
+methods are needed to characterize the underlying genetic cause, which
+may be determined by the intricate interplay between multigenic traits,
+compensatory mechanisms, and environmental factors.

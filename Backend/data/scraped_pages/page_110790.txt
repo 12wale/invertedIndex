@@ -1,0 +1,289 @@
+https://web.archive.org/web/20140329024116/http://www.wired.com/science/discoveries/news/2002/09/54900
+A Theory of Evolution, for Robots
+WIRED
+Gear
+Gadget Lab
+Gadget Lab Podcast: Let’s All Go To Facebook to Watch the Coldplay Concert
+This Week’s Apple Rumors, Ranked From Dumbest to Most Plausible
+These Beautiful Leather iPad Cases Are Packed With Electricity
+Autopia
+Watch the Godfather of Air Racing Fly Through a 70-Foot-Wide Canal
+Tesla Model S Gets Upgraded Armor Despite Feds Closing Fire Investigation
+Toyota’s New Hybrid Racer Is a 1,000 Horsepower Beast
+Reviews
+Windows Slicker
+One Take Two
+Samsung’s Massive Tablet Takes Aim at Desktops and Comes Up Short
+Science
+Science
+Curiosity Stops to Thwack Its Instruments, Take Amazing Panoramas
+WIRED Space Photo of the Day: Milky Way Panorama
+WIRED Space Photo of the Day: Yellow Hypergiant
+Science Blogs
+Farm-Drug Companies Agree to Antibiotics Ban. More of the Same, or Fresh Start?
+Comments are Saved!
+The Diffusion of Tangrams
+Entertainment
+Underwire
+Here’s All the TV You Need to Catch Up on This Weekend
+A Futurist on Why Lawyers Will Start Becoming Obsolete This Year
+Design FX
+:
+Noah’
+s Epic Storm Was Controlled by a Single iPad App
+Game|Life
+Game|Life Podcast: Oculus, Facebook,
+2048
+, and
+BioShock
+Nintendo’s New Key to Creativity: More Women
+Let’s Pretend This Horrible Throwback 3DS Game Doesn’t Exist
+Playbook
+The Soul of Surfing: Hand-Shaped Boards in a Factory-Built World
+New Camera System Helps Soccer Refs Make the Right Calls
+Wheeling and Dealing: The Latest Trends and Toys for the Biking Set
+GeekDad
+Tech That Helps Me With Healthy Living
+Overwinding: The Short Forever — Excerpt From Douglas Rushkoff’s
+Present Shock
+Interview with Actor Alan Tudyk from
+Wreck-it Ralph
+GeekMom
+Keeping Up With the GeekMoms
+Solar JOOS Orange: For the Next Time You’re Stranded on a Cruise Ship
+Tamagotchi Are Back In This New Free App
+Business
+Business
+Amazon’s Bold Plan to Start a Last-Place TV Network
+Choosing a Health Plan Is a Pain. Computers Can Do It for You
+With Office for iPad, Microsoft Kills Its Old Ideology
+Enterprise
+Microsoft Curtails Email Snooping After Leak Controversy
+Tech Time Warp of the Week: Watch Intel Supercharge Homer Simpson’s Brain
+Facebook Will Build Drones and Satellites to Beam Internet Around the World
+Innovation Insights
+The Data Center Era
+Enterprise UX: Why the Paradigm Shifts
+How Will Your Company Wear BYOW?
+Business Conference
+Promotion
+In today's business world, disruption is a constant force that never lets up. At the annual WIRED Business Conference: Disruptive by Design, we celebrate the creative power of bold new ideas and the people that make them happen.
+See the event >
+Security
+Danger Room
+Dirigible Drones Will Watch the World From 13 Miles Up
+The Navy’s Plan to Beam Down Energy From Orbiting Solar Panels
+Darpa’s Tiny Lasers Will Soon Hunt for Biochemical Weapons
+Threat Level
+Will Target’s Lawsuit Finally Expose the Failings of Security Audits?
+How a Chinese Tech Firm Became the NSA’s Surveillance Nightmare
+Judge Refuses to Dismiss Confession, Evidence in Reuters Employee Hacking Case
+Design
+Design
+Sand Looks Unbelievably Cool Under a Microscope
+A Giant Basket That Uses Condensation to Gather Drinking Water
+This Amazing Interactive Site Lets You Create Symphonies With Your Keyboard
+Raw File
+Meticulous Miniature Replicas Reveal the Fanatical Side of Art
+Mind-Warping Photos Turn Subjects Into 2-D Paintings
+Braving Stings and Insane Heights With the Honey Hunters of Nepal
+How To
+Use Camera Tricks to Paint Light in the Sky
+Build a Homemade Cell Phone Jammer
+Check Your Mac for Malware
+Webmonkey
+The Two Flavors of a ‘One Web’ Approach: Responsive vs. Adaptive
+Internet Explorer 10 Doubles Its Desktop Market Share
+WebRTC, Online Code Editor Team Up for Real-Time Coding
+Opinion
+Opinion
+The Wittiest, Most Insightful Comments on WIRED This Week
+WIRED Readers’ Best Comments of the Week
+How Science Can Help You Win Your March Madness Pool
+Video
+Insider
+Magazine
+Current Issue
+Subscribe
+Lance Armstrong’s Fuel Guru Reboots. His Quest? Kill Gatorade
+How America’s Soldiers Fight for the Spectrum on the Battlefield
+The Drone That Will Sail Itself Around the World
+Subscribe
+RSS
+Search
+Search
+Science
+:
+Discoveries
+A Theory of Evolution, for Robots
+Lakshmi Sandhana
+09.05.02
+CHENNAI, India -- If you can't program a robot to fly, then program it so it will figure out how to fly without your help.
+Krister Wolff and Peter Nordin, two scientists at the
+Chalmers University of Technology
+in Sweden, have designed a winged robot capable of learning flight techniques.
+What they've come up with is a robot equipped with small motors allowing it to manipulate its meter-long, balsa-wood wings in different directions. A computer program feeds the robot random instructions, which let it develop the concept of liftoff on its own.
+But it remains only a concept; it hasn't gone anywhere yet. Still, no one is complaining.
+"Evolution has created numerous flying creatures, like the house fly," Nordin said. "Birds and insects can do things with their wings which airplanes can't dream of, and a lot of research indicates that future airplanes need to have more flexible wings to achieve better performance. We wanted to take a first step in that direction with artificial evolution."
+Scientists still do not fully understand the mechanics of insect flight, especially those aspects controlling balance and motion. As recently as a couple of years ago, what was known about the bumblebee indicated it should not be able to fly. And yet it does.
+An elegant way around the lack of understanding could be to just give up on understanding altogether and let the machines learn for themselves.
+Genetic programming is one way to approach this complex problem. Using this technique, Wolff and Nordin evaluated the instructions that were best at producing liftoff. Successful ones were paired up, and "offspring" sets of instructions were generated by swapping instructions randomly between successful pairs. These next-generation instructions were then sent to the robot and evaluated before breeding a new generation.
+"Evolution in this case means selecting and breeding from a population of wing designs," said Inman Harvey, a senior researcher in the Evolutionary and Adaptive Systems group at the University of Sussex. "The problem is working out how good each design is, so as to decide which become 'parents' of the next generation of designs.
+"In the natural world this is simple: The fly that crashes doesn't get to have babies. In artificial evolution, we must either create each design and test it for real in some test rig, or use a simulation. (This would) have to be sophisticated, tricky and expensive if we want to try and catch all the aerodynamic effects and the flexing of materials under load."
+Cheating -- in this case, standing on its wings -- was one of the first concepts the robot grasped. The bot also used a couple of books lying nearby to pull itself up. Finally, the bot picked up a more effective flapping technique, in which it rotated its wings 90 degrees and raised them before twisting them back to a horizontal plane.
+Despite that, it could not manage to get airborne. Provided with more powerful electrical motors in relation to its weight, Wolff and Nordin give the bot a reasonable chance of flying. But how feasible is it to create a robot that picks up flying all by itself?
+Full Page
+|
+Page:
+1
+2
+next>
+See Also:
+Kamen: We Need More Geeks Now
+Bot Battle More of a Lovefest
+Tinker around with Gadgets and Gizmos
+Read more Technology news
+Read more Technology news
+Search Wired
+Top Stories
+Magazine
+Wired Blogs
+All Wired
+Related Topics:
+Gadgets
+,
+Science
+,
+Miscellaneous
+,
+Discoveries
+Subscribe to WIRED
+Renew
+Give a gift
+Customer Service
+Services
+Subscription:
+Subscribe
+|
+Give a Gift
+|
+Renew
+|
+International
+|
+Questions
+|
+Change Address
+Quick Links:
+Contact Us
+|
+Login/Register
+Logout
+|
+Newsletter
+|
+RSS Feeds
+|
+Tech Jobs
+|
+Wired Mobile
+|
+FAQ
+|
+Sitemap
+Sitemap
+|
+FAQ
+|
+Contact Us
+|
+WIRED Staff
+|
+Advertising
+|
+Press Center
+|
+Subscription Services
+|
+Newsletter
+|
+RSS Feeds
+Condé Nast Web Sites:
+Webmonkey
+|
+Reddit
+|
+ArsTechnica
+|
+Details
+|
+Golf Digest
+|
+GQ
+|
+New Yorker
+Subscribe to a magazine:
+View All Titles
+Allure
+Architectural Digest
+Bon Appétit
+Brides
+Condé Nast Traveler
+Details
+Glamour
+Golf Digest
+Golf World
+GQ
+Lucky
+Self
+Teen Vogue
+The New Yorker
+Vanity Fair
+Vogue
+W
+WIRED
+Condé Nast web sites:
+Allure
+Architectural Digest
+ArsTechnica
+Bon Appétit
+Brides.com
+Condé Nast Traveler
+Condé Nast Portfolio
+Concierge
+Details
+Epicurious
+Glamour
+Golf Digest
+Golf World
+GQ
+Hotel Chatter
+Jaunted
+Lucky
+Nutrition Data
+Reddit
+Self
+Style.com
+Teen Vogue
+The New Yorker
+Vanity Fair
+Vogue
+Webmonkey
+W
+International Sites:
+Wired UK
+Wired Italy
+Wired Japan
+WIRED.com © 2014 Condé Nast. All rights reserved. Use of this Site constitutes acceptance of our
+User Agreement
+(effective 3/21/12)
+and
+Privacy Policy
+(effective 3/21/12)
+.
+Your California Privacy Rights
+.
+The material on this site may not be reproduced, distributed, transmitted, cached or otherwise used, except with the prior written
+permission of Condé Nast
+.
+Ad Choices

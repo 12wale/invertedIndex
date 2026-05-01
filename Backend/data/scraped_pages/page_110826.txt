@@ -1,0 +1,311 @@
+https://web.archive.org/web/20171009194145/https://www.sourcesecurity.com/news/articles/robotics-redefining-crime-prevention-public-safety-security-co-12903-ga-co-14203-ga.21083.html
+Security robots with movable cameras enhance public safety | Security News - SourceSecurity.com
+Home
+|
+Settings
+|
+Marketing Options
+|
+eNewsletters
+|
+About Us
+|
+FAQs
+Products
+New Product Showcase
+CCTV
+Access Control
+Intruder Alarms
+Integrated Systems
+Network / IP
+Biometrics
+Companies
+All Companies
+Manufacturers
+Distributors
+Resellers / Dealers / Reps
+Installers
+Consultants
+Systems integrators
+Events, Training, Services
+Manned guarding
+News
+ASIS 2017 Coverage
+Product News
+Corporate News
+Applications News
+Events News
+Insights
+Expert Commentary
+Security Beat
+Security Bytes
+Round Table Discussions
+Round Table Expert Panel
+Year in Review 2016
+Year in Review 2015
+Markets
+Airports & Ports
+Banking & Finance
+Education
+Government & Public Services
+Healthcare
+Hotels, Leisure & Entertainment
+Industrial & Commercial
+Remote Monitoring
+Retail & EAS
+Transportation
+Events
+All events
+International security
+Regional security
+Vertical market
+Technology areas
+Conferences / seminars
+Company sponsored
+White Papers
+Access Control
+Asset Management
+Integrated Systems
+Intruder Alarms
+Power Supply Systems
+Security Standards
+Security Storage
+Surveillance Software
+Video Analytics
+Video Compression
+Video Management Systems
+Video Surveillance
+Resources
+Quizzes
+Videos
+Webinars
+Products
+Corporate
+Case studies
+Trade shows
+4k & Beyond Webinar
+Business Intelligence Webinar
+Video Analytics Webinar
+REGISTER
+Terms
+Navigation:
+News
+>>
+Expert Commentary
+Expert Commentary
+Security Beat
+Product
+Corporate
+Applications
+Events
+Security Bytes
+Other
+By
+Randy Southerland
+Special Assignment Contributor, SourceSecurity.com US Edition
+Comment Now!
+Related news
+New capabilities to drone technology reflect expanding range of commercial security applications
+Part 1 of our robots in security series
+Robots such as those designed by SMP Robotics can handle a variety of tasks ranging from perimeter fence monitoring to snow removal
+Robots
+come in all shapes and sizes from small tracked vehicles to large upright cylinders and cart-like devices on wheels. They fly through the air and glide underwater. They’re becoming familiar sights and will become more so. The future of robots in the milit
+ary,
+public safety
+and security is expanding for some very good reasons.
+The new crop of robots enhances security and safety and does a better job than human security personnel. Technology is improving rapidly. Robots are getting smarter as lasers, cameras and other sensors enable them to “see” where they’re going and report back on what they observe to background networks.
+Factors
+driving robotics
+Crime rates have fallen in recent decades for a variety of reasons, but one big one is better technology, according to Brian Higgins, founder and president of Group 77, a security and public safety consulting firm.
+“As robotics continues to advance
+at the pace we have seen recently,
+we’ll learn new ways that robotics
+will integrate into security"
+“The growth and influence of technology
+in law enforcement (has changed) how crime is handled and the reduction in certain crimes,”
+he says.
+“As robotics continues to advance at the pace we have seen recently, we’ll learn new ways that robotics will integrate into security and public safety tha
+t we cannot even fathom.”
+One factor driving robotics is the promise of better monitoring of facilities than can be provided by stationary CCTV. Robots equipped with cameras, lasers and other sensors offer a much more eye-level view of a situation. As they move around an area such as a perimeter fence, they can recognise anomalies such as an open gate or an object that shouldn’t be there.
+Movable cameras
+“The problem was very simple – how to make cameras movable,”
+explains Leo Ryzhenko
+,
+CEO of SMP Robotics Systems Corp.
+“The problem is if you have 200 cameras, it’s an expensive project just to keep them (operational). Second is you need people, a lot of people, just to watch monitors. Often, these people are not doing the job. It’s impossible for humans to look at 200
+cameras.”
+Ryzhenko decided that mobile robots were the best solution for getting cameras off of poles and walls and close to the action.
+“Camera
+s
+should be movable, and they have to be clever enough to find out who is a real intruder or
+just a stray dog,”
+he explains.
+“The camera should communicate very well with the security guy. The whole idea of the security robots is not to replace
+security guards
+, but to provide an additional layer of security.”
+Knightscope's robots collect data using 360-degree high-definition and low-light infrared cameras and built-in microphones
+Rising demand for mobile video survei
+llance
+SMP Robotics started to design its machines in 2009 because of a growing demand from the security services sector for mobile video surveillance operation at large facilities. The main goal was to create and expand a market segment with a new class of compact autonomous commercial robots, according to Ryzhenko.
+These machines, which are built in Russia, can handle a variety of tasks ranging from perimeter fence monitoring to snow removal and mosquito spraying.
+With access to robots equipped
+with cameras and sensors, police
+could have gained actionable
+intelligence to speed the
+deployment of law enforcement
+Another maker of Autonomous Data Machines is Knightscope. The company was founded by Stacey Dean Stephens, a former law enforcement agent, and William Li after the horrific Sandy Hook school shooting. One of their motivations was a report that had found if officers had been able to get into the building a minute sooner more than a dozen lives could have been saved. Arriving officers had no direct intelligence about the shooter and where in the building he was located. With access to robots equipped with cameras and sensors, police could have gained actionable intelligence to speed the deployment of law enforcement.
+Stephens came up with the idea to build a predictive network to prevent crime, using robots. The units collect data using 360-degree high-definition and low-light infrared cameras and built-in microphones that can also be used for two-way communication. The system can even identify suspicious sounds such as breaking glass and send an alert to the security network.
+Today, the company’s five-foot-tall, 300-pound cylindrical bots patrol Microsoft’s Silicon Valley campus among other tech companies around the area. The machines, which resemble a crew of friendly Daleks [of Doctor Who fame], have even been deployed at a local mall.
+Read Part 2 of our Robots in Security series here
+Save
+By
+Randy Southerland
+Special Assignment Contributor
+,
+SourceSecurity.com US Edition
+Download PDF Version
+Save
+|
+Send to a friend
+|
+Email me this article
+Follow us for latest editorial and commercial opportunities
+People mentioned in this article
+Leo Ryzhenko
+Stacy Stephens
+William Li
+Please rate this article
+Please submit your rating.
+Something went wrong. Please try after refreshing the page.
+Thank you for your feedback.
+Related links
+KnightScope
+SMP Robotics
+View all:
+IP cameras
+Intruder detectors
+Infrared IP cameras
+Network IP cameras
+PTZ IP cameras
+Other news
+Robotic Assistance Devices acquired by On the Move Systems
+Robotic Assistance Devices to debut Canada1 RADBot at Security Canada East 2017
+Lively ISC West 2017 addresses industry trends with innovative security technologies
+Robotic Assistance Devices to demonstrate robotic guards at ISC West 2017
+ISC West 2017: Robotic Assistance Devices and SMP Robotics to unveil upgraded S5 Security Robot
+View all news from:
+KnightScope
+SMP Robotics
+Related videos
+SourceSecurity.com: IFSEC 2017
+SMARTair™ wireless access control brings flexibility & security to Danish care home
+SMARTair Wireless Online secures Casa de la Misericordia residential home
+Latest  products
+Videotec MAXIMUS MMX
+Arecont Vision AV08ZMV-300
+Hikvision DS-2DP1636Z-D
+MOBOTIX c26
+MOBOTIX Mx-i26A-6D016
+MOBOTIX Mx-p26-6D016
+Pyronix XDL12TT-AM
+VIVOTEK IP816A-LPC v2 Kit
+MOBOTIX Mx-S26A-6D016
+Featured security companies
+ASSA ABLOY EMEA
+Nedap Security Management
+LTV Europe Sicherheitstechnik GmbH
+FLIR Commercial Vision System B.V.
+Seagate Technology
+Pyronix Limited
+BCDVideo
+Hikvision
+Promise Technology
+Dahua Technology Ltd
+Delta Scientific Corporation
+Pelco by Schneider Electric
+CLIQ - ASSA ABLOY
+MOBOTIX AG
+Arecont Vision
+Vicon Industries
+Vanderbilt Industries
+SeeTec GmbH
+TESA
+See also:
+Expert Commentary
+|
+Security Beat
+|
+Product News
+|
+Corporate News
+|
+Applications News
+|
+Events News
+|
+Notes from Norstrom
+|
+Security Bytes
+|
+Other News
+|
+Round Table Discussions
+|
+US Security News
+|
+RSS
+Featured White Papers
+Effective access control for museums and public spaces
+DOWNLOAD
+How to keep students safe on campus
+DOWNLOAD
+Related tags
+Retail security systems
+Campus security systems
+Perimeter security
+Manned guarding
+HD CCTV
+Mobile surveillance
+Perimeter protection
+Crime prevention
+Mobile communications
+IR cameras
+Security products
+|
+CCTV systems
+|
+Access Control
+|
+Intruder Alarms
+|
+Integrated Systems
+|
+Security companies
+|
+Markets
+|
+Security news
+|
+Security events
+|
+Security videos
+|
+Security White Papers
+|
+Security installations
+|
+About Us
+|
+Contact Us
+|
+Sitemap
+See privacy and cookie policy
+Close
+SourceSecurity.com
+Browsing from the Americas? Looking for SourceSecurity.com US Edition?
+View this content on SourceSecurity.com US Edition, our dedicated portal for our Americas audience.
+Do not show me this again
+International Edition
+US Edition
+Download: Innovative edge storage solutions for the video surveillance industry
+Web and social media intelligence transforms security and safety planning

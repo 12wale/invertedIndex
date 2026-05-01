@@ -1,0 +1,212 @@
+http://www.h-online.com/newsticker/news/item/IDF-Intel-says-Moore-s-Law-holds-until-2029-734779.html
+heise online – IT news, guides and background information | heise online
+heise+ entdecken
+Suchen
+Abo
+Suchen
+Alle Magazine im Browser lesen
+IT News
+Newsticker
+Hintergründe
+Ratgeber
+Testberichte
+Meinungen
+Online-Magazine
+heise
++
+Telepolis
+heise autos
+bestenlisten
+tipps+tricks
+Services
+heise shop
+heise jobs
+heise academy
+heise download
+heise preisvergleich
+Tarifrechner
+heise compaliate
+Abo bestellen
+Mein Abo
+Netzwerktools
+iMonitor
+Loseblattwerke
+Spiele
+Über uns
+heise medien
+heise regioconcept
+heise business services
+Sponsoring
+Mediadaten
+Karriere
+Presse
+Newsletter
+heise-Bot
+Push
+-Nachrichten
+Zum Newsticker
+Advertisement
+heise online international
+Security
+Artificial Intelligence
+Apple
+Open Source
+Mixed Reality
+Europe's Premier Tech News
+Get cutting-edge IT insights from Europe's largest tech editorial team – from curated news to expert opinions. Follow us on
+Facebook
+,
+LinkedIn
+or
+Mastodon
+.
+Users of Samsung's Galaxy S24 and S25 are reporting overheating devices and drastically reduced battery life after the April security patch.
+Turtle Beach has integrated a touchscreen into the 160 euro gaming mouse experiment Command Series MC7. If desired, a matching keyboard can also be purchased.
+Microsoft reports access problems with Outlook and Hotmail using the default iOS mail app. Users need to take action.
+Advertisement
+Developer icon Peter Molyneux returns with a new god game: "Masters of Albion" is now available in Early Access. There is still a lot to do.
+„The Legend of Aang: The Last Airbender“ leaked online. The person responsible could now face a prison sentence and/or a fine.
+If you used the new NVMe SSD driver in Windows 11 with a registry hack, you are likely using the old driver again without being informed.
+The Kia EV3 AWD offers 195 kW, up to 597 km range, and 1.5 tons towing capacity. A 22 kW charger is optionally available.
+Advertisement
+The MQ-25A Stingray aerial refueling drone from Boeing has completed its maiden flight. The drone took off, flew a route, and landed completely autonomously.
+The BSI has published criteria for cloud autonomy. They are intended to help assess the sovereignty of cloud services.
+Advertisement
+Customers are using GitHub Copilot more than planned. Now Microsoft is pulling the emergency brake and restricting its use.
+The Chinese battery manufacturer CATL is introducing an advanced fast-charging CTP battery in Beijing for lighter cars with more space and range.
+Microsoft recently closed a security vulnerability with the highest risk rating in Entra ID.
+A retro phone for kids meets the desire for less smartphone and becomes a surprise hit in the USA.
+Google Cloud introduces automated spend caps and a FinOps Explainability Agent to better control and analyze AI costs.
+Advertisement
+Advertisement
+„The Darkest Files“ was awarded best game at the German Computer Game Awards 2026. You play a lawyer who investigates Nazi crimes.
+1.4 GW power, 6 GWh capacity: Emmerthal energy cluster to exceed Grohnde NPP output, located on major power lines.
+Advertisement
+Wie können Unternehmen NIS2-Anforderungen mit Zero-Trust-Strategien effektiv umsetzen? Und welche Rolle spielt ein Managed Security Operations Center (SOC) dabei? Die Antwort auf diese Fragen bekommen Sie im Live-Webcast am 21. Mai.
+With a capital injection of 1.2 billion euros and broad debt relief, Deutsche Glasfaser is setting the course for the digital future in rural areas.
+One of Apple's most important managers, Mike Rockwell, reportedly considered leaving the company, according to Bloomberg.
+EU lawmakers failed to agree on changes to the AI Act. Points of contention include exceptions for machines and a ban on undressing apps.
+After the EU Commission presented its framework for age verification, the countries are now to provide clarity on how they intend to implement age checks.
+Advertisement
+Advertisement
+Google Translate turns 20. For its anniversary, the company is expanding the service with AI-powered pronunciation training to help users learn languages.
+In March 2026, Switzerland issued 100,000 e-prescriptions in a single month for the first time. By 2029, the e-prescription could become mandatory.
+Advertisement
+Mit heise+ lesen Sie alle Inhalte auf heise online. Zusätzlich zu unseren Magazin-Inhalten erhalten Sie damit weitere exklusive Tests, Ratgeber und Hintergründe. Wählen Sie jetzt Ihr passendes Paket und sparen im Jahresabo dauerhaft 20 %.
+For the 45th birthday of 86-DOS, Microsoft is releasing the earliest known source code listings – transcribed from yellowed continuous printouts.
+Millions of tons of e-waste are generated annually. Researchers have developed a bio-based process to recover raw materials from discarded electronics.
+Pluto was discovered less than 100 years ago, and for 20 years, it was no longer considered a planet. NASA chief wants to change that.
+Advertisement
+Advertisement
+The ID. Polo embodies all the virtues that made the Golf great. It will likely make its way, provided customers are willing to buy a non-SUV.
+The German government will in the future allow digital processing of ID data during check-in to significantly reduce waiting times at airports.
+Electric car Leapmotor B05 will arrive in Germany from July. With 28,000 euros and up to 482 km WLTP range, it's a competitor for the Opel Astra and Peugeot 308.
+The ps5-linux project turns the Playstation 5 into a Linux PC with some effort. However, this only works with certain consoles.
+Advertisement
+The most important supplier of polyphenylene ether has apparently stopped deliveries after an attack. This affects all electronic devices.
+Canonical wants to integrate AI functions into Ubuntu. Locally installed language models are to be used.
+Thanks to cloud agents, remote coding sessions can now be started from within the IDE, and the C++ code editing tools are generally available.
+By autumn, according to a report, Apple will not only have Ultra chips and Ultra watches, but also Ultra devices – if nothing gets in the way.
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+E-Mail-Fehlversand und Datenabfluss verhindern
+Effiziente Verwaltung von Benutzeridentitäten
+IT-Probleme identifizieren, bevor sie schaden
+Themenspecial: Secure IT für Unternehmen
+Digitale Kunst – stromsparend und blendfrei
+Wenn KI die Infrastruktur ans Limit bringt
+Ein Balkonkraftwerk mit Köpfchen
+Wo Uli Hoeneß auf Dunja Hayali trifft
+Themenspecial: Digitale Souveränität
+Datenaustausch: Schluss mit dem „Flickenteppich“
+Open-source maintainers who want to get involved with standardization organizations IETF, W3C, or ISO can apply for a new funding program.
+In Switzerland, researchers have artificially generated an earthquake. The data obtained is intended to help better understand and predict earthquakes.
+Advertisement
+Auch bei der Verwaltung von Endgeräten muss klar geregelt sein, wer auf Daten und Infrastrukturen zugreifen kann („souveräne Kontrolle“). Genau darum geht es in einem Webcast.
+Microsoft has released PowerToys for Windows in version 0.99. New features improve monitor and window control.
+Today, the "Rokid Ai Glasses Neo" without a display and the "Rokid Glasses" with a display are launching in Germany. The glasses support ChatGPT and Gemini.
+Aldi Süd wields the red pen: According to reports, 1250 positions are to be cut in Mülheim, mainly affecting the IT and digital division Aldi DX.
+Major trouble in the PlayStation community: Several users claim that PS5 games now require an online DRM check every 30 days. Sony remains silent.
+Advertisement
+Xiaomi offers an Android 17 test version for four top models. The software is aimed at developers and requires a global ROM version.
+The web browsers Chrome and Firefox have been released in updated versions. They close critical security vulnerabilities.
+At "Games Done Quick," speedrunners use every trick to get through games as quickly as possible. This year, you can watch live at Gamescom.
+The G1 robot is intended to take over tasks in baggage handling at Tokyo-Haneda Airport and support human personnel in their work.
+South Africa's government wanted to secure a leading role for the country with national AI strategy. Then AI hallucinations were discovered in the bibliography.
+A teenager apparently belonging to the cybercrime gang "Scattered Spider" was recently arrested in Helsinki. The US is now indicting the US citizen.
+Previous
+Next
+Are you missing an important news item?
+Just let us know.
+Advertisement
+Advertisement
+Alle
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+&
+123
+IT News
+Newsticker
+Hintergründe
+Ratgeber
+Testberichte
+Meinungen
+Online-Magazine
+heise
++
+Telepolis
+heise autos
+bestenlisten
+tipps+tricks
+Services
+heise shop
+heise jobs
+heise academy
+heise download
+heise preisvergleich
+Tarifrechner
+heise compaliate
+Abo bestellen
+Mein Abo
+Netzwerktools
+iMonitor
+Loseblattwerke
+Spiele
+Über uns
+heise medien
+heise regioconcept
+heise business services
+Sponsoring
+Mediadaten
+Karriere
+Presse
+Newsletter
+heise-Bot
+Push
+-Nachrichten

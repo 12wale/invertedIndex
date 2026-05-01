@@ -1,0 +1,262 @@
+https://doi.org/10.1007%2F978-3-642-04101-3
+Skip to main content
+Advertisement
+Home
+Textbook
+Understanding Cryptography
+A Textbook for Students and Practitioners
+Textbook
+©
+2010
+1st edition
+View latest edition
+Access provided by Egyptian Knowledge Bank
+Download
+book PDF
+Save textbook
+View saved research
+Accessibility Information
+Understanding Cryptography
+Download
+book PDF
+Overview
+Authors:
+Christof Paar
+0
+,
+Jan Pelzl
+1
+Christof Paar
+Fak. Elektrotechnik und, Informationstechnik, Universität Bochum, Bochum, Germany
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Jan Pelzl
+Fak. Elektrotechnik und, Informationstechnik, Universität Bochum, Bochum, Germany
+View author publications
+Search author on:
+PubMed
+Google Scholar
+This book is uniquely designed for students of engineering and applied computer science, and engineering practitioners
+Authors' website (http://www.crypto-textbook.com/) provides extensive notes, slides, video lectures
+Authors' YouTube channel (https://www.youtube.com/channel/UC1usFRN4LCMcfIV7UjHNuQg) includes video lectures
+Includes supplementary material:
+sn.pub/extras
+2.02m
+Accesses
+878
+Citations
+62
+Altmetric
+Buy print copy
+Softcover Book
+EUR 37.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+About this book
+Cryptography is now ubiquitous – moving beyond the traditional environments, such as government communications and banking systems, we see cryptographic techniques realized in Web browsers, e-mail programs, cell phones, manufacturing systems, embedded software, smart buildings, cars, and even medical implants. Today's designers need a comprehensive understanding of applied cryptography.
+After an introduction to cryptography and data security, the authors explain the main techniques in modern cryptography, with chapters addressing stream ciphers, the Data Encryption Standard (DES) and 3DES, the Advanced Encryption Standard (AES), block ciphers, the RSA cryptosystem, public-key cryptosystems based on the discrete logarithm problem, elliptic-curve cryptography (ECC), digital signatures, hash functions, Message Authentication Codes (MACs), and methods for key establishment, including certificates and public-key infrastructure (PKI). Throughout the book, the authors focuson communicating the essentials and keeping the mathematics to a minimum, and they move quickly from explaining the foundations to describing practical implementations, including recent topics such as lightweight ciphers for RFIDs and mobile devices, and current key-length recommendations.
+The authors have considerable experience teaching applied cryptography to engineering and computer science students and to professionals, and they make extensive use of examples, problems, and chapter reviews, while the book’s website offers slides, projects and links to further resources. This is a suitable textbook for graduate and advanced undergraduate courses and also for self-study by engineers.
+The authors' website (http://www.crypto-textbook.com/) provides extensive notes, slides, video lectures; the authors' YouTube channel (https://www.youtube.com/channel/UC1usFRN4LCMcflV7UjHNuQg) includes video lectures.
+Similar content being viewed by others
+Conclusions
+Chapter
+© 2020
+Cryptography
+Chapter
+© 2021
+Behind the Façade
+Chapter
+© 2019
+Explore related subjects
+Discover the latest articles, books and news in related subjects.
+Communications Engineering, Networks
+Data Structures and Information Theory
+Data and Information Security
+Electronic Circuits and Systems
+Programming Techniques
+Security Protocols for Networked Systems
+Search within this book
+Search
+Table of contents (13 chapters)
+Front Matter
+Pages i-xviii
+Download chapter
+PDF
+Introduction to Cryptography and Data Security
+Christof Paar, Jan Pelzl
+Pages 1-27
+Download chapter
+PDF
+Stream Ciphers
+Christof Paar, Jan Pelzl
+Pages 29-54
+Download chapter
+PDF
+The Data Encryption Standard (DES) and Alternatives
+Christof Paar, Jan Pelzl
+Pages 55-86
+Download chapter
+PDF
+The Advanced Encryption Standard (AES)
+Christof Paar, Jan Pelzl
+Pages 87-121
+Download chapter
+PDF
+More About Block Ciphers
+Christof Paar, Jan Pelzl
+Pages 123-148
+Download chapter
+PDF
+Introduction to Public-Key Cryptography
+Christof Paar, Jan Pelzl
+Pages 149-171
+Download chapter
+PDF
+The RSA Cryptosystem
+Christof Paar, Jan Pelzl
+Pages 173-204
+Download chapter
+PDF
+Public-Key Cryptosystems Based on the Discrete Logarithm Problem
+Christof Paar, Jan Pelzl
+Pages 205-238
+Download chapter
+PDF
+Elliptic Curve Cryptosystems
+Christof Paar, Jan Pelzl
+Pages 239-257
+Download chapter
+PDF
+Digital Signatures
+Christof Paar, Jan Pelzl
+Pages 259-292
+Download chapter
+PDF
+Hash Functions
+Christof Paar, Jan Pelzl
+Pages 293-317
+Download chapter
+PDF
+Message Authentication Codes (MACs)
+Christof Paar, Jan Pelzl
+Pages 319-330
+Download chapter
+PDF
+Key Establishment
+Christof Paar, Jan Pelzl
+Pages 331-357
+Download chapter
+PDF
+Back Matter
+Pages 359-372
+Download chapter
+PDF
+Back to top
+Authors and Affiliations
+Fak. Elektrotechnik und, Informationstechnik, Universität Bochum, Bochum, Germany
+Christof Paar,
+Jan Pelzl
+About the authors
+Prof. Dr.-Ing. Christof Paa
+r has the Chair for Embedded Security at the University of Bochum, Germany, and is Adjunct Professor at the University of Massachusetts at Amherst, USA. Prof. Paar has taught cryptography for 15 years to engineering and computer science students in the US and in Europe, and he has taught many industrial practitioners at organizations such as Motorola, Philips and NASA. He has more than 100 publications in applied cryptography and is a cofounder of the Workshop on Cryptographic Hardware and Embedded Systems (CHES), the key academic event in this field.
+Prof. Dr.-Ing. January Pelzl
+started his career at Bosch Telecom GmbH. He has a Ph.D. in applied cryptography, and as a researcher he investigated the practical aspects of elliptic-curve-based cryptography and cryptanalysis. He has published extensively about his theoretical and industrial work through leading international conferences and journals, and he has taught many IT security and cryptography courses in industry. He was the Managing Director of "ESCRYPT GmbH" in Bochum. Since January 2015 he is the professor of  "Computer Security" in Hochschule Hamm-Lippstadt.
+The authors' website (http://www.crypto-textbook.com/) provides extensive notes, slides, video lectures; the authors' YouTube channel (https://www.youtube.com/channel/UC1usFRN4LCMcflV7UjHNuQg) includes video lectures.
+Accessibility Information
+Accessibility information for this book is coming soon. We're working to make it available as quickly as possible. Thank you for your patience.
+Bibliographic Information
+Book Title
+:
+Understanding Cryptography
+Book Subtitle
+:
+A Textbook for Students and Practitioners
+Authors
+:
+Christof Paar, Jan Pelzl
+DOI
+:
+https://doi.org/10.1007/978-3-642-04101-3
+Publisher
+:
+Springer Berlin, Heidelberg
+eBook Packages
+:
+Computer Science
+,
+Computer Science (R0)
+Copyright Information
+:
+Springer-Verlag GmbH Germany, part of Springer Nature 2010
+Softcover ISBN
+:
+978-3-642-44649-8
+Published: 08 November 2014
+eBook ISBN
+:
+978-3-642-04101-3
+Published: 27 November 2009
+Edition Number
+:
+1
+Number of Pages
+:
+XVIII, 372
+Topics
+:
+Data Structures and Information Theory
+,
+Systems and Data Security
+,
+Programming Techniques
+,
+Communications Engineering, Networks
+,
+Circuits and Systems
+Keywords
+AES
+Applied cryptography
+Crib
+Cryptography
+Cryptology
+DES
+Data security
+Hash functions
+Key establishment
+Lightweight ciphers
+Message Authentication Code
+Public-key infrastructure (PKI)
+RFID
+ants
+hash function
+Publish with us
+Policies and ethics
+Back to top
+Buy print copy
+Softcover Book
+EUR 37.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

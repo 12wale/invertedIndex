@@ -1,0 +1,162 @@
+https://web.archive.org/web/20141024034741/http://www.theregister.co.uk/2011/07/13/eff_piles_in_against_forced_decryption
+US court test for rights not to hand over crypto keys • The Register
+Skip to content
+Whitepapers
+|
+The Channel
+Data Center
+Software
+Networks
+Security
+Business
+Hardware
+Science
+Bootnotes
+Video
+Forums
+Weekend Edition
+Financial News
+Small Biz
+CIO
+Media
+Law
+Government
+Jobs
+business
+>
+Law
+US court test for rights not to hand over crypto keys
+EFF pushing for digital Fifth Amendment
+By
+John Leyden
+,
+13 Jul 2011
+73
+Related stories
++Comment
+Computing student jailed after failing to hand over crypto keys
+Feds unlock suspect's encrypted drive, avoid Constitution meltdown
+Child abuse suspect won't be forced to decrypt hard drive
+US judge: Warrant required to access mobile location data
+DHS airport spooks stalk star hacker
+Beginner's guide to SSL certificates
+Civil liberties activists have lent their support to a case that will test whether a US citizen can refuse to decrypt personal data on the grounds that it might be self-incriminatory.
+The case involves allegedly fraudulent real estate transactions. The government wants a Colorado court to compel Ramona Fricosu, who is accused of a mortgage scam, into either turning over the passphrase or providing a plain text version of the data held on an encrypted laptop. However, such an order would be in breach of Fifth Amendment protection against self incrimination, according to papers filed by the Electric Frontier Foundation (EFF) in support of Fricosu.
+Lawyers for the digital civil liberties organisation argue that the prosecution's demand that Fricosu turn over the passphrase/plain text version is contrary to the Constitution, because it effectively forces Fricosu to become a witness against herself.
+"Decrypting the data on the laptop can be, in and of itself, a testimonial act – revealing control over a computer and the files on it," said EFF Senior Staff Attorney Marcia Hofmann, in a
+statement
+. "Ordering the defendant to enter an encryption password puts her in the situation the Fifth Amendment was designed to prevent: having to choose between incriminating herself, lying under oath, or risking contempt of court."
+Although prosecutors have made some concessions, they have failed to provide assurances that any data found on the computer won't be used as evidence against Fricosu. Lawyers for the EFF argued in an
+amicus brief (16-page/146KB PDF)
+in defence of Fricosu that the request would expose a potential treasure trove of personal data.
+"Our computers now hold years of email with family and friends, internet browsing histories, financial and medical information, and the ability to access our online services like Facebook," said EFF Staff Attorney Hanni Fakhoury. "People are right to use passwords and encryption to safeguard this data, and they deserve the law's full protection against the use of it against them.
+"This could be a very important case in applying Americans' Fifth Amendment rights in the digital age," she added.
+Supreme Court rulings have previously decided that a subject can be compelled to turn over a
+key
+in their possession that unlocks a safe containing potentially incriminating evidence, but not the
+combination
+to a safe in much the same scenario.
+We've asked the EFF whether or not the outcome of the case will have an effect on laptop border searches and the like, and will update this story as and when we hear more.
+In the UK, the Regulation of Investigatory Powers Act gives police the powers to force suspects to decrypt files or hand over pass-phrases. Non-compliance is an offence all on its own, punishable on conviction by a two-year jail sentence – or a maximum of five years in cases where national security is involved.
+Investigations into suspected possession of child abuse images and related offences is the "main reason" such section 49 notices have been served, but the power has been applied in a range of cases including counter-terrorism, insider dealing, theft and even aggravated burglary. Ministers argued in Parliament that the powers were needed to investigate terrorism and other serious crime.
+However, as
+first reported
+in
+The Register
+back in 2009, the first person jailed for failing to hand over encryption keys to authorities was a schizophrenic software developer initially charged with explosives offences that were later dropped during a police inquiry. ®
+Intelligent flash storage arrays
+Tips & corrections
+73
+Comments
+More from The Register
+Computer misuse: Brits could face LIFE IN PRISON for serious hacking offences
+Vague wording leads to legal uncertainty, says JCHR
+104
+Facebook pays INFINITELY MORE UK corp tax than in 2012
+Thanks for the £3k, Zuck. Doh! you're IN CREDIT. Guess not
+94
+Facebook, Apple: LADIES! Why not FREEZE your EGGS? It's on the company!
+No biological clockwatching when you work in Silicon Valley
+61
+Yes, yes, Steve Jobs. Look what I'VE done for you lately – Tim Cook
+New iPhone biz baron points to Apple's (his) greatest successes
+46
+Happiness economics is bollocks. Oh, UK.gov just adopted it? Er ...
+Opportunity doesn't knock; it costs us instead
+48
+Ex-US Navy fighter pilot MIT prof: Drones beat humans - I should know
+'Missy' Cummings on UAVs, smartcars and dying from boredom
+72
+Sysadmin with EBOLA? Gartner's issued advice to debug your biz
+Start hoarding cleaning supplies, analyst firm says, and assume your team will scatter
+40
+Edward who? GCHQ boss dodges Snowden topic during last speech
+UK spies would rather 'walk' than do 'mass surveillance'
+56
+How to get $542m from Google: Dress as a SPACEMAN with dayglo dancers – Magic Leap
+Virtual
+insanity
+reality
+37
+Are you a gun owner? Let us in OR ELSE, say Blighty's top cops
+Populist campaign goes off at half cock
+104
+Whitepapers
+Cloud and hybrid-cloud data protection for VMware
+Learn how quick and easy it is to configure backups and perform restores for VMware environments.
+A strategic approach to identity relationship management
+ForgeRock commissioned Forrester to evaluate companies’ IAM practices and requirements when it comes to customer-facing scenarios versus employee-facing ones.
+High Performance for All
+While HPC is not new, it has traditionally been seen as a specialist area – is it now geared up to meet more mainstream requirements?
+Three 1TB solid state scorchers up for grabs
+Big SSDs can be expensive but think big and think free because you could be the lucky winner of one of three 1TB Samsung SSD 840 EVO drives that we’re giving away worth over £300 apiece.
+Security for virtualized datacentres
+Legacy security solutions are inefficient due to the architectural differences between physical and virtual environments.
+Search more Resources
+Most read
++Comment
+Trips to Mars may be OFF: The SUN has changed in a way we've NEVER SEEN
+Vid
+Google opens Inbox – email for people too stupid to use email
+Pic
+Forget the $2499 5K iMac – today we reveal Apple's most expensive computer to date
+Google+ goes TITSUP. But WHO knew? How long? Anyone ... Hello ...
+RUMPY PUMPY: Bone reveals humans BONED Neanderthals 50,000 years B.C.
+Spotlight
+Warning to those who covet the data of Internet of Precious Things
+20
+'Dancing Jesus' file-sharer found guilty
+23
+Wide-ranging UK DATA SHARING moves one step closer
+12
+Microsoft vs the long arm of US law: Straight outta Dublin
+59
+Good luck with Project Wing, Google. This drone moonshot is NEVER going to happen
+71
+EU justice chief blasts Google on 'right to be forgotten'
+65
+HP settles suit with popstar Chubby Checker over todger tester app
+23
+Chinese hackers slurp iCloud passwords, Apple's CEO jumps into his jet for China
+Whisper tracks its users. So we tracked down its LA office. This is what happened next
+70
+The 'fun-nification' of computer education – good idea?
+70
+Weekend reads: Neil Young and Brian Cox ponder cars and universe (in that order)
+10
+Sign off my IT project or I’ll PHONE your MUM
+51
+MORE
+Sponsored links
+Cloud NAS for Dummies from Avere. Download now
+Visit the HP Autonomy data protection partnerzone and download free resources
+Send us news tips
+Week’s headlines
+El Reg archive
+Top 20 stories
+eBooks
+Webcasts
+Privacy
+Advertise with us
+Company info
+© Copyright 1998–2014

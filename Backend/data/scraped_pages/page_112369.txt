@@ -1,0 +1,147 @@
+https://web.archive.org/web/20120827204901/http://www.top500.org:80/sublist
+Sublist Generator | TOP500 Supercomputing Sites
+Project
+Introduction
+Linpack Benchmark
+TOP500 Details
+Call for Participation
+Lists
+June 2012
+November 2011
+June 2011
+November 2010
+June 2010
+November 2009
+June 2009
+November 2008
+June 2008
+November 2007
+June 2007
+November 2006
+June 2006
+November 2005
+June 2005
+Statistics
+Sublist Generator
+List Statistics
+Historical Charts
+Resources
+Reports
+Recent Supercomputers
+Papers
+Books
+FAQ
+News
+Processor Whispers
+Contact
+Submissions
+Links
+Home
+Recent Releases
+June 2012
+November 2011
+June 2011
+November 2010
+June 2010
+HPCWire
+Seagate Supplies Solid State Storage to Nor-Tech
+Mellanox Releases Storage Appliance
+AMD Launches FIrePro GPUs
+HPC Cloud is Building
+Petascale Supercomputer Under Development in Russia
+Podcast: Petabyte in a Flash; Coprocessors Reach a New Epiphany
+Virtual Knitting
+New Kepler GPU Greases the Wheels for MPI Applications
+Chinese Oil Company Switches to Bright Cluster Manager
+Adapteva Rolls Out Early Release of OpenCL SDK
+Inside HPC
+NCSA Announces Petascale Day: 10/15
+Call for Participation in Small Business Tech Transfer for Exascale
+DARPA Sees UPSIDE of Analog Computing
+Video: Power-Efficient, High-Bandwidth Optical Interconnects for HPC
+Interconnects Are Newest Twist in Intel vs. Arm
+Performance Analysis of IB FDR and 40GigE RoCE on HPC and Cloud
+Vectorizing Code on Sandy Bridge with AVX and SSE
+Video: How SDNs Will Tame Networks
+Job of the Week: Research Staff Member and Postdoc in Exascale Research
+Chris Mattmann to Keynote HPC User Forum in Dearborn
+PNNL Researchers Awarded Best Paper at IPDPS Symposium
+Video: Rx Stack Accelerator for 10 GbE Integrated NIC
+Huawei: Half a Million IOPS? Pah, We Can Do Better
+Video: Cray High Speed Networking
+How Hyper-Q Will Unleash MPI Codes for Kepler
+Search
+In June 2005 the TOP500 list will have TFlop systems only.
+Hans Meuer, Supercomputer 97 Conference in Mannheim
+Home
+Statistics
+Sublist Generator
+Note: This sublist generator does not work with Lists after June 2011. We are working on a new generator and will make it available ASAP.
+Using the TOP500 database interface allows you to create a sublist of the TOP500 list. For example, you can create a sublist of all computers or all installation sites with a certain Rank or a list of all computers produced by one manufacterer.
+TOP500 List:
+06/1993
+11/1993
+06/1994
+11/1994
+06/1995
+11/1995
+06/1996
+11/1996
+06/1997
+11/1997
+06/1998
+11/1998
+06/1999
+11/1999
+06/2000
+11/2000
+06/2001
+11/2001
+06/2002
+11/2002
+06/2003
+11/2003
+06/2004
+11/2004
+06/2005
+11/2005
+06/2006
+11/2006
+06/2007
+11/2007
+06/2008
+11/2008
+06/2009
+11/2009
+06/2010
+11/2010
+06/2011
+11/2011
+Select a List and then click the button below to switch to the selected list.
+Country:
+all
+Manufacturer:
+all
+Geographical Region:
+all
+Continents:
+all
+Segments:
+all
+Application:
+all
+Architecture:
+all
+Interconnect Family:
+all
+Interconnect:
+all
+Processor Family:
+all
+System Family:
+all
+From:
+*
+To:
+*
+Copyright (c) 2000-2012 TOP500.Org | All trademarks and copyrights on this page are owned by their respective owners.

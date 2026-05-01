@@ -1,0 +1,90 @@
+https://web.archive.org/web/20150402081721/http://www.nist.gov/itl/csd/sha-100212.cfm
+NIST Selects Winner of Secure Hash Algorithm (SHA-3) Competition
+Skip to main content
+NIST Time
+NIST Home
+About NIST
+Contact Us
+A-Z Site Index
+please enter your search term(s)
+About ITL
+What ITL does
+Organization
+ITL Mission
+ITL History Timeline
+ITL Opportunities
+Publications
+Topic/Subject Areas
+Math
+Networking
+Statistics
+Computer Security
+Software
+Site Map
+Products/Services
+CSRC
+Digital Library of Math Functions
+Engineering Statistics Handbook
+Guide to Available Math Software
+Matrix Market Database
+Template Numerical Toolkit
+ANSI Accredited Standards Dev.
+Anthropometric Data of Children
+Dictionary of Algorithms & Data
+Fortran Interface to Open GL
+OO Micromagnetic Frame
+Statistical Reference Datasets
+Metadata Conformance Analyzer
+National Software Reference Library
+SCRIBA
+News/Multimedia
+Programs/Projects
+NIST Home
+>
+ITL
+>
+Computer Security Division
+>
+NIST Selects Winner of Secure Hash Algorithm (SHA-3) Competition
+NIST Selects Winner of Secure Hash Algorithm (SHA-3) Competition
+From NIST
+Tech Beat
+:
+October 2, 2012
+*
+Contact:
+Chad Boutin
+301-975-4261
+The National Institute of Standards and Technology (NIST) today announced the winner of its five-year competition to select a new cryptographic hash algorithm, one of the fundamental tools of modern information security.
+Credit: K. Talbott/NIST with Shutterstock images
+View hi-resolution image
+The winning algorithm, Keccak (pronounced “catch-ack”), was created by Guido Bertoni, Joan Daemen and Gilles Van Assche of STMicroelectronics and Michaël Peeters of NXP Semiconductors. The team’s entry beat out 63 other submissions that NIST received after its open call for candidate algorithms in 2007, when it was thought that SHA-2, the standard secure hash algorithm, might be threatened. Keccak will now become NIST’s SHA-3 hash algorithm.
+Hash algorithms are used widely for cryptographic applications that ensure the authenticity of digital documents, such as digital signatures and message authentication codes. These algorithms take an electronic file and generate a short "digest," a sort of digital fingerprint of the content. A good hash algorithm has a few vital characteristics. Any change in the original message, however small, must cause a change in the digest, and for any given file and digest, it must be infeasible for a forger to create a different file with the same digest.
+The NIST team praised the Keccak algorithm for its many admirable qualities, including its elegant design and its ability to run well on many different computing devices. The clarity of Keccak’s construction lends itself to easy analysis (during the competition all submitted algorithms were made available for public examination and criticism), and Keccak has higher performance in hardware implementations than SHA-2 or any of the other finalists.
+“Keccak has the added advantage of not being vulnerable in the same ways SHA-2 might be,” says NIST computer security expert Tim Polk. “An attack that could work on SHA-2 most likely would not work on Keccak because the two algorithms are designed so differently.”
+Polk says that the two algorithms will offer security designers more flexibility. Despite the attacks that broke other somewhat similar but simpler hash algorithms in 2005 and 2006, SHA-2 has held up well and NIST considers SHA-2 to be secure and suitable for general use.
+What then will SHA-3 be good for? While Polk says it may take years to identify all the possibilities for Keccak, it immediately provides an essential insurance policy in case SHA-2 is ever broken. He also speculates that the relatively compact nature of Keccak may make it useful for so-called “embedded” or smart devices that connect to electronic networks but are not themselves full-fledged computers. Examples include sensors in a building-wide security system and home appliances that can be controlled remotely.
+“The Internet as we know it is expanding to link devices that many people do not ordinarily think of as being part of a network,” Polk says. “SHA-3 provides a new security tool for system and protocol designers, and that may create opportunities for security in networks that did not exist before.”
+For more on the SHA3 competition, see
+http://csrc.nist.gov/groups/ST/hash/sha-3/index.html
+.
+Sign Up for NIST E-mail alerts:
+The National Institute of Standards and Technology (NIST) is an agency of the
+U.S. Department of Commerce
+.
+Privacy Policy / Security Notice / Accessibility Statement
+/
+Disclaimer
+/
+Freedom of Information Act (FOIA)
+/
+Environmental Policy Statement
+/
+No Fear Act Policy
+/
+NIST Information Quality Standards
+/
+Scientific Integrity Summary
+Date created: October 2, 2012 |  Last updated: October 10, 2012
+Contact:
+Webmaster

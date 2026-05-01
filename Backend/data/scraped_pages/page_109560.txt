@@ -1,0 +1,82 @@
+https://id.loc.gov/authorities/sh85098789
+Pattern perception - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Pattern perception
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85098789
+http://id.loc.gov/authorities/sh85098789#concept
+Variants
+Design perception
+Pattern recognition
+Broader Terms
+Form perception
+Perception
+Narrower Terms
+Optical pattern recognition
+Pattern recognition systems
+Repetitive patterns (Decorative arts)
+Related Terms
+Figure-ground perception
+Closely Matching Concepts from Other Schemes
+Mustererkennung
+Pattern perception
+pattern recognition
+Label from public data source Wikidata
+Perception des structures
+Reconocimiento de formas
+パターン認識
+Broader Concepts from Other Schemes
+Pattern perception--Computer programs
+Pattern perception--Computer-assisted instruction
+Pattern perception--Data processing
+Pattern perception--Experiments
+Pattern perception--Mathematical models
+Pattern perception--Mathematics
+Pattern perception--Physiological aspects
+Pattern perception--Research
+Pattern perception--Statistical methods
+Pattern perception--Study and teaching (Elementary)
+Pattern perception--Testing
+Narrower Concepts from Other Schemes
+hahmontunnistus (kognitio)
+LC Classification
+BF294
+Q327
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2001-10-01
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

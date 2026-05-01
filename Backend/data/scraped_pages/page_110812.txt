@@ -1,0 +1,188 @@
+https://arxiv.org/abs/2007.04068
+[2007.04068] Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence
+Computer Science > Computers and Society
+arXiv:2007.04068
+(cs)
+[Submitted on 8 Jul 2020]
+Title:
+Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence
+Authors:
+Shakir Mohamed
+,
+Marie-Therese Png
+,
+William Isaac
+View a PDF of the paper titled Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence, by Shakir Mohamed and 2 other authors
+View PDF
+Abstract:
+This paper explores the important role of critical science, and in particular of post-colonial and decolonial theories, in understanding and shaping the ongoing advances in artificial intelligence. Artificial Intelligence (AI) is viewed as amongst the technological advances that will reshape modern societies and their relations. Whilst the design and deployment of systems that continually adapt holds the promise of far-reaching positive change, they simultaneously pose significant risks, especially to already vulnerable peoples. Values and power are central to this discussion. Decolonial theories use historical hindsight to explain patterns of power that shape our intellectual, political, economic, and social world. By embedding a decolonial critical approach within its technical practice, AI communities can develop foresight and tactics that can better align research and technology development with established ethical principles, centring vulnerable peoples who continue to bear the brunt of negative impacts of innovation and scientific progress. We highlight problematic applications that are instances of coloniality, and using a decolonial lens, submit three tactics that can form a decolonial field of artificial intelligence: creating a critical technical practice of AI, seeking reverse tutelage and reverse pedagogies, and the renewal of affective and political communities. The years ahead will usher in a wave of new scientific breakthroughs and technologies driven by AI research, making it incumbent upon AI communities to strengthen the social contract through ethical foresight and the multiplicity of intellectual perspectives available to us; ultimately supporting future technologies that enable greater well-being, with the goal of beneficence and justice for all.
+Comments:
+28 Pages. Accepted, to appear in: Philosophy and Technology (405), Springer. Submitted 16 January, Accepted 26 May 2020
+Subjects:
+Computers and Society (cs.CY)
+; Artificial Intelligence (cs.AI); Machine Learning (cs.LG); Machine Learning (stat.ML)
+Cite as:
+arXiv:2007.04068
+[cs.CY]
+(or
+arXiv:2007.04068v1
+[cs.CY]
+for this version)
+https://doi.org/10.48550/arXiv.2007.04068
+Focus to learn more
+arXiv-issued DOI via DataCite
+Related DOI
+:
+https://doi.org/10.1007/s13347-020-00405-8
+Focus to learn more
+DOI(s) linking to related resources
+Submission history
+From: Shakir Mohamed [
+view email
+]
+[v1]
+Wed, 8 Jul 2020 12:36:21 UTC (357 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence, by Shakir Mohamed and 2 other authors
+View PDF
+TeX Source
+view license
+Current browse context:
+cs.CY
+< prev
+|
+next >
+new
+|
+recent
+|
+2020-07
+Change to browse by:
+cs
+cs.AI
+cs.LG
+stat
+stat.ML
+References & Citations
+NASA ADS
+Google Scholar
+Semantic Scholar
+DBLP
+- CS Bibliography
+listing
+|
+bibtex
+Shakir Mohamed
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer
+(
+What is the Explorer?
+)
+Connected Papers Toggle
+Connected Papers
+(
+What is Connected Papers?
+)
+Litmaps Toggle
+Litmaps
+(
+What is Litmaps?
+)
+scite.ai Toggle
+scite Smart Citations
+(
+What are Smart Citations?
+)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv
+(
+What is alphaXiv?
+)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers
+(
+What is CatalyzeX?
+)
+DagsHub Toggle
+DagsHub
+(
+What is DagsHub?
+)
+GotitPub Toggle
+Gotit.pub
+(
+What is GotitPub?
+)
+Huggingface Toggle
+Hugging Face
+(
+What is Huggingface?
+)
+Links to Code Toggle
+Papers with Code
+(
+What is Papers with Code?
+)
+ScienceCast Toggle
+ScienceCast
+(
+What is ScienceCast?
+)
+Demos
+Demos
+Replicate Toggle
+Replicate
+(
+What is Replicate?
+)
+Spaces Toggle
+Hugging Face Spaces
+(
+What is Spaces?
+)
+Spaces Toggle
+TXYZ.AI
+(
+What is TXYZ.AI?
+)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower
+(
+What are Influence Flowers?
+)
+Core recommender toggle
+CORE Recommender
+(
+What is CORE?
+)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community?
+Learn more about arXivLabs
+.
+Which authors of this paper are endorsers?
+|
+Disable MathJax
+(
+What is MathJax?
+)

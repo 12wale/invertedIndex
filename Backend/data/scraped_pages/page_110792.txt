@@ -1,0 +1,313 @@
+https://web.archive.org/web/20210125033230/http://www.sciencedaily.com/releases/2007/02/070222155713.htm
+Experimental Evolution In Robots Probes The Emergence Of Biological Communication -- ScienceDaily
+Science News
+from research organizations
+1
+2
+Experimental Evolution In Robots Probes The Emergence Of Biological Communication
+Date:
+February 24, 2007
+Source:
+Cell Press
+Summary:
+Using an ingenious approach involving virtual robots that possess evolvable genomes, researchers have identified key factors that may play important roles in determining the manner in which communication arises during the evolution of social organisms.
+Share:
+FULL STORY
+Using an ingenious approach involving virtual robots that possess evolvable genomes, researchers have identified key factors that may play important roles in determining the manner in which communication arises during the evolution of social organisms. The findings, reported by a group including Dario Floreano of Ecole Polytechnique Fédérale de Lausanne, in Switzerland, and Laurent Keller of the University of Lausanne, will appear online in the journal Current Biology on February 22nd.
+advertisement
+Communication is critical for social organisms to ensure their ecological success, but the evolution of communication is very challenging to study because of the difficulty of performing experimental evolution with social animals, and the lack of fossil evidence for changes in communication skills over time.
+In the new work, the researchers studied the changing behavior of 100 "colonies" of ten virtual robots over 500 generations, during which their virtual genomes were subjected to mutation and recombination, mimicking the genetic variation introduced by sexual reproduction. Within this experimental system, the robots could forage in a virtual environment containing food and poison sources that could only be discriminated at close range.
+Theoretically, the efficiency of food foraging could be increased if robots transmitted information to one another about food and poison locations--however, under some conditions, such communication could be costly to the individual, who could lose out by advertising the location of a valuable resource. This situation reflects the evolutionary pressures facing social animals in real-world conditions, where communication may be costly or harmful to the individual, but beneficial to the group. Such pressures set up potentially complex evolutionary dynamics that the researchers were able to investigate in their study: For example, they examined how kinship influences the evolution of communication by performing evolution simulations on robot colonies with different levels of relatedness within the group. Similarly, the researchers used the simulations to look at the effect on communication of different "levels of selection"--that is, the scales at which altruism and competition occur within a given group.
+Among the findings was the observation that communication evolves rapidly when colonies contain genetically similar (related) individuals, or when evolutionary selection pressure works primarily on the "group" level. The only scenario in which communication did not result in higher foraging efficiency was when colonies were composed of robots of low relatedness, and in which selection was strongest at the level of the individual--in some cases, these conditions gave rise to the use of deceptive communication signals and a concomitant decrease in colony performance. The researchers also found that once a system of communication became established during the evolution experiments, it tended to constrain the development of more efficient communication systems.
+At the conclusion of the study, the researchers showed that they could implement "evolved" robot genomes in real robots, and that these robots did indeed display the communication and foraging behavior observed in the simulations.
+Floreano et al.: "Evolutionary Conditions for the Emergence of Communication in Robots." Publishing in Current Biology 17, March 20, 2007.
+http://www.current-biology.com
+make a difference: sponsored opportunity
+Story Source:
+Materials provided by
+Cell Press
+.
+Note: Content may be edited for style and length.
+Cite This Page
+:
+MLA
+APA
+Chicago
+Cell Press. "Experimental Evolution In Robots Probes The Emergence Of Biological Communication." ScienceDaily. ScienceDaily, 24 February 2007. <www.sciencedaily.com/releases/2007/02/070222155713.htm>.
+Cell Press. (2007, February 24). Experimental Evolution In Robots Probes The Emergence Of Biological Communication.
+ScienceDaily
+. Retrieved January 23, 2021 from www.sciencedaily.com/releases/2007/02/070222155713.htm
+Cell Press. "Experimental Evolution In Robots Probes The Emergence Of Biological Communication." ScienceDaily. www.sciencedaily.com/releases/2007/02/070222155713.htm (accessed January 23, 2021).
+RELATED TOPICS
+Plants & Animals
+Evolutionary Biology
+Biochemistry Research
+Nature
+Matter & Energy
+Robotics Research
+Engineering
+Virtual Environment
+Computers & Math
+Robotics
+Communications
+Artificial Intelligence
+Fossils & Ruins
+Evolution
+Charles Darwin
+Human Evolution
+advertisement
+RELATED TERMS
+Robot
+Humanoid robot
+Industrial robot
+Sociobiology
+Evolution
+Howler monkey
+Robotic surgery
+Virtual reality
+1
+2
+3
+4
+5
+RELATED STORIES
+Computer Games for Fish Uncover Why Some Prey Lead and Others Follow
+Apr. 15, 2019 —
+For the first time, researchers have shed new light on the evolution of different social roles within animal groups by exploring how fish predators target and attack groups of virtual prey. The study ...
+Climate, Life and the Movement of Continents: New Connections
+Nov. 15, 2018 —
+A new study has demonstrated a possible link between life on Earth and the movement of continents. The findings show that sediment, which is often comprised from pieces of dead organisms, could play ...
+Gut Microbes' Role in Mammals' Evolution Starts to Become Clearer
+Sep. 14, 2018 —
+Scientists have made a key advance toward understanding which of the trillions of gut microbes may play important roles in how humans and other mammals ...
+Slow Motion Waves of Jumping Genes in the Human Genome
+Nov. 14, 2016 —
+Scientists have made detailed predictions about an intriguing mechanism of genomic evolution. The findings are an important step toward understanding the complex ways that genomes change over the ...
+Print
+Email
+Share
+advertisement
+1
+2
+3
+4
+5
+Most Popular
+this week
+PLANTS & ANIMALS
+Giant Sand Worm Discovery Proves Truth Is Stranger Than Fiction
+Why Crocodiles Have Changed So Little Since the Age of the Dinosaurs
+Mapping the Platypus Genome: How Earth's Oddest Mammal Got to Be So Bizarre
+EARTH & CLIMATE
+2020 Tied for Warmest Year on Record, NASA Analysis Shows
+Climate Change Will Alter the Position of the Earth's Tropical Rain Belt
+Butterfly Wing Clap Explains Mystery of Flight
+FOSSILS & RUINS
+Boy or Girl? It's in the Father's Genes
+Blue-Eyed Humans Have a Single, Common Ancestor
+Discovery Boosts Theory That Life on Earth Arose from RNA-DNA Mix
+advertisement
+Strange & Offbeat
+PLANTS & ANIMALS
+Giant Sand Worm Discovery Proves Truth Is Stranger Than Fiction
+Spitting Cobra Venom Reveals How Evolution Often Finds the Same Answer to a Common Problem
+Butterfly Wing Clap Explains Mystery of Flight
+EARTH & CLIMATE
+Rocks Show Mars Once Felt Like Iceland
+Could Lab-Grown Plant Tissue Ease the Environmental Toll of Logging and Agriculture?
+Counting Elephants from Space
+FOSSILS & RUINS
+Discovery of New Praying Mantis Species from the Time of the Dinosaurs
+50 Million-Year-Old Fossil Assassin Bug Has Unusually Well-Preserved Genitalia
+Dinosaur-Era Sea Lizard Had Teeth Like a Shark
+Toggle navigation
+Menu
+S
+D
+S
+D
+Home Page
+Top Science News
+Latest News
+Home
+Home Page
+Top Science News
+Latest News
+Health
+View all the latest
+top news
+in the health sciences,
+or browse the topics below:
+Health & Medicine
+Allergy
+Alternative Medicine
+Birth Control
+Cancer
+Diabetes
+Diseases
+Heart Disease
+HIV and AIDS
+Obesity
+Stem Cells
+...
+more topics
+Mind & Brain
+ADD and ADHD
+Addiction
+Alzheimer's
+Autism
+Depression
+Headaches
+Intelligence
+Psychology
+Relationships
+Schizophrenia
+...
+more topics
+Living Well
+Parenting
+Pregnancy
+Sexual Health
+Skin Care
+Men's Health
+Women's Health
+Nutrition
+Diet and Weight Loss
+Fitness
+Healthy Aging
+...
+more topics
+Tech
+View all the latest
+top news
+in the physical sciences & technology,
+or browse the topics below:
+Matter & Energy
+Aviation
+Chemistry
+Electronics
+Fossil Fuels
+Nanotechnology
+Physics
+Quantum Physics
+Solar Energy
+Technology
+Wind Energy
+...
+more topics
+Space & Time
+Astronomy
+Black Holes
+Dark Matter
+Extrasolar Planets
+Mars
+Moon
+Solar System
+Space Telescopes
+Stars
+Sun
+...
+more topics
+Computers & Math
+Artificial Intelligence
+Communications
+Computer Science
+Hacking
+Mathematics
+Quantum Computers
+Robotics
+Software
+Video Games
+Virtual Reality
+...
+more topics
+Enviro
+View all the latest
+top news
+in the environmental sciences,
+or browse the topics below:
+Plants & Animals
+Agriculture and Food
+Animals
+Biology
+Biotechnology
+Endangered  Animals
+Extinction
+Genetically Modified
+Microbes and More
+New Species
+Zoology
+...
+more topics
+Earth & Climate
+Climate
+Earthquakes
+Environment
+Geography
+Geology
+Global Warming
+Hurricanes
+Ozone Holes
+Pollution
+Weather
+...
+more topics
+Fossils & Ruins
+Ancient Civilizations
+Anthropology
+Archaeology
+Dinosaurs
+Early Humans
+Early Mammals
+Evolution
+Lost Treasures
+Origin of Life
+Paleontology
+...
+more topics
+Society
+View all the latest
+top news
+in the social sciences & education,
+or browse the topics below:
+Science & Society
+Arts & Culture
+Consumerism
+Economics
+Political Science
+Privacy Issues
+Public Health
+Racial Disparity
+Religion
+Sports
+World Development
+...
+more topics
+Business & Industry
+Biotechnology & Bioengineering
+Computers & Internet
+Energy & Resources
+Engineering
+Medical Technology
+Pharmaceuticals
+Transportation
+...
+more topics
+Education & Learning
+Animal Learning & Intelligence
+Creativity
+Educational Psychology
+Educational Technology
+Infant & Preschool Learning
+Learning Disorders
+STEM Education
+...
+more topics
+Quirky
+Top News
+Human Quirks
+Odd Creatures
+Bizarre Things
+Weird World
+Keyword:
+Search

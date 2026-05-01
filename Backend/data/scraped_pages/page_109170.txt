@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/Turing%C5%AFv_test
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

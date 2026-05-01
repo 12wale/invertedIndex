@@ -1,0 +1,35 @@
+https://web.archive.org/web/20180117004818/http://onlinelibrary.wiley.com/doi/10.1002/widm.24/abstract
+Data mining tools - Mikut - 2011 - Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery - Wiley Online Library
+Advertisement
+Go to old article view
+Advertisement
+Previous article in issue: Predictive data mining in clinical medicine: a focus on selected methods and applications
+Previous article in issue:
+Predictive data mining in clinical medicine: a focus on selected methods and applications
+Next article in issue: Evolutionary multiobjective optimization
+Next article in issue:
+Evolutionary multiobjective optimization
+View                                                  issue TOC
+Volume 1, Issue 5
+September/October 2011
+Pages 431–443
+Abstract
+The development and application of data mining algorithms requires the use of powerful software tools. As the number of available tools continues to grow, the choice of the most suitable tool becomes increasingly difficult. This paper attempts to support the decision-making process by discussing the historical development and presenting a range of existing state-of-the-art data mining and related tools. Furthermore, we propose criteria for the tool categorization based on different user groups, data structures, data mining tasks and methods, visualization and interaction styles, import and export options for data and models, platforms, and license policies. These criteria are then used to classify data mining tools into nine different types. The typical characteristics of these types are explained and a selection of the most important tools is categorized. This paper is organized as follows: the first section
+Historical Development and State-of-the-Art
+highlights the historical development of data mining software until present; the criteria to compare data mining software are explained in the second section
+Criteria for Comparing Data Mining Software
+. The last section
+Categorization of Data Mining Software into Different Types
+proposes a categorization of data mining software and introduces typical software tools for the different types. © 2011 John Wiley & Sons, Inc.
+WIREs Data Mining Knowl Discov
+2011 1 431-443 DOI: 10.1002/widm.24
+This article is categorized under:
+Application Areas > Data Mining Software Tools
+Continue reading full article
+Enhanced PDF
+Standard PDF
+(167.3 KB)
+PDF
+PDF
+Info
+Close article support pane

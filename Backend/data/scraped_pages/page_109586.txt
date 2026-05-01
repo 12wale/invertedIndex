@@ -1,0 +1,2 @@
+https://hu.wikipedia.org/wiki/Adatb%C3%A1ny%C3%A1szat
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

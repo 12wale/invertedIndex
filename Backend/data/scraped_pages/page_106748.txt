@@ -1,0 +1,2 @@
+https://ar.wikipedia.org/w/index.php?title=%D8%AA%D9%83%D9%8A%D9%81&printable=yes
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,193 @@
+https://csrc.nist.gov/glossary/term/cryptographic_primitive
+Cryptographic primitive - Glossary | CSRC
+You are viewing this page in an unauthorized frame window.
+This is a potential security issue, you are being redirected to
+https://csrc.nist.gov
+.
+Official websites use .gov
+A
+.gov
+website belongs to an official government
+organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+Lock
+Locked padlock icon
+) or
+https://
+means you’ve safely connected to
+the .gov website. Share sensitive information only on official,
+secure websites.
+Search
+Search
+CSRC MENU
+Search
+Search
+Projects
+Publications
+Expand or Collapse
+Drafts for Public Comment
+All Public Drafts
+Final Pubs
+FIPS
+(standards)
+Special Publications (SP
+s
+)
+IR
+(interagency/internal reports)
+CSWP
+(cybersecurity white papers)
+ITL Bulletins
+Project Descriptions
+Journal Articles
+Conference Papers
+Books
+Topics
+Expand or Collapse
+Security & Privacy
+Applications
+Technologies
+Sectors
+Laws & Regulations
+Activities & Products
+News & Updates
+Events
+Glossary
+About CSRC
+Expand or Collapse
+Computer Security Division
+Cryptographic Technology
+Secure Systems and Applications
+Security Components and Mechanisms
+Security Engineering and Risk Management
+Security Testing, Validation, and Measurement
+Applied Cybersecurity Division
+Cybersecurity and Privacy Applications
+National Cybersecurity Center of Excellence (NCCoE)
+National Initiative for Cybersecurity Education (NICE)
+Contact Us
+Information Technology Laboratory
+Computer Security Resource Center
+Projects
+Publications
+Expand or Collapse
+Drafts for Public Comment
+All Public Drafts
+NIST Special Publications (SPs)
+FIPS
+NIST interagency/internal reports (NISTIRs)
+ITL Bulletins
+White Papers
+Journal Articles
+Conference Papers
+Books
+Topics
+Expand or Collapse
+Security & Privacy
+Applications
+Technologies
+Sectors
+Laws & Regulations
+Activities & Products
+News & Updates
+Events
+Glossary
+About CSRC
+Expand or Collapse
+Computer Security Division
+Cryptographic Technology
+Secure Systems and Applications
+Security Components and Mechanisms
+Security Engineering and Risk Management
+Security Testing, Validation, and Measurement
+Applied Cybersecurity Division
+Cybersecurity and Privacy Applications
+National Cybersecurity Center of Excellence (NCCoE)
+National Initiative for Cybersecurity Education (NICE)
+Contact Us
+Search
+Sort By
+Relevance (best match)
+Term (A-Z)
+Term (Z-A)
+Items Per Page
+100
+200
+500
+All
+Please fix the following:
+Search
+Reset
+Glossary
+A
+|
+B
+|
+C
+|
+D
+|
+E
+|
+F
+|
+G
+|
+H
+|
+I
+|
+J
+|
+K
+|
+L
+|
+M
+|
+N
+|
+O
+|
+P
+|
+Q
+|
+R
+|
+S
+|
+T
+|
+U
+|
+V
+|
+W
+|
+X
+|
+Y
+|
+Z
+Cryptographic primitive
+Share to Facebook
+Share to X
+Share to LinkedIn
+Share ia Email
+Definitions:
+A low-level cryptographic algorithm used as a basic building block for higher-level cryptographic algorithms.
+Sources:
+NIST SP 800-175B Rev. 1
+About
+See the identified Source document to understand each term-definition pair in its proper context.
+Send inquiries about terminology to the Source's authors; NIST publications will usually include a contact email for that Source.
+For other inquiries, such as comments about the Glossary's presentation and functionality, use
+this link
+.
+See the
+Glossary homepage
+for more guidance.

@@ -1,0 +1,28 @@
+https://www.w3schools.com/jsref/tryit.asp?filename=tryjson_send
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Convert a JavaScript object into a JSON string, and send it to the server.</h2>
+<script>
+var myObj = { "name":"John", "age":31, "city":"New York" };
+var myJSON = JSON.stringify(myObj);
+window.location = "demo_json.php?x=" + myJSON;
+</script>
+</body>
+</html>

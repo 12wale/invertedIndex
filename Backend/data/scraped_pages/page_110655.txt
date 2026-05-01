@@ -1,0 +1,136 @@
+https://web.archive.org/web/20120328125513/http://www.botjunkie.com/2009/10/15/spherical-robot-can-climb-over-obstacles
+Spherical Robot Can Climb Over Obstacles | BotJunkie
+BotJunkie is merging with Automaton to form the best robotics blog on the Net! Please continue
+following our stories at our
+new home
+and update your RSS reader with our
+new feed
+. See you there!
+Spherical Robot Can Climb Over Obstacles
+Writing by
+Evan Ackerman
+on Thursday, 15 of October , 2009 at 12:01 am
+Spherical robots
+are nifty designs, and they have several advantages over their wheeled counterparts: they adapt well to all kids of terrain (
+even water
+) and are completely sealed, making them ideal for planetary exploration. The big sticking point (as it were) of spherical robots is that they tend to get hung up on obstacles. They move by changing their center of gravity, but they can’t shift their internal mass outside of their own diameter, which means that they have a finite amount of leverage to play with and therefore can’t get themselves over obstacles of a given height, no matter how much power their motors might output.
+Greg Schroll, a graduate student at Colorado State, has developed a spherical robot that uses gyroscopes instead of a movable mass for both drive power and steering. The gyros just have to sit there, and depending on which way they’re being spun, they exert torque on the robot to move it forward or turn it. The big advantage to this is that the torque exerted by the gyros increases as they spin faster, meaning that more powerful motor
+does
+increase the power of the robot, giving it the ability to literally jump out of holes:
+Greg has been named one of Popular Science’s 10 Most Brilliant Innovators of 2009 for his work on this robot (among other things, like those badass air cannons in the video).
+[
+Popular Science
+]
+Comments (8)
+Category:
+Research
+Add this post to
+Del.icio.us
+-
+Digg
+8 Comments
+Comment by
+Anonymous
+Made Thursday, 15 of October , 2009 at 12:19 pm
+What’s the innovation?  Ben Brown built his Gyrover back in 1997.
+Comment by
+Foreigner1
+Made Friday, 16 of October , 2009 at 10:49 am
+…What’s the “robotic” aspect to that thing…?
+I’ve remarked this before- Most items I see even on botjunky are not so much robots, but rather remote-controlled vehicles of some sort or another.
+Even the bipedal versions that from time to time are presented, mostly work on the bases of remote control. Same with this ball here – Robot??? First thing he does is take the remote control to let it do things! Where’s the autonomy in that ball…?
+Sorry to nag, but I think the term “robot” has undergone some hefty devaluation and now stands more for anyting remote-controlled with a camera bolted on it.
+And I think that is wrong.
+Comment by
+Anonymous2
+Made Monday, 19 of October , 2009 at 10:18 am
+The Gyrover is balanced with gyroscopes but not propelled with them.
+Comment by
+J. Brad Harris
+Made Thursday, 22 of October , 2009 at 9:19 pm
+The gyro’s aren’t doing any propulsion or stabilisation in this device. You can clearly see the two gyros at the 3:01 mark (front and back), and then one of the drive motors at the 3:30 mark. The gyros simply provide additional rotational inertia which allows the drive motors to create more leverage than they could without the gyros. Since the weight of the pendulum alone can only provide so much leverage being trapped within the body of the sphere, Greg decided to find another way of increasing that inertia. Since inertia is a function of angular velocity, he added angular velocity via the gyros to the front/back of the unit and voila. Intuitive once you think about it, but as far as I know he’s the first.
+Comment by
+roofers york
+Made Tuesday, 22 of November , 2011 at 12:32 am
+You should take part in a contest for one of the best blogs on the web. I will recommend this web site!
+Comment by
+Knock Knock Jokes
+Made Monday, 16 of January , 2012 at 10:30 pm
+Spherical Robot Can Climb Over Obstacles | BotJunkie I was suggested this blog by my cousin. I’m not sure whether this post is written by him as no one else know such detailed about my trouble. You are amazing! Thanks! your article about Spherical Robot Can Climb Over Obstacles | BotJunkie Best Regards Agata Rolf
+Comment by
+invest liberty reserve
+Made Monday, 16 of January , 2012 at 10:50 pm
+I got what you specify, thanks for swing up. Woh I am willing to undergo this website finished google. Thanks For Share Spherical Robot Can Climb Over Obstacles | BotJunkie.
+Comment by
+Zoloft SSRI Antidepressant
+Made Monday, 26 of March , 2012 at 11:25 am
+The history of our educational society has been progressively moving nourish velocity with the cultural changes. Education of our instructors namely an extremely important chapter of this education of our multicultural population. Our private bias and outlooks have to be saw along and then a plan have to be decisive to fashion our ideas toward the open-mindness essential Let us be high-qualified teachers and have admire for all students.
+Leave a comment
+Name (required)
+Mail
+(will not be published)
+(required)
+Website
+XHTML:
+You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong>
+Home
+RSS Feed
+Contact Us
+What Is BotJunkie?
+From the folks who brought you
+OhGizmo.com
+, BotJunkie obsessively chronicles Man's inevitable descent into cybernetic slavery.
+One robot at a time.
+Categories
+Androids
+Announcements
+Art
+Artificial Intelligence
+Biorobotics
+Competitive
+Concepts
+Consumer
+Cybernetics
+DIY
+Eco-Friendly
+Educational
+Ethics
+General
+Hobby
+Humor
+Industrial
+Jewelry
+Medical
+Military
+Musical
+Nano
+Novelty
+Pop Culture
+Research
+Security
+Space
+Testing
+Toys
+Transforming
+Uncanny Valley
+Uncategorized
+Twitter
+follow us on Twitter
+Links
+Who links to BotJunkie?
+Syndicate
+Bloglines
+Yahoo
+Google
+Credits
+Managing Editor: David Ponce
+Senior Editor: Evan Ackerman
+Design :
+Theme Leia
+from
+Kapikua
+. Modified to fit our needs.
+Site Powered By
+WordPress
+Site rendered with  13 queries to database.
+Time 0.245 seconds.

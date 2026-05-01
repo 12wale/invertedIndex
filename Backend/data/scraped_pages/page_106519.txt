@@ -1,0 +1,2 @@
+https://fi.wikipedia.org/wiki/P%C3%A4%C3%A4t%C3%B6ksenteko
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,90 @@
+https://web.archive.org/web/20090622110049/http://dssg.cs.umb.edu/wiki/index.php/BiSNET/e
+BiSNET/e - Distributed Software Systems Group, University of Massachusetts, Boston
+Contents
+Overview
+Projects
+People
+Publications
+Honors and Awards
+News and Events
+Group Meetings
+Resources
+Internal Only
+Search
+Views
+Article
+Edit
+History
+Personal tools
+Create an account or log in
+Toolbox
+What links here
+Recent changes
+Upload file
+Special pages
+Printable version
+BiSNET/e
+From Distributed Software Systems Group, University of Massachusetts, Boston
+BiSNET/e: A Cognitive Sensor Networking Architecture with Evolutionary Multiobjective Optimization
+“The theory of evolution by cumulative natural selection is the only theory we know of
+that is in principle capable of explaining the existence of organized complexity”
+Richard Dawkins
+[
+edit
+]
+Executive Summary
+This project proposes and evaluates a biologically-inspired architecture, called BiSNET/e (
+BiSNET
+, evolutionary edition), for cognitive wireless sensor network (WSN) applications, which introspectively understand their conflicting operational objectives, find optimal tradeoffs with given constraints and autonomously adapt to dynamics of the network.
+[
+edit
+]
+A Key Research Issue: Conflicting Operational Objectives
+WSNs have inherent tradeoffs among conflicting operational objectives such as data yield, data fidelity and power consumption. For example, in data collection applications, hop-by-hop recovery is often applied for packet transmission in order to improve data yield (the quantity of collected data). However, this can degrade data fidelity (the quality of collected data; e.g., data freshness). For improving data fidelity, sensor nodes may transmit data to base stations with the shortest paths; however, data yield can degrade because of traffic congestion and packet losses on the paths.
+[
+edit
+]
+Approach: Cognitive Sensor Networking
+In order to address the above issue, this project envisions
+cognitive
+WSN applications that introspectively understand their conflicting objectives, find optimal tradeoffs under given constraints and autonomously adapt to dynamics of the network such as node/link failures.
+For making this vision a reality, this project proposes an architecture for cognitive WSN applications, called BiSNET/e (
+BiSNET
+, evolutionary edition), which allows WSN applications to exhibit the following self-* properties:
+Self-configuration
+: allows WSN applications to automate their own configurations and self-organize into desirable structures and patterns (e.g., routing paths and duty cycles).
+Self-optimization
+: allows WSN applications to constantly seek improvement in their performance by adapting to changing network conditions with minimal human intervention.
+Self-healing
+: allows WSN applications to automatically detect and recover from disruptions in the network (e.g., node and link failures).
+The design strategy of BiSNET/e is inspired by the observation that various biological systems have developed the mechanisms necessary to realize the vision of MONSOON. For example, a bee colony self-organizes to satisfy conflicting objectives simultaneously for maintaining its well-being. Those objectives include maximizing the amount of collected honey, maintaining the temperature in a nest and minimizing the number of dead drones. If bees focus only on foraging, they fail to ventilate their nest and remove dead drones. Given this observation, MONSOON applies key biological mechanisms to implement cognitive WSN applications.
+The above figure shows the architecture of BiSNET/e. The BiSNET/e runtime operates atop TinyOS on each node. It consists of two types of software components:
+agents
+and
+middleware platforms
+, which are modeled after bees and flowers, respectively. Each application is designed as a decentralized group of agents. This is analogous to a bee colony (application) consisting of bees (agents). Agents collect sensor data on platforms (flowers) atop individual nodes, and carry the data to base stations on a hop-by-hop basis, in turn, to a backend server (the MONSOON server in the above figure), which is modeled after a nest of bees.
+Agents perform this data collection functionality by autonomously sensing their local and surrounding network conditions and adaptively invoking biological behaviors such as pheromone emission, replication, reproduction, migration and death. A middleware platform runs on each node, and hosts one or more agents. It provides a series of runtime services that agents use to perform their functionalities and behaviors.
+MONSOON is an agent adaptation mechanism in BiSNET/e. It is deployed in the MONSOON server and individual nodes. It implements a constraint-based evolutionary optimization algorithm for agents. Each agent has its own behavior policy, as a
+gene
+, which defines when to and how to invoke its behaviors. MONSOON allows agents to evolve their behavior policies via genetic operations (mutation and crossover) and simultaneously adapt to conflicting objectives with associated constraints. A constraint is defined as an upper or lower bound for an objective. For example, a tolerable (lower) bound may be defined for data fidelity. Currently, MONSOON considers six objectives related to data yield, data fidelity and power consumption.
+[
+edit
+]
+Publications:
+P. Boonma and J. Suzuki, "Self-Configurable Publish/Subscribe Middleware for Wireless Sensor Networks," In Proc. of IEEE International Workshop on Personalized Networks (PerNets), Las Vegas, NV, January 2009.
+P. Boonma and J. Suzuki, "
+Exploring Self-star Properties in Cognitive Sensor Networking
+," In Proc. of IEEE/SCS International Symposium on Performance Evaluation of Computer and Telecommunication Systems (SPECTS), Edinburgh, UK, June 2008.
+BEST PAPER AWARD
+P. Boonma and J. Suzuki, "
+MONSOON: A Coevolutionary Multiobjective Adaptation Framework for Dynamic Wireless Sensor Networks
+," In Proc. of the 41st Hawaii International Conference on System Sciences (HICSS), Big Island, HI, January 2008.
+P. Boonma and J. Suzuki, "
+Evolutionary Constraint-based Multiobjective Adaptation for Self-Organizing Wireless Sensor Networks
+," In Proc. of the 2nd ACM/IEEE/Create-Net/ICST International Conference on Bio-Inspired Models of Network, Information and Computing Systems (BIONETICS), Budapest, Hundary, December 2007. (33% acceptance rate)
+Retrieved from "
+http://dssg.cs.umb.edu/wiki/index.php/BiSNET/e
+"
+Categories
+:
+Project

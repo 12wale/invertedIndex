@@ -1,0 +1,60 @@
+https://web.archive.org/web/20120531041643/http://www.agvsystems.com:80/basics/vehicle.htm
+AGVsystems.com - The Basics of Automatic Guided Vehicle Systems: Vehicle Types
+TYPES OF VEHICLES
+CONTROLS AND SOFTWARE
+AGV & AGC NAVIGATION
+AGVS BASICS
+REAL WORLD EXAMPLES
+IMPLEMENTATION GUIDE
+AGV VIDEO LIBRARY
+RESOURCES
+Questions about AGVs?
+Call the AGV experts at
+(616) 791-8540 (option 1)
+The Basics of Automatic Guided Vehicle Systems
+Vehicle Types
+AGVS
+Towing Vehicles
+were the first type introduced and are still a very popular type today. Towing vehicles can pull a multitude of trailer types and have capacities ranging from 8,000 pounds to 60,000 pounds. Learn more about
+tow vehicles
+.
+AGVS
+Unit Load Vehicles
+are equipped with decks, which permit unit load transportation and often automatic load transfer. The decks can either be lift and lower type, powered of non-powered roller, chain or belt decks or custom decks with multiple compartments. Learn more about
+unit load vehicles
+.
+AGVS
+Pallet Trucks
+are designed to transport palletized loads to and form floor level; eliminating the need for fixed load stands.
+AGVS
+Cart Vehicles
+can act as either a
+unit load
+or
+tow
+style vehicle. Learn more about
+cart agvs
+.
+Light Load AGVS
+are vehicles which have capacities in the neighborhood of 500 pounds or less and are used to transport small parts, baskets, or other light loads though a light manufacturing environment. They are designed to operate in areas with limited space.
+AGVS
+Assembly Line Vehicles
+are an adaptation of the light load AGVS for applications involving serial assembly processes.
+home
+|
+about us
+|
+careers
+|
+contact us
+|
+sitemap
+Copyright 2011 Savant Automation Inc.
+Applications
+Basic Functions
+Navigation
+Routing
+Traffic Management
+Load Transfer
+System Management
+Vehicle Types

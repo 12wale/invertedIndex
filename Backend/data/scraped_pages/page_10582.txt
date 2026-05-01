@@ -1,0 +1,33 @@
+https://www.w3schools.com/js/tryit.asp?filename=tryjs_json_parse
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Create Object from JSON String</h2>
+<p id="demo"></p>
+<script>
+let text = '{"employees":[' +
+'{"firstName":"John","lastName":"Doe" },' +
+'{"firstName":"Anna","lastName":"Smith" },' +
+'{"firstName":"Peter","lastName":"Jones" }]}';
+const obj = JSON.parse(text);
+document.getElementById("demo").innerHTML =
+obj.employees[1].firstName + " " + obj.employees[1].lastName;
+</script>
+</body>
+</html>

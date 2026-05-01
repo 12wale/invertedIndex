@@ -1,0 +1,2 @@
+https://sco.wikipedia.org/wiki/Optical_chairacter_recogneetion
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

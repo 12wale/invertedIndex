@@ -1,0 +1,32 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_slideshow
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<h2>Testing W3.JS in HTML</h2>
+<p>Images with class="nature" will be in the slideshow:</p>
+<img class="nature" src="img_snowtops.jpg" width="100%">
+<img class="nature" src="img_mountains.jpg" width="100%">
+<img class="nature" src="img_nature.jpg" width="100%">
+<script>
+w3.slideshow(".nature", 1000);
+</script>
+</body>
+</html>

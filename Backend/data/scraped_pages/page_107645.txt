@@ -1,0 +1,15 @@
+https://www.researchgate.net/institution/Queens_University_Belfast/department/Department_of_Applied_Mathematics_Theoretical_Physics
+Access denied
+You do not have access to www.researchgate.net.
+The site owner may have set restrictions that prevent you from accessing the site.
+Ray ID: 9f42107519e45f26
+Timestamp: 2026-04-29 23:25:09 UTC
+Your IP address: 197.167.7.186
+Requested URL: www.researchgate.net/institution/Queens_University_Belfast/department/Department_of_Applied_Mathematics_Theoretical_Physics
+Error reference number: 1020
+Server ID: FL_337F37
+User-Agent: Python/3.14 aiohttp/3.13.5
+Ray ID: 9f42107519e45f26
+Client IP: 197.167.7.186
+©
+ResearchGate GmbH. All rights reserved.

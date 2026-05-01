@@ -1,0 +1,107 @@
+https://id.loc.gov/authorities/sh85107109
+Problem solving - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Problem solving
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85107109
+http://id.loc.gov/authorities/sh85107109#concept
+Broader Terms
+Methodology
+Psychology
+Narrower Terms
+Brainstorming
+Conflict management
+Crisis management
+Group problem solving
+Insight
+Management science
+Problem-based learning
+Pullman method
+Question-answering systems
+Searching behavior
+Solutionism
+TRIZ theory
+Related Terms
+Decision making
+Executive functions (Neuropsychology)
+Closely Matching Concepts from Other Schemes
+ongelmanratkaisu
+problem solving
+Label from public data source Wikidata
+Problem solving
+Problemlösen
+Resolución de problemas
+Résolution de problème
+Soluzione di problemi
+問題解決
+Broader Concepts from Other Schemes
+Problem solving--Audio-visual aids
+Problem solving--Biblical teaching
+Problem solving--Computer programs
+Problem solving--Computer simulation
+Problem solving--Computer-assisted instruction
+Problem solving--Graphic methods
+Problem solving--Information services
+Problem solving--Mathematical models
+Problem solving--Mathematics
+Problem solving--Methodology
+Problem solving--Physiological aspects
+Problem solving--Programming
+Problem solving--Psychological aspects
+Problem solving--Psychology
+Problem solving--Research
+Problem solving--Sex differences
+Problem solving--Simulation methods
+Problem solving--Statistical methods
+Problem solving--Study and teaching (Early childhood)
+Problem solving--Study and teaching (Elementary)--Activity programs
+Problem solving--Study and teaching (Higher)
+Problem solving--Study and teaching (Middle school)
+Problem solving--Study and teaching (Preschool)
+Problem solving--Study and teaching (Preschool)--Activity programs
+Problem solving--Study and teaching (Primary)
+Problem solving--Study and teaching (Secondary)
+Problem solving--Study and teaching--Audio-visual aids
+Problem solving--Study and teaching--Psychological aspects
+Problem solving--Testing
+LC Classification
+BF449
+QA63
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2013-04-29
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

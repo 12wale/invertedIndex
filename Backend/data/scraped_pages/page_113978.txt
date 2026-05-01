@@ -1,0 +1,408 @@
+https://web.archive.org/web/20150331004104/http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/united-states-cryptography-export-import.htm
+RSA Laboratories - 6.4 United States Cryptography Export/Import Laws
+Global Sales Contact List
+Contact
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+Skip Navigation
+My Account
+United States
+Cookie & Privacy Policy
+My Account
+Welcome,
+Log out
+View or Edit Profile
+Request a Quote
+SHARE
+Bookmark & Share
+Close
+Contact Sales
+866-438-3622
+Email Us
+Close
+Contact Sales
+1-781-515-5000
+Email Us
+RSA LABORATIORIES
+11 Cambridge Center
+Cambridge, MA 02142 - USA
+Close
+«
+RSA Industry Perspectives
+RSA Laboratories
+OVERVIEW
+STAFF & ASSOCIATES
+Dr. Alina Oprea
+Dr. Andrés Molina-Markham
+Kevin Bowers
+Full Publication List
+Dr. Zhou Li
+Dr. Nikos Triandopoulos
+Prof. Ronald L. Rivest
+John Brainard
+Todd S. Leetham
+RESEARCH AREAS
+Cloud Security
+Proofs Of Retrievability
+Remote Assessment of Fault Tolerance
+Hourglass
+High Availability and Integrity Layer
+HomeAlone
+Anti-Threat
+RFID Privacy and Security
+A Primer on RFID
+RFID, a Vision of the Future
+Securing RFID Tags From Eavesdropping
+Protecting Consumer Privacy
+FAQ on RFID and RFID privacy
+Technical Characteristics of RFID
+RSA Laboratories RFID Research In the News
+RSA Laboratories RFID Professional Services
+STANDARDS INITIATIVES
+Public-Key Cryptography Standards (PKCS)
+PKCS #1: RSA Cryptography Standard
+Section Index
+Foreword
+PKCS #3: Diffie-Hellman Key Agreement Standard
+PKCS #5: Password-Based Cryptography Standard
+Chapter 1 Introduction
+Chapter 2 Cryptography
+PKCS #6: Extended-Certificate Syntax Standard
+PKCS #7: Cryptographic Message Syntax Standard
+Chapter 3 Techniques in Cryptography
+Chapter 4 Applications of Cryptography
+PKCS #8: Private-Key Information Syntax Standard
+PKCS #9: Selected Attribute Types
+Chapter 5 Cryptography in the Real World
+Chapter 6 Laws Concerning Cryptography
+PKCS #10: Certification Request Syntax Standard
+PKCS #11: Cryptographic Token Interface Standard
+Chapter 7 Miscellaneous Topics
+Chapter 8 Further Reading
+PKCS #12: Personal Information Exchange Syntax Standard
+PKCS #13: Elliptic Curve Cryptography Standard
+Appendix A Mathematical concepts
+Appendix B Glossary
+PKCS #15: Cryptographic Token Information Format Standard
+PKCS Mailing Lists
+Appendix C References
+Workshops
+PKCS News Archives
+Guidelines for Contributions to the Public-Key Cryptography Standards (PKCS)
+One-Time Password Specifications (OTPS)
+CT-KIP: Cryptographic Token Key Initialization Protocol
+OTP-PKCS #11: PKCS #11 mechanisms for One-Time Password tokens
+OTP-CAPI: Microsoft CryptoAPI Profile for One-Time Password Tokens
+OTP-Kerberos: Using OTPs in Kerberos pre-authentication
+OTP-TLS: OTP Methods for TLS
+EAP-POTP: The Protected One-Time Password EAP method
+OTP-WSS-Token: Web Services Security One-Time Password Token Profile
+OTP-ValidationService
+Guidelines for Contributions to the One-Time Password Specifications (OTPS)
+OTPS Mailing List
+OTPS Workshops
+HISTORICAL
+Crypto FAQ
+RSA Algorithm
+Recent Results on OAEP Security
+RSAES-OAEP Dictionary
+Documents
+Cryptographic Challenges
+The RSA Factoring Challenge
+The RSA Laboratories Secret-Key Challenge
+DES Challenge III
+CryptoBytes Technical Newsletter
+About CryptoBytes
+Technical Notes and Reports
+Enhancing One-Time Passwords for Protection against Real-Time Phishing Attacks
+SHA1 Collisions can be Found in 2^63 Operations
+How These Discoveries Affect RSA Security's Products: Frequently Asked Questions
+Hash Function Update Due to Potential Weakness Found in SHA-1
+Recent Improvements in the Efficient Use of Merkle Trees: Additional Options for the Long Term
+TWIRL and RSA Key Size
+Raising the Standard for RSA Signatures: RSA-PSS
+RSA Laboratories Submits New AES Mode to NIST
+Has the RSA algorithm been compromised as a result of Bernstein's Paper?
+RSA Security Response to Weaknesses in Key Scheduling Algorithm of RC4
+Flaw in NTRU Signature Scheme (NSS)
+Countermeasures against Buffer Overflow Attacks
+Recommendations on Elliptic Curve Cryptosystems
+Overview of Elliptic Curve Cryptosystems.
+RSA Hardware Implementation, TR 801
+Bulletins
+6.4 United States Cryptography Export/Import Laws
+We remind the reader of the Legal Disclaimer in Section
+6.1
+. For correct and updated information on United States cryptography export/import laws, contact the Bureau of Export Administration (BXA) (
+http://www.bxa.doc.gov/
+).
+For many years, the U.S. government did not approve export of cryptographic products unless the key size was strictly limited. For this reason, cryptographic products were divided into two classes: products with "strong" cryptography and products with "weak" (that is, exportable) cryptography. Weak cryptography generally means a key size of at most 56 bits in symmetric algorithms, an RSA modulus of size at most 512 bits, and an elliptic curve key size of at most 112 bits (see
+Question 6.5.3
+). It should be noted that 56-bit DES and RC5 keys have been cracked (see Question
+2.4.4
+), as well as a 512-bit RSA key (see Question
+2.3.6
+).
+In January 2000, the restrictions on export regulations were dramatically relaxed. Today, any cryptographic product is exportable under a license exception (that is, without a license) unless the end-users are foreign governments or embargoed destinations (Cuba, Iran, Iraq, Libya, North Korea, Serbia, Sudan, Syria, and Taleban-controlled areas of Afghanistan as of January 2000). Export to government end-users may also be approved, but under a license.
+6.4.1 CAN THE RSA ALGORITHM BE EXPORTED FROM THE UNITED STATES?
+6.4.2 CAN DES BE EXPORTED FROM THE UNITED STATES?
+6.4.3 WHY IS CRYPTOGRAPHY EXPORT-CONTROLLED?
+6.4.4 ARE DIGITAL SIGNATURE APPLICATIONS EXPORTABLE FROM THE UNITED STATES?
+PKCS #10: Certification Request Syntax Standard
+6.1 Legal Disclaimer
+6.2 Government Involvement
+6.3 Patents on Cryptography
+6.4 United States Cryptography Export/Import Laws
+6.5 Cryptography Export/Import Laws in Other Countries
+Notes:
+EMC REDEFINES:
+CLOUD COMPUTING
+»
+BIG DATA
+»
+TRUSTED INFRASTRUCTURE
+»
+FLASH STORAGE
+»
+SOCIAL@EMC
+»
+EMC Pulse News Blog
+EMC Reflections Executive Blog
+Recent Blog Posts
+All EMC Blogs
+EMC Community Network
+Facebook
+Twitter
+YouTube
+LinkedIn
+Flickr
+LEARNING
+»
+Training and Certification
+RSA Security Training
+EMC Academic Alliance
+EMC Proven Professional
+Partner Readiness
+Events
+Resource Library
+EMC Glossary
+POPULAR
+About EMC
+Investor Relations
+Careers @ EMC
+Newsroom
+Sustainability
+EMC TV
+EMC MOBILE
+EMC Store
+Product Security
+SHARE
+RSS
+CONTACT
+FEEDBACK
+SITE MAP
+PRIVACY POLICY
+LEGAL NOTICES
+EMC builds information infrastructures and virtual infrastructures to help people and businesses around the world unleash the power of their digital information. EMC offerings in backup and recovery, enterprise content management, unified storage, big data, enterprise storage, data federation, archiving, security, and deduplication help customers move to and build IT trust in their next generation of information management and enable them to offer IT-as-a-Service as part of their journey to cloud computing.
+We are an
+Equal Employment Opportunity
+employer that values the strength diversity brings to the workplace.  All qualified applicants, regardless of race, color, religion, gender, sexual orientation, marital status, gender identity or expression, national origin, genetics, age, disability status, protected veteran status, or any other characteristic protected by applicable law, are strongly encouraged to apply.
+© 2015 EMC Corporation. All rights reserved.
+Connect with EMC
+Chat with Sales
+Chat with Support
+Request a Quote
+Email Sales
+866-GET-EMC2
+866-438-3622
+Need help immediately? EMC Sales Specialists are standing by to answer your questions real time.
+Use Live Chat for fast, direct access to EMC Customer Service Professionals to resolve your support questions.
+Explore and compare EMC products in the EMC Store, and get a price quote from EMC or an EMC partner.
+We're here to help. Send us your sales inquiry and an EMC Sales Specialist will get back to you within one business day.
+Want to talk? Call us to speak with an EMC Sales Specialist live.
+Share & Follow
+Share
+Facebook
+Twitter
+Google+
+LinkedIn
+ECN
+More...
+Follow
+Follow EMC on our
+Social page »
+Categories
+Industries
+Platforms
+Applications
+All Products
+Storage
+Cloud
+Big Data
+Data Protection
+Security
+Content Management
+Infrastructure Management
+Communications, Media, and Entertainment Solutions
+Energy Solutions
+Healthcare and Life Sciences Solutions
+Public Sector Solutions
+Mainframe
+VSPEX
+Vblock
+VMware
+Microsoft
+Oracle
+SAP
+SHOP ONLINE
+Storage
+Cloud
+Security
+Data Protection
+All Products
+HOW TO BUY
+>
+CHAT WITH SALES
+>
+INTERNATIONAL SALES
+>
+866-GET-EMC2
+Services
+Global Services
+Training and Certification
+Customer Service
+More Information
+EMC Global Services
+Cloud Services: Accelerate Your IT Transformation
+Call Us
+866-438-3622
+Let's talk about your consulting and IT service needs.
+Online Support Home
+My Support
+Support by Product
+Downloads
+Support Community on ECN
+Service Center
+Live Chat
+Advanced »
+Learn about EMC Customer Service
+»
+Discover the industry's best customer service experience.
+Ask the Expert
+»
+Discuss specific issues with EMC experts.
+Follow us @EMCsupport
+»
+Find communities by:
+Category
+Product
+Interest
+Storage
+Backup and Recovery
+Cloud
+Big Data
+Security
+Content Management
+Infrastructure Management
+Archiving
+Education
+Platform Solutions
+Programs
+Partners
+A
+AppSync
+Application Xtender
+Atmos
+Avamar
+C
+Captiva
+Celerra
+Centera
+CLARiiON
+Cloud Tiering Appliance
+D
+Data Protection Advisor
+Disk Library
+DiskXtender
+Documentum
+E
+eRoom
+F
+Folio
+G
+Greenplum
+H
+Host Systems
+I
+Infrastructure Connectivity
+Isilon
+ISIS Document Imaging
+N
+NetWorker
+P
+PowerPath
+R
+RecoverPoint
+Replication
+RSA
+S
+Secure Remote
+Smarts
+SourceOne & EmailXtender
+Symmetrix
+U
+Unified Storage
+X
+XML Technologies
+XtremIO
+V
+ViPR
+VNX
+VPLEX
+VSPEX
+Connect
+Support
+Developer
+Partner
+Find EMC
+Partners
+EMC Business Partner Program
+Become an
+EMC Reseller
+Partner
+Community
+Partner Portal
+RSA Partners
+EMC+
+The best of EMC+ from breaking news and technology stories to in depth reporting all in one place.
+EMC TV
+Cutting-edge video productions investigating Data Science, IT Transformation & Security.
+Featured Content
+Leadership & Innovation
+RSA Industry Perspectives
+CIO Connect
+EMC TV

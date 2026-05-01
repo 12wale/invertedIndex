@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/Distribuovan%C3%BD_v%C3%BDpo%C4%8Det
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

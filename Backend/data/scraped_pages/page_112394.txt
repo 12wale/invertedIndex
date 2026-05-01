@@ -1,0 +1,243 @@
+https://web.archive.org/web/20140823042421/http://www.computerworld.com/s/article/9217763/SGI_Intel_plan_to_speed_supercomputers_500_times_by_2018?taxonomyId=67
+SGI, Intel plan to speed supercomputers 500 times by 2018 - Computerworld
+Skip the navigation
+Computerworld
+White Papers
+Webcasts
+Newsletters
+Research Centers
+Communities
+Big Data Forum
+BlackBerry's Enterprise Mobile Hub
+IBM Advanced Case Management Knowledge Vault
+Cloud Powered Work
+Delivering Flawless User Experiences Knowledge Vault
+HP's Cloud Knowledge Vault
+The Journey to Hybrid Cloud
+Realizing the Value of Unified Communications
+Riverbed Technology and Orange: Providing A Competitive Edge in a Digital World
+Research
+Attachmate: Legacy Apps Go Mobile!
+Business Analytics Hub
+IBM Unleash the Power of Your Data
+InnovateThink: Tomorrow's dialogue curated by today's business and IT Leaders.
+OutSystems: Mobilize Your Enterprise Workforce.
+View all Solution Centers
+Events
+Magazine
+Magazine Index
+Twitter
+Facebook
+Google+
+LinkedIn
+RSS
+Topics
+Applications
+Cloud Computing
+Consumerization of IT
+Data Center
+Data Storage
+Government/Industries
+Hardware
+Internet
+Management
+Mobile/Wireless
+Networking
+Operating Systems
+Security
+All Topics
+News
+In Depth
+Reviews
+Blogs
+Featured Blogs
+Darlene Storm
+IT Blogwatch
+Jonny Evans
+JR Raphael
+Preston Gralla
+Richi Jennings
+Robert L. Mitchell
+Shark Tank
+All Bloggers
+Opinion
+Shark Tank
+IT Jobs
+More
+Enterprise IT
+Hot Topics
+IDGE CEO Interviews
+Insider Articles
+QuickPoll Center
+Slideshows
+Video
+IT Verticals
+Financial IT
+Government IT
+Healthcare IT
+Data Center
+Disaster Recovery
+|
+High Performance Computing
+|
+Infrastructure Management
+|
+Mainframes
+|
+NOSes and Server Software
+|
+Servers
+|
+Sustainable IT
+|
+Virtualization
+Home
+>
+Data Center
+>
+High Performance Computing
+News
+SGI, Intel plan to speed supercomputers 500 times by 2018
+By Agam Shah
+June 20, 2011 08:09 AM ET
+IDG News Service -
+Silicon Graphics International hopes by 2018 to build supercomputers 500 times faster than the most powerful today, using specially designed accelerator chips made by Intel, SGI's chief technology officer said.
+SGI hopes to bring a massive performance boost to its supercomputers through highly parallel processors based on Intel's MIC (many integrated cores) architecture, said Eng Lim Goh, CTO at SGI. In conjunction with Xeon server CPUs, the MIC chips will run millions of threads in parallel, which will help scale supercomputer performance.
+Chips based on the MIC architecture mix standard x86 cores with specialized cores to boost high-performance computing. Today's fastest supercomputers top out at around 2.5 petaflops (2.5 thousand trillion calculations per second), but efforts to improve throughput and on-chip performance are under way. IBM, for example, said it will use pulses of light to accelerate data transfers between chips. These and other measures could lead to supercomputers that can deliver performance of over one exaflop, or 1000 petaflops, by 2020.
+Standard x86 CPUs will need accelerators like Intel's MIC chips to achieve faster performance, Goh said.
+"[MIC] gives us the compute density we need" to get to deliver exaflops of performance by 2018, Goh said.
+Accelerators such as graphics processors (GPUs) are currently being used with CPUs to execute more calculations per second, Goh said. While some accelerators achieve desired results, many are not satisfied with the performance related to the time and cost spent porting applications to work with accelerators.
+Intel's MIC architecture will address that problem by including many specialized cores in a chip able to run standard x86 software.
+The MIC architecture is viewed as Intel's answer to GPUs from companies like Nvidia and Advanced Micro Devices, which pack hundreds of computing cores. The world's fastest supercomputer, the Tianhe-1A supercomputer in China, incorporates thousands of Intel CPU cores and Nvidia graphics chips to reach a sustained performance of 2.5 petaflops, and peak performance of 4.7 petaflops.
+Intel showed its first experimental MIC chip, code-named Knights Ferry, in June last year. The chip sits in a PCI-Express slot. It has 32 cores and combines vector processing units with standard CPU cores. Though not commercially released, chip samples have shipped out in small numbers to organizations now writing programs around the architecture.
+A Xeon server with eight Knights Ferry chips can deliver 7.4 teraflops of performance, said John Hengeveld, director of marketing for Intel's Data Center Group.
+In the pipeline is Intel's first commercial MIC chip, code-named Knights Corner, with more than 50 cores. Hengeveld declined to provide a shipping date for Knights Corner, but said the chip will be made using the 22-nanometer manufacturing process. The current Knights Ferry chip is made using the 45-nm process.
+1
+2
+Next page
+Comments
+(
+)
+Print
+Reprinted with permission from
+IDG.net
+. Story copyright 2014 International Data Group. All rights reserved.
+Today's Top Stories
+Trade-in volume signals big sales
+for iPhone 6
+ThinkPad Yoga 11e: A hidden Chromebook gem
+US warns 'significant number' of major businesses hit by Backoff malware
+Microsoft engineer: 'Definitely problems' with test process after crippling Windows patch
+Preston Gralla: Is the app gap still killing Windows Phone?
+Oregon sues Oracle over troubled health insurance website
+Cyborg moths could act like living drones in search and rescue
+From
+CIO.com
+|
+CSOonline
+14 Must-See Social Media Marketing Success Stories
+How to Clean Up Your IT Resume
+The Top 12 Fitness & Health Apps
+What Is Going Wrong With BYOD?
+Slideshow: 7 security mistakes people make with their mobile device
+iOS vs. Android: Which is more secure?
+11 sure signs you've been hacked
+Additional Resources
+WHITE PAPER
+How Cloud Communications Reduce Costs and Increase Productivity
+Small and midsize businesses are moving to the cloud to host their communications capabilities.  Learn how enterprise-quality phone benefits, online management, conferencing, auto attendant, and ease of use are built into a system that is half the cost of a PBX.
+Read now.
+Our Commenting Policies
+Free Insider Guide
+5 Fast, Easy, Cheap IT Certifications
+Register for this Computerworld guide to useful IT certifications and gain access to hundreds of premium content articles, cheat sheets, product reviews and more.
+Register for FREE now! »
+High Performance Computing Resources
+Cloud Computing Drives IT and Business Agility Hybrid Cloud Accelerates Time to Value
+What is the main focus for IT in your organization - cost or agility? Many IT discussions today focus on cost controls rather...
+Infographic:10 Reasons to Choose vCloud Air
+Looking to create an agile, productive, and efficient IT environment? Read this simple infographic to learn about the benefits that VMware vCloud® Air™...
+Data Visualization Techniques: From Basics to Big Data with SAS Visual Analytics
+This paper discusses some of the basic issues concerning data visualization, from data size and column composition, to solving unique challenges presented by...
+5 Hybrid Cloud Starting Points
+Did you know that more than 50% of organizations are already using or planning a move to hybrid cloud?
+Cloud BI in Action: Recorded Webinar of Customer, Kony, Inc.
+See how Kony, Inc., a leading enterprise mobility company, is using TIBCO Jaspersoft for Amazon Web Services and Redshift to achieve embedded analytics...
+Cloud BI Overview: Jaspersoft for AWS
+Check out this overview of Jaspersoft for AWS, to easily and affordably build business intelligence solutions as well as embed visualizations and analytics...
+All High Performance Computing White Papers
+|
+Webcasts
+High Performance Computing White Papers
+|
+All High Performance Computing White Papers
+Cloud Computing Drives IT and Business Agility Hybrid Cloud Accelerates Time to Value
+Data Visualization Techniques: From Basics to Big Data with SAS Visual Analytics
+Best Practices in SAS Data Management for Big Data
+Understanding Big Data Quality for Maximum Information Usability
+Top 5 Reasons for Cloud-Based Disaster Recovery
+Bringing the Power to SAS to Hadoop
+Ten Factors Shaping the Future of Application Delivery
+Global Bank Improves Quality of Application Development
+ACM Leadership Guide
+AWS and Jaspersoft Disrupt BI
+Infographic:10 Reasons to Choose vCloud Air
+5 Hybrid Cloud Starting Points
+Fast and Furious: How SAS VA Helps IT Deliver BI Platform
+Roles and Responsibilities in Data Management for Big Data
+Data Evolution: Data Management Supersedes DI Toolbox
+Moving to Hybrid Cloud: Top 5 Considerations
+Using Continuous Delivery to Improve Software Delivery
+Oracle Software Licensing: The Value of Resellers
+The Cloud BI that IT and Developers Demand
+Cloud BI Demo: Jaspersoft for AWS
+Sponsored Links
+If you're an Apple admin, you won't want to miss the 2014 JNUC.
+Download Microsoft's latest Data Protection Management tool
+Not All QSAs Are Created Equal: What You Should Know Before You Buy
+The arrival of Serial Attached SCSI (SAS) marks a new era in storage scalability
+The AMD Virtual Experience Virtual Trade Show
+"The Definitive Guide to Security Management" Chapter 1: Introduction to Security Management
+See how the Casper Suite makes life easy for today's Can-Do IT
+ITwhitepapers.com - Access thousands of white papers on 300+ technical topics.
+Leverage Your Cisco infrastructure for Superior Application Performance
+Learn about the AMD Virtual Experience
+"The Definitive Guide to Security Management" Chapter 1: Introduction to Security Management
+Introducing: Project Icebreaker
+Skip to top
+About Us
+Advertise
+Contacts
+Editorial Calendar
+Subscribe to Computerworld Magazine
+Help Desk
+Newsletters
+Careers at IDG
+Privacy Policy
+Reprints
+Site Map
+Ad Choices
+The IDG Network:
+CFOworld
+CIO
+CITEworld
+Computerworld
+CSO
+DEMO
+IDC
+IDG
+IDG Connect
+IDG Knowledge Hub
+IDG TechNetwork
+IDG Ventures
+InfoWorld
+ITwhitepapers
+ITworld
+JavaWorld
+LinuxWorld
+Macworld
+Network World
+PC World
+TechHive
+Technology Briefcase
+Copyright © 1994 - 2014 Computerworld Inc. All rights reserved. Reproduction in whole or in part in any form or medium without express written permission of Computerworld Inc. is prohibited. Computerworld and Computerworld.com and the respective logos are trademarks of International Data Group Inc.

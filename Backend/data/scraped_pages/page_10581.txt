@@ -1,0 +1,2 @@
+http://www.crockford.com
+https://www.crockford.com/qa3.html

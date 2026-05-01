@@ -1,0 +1,105 @@
+https://meshb.nlm.nih.gov/record/ui?ui=D011340
+MeSH Browser
+Toggle navigation
+Search
+Tree View
+MeSH on Demand
+MeSH 2025
+About
+Suggestions
+Contact Us
+Problem Solving
+MeSH Descriptor            Data 2026
+Details
+Qualifiers
+MeSH Tree Structures
+Concepts
+MeSH Heading
+Problem Solving
+Tree Number(s)
+F02.463.425.725
+F02.463.785.810
+Unique ID
+D011340
+RDF Unique Identifier
+http://id.nlm.nih.gov/mesh/D011340
+Annotation
+human & animal
+Scope Note
+A learning situation involving more than one alternative from which a selection is made in order to attain a specific goal.
+See Also
+Decision Making
+Date Introduced
+1966/01/01
+Last Updated
+1999/01/01
+Allowable Qualifiers
+classification
+(CL)
+drug effects
+(DE)
+ethics
+(ES)
+physiology
+(PH)
+radiation effects
+(RE)
+Psychological Phenomena [F02]
+Mental Processes [F02.463]
+Learning [F02.463.425]
+Association [F02.463.425.069]
+Conditioning, Psychological [F02.463.425.179]
+Critical Period, Psychological [F02.463.425.209]
+Cues [F02.463.425.234]
+Discrimination Learning [F02.463.425.280]
+Generalization, Psychological [F02.463.425.357]
+Habituation, Psychophysiologic [F02.463.425.393]
+Helplessness, Learned [F02.463.425.420]
+Imprinting, Psychological [F02.463.425.448]
+Inhibition, Psychological [F02.463.425.475]
+Memory [F02.463.425.540]
+Neurolinguistic Programming [F02.463.425.575]
+Overlearning [F02.463.425.612]
+Practice, Psychological [F02.463.425.674]
+Probability Learning [F02.463.425.701]
+Problem-Based Learning [F02.463.425.720]
+Problem Solving [F02.463.425.725]
+Heuristics [F02.463.425.725.500]
+Reinforcement, Psychology [F02.463.425.770]
+Reversal Learning [F02.463.425.798]
+Self-Directed Learning as Topic [F02.463.425.818]
+Set, Psychology [F02.463.425.838]
+Spatial Learning [F02.463.425.874]
+Transfer, Psychology [F02.463.425.910]
+Verbal Learning [F02.463.425.952]
+Psychological Phenomena [F02]
+Mental Processes [F02.463]
+Thinking [F02.463.785]
+Concept Formation [F02.463.785.233]
+Creativity [F02.463.785.302]
+Decision Making [F02.463.785.373]
+Esthetics [F02.463.785.477]
+Judgment [F02.463.785.626]
+Problem Solving [F02.463.785.810]
+Decision Making, Shared [F02.463.785.810.250]
+Heuristics [F02.463.785.810.500]
+Expand All
+Collapse All
+Problem Solving
+Preferred
+Concept UI
+M0017603
+Scope Note
+A learning situation involving more than one alternative from which a selection is made in order to attain a specific goal.
+Terms
+Problem Solving
+Preferred Term
+Term UI
+T033426
+Date
+01/01/1999
+LexicalTag
+NON
+ThesaurusID
+NLM (1966)
+page delivered in 0.138s

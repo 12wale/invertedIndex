@@ -1,0 +1,2 @@
+https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E5%B7%AE
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

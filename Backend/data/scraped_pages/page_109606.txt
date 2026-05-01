@@ -1,0 +1,2 @@
+https://sk.wikipedia.org/wiki/H%C4%BAbkov%C3%A1_anal%C3%BDza_d%C3%A1t
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

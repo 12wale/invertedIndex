@@ -1,0 +1,290 @@
+https://ci.nii.ac.jp/author/DA00071257?l=en
+CiNii Books Author - Brooks, Frederick Phillips
+CiNii
+menu
+search
+Articles, Data
+Books
+Login
+Japanese
+Book & Journal
+Author
+Content
+Search
+Books and Journals
+Books
+Journals
+Advanced Search
+Title
+Exact Title Match
+Include Uniform Titles
+Author
+Include Alias Names
+Author ID
+Uniform Title ID
+Publisher
+ISBN
+ISSN
+NCID
+Subject
+Classification
+Note
+Format
+Any Formats
+Book and Journal
+Cartographic Material
+Braill
+Printed Music
+Manuscript Text
+Manuscript Map
+Manuscript Music
+Projected Graphic
+Microform
+Non-projected Graphic
+Motion Picture
+Musical Sound Recording
+Non-musical Sound Recording
+Videorecording
+Computer File
+3D Artcraft or Naturally Occurring Object
+Kit
+Language
+Any Languages
+Japanese
+English
+German
+French
+Chinese
+Russian
+Spanish
+Italian
+Korean
+Arabic
+Year
+from
+to
+Library ID
+Organization ID
+Area
+Any Areas
+Hokkaido
+Tohoku Region
+Aomori
+Iwate
+Miyagi
+Akita
+Yamagata
+Fukushima
+Kanto Region
+Ibaraki
+Tochigi
+Gunma
+Saitama
+Chiba
+Tokyo
+Kanagawa
+Hokuriku/Koshinetsu Region
+Niigata
+Toyama
+Ishikawa
+Fukui
+Yamanashi
+Nagano
+Tokai Region
+Gifu
+Shizuoka
+Aichi
+Mie
+Kansai Region
+Shiga
+Kyoto
+Osaka
+Hyogo
+Nara
+Wakayama
+Chugoku/Shikoku Region
+Tottori
+Shimane
+Okayama
+Hiroshima
+Yamaguchi
+Tokushima
+Kagawa
+Ehime
+Kochi
+Kyushu/Okinawa Region
+Fukuoka
+Saga
+Nagasaki
+Kumamoto
+Oita
+Miyazaki
+Kagoshima
+Okinawa
+Asia Region
+Korea
+China
+Thailand
+Europe Region
+United Kingdom
+Germany
+Switzerland
+France
+Belgium
+Netherlands
+Sweden
+Norway
+North America Region
+United States of America
+Other Foreign Region
+Remember Lib. ID / Org. ID / Area
+Search
+Close
+Search
+Search
+Integration of CiNii Books functions for fiscal year 2025 has completed
+Brooks, Frederick Phillips
+ID:DA00071257
+Alias Name
+Brooks, Frederick P.
+ブルックス, フレデリック P.
+Brooks, Frederick P., Jr.
+Search authors sharing the same name
+Search Results
+1-15 of 15
+Select all：
+Open in New Windows
+Export to RefWorks
+Export to EndNote
+Show Refer/BibIX
+Show RIS
+Show BibTeX
+Show TSV
+Show 20 results
+Show 50 results
+Show 100 results
+Show 200 results
+Date (newest)
+Date (oldest)
+Number of Libraries (descending)
+Number of Libraries (ascending)
+Title (A-Z)
+Title (Z-A)
+Relevance
+1
+人月の神話
+フレデリック・P・ブルックス, Jr.著 ; 滝沢徹, 牧野祐子, 富澤昇訳
+丸善出版
+2014.4
+Available at 84 libraries
+2
+设计原本 : 计算机科学巨匠Frederick P. Brooks的思考(英文版) /(美)Frederick P.Brooks,Jr.[著]
+机械工业出版社
+2011.1
+Available at 1 libraries
+3
+人月神话(英文版) /Frederick P.Brooks,Jr.著
+人民邮电出版社
+2010.8
+图灵程序设计丛书
+Available at 1 libraries
+4
+人月の神話
+フレデリック・P・ブルックス,Jr.著 ; 滝沢徹, 牧野祐子, 富澤昇訳
+ピアソン桐原
+2010.12
+: 新組新装版
+Available at 44 libraries
+5
+デザインのためのデザイン
+フレデリック・P・ブルックス,Jr.著 ; 松田晃一, 小沼千絵訳
+ピアソン桐原
+2010.12
+Available at 109 libraries
+6
+The design of design : essays from a computer scientist
+Frederick P. Brooks, Jr
+Addison-Wesley
+c2010
+Available at 5 libraries
+7
+人月の神話 : 狼人間を撃つ銀の弾はない
+フレデリック・P.ブルックス・Jr.著 ; 滝沢徹, 牧野祐子, 富澤昇訳
+ピアソン・エデュケーション
+2002.11
+Professional computing series
+別巻 3
+: 新装版
+Available at 129 libraries
+8
+Computer architecture : concepts and evolution
+Gerrit A. Blaauw, Frederick P. Brooks, Jr.
+Addison-Wesley
+c1997
+Available at 12 libraries
+9
+人月の神話 : 狼人間を撃つ銀の弾はない
+フレデリック・P・ブルックス, Jr.著 ; 滝沢徹, 牧野祐子, 富澤昇訳
+アジソン・ウェスレイ・パブリッシャーズ・ジャパン , 星雲社 (発売)
+1996.2
+増訂版
+Professional computing series
+別巻3
+Available at 86 libraries
+10
+The mythical man-month : essays on software engineering
+Frederick P. Brooks, Jr
+Addison-Wesley Pub.
+c1995
+Anniversary ed
+Available at 31 libraries
+11
+ソフトウェア開発の神話
+フレデリック P. ブルックス Jr.著 ; 山内正弥訳
+企画センター
+1977.3
+Available at 69 libraries
+12
+The mythical man-month : essays on software engineering
+Frederick P. Brooks, Jr.
+Addison-Wesley
+c1975
+Available at 35 libraries
+13
+Automatic data processing : system/360 edition
+Frederick P. Brooks, Jr., Kenneth E. Iverson
+Wiley
+c1969
+Available at 23 libraries
+14
+Experiences with PL/1
+Frederick P. Brooks ... [et al.]
+American Data Processing
+c1969
+Computer programming series : guide to PL/I
+. Guide to PL/I ; v. 2
+Available at 7 libraries
+15
+Automatic data processing
+Frederick P. Brooks, Jr., Kenneth E. Iverson
+Wiley
+c1963
+Available at 38 libraries
+Search this author
+VIAF
+KAKEN — Researchers
+J-GLOBAL
+researchmap
+Google Scholar
+Google
+Yahoo! JAPAN
+Related Authors
+滝沢, 徹
+牧野, 祐子
+富澤, 昇
+松田, 晃一
+小沼, 千絵
+Blaauw, Gerrit A.
+山内, 正弥
+Iverson, Kenneth E.
+Page Top

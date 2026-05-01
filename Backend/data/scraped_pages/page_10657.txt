@@ -1,0 +1,29 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_ref_include_html
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<div w3-include-html="h1.html"></div>
+<div w3-include-html="content.html"></div>
+<script>
+w3.includeHTML();
+</script>
+</body>
+</html>

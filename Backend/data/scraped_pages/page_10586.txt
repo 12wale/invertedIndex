@@ -1,0 +1,37 @@
+https://www.w3schools.com/js/tryit.asp?filename=tryjs_ajax_first
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<body>
+<div id="demo">
+<h2>The XMLHttpRequest Object</h2>
+<button type="button" onclick="loadDoc()">Change Content</button>
+</div>
+<script>
+function loadDoc() {
+const xhttp = new XMLHttpRequest();
+xhttp.onload = function() {
+document.getElementById("demo").innerHTML =
+this.responseText;
+}
+xhttp.open("GET", "ajax_info.txt");
+xhttp.send();
+}
+</script>
+</body>
+</html>

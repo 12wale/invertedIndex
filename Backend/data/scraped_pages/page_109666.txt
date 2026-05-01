@@ -1,0 +1,77 @@
+https://web.archive.org/web/20230604145918/https://books.google.com/books/about/Data_mining_pour_le_Web.html?id=LK_wPQAACAAJ
+Data mining pour le Web: profiling, filtrage collaboratif, personnalisation ... - Patrick Naïm, Mylène Bazsalicza - Google Books
+Sign in
+Hidden fields
+Books
+Try the new Google Books
+Check out the new look and enjoy easier access to your favorite features
+Try it now
+No thanks
+Try the new Google Books
+Try the new Google Books
+My library
+Help
+Advanced Book Search
+Get print book
+No eBook available
+Amazon.com
+Barnes&Noble.com
+Books-A-Million
+IndieBound
+Find in a library
+All sellers
+»
+Get Textbooks on Google Play
+Rent and save from the world's largest eBookstore. Read, highlight, and take notes, across web, tablet, and phone.
+Go to Google Play Now »
+Data mining pour le Web
+:
+profiling, filtrage collaboratif, personnalisation client
+Patrick Naïm
+,
+Mylène Bazsalicza
+Eyrolles
+, 2001 -
+Data mining
+-
+279 pages
+0
+Reviews
+Reviews aren't verified, but Google checks for and removes fake content when it's identified
+LA PERSONNALISATION : UNE APPROCHE DEVENUE INCONTOURNABLE. Il y'a peu, les sites Web pouvaient être classés en deux grandes familles : les sites statiques et les sites dynamiques. Dorénavant, il est plus pertinent de distinguer les sites avec la personnalisation des sites qui n'en ont pas encore. La personnalisation, qui consiste à adapter le contenu d'un site en fonction du profil de ses utilisateurs, s'est ainsi imposée pour gérer la richesse et la complexité croissantes des contenus, tout en garantissant une navigation fluide à l'internaute. A cette fin, le data mining est une solution appropriée puisqu'il consiste à analyser, par des méthodes statistiques et mathématiques, un large volume de données, afin d'en faire ressortir des tendances ou des règles. Ici, les données seront les pages du site consulté par l'internaute, les liens sur lesquels il a cliqué, etc. SAVOIR GERER LA RELATION CLIENT SUR INTERNET. Comment améliorer la rentabilité de son site Web et en fidéliser les clients ? Comment y intégrer des outils de personnalisation et lesquels choisir ? Cet ouvrage donnera au lecteur toutes les clés d'une gestion réussie de la relation client sur Internet : personnalisation, profiling, filtrage collaboratif... Après avoir exposé les différentes techniques de data mining appliquées au Web, les auteurs dressent le panorama des outils proposés sur le marché et fournissent à l'acheteur potentiel des critères d'évaluation pour le guider dans ses choix. Ce livre est complété par plusieurs études de cas réels, une méthodologie de conduite de projet et un chapitre consacré à l'incidence du data mining sur la protection de la vie privée. A QUI S'ADRESSE CET OUVRAGE ? A tous les décideurs (responsables commerciaux, marketing, logistique) qui souhaitent acquérir une vision globale du data mining sur Internet et connaître les outils existants ainsi que leurs applications. Aux étudiants, ingénieurs et informaticiens amenés à mettre en œuvre ces techniques. A tous les concepteurs de sites Web qui veulent intégrer des outils de personnalisation sur leur site.
+What people are saying
+-
+Write a review
+We haven't found any reviews in the usual places.
+Bibliographic information
+Title
+Data mining pour le Web: profiling, filtrage collaboratif, personnalisation client
+Solutions d'entreprise
+Solutions d'entreprise: Eyrolles
+Authors
+Patrick Naïm
+,
+Mylène Bazsalicza
+Publisher
+Eyrolles, 2001
+ISBN
+2212092032, 9782212092035
+Length
+279 pages
+Export Citation
+BiBTeX
+EndNote
+RefMan
+About Google Books
+-
+Privacy Policy
+-
+Terms of Service
+-
+Information for Publishers
+-
+Report an issue
+-
+Help
+-
+Google Home

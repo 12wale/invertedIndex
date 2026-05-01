@@ -1,0 +1,193 @@
+https://portal.issn.org/resource/ISSN/1367-4811
+ISSN 1367-4811 - Bioinformatics (Oxford. Online)
+We could not reach the service.
+We are aware of the situation and actively working towards a solution.
+Fuzzy search
+Chinese script
+Enter an ISSN, a title, a keyword…
+Search
+Looking for matching records…
+Displaying basic data
+Get an ISSN Portal subscription to access more data and features
+Talk to Sales
+ISSN:
+1367-4811
+ISSN-L:
+1367-4803
+ISSN-H:
+9063-2966
+Incorrect ISSN (2):
+1367-4803
+,
+1460-2059
+Abbreviated key title:
+Bioinformatics (Oxf., Online)
+Title proper:
+Bioinformatics
+Title variant:
+Bioinformatics online
+Medium:
+Online
+Other media:
+Print
+Earliest publisher:
+[Oxford] : Oxford University Press
+Type:
+Periodical
+Frequency:
+Semimonthly
+Dates of publication:
+1998-
+Status:
+Published
+Description:
+Print began with vol. 14, no. 1, published in 1998.
+Country:
+UNITED KINGDOM
+Language:
+English
+bioinformatics.oxfordjournals.org
+firstsearch.oclc.org
+www.bl.uk
+clockss.org
+clockss.org
+www.lockss.org
+www.lockss.org
+scholarsportal.info
+scholarsportal.info
+archive.org/...
+www.portico.org
+www.portico.org
+www.portico.org
+Subject added entry:
+Material bases of life. Biochemistry. Molecular biology. Biophysics
+(577)
+Dewey Decimal Classification:
+572.80285
+You are viewing the 1367-4811 Extended family graph
+Each node stands for a family member. Time flows from top to bottom, with years displayed on the left.
+A red strip indicates the resource you are currently viewing.
+A yellow strip means the resource is no longer published.
+A green strip means the resource is still living, to the best of our knowledge.
+Drag your mouse to navigate the graph.
+Click a node to access the record's details.
+Close
+Reset
+Full title network graph
+Available in another form:
+Bioinformatics (Oxford. Print), 1367-4803
+Print, Semimonthly, 1998-9999, UNITED KINGDOM, English
+Continues:
+Computer applications in the biosciences (Online), 1460-2059
+Online, Bimonthly, 199u-1997, UNITED KINGDOM, English
+Covered by
+19 indexing sources
+Cababstracts
+Crossref
+Doaj
+Ezb
+Fatcat
+Medline
+Openalex
+Pubmed
+Pubmedcentral
+Scopus
+Sherpa Romeo
+Sudoc
+Web Of Science
+Wikidata
+Zdb
+Wikipedia (EN)
+Wikipedia (ES)
+Wikipedia (SV)
+Wikipedia (UK)
+Bing
+British Library
+Google
+Pubmed
+Yahoo
+This resource has been partly archived by the keepers network.
+Archival Status
+Archival Status
+Publisher
+Keeper
+From-To
+Status
+Last updated
+Access
+on 2
+Oxford
+Scholars Portal
+1985-2026
+Preserved
+2026-03-19
+Preserved : 1 (1 to 4); 2 (1 to 4); 3 (1 to 4); 4 (1 to 4); 5 (1 to 4); 6 (1 to 4); 7 (1 to 4); 8 (1 to 6); 9 (1 to 6); 10 (1 to 6); 11 (1 to 6); 13 (1 to 3); 14 (1 to 10); 15 (1 to 7, 9 to 12); 16 (1 to 12); 17 (Supplement:, 1 to 12); 18 (Supplement:, 1 to 12); 19 (Supplement:, 1 to 18); 20 (Supplement:, 1 to 18); 21 (Supplement:, 1 to 24); 22 (1 to 24); 23 (1 to 24); 24 (1 to 9, 11 to 24); 25 (1 to 24); 26 (1 to 24); 27 (1 to 24); 28 (1 to 4); 29 (11, 18); 30 (2 to 24); 31 (1 to 24); 32 (1 to 17, 19 to 24); 33 (1 to 24); 34 (1 to 12, 14 to 20, 22 to 24); 35 (1 to 10, 12 to 15, 17 to 22); 36 (Supplement_2, 1 to 21, 22-23, 24); 37 (Supplement_1, 1 to 24); 38 (Supplement_1, 1 to 24); 39 (Supplement_1, 2 to 5, 8 to 11); 40 (Supplement_1, 1 to 4, 6 to 8, 10); 41 (7, 9 to 12); 42 (1 to 3)
+Oxford Publishing Limited(England)
+Internet Archive
+1989-2006
+Preserved
+2025-08-08
+5 to 22
+Oxford University Press
+Portico
+1989-1989
+Preserved
+2026-04-23
+Preserved : 1989: 5(1)
+Oxford University Press
+Portico
+2005-2005
+Preserved
+2026-04-23
+Preserved : 2005: 21(s_1, s_3)
+Oxford University Press
+Portico
+2007-2026
+Preserved
+2026-04-23
+Preserved : 2007: 23(23), 2008: 24(1-24), 2008/2009: 25(1-24), 2009/2010: 26(1-24), 2010/2011: 27(1-24), 2011/2012: 28(1-24), 2012/2013: 29(1-24), 2013/2014: 30(1-24), 2015: 31(1-24), 2015/2016: 32(1-24), 2017: 33(1-24), 2018: 34(1-24), 2019: 35(1-24), 2020: 36(1-24), 2021: 37(1-24), 2022: 38(1-24), 2023: 39(1-12), 2024: 40(1-12), 2025: 41(1-12), 2026: 42(1-4)
+Oxford University Press
+CLOCKSS Archive
+2002-2026
+Preserved
+2026-04-27
+18, 24 to 34, 38, 41, 42
+Oxford University Press
+LOCKSS Archive
+2005-2025
+Preserved
+2026-04-27
+21 to 41
+Oxford University Press
+CLOCKSS Archive
+2019-2025
+In Progress
+2026-04-27
+35 to 41
+Oxford University Press
+LOCKSS Archive
+2026-2026
+In Progress
+2026-04-27
+42
+Oxford
+Scholars Portal
+2022-2026
+Preserved
+2026-03-19
+Preserved : 38 (12); 39 (2 to 5, 7 to 11); 40 (1 to 4, 6 to 8, 10 to 12); 41 (2, 7 to 12); 42 (1 to 3)
+Oxford University Press
+British Library
+-
+Preserved
+2019-09-18
+Preserved : 29 (11), 30 (1 to 24), 31 (1 to 24), 32 (1 to 7; 9 to 10; 13 to 22), 33 (2; 4 to 8; 17; 20; 22), 34 (2; 9 to 17; 19 to 20; 22 to 24), 35 (1 to 6; 10; 15)
+Details
+Last modified:
+2024/03/07
+ISSN Center responsible for the record:
+United Kingdom
+1:
+Description based on journal information screen; title from journal information screen (viewed May 27, 1998).
+2:
+Latest issue consulted: volume 30, number 2 (January 15, 2014) (Oxford Journals, viewed January 16, 2014).

@@ -1,0 +1,113 @@
+http://rotundus.se
+Rotundus
+Hoppa till innehåll
+GroundBot
+, developed by the Swedish company
+Rotundus AB
+in 2004, represents an innovative approach to mobile surveillance. This robotic platform is designed to host cameras and sensors within a lightweight, spherical body, offering a silent, efficient, and robust solution for monitoring and securing various environments. GroundBot’s success lies not only in its mechanical engineering but also in its integration with the
+PC-Concept
+(Powerful Control Concept), which enables advanced operational control and mission flexibility.
+What is GroundBot?
+GroundBot is a spherical, mobile robotic platform designed to carry out
+surveillance and monitoring tasks
+in a variety of challenging environments. It houses cameras and sensors within a sealed, rugged sphere, offering full protection for its internal components. Thanks to its unique design, GroundBot can navigate through difficult terrains like sand, mud, and snow without getting stuck, making it ideal for outdoor and industrial use.
+GroundBot can be remotely controlled using a hand-held device, or it can autonomously navigate based on pre-programmed
+GPS coordinates
+. The integration of PC-Concept further enhances its flexibility by providing a powerful control system that allows users to easily program and adjust GroundBot’s missions, ensuring maximum efficiency and responsiveness.
+The
+Augmented Reality User Interface
+(ARUI) integrated with the PC-Concept system is highly intuitive, giving operators real-time insights into the robot’s surroundings. This allows for better situational awareness, quick decision-making, and full control over GroundBot’s movements and sensor data collection.
+Advantages of GroundBot
+Lightweight and portable
+: GroundBot weighs just
+25 kg
+, making it easy to transport and deploy in diverse locations, from industrial sites to remote border areas.
+All-terrain capability
+: Its spherical design allows GroundBot to roll across
+sand, mud, and snow
+without any risk of getting stuck, ensuring smooth operation even in the toughest conditions.
+Sealed protection
+: All cameras, sensors, and mechanical systems are housed within a fully
+sealed sphere
+, protecting the robot from dust, water, and impact.
+Silent operation
+: GroundBot operates at speeds of up to
+10 km/h (6 mph)
+while remaining almost completely silent, making it perfect for discreet surveillance missions.
+Long battery life
+: With the ability to operate for
+8 to 16 hours
+on a single charge, GroundBot can handle long-term monitoring missions without needing frequent recharging.
+PC-Concept control
+: The PC-Concept system offers a highly customizable control framework, enabling precise programming of GroundBot’s tasks, whether it’s perimeter patrols, real-time surveillance, or predefined route navigation.
+Use Cases for GroundBot
+GroundBot’s versatility makes it suitable for a wide range of applications across various industries. Some key environments where GroundBot excels include:
+Airports
+: GroundBot enhances security by patrolling runways, terminals, and other sensitive areas, reducing the need for human personnel in risky situations.
+Harbors
+: It can monitor cargo operations and detect suspicious activities in large port areas, improving overall safety.
+Power plants
+: GroundBot helps safeguard critical infrastructure by patrolling restricted areas and identifying potential hazards, such as gas leaks or unauthorized personnel.
+Warehouses
+: The robot can autonomously inspect large warehouse spaces, keeping an eye on inventory and alerting operators of any issues.
+Perimeter security
+: GroundBot provides an extra layer of protection by continuously patrolling the perimeter of large industrial facilities or high-security installations.
+Border security
+: In remote and challenging environments, GroundBot can be deployed to patrol borders, providing real-time data to operators and enhancing national security efforts.
+Future of GroundBot
+The PC-Concept integration opens new possibilities for GroundBot, as it enables the robot to perform more complex tasks with greater efficiency. As robotics technology continues to evolve, GroundBot’s adaptability and intelligent control systems will play a key role in modernizing surveillance efforts across industries.
+By combining robust mechanical design with advanced control capabilities, GroundBot offers an all-in-one solution that improves security, reduces operational costs, and increases the overall safety of high-risk environments.
+Info
+Rotundus GroundBot: The Versatile Surveillance Solution
+About
+Contact
+Autonomous robot platform
+AI robot
+Vi använder cookies på vår webbplats för att ge dig den mest relevanta upplevelsen genom att komma ihåg dina preferenser och upprepade besök. Genom att klicka på "Acceptera alla" samtycker du till användningen av ALLA cookies. Du kan dock besöka "Cookieinställningar" för att ge ett kontrollerat samtycke
+Cookie-inställningar
+Acceptera alla
+Manage consent
+Stäng
+Privacy Overview
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.
+Necessary
+Necessary
+Alltid aktiverad
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously.
+Cookie
+Varaktighet
+Beskrivning
+cookielawinfo-checkbox-analytics
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+cookielawinfo-checkbox-functional
+11 months
+The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category "Functional".
+cookielawinfo-checkbox-necessary
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category "Necessary".
+cookielawinfo-checkbox-others
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Other.
+cookielawinfo-checkbox-performance
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Performance".
+viewed_cookie_policy
+11 months
+The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data.
+Functional
+Functional
+Functional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features.
+Performance
+Performance
+Performance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors.
+Analytics
+Analytics
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+Advertisement
+Advertisement
+Advertisement cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads.
+Others
+Others
+Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet.
+SPARA OCH ACCEPTERA

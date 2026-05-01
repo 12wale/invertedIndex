@@ -1,0 +1,1376 @@
+https://www.w3schools.com/mysql/mysql_alter.asp
+MySQL ALTER TABLE Statement
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+INTRO TO HTML & CSS
+BASH
+RUST
+TOOLS
+MySQL
+Tutorial
+MySQL HOME
+MySQL Intro
+MySQL RDBMS
+MySQL
+SQL
+MySQL SQL
+MySQL SELECT
+MySQL SELECT DISTINCT
+MySQL WHERE
+MySQL ORDER BY
+MySQL AND
+MySQL OR
+MySQL NOT
+MySQL INSERT INTO
+MySQL NULL Values
+MySQL UPDATE
+MySQL DELETE
+MySQL LIMIT
+MySQL Aggregate Functions
+MySQL MIN()
+MySQL MAX()
+MySQL COUNT()
+MySQL SUM()
+MySQL AVG()
+MySQL LIKE
+MySQL Wildcards
+MySQL IN
+MySQL BETWEEN
+MySQL Aliases
+MySQL Joins
+MySQL INNER JOIN
+MySQL LEFT JOIN
+MySQL RIGHT JOIN
+MySQL CROSS JOIN
+MySQL Self Join
+MySQL UNION
+MySQL UNION ALL
+MySQL GROUP BY
+MySQL HAVING
+MySQL EXISTS
+MySQL ANY
+MySQL ALL
+MySQL INSERT SELECT
+MySQL CASE
+MySQL Null Functions
+MySQL Stored Procedures
+MySQL Comments
+MySQL Operators
+MySQL
+Database
+MySQL Create DB
+MySQL Drop DB
+MySQL Create Table
+MySQL Drop Table
+MySQL Alter Table
+MySQL Constraints
+MySQL Not Null
+MySQL Unique
+MySQL Primary Key
+MySQL Foreign Key
+MySQL Check
+MySQL Default
+MySQL Create Index
+MySQL Auto Increment
+MySQL Dates
+MySQL Views
+MySQL Injection
+MySQL Prepared Statements
+MySQL
+Cert
+MySQL Certificate
+MySQL
+References
+MySQL Data Types
+MySQL Functions
+String Functions
+ASCII
+CHAR_LENGTH
+CHARACTER_LENGTH
+CONCAT
+CONCAT_WS
+FIELD
+FIND_IN_SET
+FORMAT
+INSERT
+INSTR
+LCASE
+LEFT
+LENGTH
+LOCATE
+LOWER
+LPAD
+LTRIM
+MID
+POSITION
+REPEAT
+REPLACE
+REVERSE
+RIGHT
+RPAD
+RTRIM
+SPACE
+STRCMP
+SUBSTR
+SUBSTRING
+SUBSTRING_INDEX
+TRIM
+UCASE
+UPPER
+Numeric Functions
+ABS
+ACOS
+ASIN
+ATAN
+ATAN2
+AVG
+CEIL
+CEILING
+COS
+COT
+COUNT
+DEGREES
+DIV
+EXP
+FLOOR
+GREATEST
+LEAST
+LN
+LOG
+LOG10
+LOG2
+MAX
+MIN
+MOD
+PI
+POW
+POWER
+RADIANS
+RAND
+ROUND
+SIGN
+SIN
+SQRT
+SUM
+TAN
+TRUNCATE
+Date Functions
+ADDDATE
+ADDTIME
+CURDATE
+CURRENT_DATE
+CURRENT_TIME
+CURRENT_TIMESTAMP
+CURTIME
+DATE
+DATEDIFF
+DATE_ADD
+DATE_FORMAT
+DATE_SUB
+DAY
+DAYNAME
+DAYOFMONTH
+DAYOFWEEK
+DAYOFYEAR
+EXTRACT
+FROM_DAYS
+HOUR
+LAST_DAY
+LOCALTIME
+LOCALTIMESTAMP
+MAKEDATE
+MAKETIME
+MICROSECOND
+MINUTE
+MONTH
+MONTHNAME
+NOW
+PERIOD_ADD
+PERIOD_DIFF
+QUARTER
+SECOND
+SEC_TO_TIME
+STR_TO_DATE
+SUBDATE
+SUBTIME
+SYSDATE
+TIME
+TIME_FORMAT
+TIME_TO_SEC
+TIMEDIFF
+TIMESTAMP
+TO_DAYS
+WEEK
+WEEKDAY
+WEEKOFYEAR
+YEAR
+YEARWEEK
+Advanced Functions
+BIN
+BINARY
+CASE
+CAST
+COALESCE
+CONNECTION_ID
+CONV
+CONVERT
+CURRENT_USER
+DATABASE
+IF
+IFNULL
+ISNULL
+LAST_INSERT_ID
+NULLIF
+SESSION_USER
+SYSTEM_USER
+USER
+VERSION
+MySQL
+Examples
+MySQL Examples
+MySQL Editor
+MySQL Quiz
+MySQL Exercises
+MySQL Syllabus
+MySQL Study Plan
+MySQL
+ALTER TABLE
+Statement
+❮ Previous
+Next ❯
+MySQL ALTER TABLE Statement
+The
+ALTER TABLE
+statement is used to add, delete, or modify columns in an existing table.
+The
+ALTER TABLE
+statement is also used to add and drop various constraints on
+an existing table.
+Common
+ALTER TABLE
+operations are:
+Add column - Adds a new column to a table
+Drop column - Deletes a column in a table
+Rename column - Renames a column
+Modify column - Changes the data type, size, or constraints of a column
+Add constraint - Adds a new constraint
+Rename table - Renames a table
+ALTER TABLE - ADD Column
+To add a column in a table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+ADD
+column_name datatype
+;
+The following SQL adds an "Email" column to the "Customers" table:
+Example
+ALTER TABLE Customers
+ADD Email varchar(255);
+ALTER TABLE - DROP COLUMN
+To delete a column in a table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+DROP COLUMN
+column_name
+;
+The following SQL deletes the "Email" column from the "Customers" table:
+Example
+ALTER TABLE Customers
+DROP COLUMN Email;
+ALTER TABLE - RENAME COLUMN
+To rename a column in a table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+RENAME COLUMN
+old_name
+to
+new_name
+;
+ALTER TABLE - MODIFY Datatype
+To modify the data type, size or constraints of a column in a table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+MODIFY
+column_name new_datatype constraint
+;
+The following SQL modifies the size of the "Email" column
+to varchar(100), and we also add a
+NOT NULL
+constraint:
+Example
+ALTER TABLE Customers
+MODIFY Email varchar(100) NOT NULL;
+ALTER TABLE - ADD CONSTRAINT
+To add a constraint to an existing table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+ADD CONSTRAINT
+constraint_name constraint_definition
+;
+The following SQL adds a constraint named "CHK_Age" that is a
+CHECK
+constraint
+that ensures that the "Age" column has a value of 18 and above:
+Example
+ALTER TABLE Members
+ADD CONSTRAINT CHK_Age CHECK (Age >= 18);
+ALTER TABLE - Rename table
+To rename a table, use the following syntax:
+Syntax
+ALTER TABLE
+table_name
+RENAME TO
+new_table_name
+;
+The following SQL renames the "Customers" table to "Clients":
+Example
+ALTER TABLE Customers
+RENAME TO Clients;
+MySQL ALTER TABLE Example
+Assume we have a "Persons" table, that looks like this:
+ID
+LastName
+FirstName
+Address
+City
+1
+Hansen
+Ola
+Timoteivn 10
+Sandnes
+2
+Svendson
+Tove
+Borgvn 23
+Sandnes
+3
+Pettersen
+Kari
+Storgt 20
+Stavanger
+Now we want to add a column named "DateOfBirth" in the "Persons" table.
+We use the following SQL statement:
+Example
+ALTER TABLE Persons
+ADD DateOfBirth date;
+Notice that the new column, "DateOfBirth", is of type date and is going to hold a
+date. The data type specifies what type of data the column can hold. For a
+complete
+reference of all the data types available in MySQL,
+go to our
+Data Types reference
+.
+The "Persons" table will now look like this:
+ID
+LastName
+FirstName
+Address
+City
+DateOfBirth
+1
+Hansen
+Ola
+Timoteivn 10
+Sandnes
+2
+Svendson
+Tove
+Borgvn 23
+Sandnes
+3
+Pettersen
+Kari
+Storgt 20
+Stavanger
+Change Data Type Example
+Now we want to change the data type of the column named "DateOfBirth" in the "Persons" table.
+We use the following SQL statement:
+Example
+ALTER TABLE Persons
+MODIFY COLUMN DateOfBirth year;
+Notice that the "DateOfBirth" column is now of type year and is going to hold a year in a two- or four-digit format.
+DROP COLUMN Example
+Next, we want to delete the column named "DateOfBirth" in the "Persons" table.
+We use the following SQL statement:
+Example
+ALTER TABLE Persons
+DROP COLUMN DateOfBirth;
+The "Persons" table will now look like this:
+ID
+LastName
+FirstName
+Address
+City
+1
+Hansen
+Ola
+Timoteivn 10
+Sandnes
+2
+Svendson
+Tove
+Borgvn 23
+Sandnes
+3
+Pettersen
+Kari
+Storgt 20
+Stavanger
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.
+-->

@@ -1,0 +1,103 @@
+https://web.archive.org/web/20190120101701/http://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.135.8993
+CiteSeerX — Quasi-opportunistic supercomputing in grids, hot topic paper
+Documents
+Authors
+Tables
+Log in
+Sign up
+MetaCart
+DMCA
+Donate
+Documents:
+Advanced Search
+Include Citations
+Authors:
+Advanced Search
+Include Citations
+Tables:
+DMCA
+Quasi-opportunistic supercomputing in grids, hot topic paper  (2007)
+Cached
+Download Links
+[www.cs.technion.ac.il]
+Save to List
+Add to Collection
+Correct Errors
+Monitor Changes
+by
+Valentin Kravtsov
+,
+David Carmeli
+,
+Werner Dubitzky
+,
+Ariel Orda
+,
+Assaf Schuster
+,
+Benny Yoshpa
+Venue:
+In IEEE International Symposium on High Performance Distributed Computing
+Citations:
+4 - 1 self
+Summary
+Citations
+Active Bibliography
+Co-citation
+Clustered Documents
+Version History
+BibTeX
+@INPROCEEDINGS{Kravtsov07quasi-opportunisticsupercomputing,
+author = {Valentin Kravtsov and David Carmeli and Werner Dubitzky and Ariel Orda and Assaf Schuster and Benny Yoshpa},
+title = {Quasi-opportunistic supercomputing in grids, hot topic paper},
+booktitle = {In IEEE International Symposium on High Performance Distributed Computing},
+year = {2007}
+}
+Share
+OpenURL
+Abstract
+The ultimate goal of grid technologies is to materialize the vision of grids as virtual supercomputers of unprecedented power, through utilization of geographically disperse distributively owned resources. Despite the overwhelming success of grids in running pleasantly parallel tasks, there still exists a large set of demanding applications considered the exclusive prerogative of real supercomputers. A few examples include complex systems and weather simulations, computational fluid dynamics and other tightly coupled parallel applications. These rely on a static execution environment with predictable performance, provided through efficient co-allocation of a large number of reliable homogeneously interconnected resources. In this paper, we describe a novel quasiopportunistic supercomputer system that enables execution of demanding parallel applications in grids through identification and implementation of the set of key technologies required to bridge the gap between grids and supercomputers. These technologies include an economic incentive-based framework for establishing and maintaining grid-wise allocation agreements; a co-allocation subsystem that is integrated with the economic framework and enhanced by communication topology-aware allocation mechanisms; a fault tolerant message passing library that hides the failures of the underlying resources; and data pre-staging orchestration.
+Keyphrases
+hot topic paper
+quasi-opportunistic supercomputing
+parallel application
+key technology
+static execution environment
+fault tolerant message
+interconnected resource
+ultimate goal
+parallel task
+grid-wise allocation agreement
+large number
+economic framework
+owned resource
+complex system
+weather simulation
+efficient co-allocation
+predictable performance
+exclusive prerogative
+overwhelming success
+large set
+co-allocation subsystem
+unprecedented power
+real supercomputer
+data pre-staging orchestration
+novel quasiopportunistic supercomputer system
+underlying resource
+grid technology
+communication topology-aware allocation mechanism
+virtual supercomputer
+economic incentive-based framework
+computational fluid dynamic
+Powered by:
+About CiteSeerX
+Submit and Index Documents
+Privacy Policy
+Help
+Data
+Source
+Contact Us
+Developed at and hosted by
+The College of Information Sciences and Technology
+© 2007-2018
+The Pennsylvania State University

@@ -1,0 +1,2 @@
+https://ar.wikipedia.org/w/index.php?title=%D9%BE%D9%88%D9%84%D9%8A%D9%86_%D9%87%D9%88%D8%AC%D9%88%D9%8A%D8%AC&action=edit&redlink=1
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

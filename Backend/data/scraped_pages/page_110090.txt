@@ -1,0 +1,90 @@
+https://id.loc.gov/authorities/sh90004869
+Knowledge representation (Information theory) - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Knowledge representation (Information theory)
+URI(s)
+http://id.loc.gov/authorities/subjects/sh90004869
+http://id.loc.gov/authorities/sh90004869#concept
+Variants
+Representation of knowledge (Information theory)
+Broader Terms
+Artificial intelligence
+Information theory
+Narrower Terms
+Conceptual structures (Information theory)
+Description logics
+KARL (Expert systems)
+Closely Matching Concepts from Other Schemes
+Knowledge representation (Information theory)
+knowledge representation and reasoning
+Label from public data source Wikidata
+Rappresentazione della conoscenza
+Representación del conocimiento
+Représentation des connaissances
+Wissensrepräsentation
+Broader Concepts from Other Schemes
+Knowledge representation (Information theory)--Data processing
+Sources
+found
+:
+Work cat.: Reichgelt, H. Knowledge representation : an AI perspective, 1990.
+found
+:
+Artificial intel. expert systems
+(A structure in which knowledge can be stored in a way that allows the system to understand the relationships among pieces of knowledge and to manipulate those relationships)
+found
+:
+Facts file dict. artificial intel.
+found
+:
+Encyc. artificial intel.:
+v. 2, pp. 882-890.
+found
+:
+ASTI:
+p. 1287.
+found
+:
+INSPEC.
+notfound
+:
+NASA;INIS:Thes.;McGraw-Hill dict. sci. tech.
+LC Classification
+Q387-Q387.2 -- Assigner: DLC
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1990-10-01
+:
+new
+1992-08-03
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

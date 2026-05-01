@@ -1,0 +1,101 @@
+https://id.loc.gov/authorities/sh85114628
+Robotics - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Robotics
+Here are entered general works on the field concerned with the design, construction, application, etc. of robots.
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85114628
+http://id.loc.gov/authorities/sh85114628#concept
+Narrower Terms
+Ethorobotics
+Evolutionary robotics
+Haptic devices
+Parallel kinematic machines
+Personal robotics
+Robot wrists
+Robots
+Robots in search and rescue operations
+Robots--Control systems
+Soft robotics
+Space robotics
+Related Terms
+Automation
+Machine theory
+Closely Matching Concepts from Other Schemes
+Robotica
+Robótica
+robotics
+Label from public data source Wikidata
+Robotics
+robotiikka
+Robotik
+Robotique
+Broader Concepts from Other Schemes
+Robotics--Computer programs
+Robotics--Computer simulation
+Robotics--Corrupt practices
+Robotics--Data processing
+Robotics--Design
+Robotics--Design and construction
+Robotics--Economic aspects
+Robotics--Experiments
+Robotics--Industrial applications
+Robotics--Mathematical models
+Robotics--Mathematics
+Robotics--Moral and ethical aspects
+Robotics--Philosophy
+Robotics--Programming
+Robotics--Research
+Robotics--Research grants
+Robotics--Scientific applications
+Robotics--Simulation methods
+Robotics--Social aspects
+Robotics--Standards
+Robotics--Study and teaching
+Robotics--Study and teaching (Elementary)
+Robotics--Study and teaching (Higher)
+Robotics--Study and teaching (Secondary)
+Robotics--Vocational guidance
+LC Classification
+S678.65 (Agriculture) -- Assigner: DLC
+TJ210.2-TJ211.45 (Mechanical engineering) -- Assigner: DLC
+General Notes
+Here are entered general works on the field concerned with the design, construction, application, etc. of robots.
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+1990-02-07
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

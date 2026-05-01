@@ -1,0 +1,283 @@
+https://doi.org/10.1023%2FA%3A1020823608217
+Skip to main content
+Home
+Synthese
+Article
+The History Of Applied Mathematics And The History Of Society
+Published:
+October 2002
+Volume 133
+, pages 43–57, (
+2002
+)
+Cite this article
+Access provided by Egyptian Knowledge Bank
+Download PDF
+Save article
+View saved research
+Synthese
+Aims and scope
+Submit manuscript
+The History Of Applied Mathematics And The History Of Society
+Download PDF
+Abstract
+Choosing the history of statistics and operations research as a casestudy, several ways of setting the development of 20th century appliedmathematics into a social context are discussed. It is shown that there isample common ground between these contextualizations and several recent research programs in general contemporary history. It is argued that a closer cooperation between general historians and historians ofmathematics might further the integration of the internalist andexternalist approaches within the historiography of mathematics.
+Article PDF
+Download
+to read the full article text
+Similar content being viewed by others
+Some Problems in the History of Modern Mathematics
+Chapter
+© 2023
+Applied Versus Pure Mathematics
+Chapter
+© 2019
+Why Historical Research Needs Mathematicians Now More Than Ever
+Chapter
+© 2023
+Explore related subjects
+Discover the latest articles, books and news in related subjects, suggested using machine learning.
+Applications of Mathematics
+Historiography and Method
+History of Mathematical Sciences
+History of Sociology
+History of Statistics
+Mathematics in the Humanities and Social Sciences
+REFERENCES
+Bloor, D.: 1976,
+Knowledge and Social Imagery
+, London.
+Dahan Dalmedico, A.: 1996, ‘L'essor des mathématiques appliquées aux États-Unis: L'impact de la seconde guerre mondiale’,
+Revue d'histoire des mathématiques
+2
+, 149–213.
+Google Scholar
+Edwards, P. N.: 1996,
+The Closed World: Computers and the Politics of Discourse in Cold War America
+, Cambridge, MA.
+Fortun, M. and S. S. Schweber: 1993, ‘Scientists and the Legacy of World War II: The Case of Operations Research (OR)’,
+Social Studies of Science
+23
+, 595–642.
+Google Scholar
+Fisher, G. H. and W. E. Walker: 1994,
+Operations Research and the RAND Corporation
+, Santa Monica, CA.
+Gemelli, G.: 1997, ‘Les écoles de gestion en France et les fondations américaines (1930–1970)’,
+Entreprises et histoire
+14–15
+, 11–28.
+Google Scholar
+Gigerenzer, G. et al.: 1989,
+The Empire of Chance
+, Cambridge.
+Gigerenzer, G. and D. J. Murray: 1987,
+Cognition as Intuitive Statistics
+, Hillsdale, NJ.
+Hanle, P. A.: 1982,
+Bringing Aerodynamics to America
+, Cambridge, MA.
+Hochgeschwender, M.: 1998,
+Freiheit in der Offensive? Der Kongreß für kulturelle Freiheit und die Deutschen
+, München.
+Hounshell, D.: 1997, ‘The Cold War, RAND, and the generation of knowledge, 1946–1962’,
+Historical Studies in the Physical and Biological Sciences
+27
+, 237–267.
+Google Scholar
+Hughes, T. P.: 1998,
+Rescuing Prometheus
+, NewYork.
+Hunter, P. W.: 1996, ‘Drawing the boundaries: Mathematical statistics in 20th-Century America’,
+Historia Mathematica
+23
+, 7–30.
+Google Scholar
+Hunter, P. W.: 1999, ‘An unofficial community: American mathematical statisticians before 1935’,
+Annals of Science
+56
+, 47-68.
+Google Scholar
+Ingrao, B. and G. Israel: 1990,
+The Invisible Hand: Economic Equilibrium in the History of Science
+, Cambridge, MA.
+Israel, G.: 1996,
+La mathématisation du réel: essai sur la modélisation mathématique
+, Paris.
+Jardini, D.: 1996,
+Out of the Blue Yonder: The RAND Corporation's Diversification into Social Welfare Research, 1946–1968
+, Ph.D. dissertation, Carnegie Mellon University.
+Jordan, J. M.: 1994,
+Machine-Age Ideology: Social Engineering and American Liberalism, 1911-1939
+, Chapel Hill, NC.
+Krohn, C.-D. and P. von zur Mühlen (eds.): 1991,
+Rückkehr und Aufbau nach 1945: deutsche Remigranten im öffentlichen Leben Nachkriegsdeutschlands
+, Marburg.
+Krüger, L. et al. (eds.): 1987,
+The Probabilistic Revolution
+, 2 volumes, Cambridge, MA.
+Lax, P. D.: 1989, ‘The flowering of applied mathematics in America’, in P. Duren (ed.),
+A Century of Mathematics in America
+, Part II, Providence, RI, pp. 455-466.
+Lesourne, J.: 1990, ‘OR and the Social Sciences’,
+Journal of the Operational Research Society
+41
+, 1–7.
+Google Scholar
+Mazon, B.: 1988,
+Aux origines de l
+'École des Hautes Études en Sciences Sociales: le rôle du mécénat américain (1920–1960), Paris.
+McCloskey, J. F.:1987a ‘The Beginnings of Operations Research: 1934–1941’,
+Operations Research
+35
+, 143–152.
+Google Scholar
+McCloskey, J. F.: 1987b, ‘British Operational Research in World War II’,
+Operations Research
+35
+, 453–470.
+Google Scholar
+McCloskey, J. F.: 1987c, ‘U.S. Operations Research in World War II’,
+Operations Research
+35
+, 910-925.
+Google Scholar
+Morgan, M. S.: 1990,
+The History of Econometric Ideas
+, Cambridge.
+Moutet, A.: 1997,
+Les logiques de l
+'entreprise: la rationalisation dans l'industrie française de l'entre-deux-guerres, Paris.
+Mac Lane, S.: 1989, ‘The Applied Mathematics Group at Columbia in World War II’, in P. Duren (ed.),
+A Century of Mathematics in America
+, Part III, Providence, pp. 495–515.
+Owens, L.: 1989, ‘Mathematicians at War: Warren Weaver and the Applied Mathematics Panel, 1942–1945, in D. E. Rowe and J. McCleary (eds.),
+The History of Modern Mathematics, Volume II: Institutions and Applications
+, Boston, pp. 287–305.
+Porter, T. M.: 1994, ‘The Social Organization of Probability and Statistics’, in I. Grattan-Guinness (ed.),
+Companion Encyclopedia of the History and Philosophy of the Mathematical Sciences
+, London, pp. 1392-1398.
+Porter, T. M.: 1995,
+Trust in Numbers: The Pursuit of Objectivity in Science and Public Life
+, Princeton, NJ.
+Prager, W.: 1972, ‘Introductory Remarks’,
+Quarterly of Applied Mathematics
+30
+, 1–9.
+Google Scholar
+Rees, M.: 1980, ‘The Mathematical Sciences and World War II’,
+The American Mathematical Monthly
+87
+, 607–621.
+Google Scholar
+Reingold, N.: 1981, ‘Refugee Mathematicians in the United States of America’,
+Annals of Science
+38
+, 313–338.
+Google Scholar
+Restivo, S.: 1992,
+Mathematics in Society and History, Sociological Inquiries
+, Dordrecht.
+Rosenhead, J.: 1989, ‘Operational Research at the Crossroads: Cecil Gordon and the Development of Post-War OR’,
+Journal of the Operational Research Society
+40
+, 3–28.
+Google Scholar
+Rosser, J. B.: 1982, ‘Mathematics and Mathematicians in World War II’,
+Notices of the American Mathematical Society
+29
+, 509–515.
+Google Scholar
+Sacks, G.E.: 1989, ‘John Barkley Rosser (1907–1989)’,
+Notices of the American Mathematical Society
+36
+, 1367.
+Google Scholar
+Sapolsky, H. M.: 1972,
+The Polaris System Development: Bureaucratic and Programmatic Success in Government
+, Cambridge, MA.
+Smith, B. L.: 1966,
+The Rand Corporation: Case Study of a Nonprofit Advisory Corporation
+, Cambridge, MA.
+Smith, J. A.: 1991,
+The Idea Brokers: Think Tanks and the Rise of the New Policy Elite
+, New York.
+Siegmund-Schultze, R.: 1998,
+Mathematiker auf der Flucht vor Hitler
+, Braunschweig.
+van Laak, D.: 1999,
+Weiße Elefanten: Anspruch und Scheitern technischer Großprojekte im 20. Jahrhundert
+, Stuttgart.
+Wald, A.: 1947,
+Sequential Analysis
+, NewYork.
+Wallis, W. A.: 1980, ‘The Statistical Research Group, 1942-1945’,
+Journal of the American Statistical Association
+75
+, 320–333.
+Google Scholar
+Waring, S. P.: 1991,
+Taylorism Transformed: Scientific Management Theory since 1945
+, Chapel Hill.
+Waring, S. P.: 1995, ‘Cold Calculus: The Cold War and Operations Research’,
+Radical History Review
+63
+, 28–51.
+Google Scholar
+Weintraub, E. R. (ed.): 1992,
+Toward a History of Game Theory
+, Durham.
+Weintraub, E. R. and P. Mirowski: 1994, ‘The Pure and the Applied: Bourbakism Comes to Mathematical Economics’,
+Science in Context
+7
+, 245–272.
+Google Scholar
+Willeke, S.: 1995,
+Die Technokratiebewegung in Nordamerika und Deutschland zwischen den Weltkriegen: eine vergleichende Analyse
+, Frankfurt/M.
+Download references
+Author information
+Authors and Affiliations
+Eberhard-Karls-Universität Tübingen Mathematisches Institut, Auf der Morgenstelle 10, D-72076, Tübingen, Germany
+Michael Stolz
+Authors
+Michael Stolz
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Rights and permissions
+Reprints and permissions
+About this article
+Cite this article
+Stolz, M. The History Of Applied Mathematics And The History Of Society.
+Synthese
+133
+, 43–57 (2002). https://doi.org/10.1023/A:1020823608217
+Download citation
+Issue date
+:
+October 2002
+DOI
+:
+https://doi.org/10.1023/A:1020823608217
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link
+Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Keywords
+20th Century
+Research Program
+Apply Mathematic
+Social Context
+Operation Research
+Advertisement
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

@@ -1,0 +1,188 @@
+https://doi.org/10.4028%2Fwww.scientific.net%2FAMM.263-266.2422
+My Cart
+Registration
+Log In
+For Libraries
+For Publication
+Open Access
+Downloads
+About Us
+Contact Us
+For Libraries
+For Publication
+Open Access
+Downloads
+About Us
+Contact Us
+Search
+Paper Titles
+Research of Motion Tracking Based on CamShift Algorithm
+p.2403
+Circle Pose Estimation Based on Stereo Vision
+p.2408
+Projection Geometric Correction for Screen Pattern
+p.2414
+Vehicle Logo Recognition Based on Local Feature Descriptor
+p.2418
+Visual Based Hand Gesture Recognition Systems
+p.2422
+Efficient Data Association for Multiple Vehicles Tracking
+p.2426
+A Class of Partial Differential Equations Based on the Mean Filter Used for Image Zooming
+p.2435
+A Threshold Image Method for Finger-Vein Segmentation
+p.2439
+Application of Image Fusion on Brain Surgery
+p.2443
+Home
+Applied Mechanics and Materials
+Applied Mechanics and Materials Vols. 263-266
+Visual Based Hand Gesture Recognition Systems
+Visual Based Hand Gesture Recognition Systems
+Article Preview
+Abstract:
+This paper describes the techniques used in visual based hand gesture recognition systems. The study is discussed from three aspects: the two categories, the five components, and the methods of feature extraction of visual based hand gesture recognition systems. The two categories are 3D model based systems and appearance model based systems. The five components are image sequences capture, pre-processing, hand regions detection, feature extraction and gesture classification. The methods of feature extraction are Hidden Markov Model (HMM), Artificial Neural Networks (ANN), and Support Vector Machines (SVM). The main ideas of each technique are described in detail.
+Access through your institution
+Read The Paper
+You might also be interested in these eBooks
+View Preview
+Info:
+Periodical:
+Applied Mechanics and Materials
+(Volumes 263-266)
+Pages:
+2422-2425
+DOI:
+https://doi.org/10.4028/www.scientific.net/AMM.263-266.2422
+DOI link
+Citation:
+Cite this paper
+Online since:
+December 2012
+Authors:
+Ling Hua Li
+,
+Ji Fang Du
+Keywords:
+Feature Extraction
+,
+Hand Gesture Recognition
+,
+Visual Based
+Export:
+RIS
+,
+BibTeX
+Price:
+Permissions CCC:
+Request Permissions
+Permissions PLS:
+Request Permissions
+Сopyright:
+© 2013 Trans Tech Publications Ltd. All Rights Reserved
+Share:
+Citation:
+References
+[1]
+Y. Fang, K. Wang, J. Cheng, and H. Lu: A Real-Time Hand Gesture Recognition Method, IEEE International Conference on Multimedia and Expo, Beijing, China, pp.995-998 (2007).
+DOI:
+10.1109/icme.2007.4284820
+Google Scholar
+[2]
+D. Wormell, E. Foxlin: Advancements in 3d interactive devices for virtual environments, Proceedings of the Workshop on Virtual Environments, pp.47-56 (2003).
+DOI:
+10.1145/769953.769959
+Google Scholar
+[3]
+D. J. Sturman, D. Zeltzer: A Survey of glove-based Input, IEEE Computer Graphics and Applications, Vol. 14, pp.30-39 (1994).
+DOI:
+10.1109/38.250916
+Google Scholar
+[4]
+V. Ganapathi, C. Plagemann, S. Thrun, D. Koller: Real time motion capture using a single time-of-flight camera, IEEE Conference on Computer Vision and Pattern Recognition, pp.755-762 (2010).
+DOI:
+10.1109/cvpr.2010.5540141
+Google Scholar
+[5]
+M. Caputo, K. Denker, B. Dums, G. Umlauf: 3D Hand Gesture Recognition Based on Sensor Fusion of Commodity Hardware, Mensch & Computer, pp.293-302 (2012).
+DOI:
+10.1524/9783486718782.293
+Google Scholar
+[6]
+K.R. Shastry, M. Ravindran, M. Srikanth, N. Lakshmikhanth: Survey on Various Gesture Recognition Techniques for Interfacing Machines Based on Ambient Intelligence, International Journal of Computer Science & Engineering Survey, Vol.1, pp.31-42 (2010).
+DOI:
+10.5121/ijcses.2010.1203
+Google Scholar
+[7]
+E. Sánchez-Nielsen, L. Antón-Canalís, M. Hernández-Tejera: Hand gesture recognition for human-machine interaction, Journal of WSCG, Vol. 12, pp.395-402 (2004).
+Google Scholar
+[8]
+S.E. Ghobadi, O.E. Loepprich, F. Ahmadov, J. Bernshausen, K. Hartmann, O. Loffeld: Real time hand based robot control using multimodal images, IAENG International Journal of Computer Science, Vol. 35, pp.500-505 (2008).
+DOI:
+10.1007/978-3-540-89646-3_30
+Google Scholar
+[9]
+A. Licsár and T. Szirányi: Hand Gesture Recognition in Camera-Projector System, Computer Vision in Human-Computer Interaction Lecture Notes in Computer Science, Vol. 3058, pp.83-93 (2004).
+DOI:
+10.1007/978-3-540-24837-8_9
+Google Scholar
+[10]
+S. Mitra and T. Acharya: Gesture Recognition: A Survey, IEEE Transactions on Systems, Man, and Cybernetics-Part C: Applications and Reviews, Vol. 37, pp.311-324 (2007).
+DOI:
+10.1109/tsmcc.2007.893280
+Google Scholar
+[11]
+M.H. Yang, N. Ahuja, M. Tabb: Extraction of 2d motion trajectories and its application to hand gesture recognition, IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 24, pp.1061-1074 (2002).
+DOI:
+10.1109/tpami.2002.1023803
+Google Scholar
+[12]
+F.S. Chen, C.M. Fu, C.L. Huang: Hand Gesture Recognition Using a Real-Time Tracking Method and Hidden Markov Models, Image and Vision Computing, Vol. 21, pp.745-758 (2003).
+DOI:
+10.1016/s0262-8856(03)00070-2
+Google Scholar
+[13]
+C. Manresa, J. Varona, R. Mas, F.J. Perales: Hand Tracking and Gesture Recognition for Human-Computer Interaction, Electronic Letters on Computer Vision and Image Analysis, Vol. 5, pp.96-104 (2005).
+DOI:
+10.5565/rev/elcvia.109
+Google Scholar
+[14]
+S. Marcel, O. Bernier and J.E. Viallet et al.: Hand Gesture Recognition Using Input-Output Hidden Markov Models. Proceeding of the Fourth IEEE International Conference on Automatic Face and Gesture Recognition, pp.456-461 (2000).
+DOI:
+10.1109/afgr.2000.840674
+Google Scholar
+[15]
+S. Mitra and T. Acharya: Gesture Recognition: A Survey. IEEE Transactions on Systems, Man, and Cybernetics-Part C: Applications and Reviews, Vol. 37, pp.311-324 (2007).
+DOI:
+10.1109/tsmcc.2007.893280
+Google Scholar
+Cited by
+Related Articles
+Citation
+Add To Cart
+Paper price:
+After payment, you will receive an email with instructions and a link to download the purchased paper.
+You may also check the possible access via personal account by logging in or/and check access through your institution.
+Back
+Add to Cart
+Add To Cart
+This paper has been added to your cart
+Back
+To Cart
+For Libraries
+For Publication
+Downloads
+About Us
+Policy & Ethics
+Contact Us
+Imprint
+Privacy Policy
+Accessibility Statement
+Sitemap
+All Conferences
+All Special Issues
+All News
+Open Access Partners
+© 2026 Trans Tech Publications Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+For open access content, terms of the Creative Commons licensing CC-BY are applied.
+Scientific.Net is a registered trademark of Trans Tech Publications Ltd.

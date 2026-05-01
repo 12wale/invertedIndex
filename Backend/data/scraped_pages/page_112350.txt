@@ -1,0 +1,248 @@
+https://web.archive.org/web/20120504030251/http://boincstats.com/stats/project_graph.php?pr=bo
+BOINCstats | BOINC combined - Credit overview
+» Donate
+Users
+Teams
+Countries
+exact match
+Remember me
+|
+Register
+Other
+Donate
+Sponsors
+F.A.Q. / New here?
+Forum
+Project status information
+Project popularity
+Project credit comparison
+Project Challenges
+Team Challenges
+Download BOINC
+Profiles
+Statistics
+Selected Project:
+BOINC combined
+project stats
+user stats
+host stats
+team stats
+country stats
+host CPU breakdown
+host OS breakdown
+TopTeams - Credit
+TopTeams - Credit %
+TopTeams - Position
+Active Projects:
+ABC@home
+Albert@Home
+AlmereGrid Boinc Grid
+AlmereGrid TestGrid
+BOINC Alpha Test
+BURP
+CAS@HOME
+Chess960@Home
+Climate Prediction
+Collatz Conjecture
+Constellation
+Correlizer
+Cosmology@Home
+DistributedDataMining
+DistrRTgen
+DNA@Home
+Docking@Home
+Donate@Home
+DrugDiscovery@Home
+EDGeS@Home
+Einstein@Home
+Enigma@Home
+eOn
+FreeHAL
+Gerasim@Home
+GPUGRID
+IBERCIVIS
+Ideologias@Home
+Leiden Classical
+LHC Test4Theory@Home
+LHC@Home Classic
+Magnetism@home
+Malaria Control
+Mersenne@home
+MilkyWay@home
+MindModeling@Home
+Moo! Wrapper
+Najmanovich Research Group
+Neurona@Home
+NFS@Home
+NumberFields@home
+OPTIMA@HOME
+Orbit@Home
+Pirates@Home
+POEM@HOME
+Primaboinca
+PrimeGrid
+QMC@Home
+Quake Catcher Network
+RADIOACTIVE@HOME
+RALPH@Home
+Renderfarm.fi
+RNA World
+Rosetta@Home
+RSA Lattice Siever (2.0)
+SAT@home
+SETI@Home
+SETI@Home Beta
+SIMAP
+SimOne@home
+SLinCA
+Spinhenge@home
+SubsetSum@Home
+Sudoku@vtaiwan
+Superlink@Technion
+Surveill@Home
+SZTAKI Desktop Grid
+The Lattice Project
+uFluids
+VGTU project@Home
+Virtual Prairie
+Volpex
+WEP-M+2 Project
+World Community Grid
+WUProp@Home
+YAFU
+yoyo@home
+Retired Projects:
+3x+1@home
+ABC@home beta
+Anansi
+AndrOINC
+APS@Home
+AQUA@home
+Artificial Intelligence
+BBC Climate Change
+Biochemical Library
+BRaTS@Home
+Cels@Home
+Cels@Home (old)
+Computational Structural Biology
+DepSpid
+DNETC@HOME
+DynaPing
+Eternity2.net
+Evo@home
+Folding@Home
+Genetic Life
+HashClash
+Hydrogen@Home
+LHC Alpha
+Luxrenderfarm@home
+MilestoneRSA
+Nano-Hive@Home
+NQueens Project
+PicEvolvr
+pPot Tables
+Predictor@Home
+Project Neuron
+Proteins@home
+QuantumFIRE
+Ramsey@Home
+Rectilinear Crossing No.
+RenderFarm@Home
+Reversi
+RieselSieve
+RND@home
+SciLINC
+Seasonal Attribution
+SHA-1 Collision Search Graz
+Sudoku project
+Tanpaku
+TMRL DRTG
+TSP
+UCT Malaria
+Virus Respiratorio Sincitial
+VTU@Home
+XtremLab
+Zivis
+Status
+Last daily update:
+2012-05-03 16:09:57 GMT
+10:52:55 ago
+BOINCstats server time:
+2012-05-04 03:02:52 GMT
+Currently online:
+7 members
+48 guests
+Statistics status:
+Waiting for next update
+More site statistics
+Shoutbox
+You must log in to be able to post
+Wiyosaya
+: @Sid2 - yes, perks. People like me get to issue friendly razzies - all in good humor - er - jealousy.
+05-03 18:42
+ccandido
+: @JCMarsh: tried to overclock my Asus 560TI with MSI Afterburner, but it crashes GPUGrid WUs. Works well with primegrid, thoug
+05-03 18:27
+ccandido
+: Thanks everyone, and congratz to Scott.
+05-03 18:12
+thebestjaspreet
+: Congratz
+ccandido, scott safford*
+for yr achievements and
+Sid2
+for yr exclusive rights and privilege
+05-03 18:03
+Sid2
+: @AriZonaMoon*:
+05-03 16:44
+AriZonaMoon*
+: And now!
+Congrats to scott*
+and also to ccandido !!
+05-03 16:28
+JCMarsh [U.S. Army]
+: Thx. Looks like my GTX 550TI is working as fast as it can w/o OC.
+05-03 16:28
+AriZonaMoon*
+: Posting on Sid`s request.
+05-03 16:25
+Sid2
+: @Wiyosaya:
+Being an admin has it's perks. . . .
+05-03 15:49
+Wiyosaya
+:
+05-03 15:41
+Older shouts
+Smileys
+Total
+Active
+Users
+2,402,446
+294,852
+Hosts
+7,310,883
+522,252
+Teams
+95,616
+24,851
+Countries
+273
+230
+Total Credit
+934,532,177,204
+Recent average credit RAC
+1,244,843,855
+Average floating point operations per second
+6,224,219.3 GigaFLOPS / 6,224.219 TeraFLOPS
+Users overview
+Teams overview
+Hosts overview
+Countries overview
+Credit overview
+Statistics images
+on BOINCstats are licensed under a
+Creative Commons Attribution-Share Alike 3.0 Netherlands License
+.
+www3:www4

@@ -1,0 +1,22 @@
+http://id.worldcat.org/fast/1160283
+1160283
+Ubiquitous computing
+Ubiquitous computing
+Pervasive computing
+Pervasive computing
+UbiComp (Computer science)
+UbiComp (Computer science)
+Electronic data processing--Distributed processing
+Embedded computer systems
+Ubiquitous computing
+http://en.wikipedia.org/wiki/Ubiquitous_computing
+Informatique omniprésente
+This identifier is deprecated. See the rdfs:seeAlso link for the new identifier.
+application/rdf+xml
+2004-10-24T00:00:00.0
+2022-05-11T20:21:04.0
+Cataloged by agency: OCoLC
+Transcribed by agency: OCoLC
+FAST (Faceted Application of Subject Terminology) Data
+Open Data Commons Attribution License (ODC-By) v1.0
+This is OCLC's "local copy" of the ODC-By license

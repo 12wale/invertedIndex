@@ -1,0 +1,2 @@
+https://zh-classical.wikipedia.org/wiki/%E5%AD%B8%E7%BF%92
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

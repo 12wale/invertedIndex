@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/R%C3%A9solution_de_probl%C3%A8me
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

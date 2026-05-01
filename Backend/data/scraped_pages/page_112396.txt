@@ -1,0 +1,134 @@
+https://web.archive.org/web/20190120101645/https://www.popsci.com/technology/article/2012-09/india-wants-worlds-fastest-supercomputer-2017
+India Aims To Take The "World's Fastest Supercomputer" Crown By 2017 | Popular Science
+Skip to main content
+Subscribe
+Premium
+Profile
+Newsletter Sign Up
+GIVE A GIFT
+SCIENCE
+TECH
+DIY
+GOODS
+VIDEO
+ROLL THE DICE
+POPSCI SHOP
+Follow us
+email
+facebook
+twitter
+Google Plus
+instagram
+tumblr
+pinterest
+youTube
+snapchat
+linkedin
+rss
+Follow Us on Facebook
+Join us on Twitter
+Sign Up for our Newsletter
+SCIENCE
+TECH
+DIY
+MILITARY
+VIDEO
+ROLL THE DICE
+SUBSCRIBE
+RSS
+TWITTER
+FB
+The Department of Energy's Sequoia Supercomputer
+NNSA
+India's government-backed computing agency has submitted a plan to the government there that calls for a massive investment in next-generation supercomputing power. The proposal, which calls for an investment of more than $870 million over five years, claims that it can rocket India to the very peak of the TOP500 list, the twice-a-year tallying of the fastest computing platforms in the world. In fact, the proposal says that these exaflop-range machines will be a
+full 61 times faster
+than the fastest existing machine.
+That machine is currently Sequoia, an IBM-built supercomputer residing at the U.S. Department of Energy's Lawrence Livermore National Laboratory that has demonstrated 16.32-petaflop speeds. A petaflop represents a thousand trillion floating point operations per second. The next step up (and the current holy grail of supercomputing) is an exaflop-capable machine that can execute one quintillion operations per second. One exaflop is equivalent to a thousand petaflops.
+Jumping to the exaflop scale in just five years would truly be a leap forward for India. It's current highest-ranking machine on the global TOP500 is in the 58th position, but when it comes to computing India has historically proven scrappy and ready to innovate on its own. The Center for Development of Advanced Computing (C-DAC), the agency behind the proposal, was established in the late 1980s after it was stonewalled by the West in its attempt to purchase advanced supercomputing systems.
+While India's homegrown supercomputing industry hasn't dominated the field the way the U.S., China, Japan, and Europe have, it has certainly kept India in the running even without the technology transfers it sometimes desired. If adopted, the plan could set a course for India to climb further up the TOP500 rankings if not all the way to the top (its competition won't stop working between now and 2017, after all). And if anyone has the chops to plow ahead in this field with or without help from abroad, it's India.
+Indian Express
+Tags:
+Military
+India
+IBM
+exaflop
+supercomputers
+supercomputing
+exascale computing
+sequoia
+Technology
+Want more news like this?
+Sign up to receive our weekly email newsletter and never miss an update!
+By submitting above, you agree to
+our privacy policy
+.
+Latest Content
+Technology
+Here’s what you can do if your social media post gets taken down
+You can appeal when your social media content gets taken down, but you need to know where to look.
+By
+Stan Horaczek
+posted
+Jul 20th, 2018
+If you think your social media post shouldn't have been removed, you have options.
+Health
+Here's a planet-friendly diet that's not vegan
+How to eat better for the Earth.
+By
+Eleanor Cummins
+posted
+Jan 18th, 2019
+You don’t have to go vegan to ease your diet’s environmental impact. A new study offers insights into a new kind of planet-friendly diet.
+PopSci Shop
+Explore electronics with this Arduino Uno starter kit and course bundle
+Get an Arduino-compatible microcontroller board plus accessories and training for $51.99.
+By
+Stack Commerce
+posted
+Jan 18th, 2019
+Explore electronics with this Arduino Uno starter kit and course bundle and get an Arduino-compatible microcontroller board plus accessories and training for $51.99.
+Health
+The anti-vax movement is among this year’s top 10 global health threats
+Also making the list: air pollution, dengue fever, and antibiotic resistance.
+By
+Sara Chodosh
+posted
+Jan 18th, 2019
+Every year, the World Health Organization puts out a list of the most pressing issues that face global health.
+Animals
+Do wild animals hate being cold in winter?
+And why are so many dogs wearing snow boots?
+Bridget B. Baker/The Conversation
+posted
+Jan 18th, 2019
+While the weather outside may indeed get frightful this winter, a parka, knit hat, wool socks, insulated boots and maybe a roaring fire make things bearable for people…
+Technology
+Building a barbell for 1,000 pound deadlifts takes careful engineering and lots of testing
+The Rogue Fitness Elephant Bar is built to bend.
+By
+Stan Horaczek
+posted
+Jan 18th, 2019
+The Rogue Elephant Bar can handle deadlifts well over a half-ton.
+Environment
+Some national parks won’t recover from the government shutdown for decades
+Joshua Tree and other deserts house sensitive soil crust communities.
+By
+Ula Chrobak
+posted
+Jan 18th, 2019
+Photos of felled Joshua trees went viral last week, a casualty of the government shutdown and the related lack of oversight in the eponymous national park. Other arid…
+DIY
+Yes, cabin fever is real—here's how to prevent it
+Don't let winter isolation ruin your mood.
+By
+Dan Seitz
+posted
+Jan 18th, 2019
+As the weather becomes more intense, we huddle indoors. This habit can lead to so-called cabin fever. Here's how to prevent it from setting in.
+Latest News
+Want more news like this?
+Sign up to receive our email newsletter and never miss an update!
+By submitting above, you agree to
+our privacy policy
+.

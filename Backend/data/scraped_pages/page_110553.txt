@@ -1,0 +1,160 @@
+https://web.archive.org/web/20210110074952/https://newint.org/features/2017/11/01/agriculture-robots
+Agriculture robots to automate the farm | New Internationalist
+Jump to navigation
+How corporate giants are automating the farm
+share article:
+1 November 2017
+Agriculture
+Robotization
+Biotech
+Self-driving tractors and the internet of cows – welcome to the world of precision agriculture.
+Jim Thomas
+lays out the vision driving corporate giants into a merger frenzy
+In 2012 agribusiness giant Monsanto purchased an obscure data startup for an amount just short of a cool one billion dollars. Its new acquisition, The Climate Corporation, was a digital provider of weather and climate information to crop insurance companies. As far as anyone could tell, it had nothing to do with genetically engineering seeds, mixing pesticides or the other activities for which Monsanto is notorious. Many observers were left scratching their heads: a billion dollars for a weather forecaster? – what on earth was afoot?
+The answer may lie in the biggest technological shifts in industrial agriculture since the end of World War Two. Today Monsanto claims they are not so much a seed company as a data company. The Climate Corporation now stands at the centre of a fundamental reorganization not just at Monsanto but across the entire agribusiness sector, precipitating a wave of mega-deals. As Monsanto merges with Bayer, DuPont with Dow Chemical, and Syngenta with ChemChina, the $400 billion agricultural inputs market is suddenly crystalizing into a highly concentrated three-way monopoly in anticipation of a further merger wave. This new cartel sees neither seed, soil amendments nor sprays as its key product but trucks instead in big data, coupled to artificial intelligence (AI) and new automation capabilities that are reshaping farming and the food system.
+Aerial drone and combine harvester in a version of the new pastoral in a French wheat field. Photo: incamerastock/Alamy
+Pixel by pixel
+This new wave goes by the name ‘precision agriculture’ (or as Monsanto prefer: ‘digital agriculture’). The vision is one of extreme mechanization down on the farm, driven by algorithmic processing of big data. The task of raising food among the elements is the perfect sort of ‘optimization problem’ to which tech companies are now applying AI tools to score Silicon Valley investment. Records of weather, soil moisture, pests and crop history can all be crunched as datasets and then run through machine-learning algorithms to inform automated farming machinery. In glossy presentations of precision agriculture, the modern ‘data-driven’ farmer tromps through the fields staring not at the corn but at an iPad.
+Meanwhile, self-driving tractors and agricultural robots co-ordinate with data from satellites, sensors and scouting drones that provide the farmer with real-time information about every square centimetre of earth to propose what seed, fertilizer, fungicide or pesticide ought to be applied exactly where and exactly when to maximize yield. Fields on The Climate Corporation’s ‘farmerview’ software platform are rendered as colourful pixelated geolocation maps, screaming in bright colours which corner of which field needs to be drilled or sprayed. Monsanto claims to have maps and historic data on all of the 30 million agricultural fields in the US – and that’s just a start.
+It’s not clear that gene giants such as Monsanto will end up as the kings of this new automated farmscape. The current mega-mergers among big input companies are in part a defensive move to fend of challenges by traditional agricultural equipment makers to dominate this space – including names such as John Deere, AGCO and Case New Holland (CNH). Over the past few years, they have gone on a dizzying spree of acquiring data, sensors, drones and robotic partnerships.
+Advert
+Near daily announcements herald this new robotic lettuce picker or that self-driving combine harvester. Since at least 2001, the world’s largest tractor-maker John Deere has had satellite-connected GPS with centimetre-scale accuracy embedded into every new tractor. More recently, it has placed sensors in the nozzles, hoes and fertilizer applicators so that every pass through the field is also a data-gathering exercise tracking yield, weather and soil conditions to drive the computer models.
+Giving more power to John Deere and Monsanto to determine how the farm is managed moves in the opposite direction from that called for by the ‘food sovereignty’ movement led by small farmers. It also brings the food movement into new disputes. Advocates claim that precision farming, with its targeted use of pesticides, will bring about a dramatic decrease in the use of chemicals in industrial agriculture (they said the same about GMOs), even being able to meet the requirements for organic certification.
+But while the use of robots to remove weeds may provide an easy switch for industrial farmers who want to break the addiction to chemical weedkillers, letting algorithms decide every move means giving up on farmers’ knowledge of seed, soil and technique, while trusting the algorithms not to be biased in Monsanto’s commercial favour. It strays further into a future of people-less fields where only drones and robots know the land – or think they do. Organic farmers warn that farming organic by robot risks losing the benefits of agro-ecological production in which a farmer builds up soil and eco-system health over many years. A precision-managed system may be ‘just about’ organic enough to pass certification standards but have no deeper resilience when the unexpected hits.
+Plugging in
+Much investment is going into automating the farming of high-value crops such as berries, vegetables, fruits and spices that currently rely on labour – either by small-scale producers or low paid, migrant workers. A recent presentation by tech analysts Lux Research highlighted how Driscoll’s, the US berry giant, could potentially use one agricultural robot to analyse the colour and ripeness of berries and then selectively pick them, and replace up to 10 workers at a time. That has a human cost. In the US, Driscoll’s berry pickers are typically vulnerable Mexican-American migrant workers. Farm workers in both the US and Mexico already launched a boycott of Driscoll’s in 2015 over their failure to uphold workers’ rights, fair pay and healthy conditions. ‘If the intent is to bring machines into the field, that’s upsetting,’ Erik Nicholson, national vice-president for United Farm Workers recently told Bloomberg. ‘I want our food produced by people who are knowledgeable and able to earn a fair living.’
+This may also explain why the current Trump administration feels so sanguine about plans to build a wall and clamp down on immigration, shrinking the labour pool that currently sustains US agriculture. American robots, so the logic goes, can replace Mexican farmworkers.
+Livestock too is getting automated. From shepherding by drone (yes, really) to fitting out animals with sensors to monitor health remotely, meat and dairy producers are pursuing the next level of agricultural robotics. Fujitsu’s connected cow project, fits dairy cows with 3G or 5G connected wireless devices so that a farmer can track the readiness of specific cows for artificial insemination. Meanwhile, the so-called ‘internet of cows’, a data-tracking system from Brazil, assigns every cow its own webpage with basic data to be tracked by cellphone app. And in factory farms, body-borne sensors track growth, reconceptualizing animals as data to be optimized.
+For now, the ag-giants mostly have large-scale Northern farmers as customers. But this is just the first wave. Further down the line, small farmers too are firmly in the crosshairs of precision agriculture’s
+coming disruption
+. These new tools may allow industrial monoculture operations to move onto land previously considered uneconomic – the so called ‘marginal lands’ where smallholder peasants still produce 70 per cent of the food that feeds the world. Players such as the Bill & Melinda Gates Foundation are actively exploring the potential for precision agriculture to upgrade these peasant farms to embrace more mechanized, data-driven farming models. That may in time prove to be a mistake. If a drone can map it and a robot can farm it, why would an ag corporation not move the peasants off the land, seize their soil and bring in the agbots – massively extending the global land grab one data-driven, precision-farmed square centimetre at a time.
+Jim Thomas
+is Programme Director of ETC Group: etc.group.org
+This article is from
+the
+November 2017
+issue
+of
+New Internationalist
+.
+You can access the entire archive of over 500 issues with a digital subscription.
+Subscribe today »
+Help us produce more like this
+Patreon is a platform that enables us to offer more to our readership. With a new podcast, eBooks, tote bags and magazine subscriptions on offer,
+as well as early access to video and articles, we’re very excited about our Patreon! If you’re not on board yet then check it out here.
+Support us »
+Jim Thomas
+Jim Thomas is Programme Director of ETC Group: etc.group.org
+More about
+Jim Thomas
+X
+New Internationalist
+is a lifeline for activists, campaigners and readers who value independent journalism. It is free to read online – please support us so we can keep it that way.
+Support us »
+Support us »
+Support us »
+Related Articles
+Organic food is a ‘human right’, says leading food scientist
+To stamp out pesticides from our fragile food systems is to protect those most prone to ill health, Friends of the Earth’s...
+The hidden polluters
+Agricultural air pollution seems to be a tough nut to crack. Amy Hall explores the air-pollution problem down on the farm.
+The plight of Spain’s migrant workers
+Many in Southern Spain's migrant workforce have long been alleging systematic exploitation from employers. Clare Carlile ...
+Time for Roundup to wind up?
+After decades muddying the science, Monsanto may at last account for its weedkiller’s effects, writes Claire Robinson.
+If we all became vegan tomorrow
+The Guardian repeats the myth that becoming vegan is the ‘single biggest way’ to reduce your impact on Earth. Chris Saltmarsh...
+The road to food sovereignty
+Peasants, not industrial agriculture, are the way to feed the world, argue Pat Mooney and Nnimmo Bassey.
+Japan: building the future, living in the past?
+How Japanese society and robots match up, by Christopher Simons.
+The age of disruption
+The vision of the future we are fed will leave many of us reeling, writes Dinyar Godrej. For what?
+Killer robots: the race for Autonomous Weapons
+Noel Sharkey’s stark warning against the latest arms race.
+Robots, not humans: official policy in China
+Industrial robots are being put to work on a huge scale. Jenny Chan looks at the case of Foxconn.
+Audrey Watters: ‘AI is ideological’
+Think of computer code as new rules governing society – who gets to enforce it? asks Audrey Watters.
+Plutocrats and paupers: life after robots
+If automation decimates jobs, we need better solutions than these, argues Nick Dowson.
+Agribusiness seizes Brazilian power
+Vanessa Baird writes on how agribusiness has mounted a coup against rural Brazilians.
+The robots are coming!
+Will technology set us free or just replace all of us? Steve Parry asks.
+A bee-friendly path to a healthier future
+In Italy, organic farmers are helping to keep pollinators – and crops – flourishing.
+South Africa faces drought and rising food prices - can GMOs save it?
+Monsanto’s so-called drought tolerant GM maize won't tackle the drought and the root causes of hunger in South Africa, write...
+In Venezuela's difficult times the grassroots are stronger
+The time has come for rural communities to play an important role in the country, reports Tamara Pearson.
+'Because the river told me'
+Peasant farmers resisting the violence of agribusiness. By Nils McCune.
+Fighting for Food
+The farmers are putting their lives on the line in the struggle to grow our food, writes Ben O’Hanlon.
+A burning problem
+Nithin Coca reports from Indonesia on the expansion of oil palm plantations in the rainforests of Sumatra.
+Venezuela’s food revolution
+The country has fought off big agribusiness and promoted agroecology, explains Nick Dearden.
+G7’s ‘New Alliance’ deal is failing farmers in Africa
+Aisha Dodwell argues that such schemes only line transnationals’ pockets.
+‘The earth in Indonesia is on fire’
+Nithin Coca looks at the causes of an unfolding environmental and health catastrophe.
+Beware Cowspiracy – and the spread of the vegan virus
+Alison Homewood on the doc that’s turning people vegan in droves.
+You are what they eat?
+Liz O’Neill decries British consumers’ lack of awareness of GM food, but says labelling is the answer.
+The People vs Monsanto (and other GM giants)
+Around the world, people are mobilizing against biotech bullies.
+The farmer’s friend
+Are farmers benefitting from growing GM crops, as Monsanto claims? Dionne Bunsha investigates.
+Total control: is Monsanto unstoppable?
+Monsanto has a mission. But where will it lead the rest of us? Vanessa Baird begins this month's investigation into one of the...
+Towards an understanding of the psychopathy of patient Monsanto
+‘Patient Monsanto’ is analysed by Jason Louv.
+Corporations vs. communities: a tale of two meetings
+Morten Thaysen reports from the World Social Forum on two radically different paths for the future of our food.
+Who controls our food?
+Agroecology can help challenge the patriarchal forms of organization in farming, argues Nick Dearden.
+Ministers must answer to Nigerian land-grab investments
+UK aid is funding a ‘new wave of colonialism’ as Africa is carved up by big business, writes Chris Walker.
+Something myth-ing? What they don’t tell us about African agriculture
+Ian Fitzpatrick on truths, lies and stereotypes.
+Why we need an agrarian renaissance
+Co-founder Colin Tudge considers the importance of the Oxford Real Farming Conference.
+Grassroots climate resilience in dryland Africa
+We must listen to and work with those most affected by climate change, says Philip Goodwin.
+Battling the ‘Monsanto law’ in Ghana
+Farmers face hefty fines or imprisonment if new legislation is approved. Chris Walker reports.
+Prepare for the worst, African farmers told
+Climate change threatens food security but, Henry Owino discovers, adaptation is already underway.
+‘We have to be positive,’ say Gaza’s farmers
+Madeleine McGivern looks at the effects of ‘Operation Protective Edge’ on food security in Gaza.
+A growing issue: how can we secure food supplies?
+Bryn Smith looks at ways to avert the coming crisis.
+Resisting corporate takeover: 'when our land is free, we’re all free'
+Silas Siakor and Jacinta Fay document the Jogbahn Clan’s struggles against agribusiness in Liberia.
+Explore your passions by topic and region
+Climate
+Democracy
+Economics
+Technology
+Human Rights
+Migration
+Minorities
+War & Peace
+Subscribe
+Ethical Shop
+Magazine
+Ethical Shop
+Books
+Browse
+Subscribe
+Support us
+About
+Jobs
+Privacy
+Policies
+Complaints
+Contact
+Never miss another story again! Get our free fortnightly enews.

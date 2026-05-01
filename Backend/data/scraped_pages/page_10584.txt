@@ -1,0 +1,29 @@
+https://www.w3schools.com/jsref/tryit.asp?filename=tryjson_receive
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Convert a string written in JSON format, into a JavaScript object.</h2>
+<p id="demo"></p>
+<script>
+var myJSON = '{ "name":"John", "age":31, "city":"New York" }';
+var myObj = JSON.parse(myJSON);
+document.getElementById("demo").innerHTML = myObj.name;
+</script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+https://doi.org/10.1007%2F978-1-84800-273-9
+Skip to main content
+Advertisement
+Home
+Textbook
+Codes: An Introduction to Information Communication and Cryptography
+Textbook
+©
+2008
+Access provided by Egyptian Knowledge Bank
+Download
+book PDF
+Save textbook
+View saved research
+Accessibility Information
+Codes: An Introduction to Information Communication and Cryptography
+Download
+book PDF
+Overview
+Authors:
+N.L. Biggs
+0
+N.L. Biggs
+and Political Science, Dept. Statistics & Mathematics, London School of Economics, London, United Kingdom
+View author publications
+Search author on:
+PubMed
+Google Scholar
+By the author of the highly-praised text Discrete Mathematics
+Introduces the mathematical theories that find many applications in modern technology, bringing readers up-to-date with topics of great current interest, both in practice and in theory
+Clear and concise, with complete proofs of the results and a wealth of examples and exercises to test understanding
+Assumes only a modest mathematical background and provides careful explanations of the basic principles without recourse to jargon
+Includes supplementary material:
+sn.pub/extras
+Request lecturer material:
+sn.pub/lecturer-material
+Part of the book series:
+Springer Undergraduate Mathematics Series
+(SUMS)
+63k
+Accesses
+14
+Citations
+2
+Altmetric
+Buy print copy
+Softcover Book
+EUR 34.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+About this book
+Many people do not realise that mathematics provides the foundation for the devices we use to handle information in the modern world. Most of those who do know probably think that the parts of mathematics involvedare quite ‘cl- sical’, such as Fourier analysis and di?erential equations. In fact, a great deal of the mathematical background is part of what used to be called ‘pure’ ma- ematics, indicating that it was created in order to deal with problems that originated within mathematics itself. It has taken many years for mathema- cians to come to terms with this situation, and some of them are still not entirely happy about it. Thisbookisanintegratedintroductionto Coding.Bythis Imeanreplacing symbolic information, such as a sequence of bits or a message written in a naturallanguage,byanother messageusing (possibly) di?erentsymbols.There are three main reasons for doing this: Economy (data compression), Reliability (correction of errors), and Security (cryptography). I have tried to cover each of these three areas in su?cient depth so that the reader can grasp the basic problems and go on to more advanced study. The mathematical theory is introduced in a way that enables the basic problems to bestatedcarefully,butwithoutunnecessaryabstraction.Theprerequisites(sets andfunctions,matrices,?niteprobability)shouldbefamiliartoanyonewhohas taken a standard course in mathematical methods or discrete mathematics. A course in elementary abstract algebra and/or number theory would be helpful, but the book contains the essential facts, and readers without this background should be able to understand what is going on. vi Thereareafewplaceswherereferenceismadetocomputeralgebrasystems.
+Similar content being viewed by others
+An Efficient RFID Authentication Scheme Based on Elliptic Curve Cryptography for Internet of Things
+Article
+20 November 2020
+Combining Public-Key Encryption with Digital Signature Scheme
+Chapter
+© 2017
+Essential Number Theory and Discrete Math
+Chapter
+© 2022
+Explore related subjects
+Discover the latest articles, books and news in related subjects.
+Coding and Information Theory
+Communications Engineering, Networks
+Data Structures and Information Theory
+Discrete Mathematics
+Mathematical Applications in Computer Science
+Number Theory
+Information-Theoretic Coding and Communication Systems
+Search within this book
+Search
+Table of contents (15 chapters)
+Front Matter
+Pages 1-9
+Download chapter
+PDF
+Coding and its uses
+Norman L. Biggs
+Pages 1-11
+Download chapter
+PDF
+Prefix free codes
+Norman L. Biggs
+Pages 1-14
+Download chapter
+PDF
+Economical coding
+Norman L. Biggs
+Pages 1-20
+Download chapter
+PDF
+Data compression
+Pages 1-26
+Download chapter
+PDF
+Noisy channels
+Norman L. Biggs
+Pages 1-16
+Download chapter
+PDF
+The problem of reliable communication
+Norman L. Biggs
+Pages 1-17
+Download chapter
+PDF
+The noisy coding theorems
+Norman L. Biggs
+Pages 1-16
+Download chapter
+PDF
+Linear codes
+Norman L. Biggs
+Pages 1-18
+Download chapter
+PDF
+Algebraic coding theory
+Norman L. Biggs
+Pages 1-22
+Download chapter
+PDF
+Coding natural languages
+Norman L. Biggs
+Pages 1-16
+Download chapter
+PDF
+The development of cryptography
+Norman L. Biggs
+Pages 1-12
+Download chapter
+PDF
+Cryptography in theory and practice
+Norman L. Biggs
+Pages 1-16
+Download chapter
+PDF
+The RSA cryptosystem
+Norman L. Biggs
+Pages 1-14
+Download chapter
+PDF
+Cryptography and calculation
+Norman L. Biggs
+Pages 1-16
+Download chapter
+PDF
+Elliptic curve cryptography
+Norman L. Biggs
+Pages 1-17
+Download chapter
+PDF
+Back Matter
+Pages 1-18
+Download chapter
+PDF
+Back to top
+Reviews
+From the reviews:
+"This undergraduate textbook is a pleasure to read. … The author has a sense of humor, and he is not afraid to use it. The examples are very well chosen. … This very enjoyable book deserves many readers." (Miklós Bóna, The Mathematical Association of America, September, 2008)
+"This is a clearly and carefully written introduction into information theory, coding theory and cryptography. … Due to the many motivating explanation, the numerous number of examples (for nearly every definition, concept and result) … and the many suggestions for further reading this book is, in my opinion, very suitable as well as for beginners in the field … . I can very much recommend this book to interested bachelor students as well as to lecturers on this subject." (Ralph-Hardo Schulz, Zentralblatt MATH, Vol. 1148, 2008)
+"Coding here refers to the formal transcription of abstract information with the aim of achieving some combination of efficiency, reliability, and perhaps security. … Codes provides the student an initiation and shows the author’s great talent for mathematical exposition clearly propelled by big ideas. … will be valuable for academic libraries. Summing Up: Highly recommended. Advanced academic audiences, upper-division undergraduates through researchers/faculty." (D. V. Feldman, Choice, Vol. 46 (8), April, 2009)
+"There are indeed substantial texts devoted to compression, coding systems of various sorts, and encryption. This text brings these three components together in a unified context and provides a basic, mathematically inclined introduction to each. … There is a reasonable amount of worked examples and exercises in the text. … This book could serve as a nice introduction to coding theory for computer science or electrical engineering students … and for mathematics students interested in computing and applied mathematics." (Jeffrey Putnam, ACM Computing Reviews, September, 2009)
+Authors and Affiliations
+and Political Science, Dept. Statistics & Mathematics, London School of Economics, London, United Kingdom
+N.L. Biggs
+Accessibility Information
+Accessibility information for this book is coming soon. We're working to make it available as quickly as possible. Thank you for your patience.
+Bibliographic Information
+Book Title
+:
+Codes: An Introduction to Information Communication and Cryptography
+Authors
+:
+N.L. Biggs
+Series Title
+:
+Springer Undergraduate Mathematics Series
+DOI
+:
+https://doi.org/10.1007/978-1-84800-273-9
+Publisher
+:
+Springer London
+eBook Packages
+:
+Mathematics and Statistics
+,
+Mathematics and Statistics (R0)
+Copyright Information
+:
+Springer-Verlag London 2008
+Softcover ISBN
+:
+978-1-84800-272-2
+Published: 25 August 2008
+eBook ISBN
+:
+978-1-84800-273-9
+Published: 16 December 2008
+Series ISSN
+:
+1615-2085
+Series E-ISSN
+:
+2197-4144
+Edition Number
+:
+1
+Number of Pages
+:
+X, 274
+Number of Illustrations
+:
+36 b/w illustrations
+Topics
+:
+Coding and Information Theory
+,
+Combinatorics
+,
+Communications Engineering, Networks
+,
+Number Theory
+,
+Information and Communication, Circuits
+,
+Data Structures and Information Theory
+Keywords
+DES
+Elliptic Curve Cryptography
+Standards
+Symbol
+coding theory
+communication
+data compression
+information
+combinatorics
+information and communication, circuits
+Publish with us
+Policies and ethics
+Back to top
+Buy print copy
+Softcover Book
+EUR 34.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

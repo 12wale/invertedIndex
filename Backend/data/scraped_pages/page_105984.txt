@@ -1,0 +1,240 @@
+https://doi.org/10.1007%2F978-3-319-55840-0
+Skip to main content
+Advertisement
+Home
+Textbook
+Fundamentals of Electronic Systems Design
+Textbook
+©
+2017
+Access provided by Egyptian Knowledge Bank
+Download
+book PDF
+Download
+book EPUB
+Save textbook
+View saved research
+Accessibility Information
+Fundamentals of Electronic Systems Design
+Download
+book PDF
+Download
+book EPUB
+Overview
+Authors:
+Jens Lienig
+0
+,
+Hans Bruemmer
+1
+Jens Lienig
+Electrical and Computer Engineering, Dresden University of Technology, Dresden, Germany
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Hans Bruemmer
+Springe, Germany
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Enables readers to understand and meet challenges of designing electronics systems, including critical topics from the major engineering disciplines
+Written to be accessible to readers of varying backgrounds
+Uses illustrations extensively to reinforce fundamental concepts
+Organized to follow the essential design process, although chapters are self-contained and can be read in any order
+Includes supplementary material:
+sn.pub/extras
+28k
+Accesses
+107
+Citations
+7
+Altmetric
+Buy print copy
+Softcover Book
+EUR 64.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 89.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+About this book
+This textbook covers the design of electronic systems from the ground up, from drawing and CAD essentials to recycling requirements. Chapter by chapter, it deals with the challenges any modern system designer faces: The design process and its fundamentals, such as technical drawings and CAD, electronic system levels, assembly and packaging issues and appliance protection classes, reliability analysis, thermal management and cooling, electromagnetic compatibility (EMC), all the way to recycling requirements and environmental-friendly design principles.
+"This unique book provides fundamental, complete, and indispensable information regarding the design of electronic systems. This topic has not been addressed as complete and thorough anywhere before. Since the authors are world-renown experts, it is a foundational reference for today’s design professionals, as well as for the next generation of engineering students."
+Dr. Patrick Groeneveld, Synopsys Inc.
+Similar content being viewed by others
+Basic Electronics for Embedded Systems
+Chapter
+© 2024
+Electrochemical Deposition in Advanced Packaging
+Chapter
+© 2025
+The Transistor Transition: 1945–1969
+Chapter
+© 2021
+Explore related subjects
+Discover the latest articles, books and news in related subjects.
+Electronic Circuits and Systems
+Logic Design
+Processor Architectures
+Co-Simulation Frameworks for Smart Grid Systems
+Search within this book
+Search
+Table of contents (8 chapters)
+Front Matter
+Pages i-xiii
+Download chapter
+PDF
+Introduction
+Jens Lienig, Hans Bruemmer
+Pages 1-3
+Download chapter
+PDF
+Design Process and Its Fundamentals
+Jens Lienig, Hans Bruemmer
+Pages 5-30
+Download chapter
+PDF
+System Architecture and Protection Requirements
+Jens Lienig, Hans Bruemmer
+Pages 31-44
+Download chapter
+PDF
+Reliability Analysis
+Jens Lienig, Hans Bruemmer
+Pages 45-73
+Download chapter
+PDF
+Thermal Management and Cooling
+Jens Lienig, Hans Bruemmer
+Pages 75-146
+Download chapter
+PDF
+Electromagnetic Compatibility (EMC)
+Jens Lienig, Hans Bruemmer
+Pages 147-191
+Download chapter
+PDF
+Recycling Requirements and Design for Environmental Compliance
+Jens Lienig, Hans Bruemmer
+Pages 193-218
+Download chapter
+PDF
+Appendix
+Jens Lienig, Hans Bruemmer
+Pages 219-236
+Download chapter
+PDF
+Back Matter
+Pages 237-241
+Download chapter
+PDF
+Back to top
+Authors and Affiliations
+Electrical and Computer Engineering, Dresden University of Technology, Dresden, Germany
+Jens Lienig
+Springe, Germany
+Hans Bruemmer
+About the authors
+Jens Lienig is the Director of the Institute of Electromechanical and Electronic Design at Dresden University of Technology, Germany
+Hans Bruemmer is retired, formerly professor at the University of Applied Sciences, Hannover, Germany.
+Accessibility Information
+Accessibility information for this book is coming soon. We're working to make it available as quickly as possible. Thank you for your patience.
+Bibliographic Information
+Book Title
+:
+Fundamentals of Electronic Systems Design
+Authors
+:
+Jens Lienig, Hans Bruemmer
+DOI
+:
+https://doi.org/10.1007/978-3-319-55840-0
+Publisher
+:
+Springer Cham
+eBook Packages
+:
+Engineering
+,
+Engineering (R0)
+Copyright Information
+:
+Springer Nature Switzerland AG 2017
+Hardcover ISBN
+:
+978-3-319-55839-4
+Published: 04 May 2017
+Softcover ISBN
+:
+978-3-319-85762-6
+Published: 25 July 2018
+eBook ISBN
+:
+978-3-319-55840-0
+Published: 25 April 2017
+Edition Number
+:
+1
+Number of Pages
+:
+XIII, 241
+Number of Illustrations
+:
+35 b/w illustrations, 114 illustrations in colour
+Topics
+:
+Circuits and Systems
+,
+Processor Architectures
+,
+Logic Design
+Keywords
+Embedded Systems Textbook
+VLSI Design Textbook
+Microsystems Design
+Microsystems Packaging
+System Level Design Textbook
+Publish with us
+Policies and ethics
+Back to top
+Buy print copy
+Softcover Book
+EUR 64.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 89.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

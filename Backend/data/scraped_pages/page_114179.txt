@@ -1,0 +1,296 @@
+https://openlibrary.org/books/OL26384970M
+It looks like you're offline.
+Donate
+♥
+English (en)
+العربية (ar)
+Čeština (cs)
+Deutsch (de)
+English (en)
+Español (es)
+Français (fr)
+हिंदी (hi)
+Hrvatski (hr)
+Italiano (it)
+Português (pt)
+Română (ro)
+Sardu (sc)
+తెలుగు (te)
+Українська (uk)
+中文 (zh)
+Filipino (tl)
+Overview
+View 15 Editions
+Details
+Reviews
+Lists
+Related Books
+An edition of
+Introduction to modern cryptography
+(2007)
+Introduction to modern cryptography - 2. edición
+by
+Jonathan Katz
+and
+Yehuda Lindell
+11
+Want to read
+1
+Currently reading
+1
+Have read
+Share
+×
+Close
+Facebook
+Twitter
+Pinterest
+Embed
+Copy URL
+QR Code
+Introduction to modern cryptography - 2. edic ...
+Jonathan Katz, Yehuda Lindell
+Introduction to modern cryptography - 2. edición
+×
+Close
+Preview Only
+Preview Book
+×
+Close
+✓
+Add to List
+Remove From Shelf
+Want to Read
+Currently Reading
+Already Read
+My Reading Lists:
+Use this Work
+Create a new list
+Create a new list
+×
+Close
+Name:
+Description:
+Create new list
+Cancel
+1
+2
+3
+4
+5
+Clear my rating
+Review
+Notes
+My Book Notes
+×
+Close
+My private notes about this edition:
+Delete Note
+Save Note
+Share
+×
+Close
+Facebook
+Twitter
+Pinterest
+Embed
+Copy URL
+QR Code
+11
+Want to read
+1
+Currently reading
+1
+Have read
+Review
+1
+2
+3
+4
+5
+Clear my rating
+Notes
+My Book Notes
+×
+Close
+My private notes about this edition:
+Delete Note
+Save Note
+Share
+×
+Close
+Facebook
+Twitter
+Pinterest
+Embed
+Copy URL
+QR Code
+Check nearby libraries
+WorldCat
+Buy this book
+Fetching prices
+Overview
+View 15 Editions
+Details
+Reviews
+Lists
+Related Books
+Last edited by
+ImportBot
+December 20, 2023 |
+History
+Edit
+An edition of
+Introduction to modern cryptography
+(2007)
+Introduction to modern cryptography - 2. edición
+by
+Jonathan Katz
+and
+Yehuda Lindell
+11
+Want to read
+1
+Currently reading
+1
+Have read
+Introduction to modern cryptography - 2. edición
+Edit
+Cryptography plays a key role in ensuring the privacy and integrity of data and the security of computer networks. Introduction to Modern Cryptography provides a rigorous yet accessible treatment of modern cryptography, with a focus on formal definitions, precise assumptions, and rigorous proofs.
+The authors introduce the core principles of modern cryptography, including the modern, computational approach to security that overcomes the limitations of perfect secrecy. An extensive treatment of private-key encryption and message authentication follows. The authors also illustrate design principles for block ciphers, such as the Data Encryption Standard (DES) and the Advanced Encryption Standard (AES), and present provably secure constructions of block ciphers from lower-level primitives. The second half of the book focuses on public-key cryptography, beginning with a self-contained introduction to the number theory needed to understand the RSA, Diffie-Hellman, El Gamal, and other cryptosystems. After exploring public-key encryption and digital signatures, the book concludes with a discussion of the random oracle model and its applications.
+Serving as a textbook, a reference, or for self-study, Introduction to Modern Cryptography presents the necessary tools to fully understand this fascinating subject.
+Publish Date
+2015
+Publisher
+CRC Press
+,
+CRC Press/Taylor & Francis
+Pages
+583
+Check nearby libraries
+WorldCat
+Buy this book
+Fetching prices
+Previews available in:
+English
+Subjects
+Computer security
+Cryptography
+Data security & data encryption
+Privacy & data protection
+Computers
+Computers - Computer Security
+Computer Books: General
+Security - General
+Computers / Security
+Combinatorics
+Operating Systems - General
+COMPUTERS / Operating Systems / General
+COMPUTERS / Security / Cryptography
+MATHEMATICS / Combinatorics
+Sécurité informatique
+Cryptographie
+COMPUTERS / Cryptography
+MATHEMATICS / General
+Kryptologie
+Computersicherheit
+Datensicherung
+Cryptografie
+Databescherming
+Computerbeveiliging
+0 Gesamtdarstellung
+IT-säkerhet
+Datakryptering
+Operating Systems
+General
+Security
+MATHEMATICS
+Qa76.9.a25 k36 2015
+005.8/2
+Com046000 com083000 mat036000
+Professional, career & trade -> computer science -> operating systems
+Mathematics & statistics -> post-calculus -> combinatorics
+Professional, career & trade -> computer science -> security
+Scec3530
+Scma103020
+Scma105010
+Mathematics & statistics -> mathematics -> mathematics general
+Qa76.9.a25 k36 2008
+005.8
+Showing 2 featured editions.
+View all 15 editions?
+Edition
+Availability
+1
+Introduction to modern cryptography - 2. edición
+2015, CRC Press, CRC Press/Taylor & Francis
+1466570261 9781466570269
+aaaa
+Preview Only
+2
+Introduction to modern cryptography: principles and protocols
+2007, CRC PRESS
+in English
+1584885513 9781584885511
+bbbb
+Read
+Listen
+Locate
+Add another edition?
+Book Details
+Classifications
+Library of Congress
+QA76.9.A25 K36 2015
+,
+QA76.9.A25K36 2014
+Edition Identifiers
+Open Library
+OL26384970M
+ISBN 13
+9781466570269
+LCCN
+2014039042
+OCLC/WorldCat
+893721520
+Wikidata
+Q29014817
+Work Identifiers
+Work ID
+OL508869W
+Source records
+Library of Congress
+MARC record
+Better World Books
+record
+marc_columbia
+MARC record
+marc_nuls
+MARC record
+Internet Archive
+item record
+ISBNdb
+Community Reviews (0)
+No community reviews have been submitted for this work.
++ Log in to add your community review
+Lists
+Loading Lists
+Loading carousel
+Failed to fetch carousel.
+Retry?
+Loading carousel
+Failed to fetch carousel.
+Retry?
+Download catalog record:
+RDF
+/
+JSON
+/
+OPDS
+|
+Wikipedia citation
+Wikipedia citation
+×
+Close
+Copy and paste this code into your Wikipedia page.
+Need help?
+{{cite book|author1=Jonathan Katz |author2=Yehuda Lindell |date=2015 |orig-date=2008 |title=Introduction to modern cryptography - 2. edición |url=https://archive.org/details/introductiontomo0000katz |publisher=CRC Press |isbn=978-1-4665-7026-9 |lccn=2014039042 |oclc=893721520 |ol=26384970M}}

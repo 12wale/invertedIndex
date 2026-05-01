@@ -1,0 +1,168 @@
+https://id.ndl.go.jp/auth/ndlna/00870420
+バイオインフォマティクス - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+バイオインフォマティクス
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+00870420
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+バイオインフォマティクス
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+バイオインフォマティクス
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Baioinfomatikusu
+同義語
+Variant Term(s)
+バイオインフォマティックス;
+生命情報学
+;
+生物情報学
+;
+生物情報科学
+;
+システム生物学
+;
+システムバイオロジー
+;
+Bioinformatics;
+Systems biology
+上位語
+Broader Term(s)
+生命科学
+下位語
+Narrower Term(s)
+メタボロミクス
+関連語
+Related Term(s)
+バイオテクノロジー
+;
+情報科学
+;
+遺伝子
+;
+ゲノム
+分類記号
+Classification Number(s)
+460
+(NDC10)
+;
+464
+(NDC10)
+;
+467.3
+(NDC10)
+;
+467.3
+(NDC9)
+;
+RA111
+(NDLC)
+;
+RA21
+(NDLC)
+;
+RA71
+(NDLC)
+関連リンク
+Related Links
+sh00003585
+(LCSH)
+;
+sh2008002926
+(LCSH)
+出典
+Sources
+バイオインフォマティクス / 美宅成樹, 榊佳之 編
+日本大百科全書 (20170609)
+作成日
+Date Created
+2002-04-01
+最終更新日
+Last Updated
+2021-05-21T09:49:24
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

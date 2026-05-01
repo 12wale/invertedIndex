@@ -1,0 +1,2 @@
+https://is.wikipedia.org/wiki/Ofurt%C3%B6lva
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

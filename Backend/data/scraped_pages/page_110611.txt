@@ -1,0 +1,77 @@
+https://doi.org/10.20965%2Fjrm.2003.p0588
+Top
+>
+JRM
+>  Robot Hand with Fingers Using Vibration-Type Ultrasonic Motors ...
+single-rb.php
+« previous
+next »
+JRM Vol.15 No.6 pp. 588-595
+(2003)
+doi: 10.20965/jrm.2003.p0588
+Paper:
+Views over last 60 days:
+3,806
+Robot Hand with Fingers Using Vibration-Type Ultrasonic Motors (Driving Characteristics)
+Kenji Nishibori
+*
+, Setsuya Kondo
+*
+, Hirohisa Obata
+**
+, and Shigeru Okuma
+***
+*
+Dept. of Mechanical System Engineering, Daido Institute of Technology, Minami-ku, Nagoya 457-8530, Japan
+**
+Asian Industry Co. Ltd., Kyowa-cho, Obu, Aichi 474-8588, Japan
+***
+Dept. of Information Electronics, Nagoya University, Chikusa-ku Nagoya 464-8603, Japan
+Received:
+May 30, 2003
+Accepted:
+November 17, 2003
+Published:
+December 20, 2003
+Keywords:
+ultrasonic motor, robot hand, actuator piezo-element, ultrasonic vibrator
+Abstract
+An ultrasonic motor is a promising actuator for robots since it has simple construction, high response, and high torque at low speed. This paper proposes a robot hand using vibrational ultrasonic motors, instead of moving elements, as fingers.  This robot hand with three fingers can simultaneously grasp and rotate a cylindrical body. The driving characteristics of the robot hand were examined experimentally under various conditions. It was confirmed that high torque was obtained when the optimum contact angle and contact force of the ultrasonic motors were used. The reduction of output torque is small even when the diameter of the rotational body deviates from the design value.
+PDF
+(4.1MB)
+Cite this article as:
+K.  Nishibori, S.  Kondo, H.  Obata, and S.  Okuma, “Robot Hand with Fingers Using Vibration-Type Ultrasonic Motors (Driving Characteristics),”
+J. Robot. Mechatron.
+, Vol.15 No.6, pp. 588-595, 2003.
+Data files:
+BIB TEX
+(BibDesk, LaTeX)
+RIS
+(EndNote, Reference Manager, etc)
+TEXT
+This article is published under a
+Creative Commons Attribution-NoDerivatives 4.0 Internationa License.
+Copyright© 2003 by Fuji Technology Press Ltd. and Japan Society of Mechanical Engineers. All right reserved.
+Search articles
+JRM
+IJAT
+JACIII
+JDR
+Advanced Search
+Search Hints
+For more detail ->
+"Search Guide"
+Title/Abstract
+split by blank space or enclose in double quotation marks
+Keyword/Author/Affiliation
+/Reference
+no split by blank space
+one search term per fields
+Search will perform partial matching.
+Most Viewed Abstracts
+are now shown on
+“
+Most Viewed Abstracts” page
+*This site is desgined based on HTML5 and CSS3 for modern browsers, e.g. Chrome, Firefox, Safari, Edge, Opera.
+Last updated on Apr. 28, 2026
+上にスクロール

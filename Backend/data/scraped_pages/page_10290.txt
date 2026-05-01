@@ -1,0 +1,33 @@
+https://www.w3schools.com/react/showreact.asp?filename=demo_default
+W3Schools Tryit Editor
+Get your
+own React
+server
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+main.jsx
+index.html
+import { createRoot } from 'react-dom/client';
+function Hello() {
+return (
+<h1>Hello World!</h1>
+);
+}
+createRoot(document.getElementById('root')).render(
+<Hello />
+);
+<!doctype html>
+<html lang="en">
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
+⬤
+⬤
+⬤
+localhost:5173

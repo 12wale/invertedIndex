@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Petri
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

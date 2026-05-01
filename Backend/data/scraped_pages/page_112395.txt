@@ -1,0 +1,280 @@
+https://www.computerworld.com/article/2509182/sgi--intel-plan-to-speed-supercomputers-500-times-by-2018.html
+Topics
+Close
+Analytics
+Android
+Apple
+Artificial Intelligence
+Augmented Reality
+Careers
+Cloud Computing
+Collaboration Software
+Computers and Peripherals
+Data Center
+Emerging Technology
+Enterprise Applications
+Enterprise Buyer’s Guides
+Generative AI
+Hybrid and Remote Work
+Industry
+IT Leadership
+IT Management
+IT Operations
+Mobile
+Networking
+Office Suites
+Operating Systems
+Productivity Software
+Security
+Vendors and Providers
+Windows
+Search
+US
+-
+EN
+Topics
+News
+Features
+Opinion
+How-To
+Videos
+Blogs
+Buyer’s Guides
+BrandPosts
+Podcasts
+Events
+Newsletters
+Resources
+Topics
+Topics
+Analytics
+Android
+Apple
+Artificial Intelligence
+Augmented Reality
+Careers
+Cloud Computing
+Collaboration Software
+Computers and Peripherals
+Data Center
+Emerging Technology
+Enterprise Applications
+Enterprise Buyer’s Guides
+Generative AI
+Hybrid and Remote Work
+Industry
+IT Leadership
+IT Management
+IT Operations
+Mobile
+Networking
+Office Suites
+Operating Systems
+Productivity Software
+Security
+Vendors and Providers
+Windows
+Americas
+United States
+Asia
+India
+Korea (대한민국)
+Europe
+Germany (Deutschland)
+Netherlands
+Poland (Polska)
+Spain (España)
+Sweden (Sverige)
+United Kingdom
+Oceania
+Australia
+New Zealand
+Home
+Blogs
+Windows Into The Future
+by
+Rob Enderle
+Contributor
+Intel brings AI to the PC and could redefine the desktop
+opinion
+Sep 22, 2023
+4 mins
+Artificial intelligence is going to rapidly and dramatically change what we can do with computers and other office technology. Just ask Intel.
+Credit: 															amperespy44 / Shutterstock
+Disclosure: Intel is a client of the author.
+At
+Intel’s Innovation conference
+this past week, the company highlighted the next generation of Windows PCs, clearly anticipating
+Microsoft’s genAI Copilot tool
+, which can write documents for you, create presentations from comments, and automate much of what annoys everyone about Outlook. Intel offered up a number of interesting scenarios about this new class of hardware — due in December — that has the potential to transform work and entertainment.
+Intel CEO Pat Gelsinger and Rich Uhlig, director of Intel Labs, had a lot to point to at the event.
+AI and education (in China)
+While there might be issues with this in the US, given the sensitivity here about educational content, Rich Uhlig highlighted a project in China that uses Intel’s new AI technology. It’s an AI-driven touchscreen display that has a camera and can capture the interaction between teachers and students. As AI-based tools learn what works and what doesn’t, it can help coach educators on best practices and build up the capability to work autonomously to tutor or mentor kids. As it is here in the US, teachers are spread thinly in China, so students often don’t get the personal attention they need for the best education.
+Automation could create
+AI-driven mentors
+that not only help children one-on-one but can also help teachers become better at their jobs and more effective. This could also be useful in occupational training and even post-hire training for new employees by reducing the load on workers who would rather be doing their job instead of training someone else to do it.
+This could have broad applications for training that don’t exist today.
+Dealing with sound-challenged environments
+Gelsinger, who is hearing impaired, he presented new AI-driven hearing aid technology that goes beyond hearing aids and can adapt, based on conditions. For instance, if you are in a Zoom meeting, it would pull audio from Zoom and block out ambient noise. If someone approached, the user could block the Zoom audio and switch to local sound — all the while automatically transcribing the meeting so the user doesn’t fall behind. It would also do real-time translation, which goes beyond useful in actually understanding what people are saying when you don’t speak their language.
+A future capability that already exists in a product coming to market involves optimizing the sounds in a noisy environment. I’d find this useful because I have a really tough time hearing someone in an acoustically challenged venue. I used to work in construction, and this would have been a godsend by preventing some avoidable injuries.
+AI and entertainment
+When I travel, I like to watch videos and listen to music. Gelsinger demonstrated how AI tools could create unique content tailored to each individual user. For instance, if you like Taylor Swift’s sound but are tired of her lyrics about ex-boyfriends, AI could create a song that sounds like her but with lyrics on some other topic. (He also showed how this could also be done with images and eventually videos.)
+I also read when I travel, and not only does this suggest that generative AI could draft a book or story that better fit my mood, but it could also create background music consistent with the book I’m reading.
+These are just some of the innovations to bubble up at Intel this year. Intel, for instance, also introduced AI tools that could choose clothing online that both fit and better match your color and style. The company is on a surprisingly rapid cadence for this new technology to roll out by the end of this year. Assuming it  stays on track and hits its projected milestones, PCs are going to get a lot smarter. By the end of the decade, they’ll be doing much of the work for us.
+End note: As I was writing this, I came across an AI-created image of “Mrs. Spock.” There are some things AI will create that we’ll want to unsee. That, too, is the nature of progress.
+Generative AI
+Intel
+Computers and Peripherals
+Related content
+Enterprises need to think beyond GPUs for agentic AI, analysts say
+By Agam Shah
+Apr 28, 2026
+4 mins
+Apple may be the only laptop vendor to grow in 2026
+By Jonny Evans
+Apr 23, 2026
+4 mins
+Global RAM shortage appears set to continue through 2027
+By Viktor Eriksson
+Apr 20, 2026
+1 min
+Is this where Apple Silicon will be in 5 years?
+By Jonny Evans
+Apr 20, 2026
+5 mins
+Other Sections
+Podcasts
+Videos
+Resources
+Events
+SUBSCRIBE TO OUR NEWSLETTER
+From our editors straight to your inbox
+Get started by entering your email address below.
+Please enter a valid email address
+Subscribe
+by
+Rob Enderle
+Contributor
+Follow Rob Enderle on X
+Follow Rob Enderle on Facebook
+Follow Rob Enderle on LinkedIn
+Rob Enderle is president and principal analyst of the
+Enderle Group
+, a forward looking emerging technology advisory firm. With more than 25 years’ experience in emerging technologies, he provides regional and global companies with guidance in how to better target customer needs with new and existing products; create new business opportunities; anticipate technology changes; select vendors and products; and identify best marketing strategies and tactics.
+In addition to IDG, Rob currently writes for
+USA Herald
+,
+TechNewsWorld
+,
+IT Business Edge
+,
+TechSpective
+,
+TMCnet
+and
+TGdaily
+. Rob trained as a TV anchor and appears regularly on Compass Radio Networks, WOC, CNBC, NPR, and Fox Business.
+Before founding the Enderle Group, Rob was the Senior Research Fellow for Forrester Research and the Giga Information Group. While there he worked for and with companies like Microsoft, HP, IBM, Dell, Toshiba, Gateway, Sony, USAA, Texas Instruments, AMD, Intel, Credit Suisse First Boston, GM, Ford, and Siemens.
+Before Giga, Rob was with Dataquest covering client/server software, where he became one of the most widely publicized technology analysts in the world and was an anchor for CNET. Before Dataquest, Rob worked in IBM’s executive resource program, where he managed or reviewed projects and people in Finance, Internal Audit, Competitive Analysis, Marketing, Security, and Planning.
+Rob holds an AA in Merchandising, a BS in Business, and an MBA, and he sits on the advisory councils for a variety of technology companies.
+Rob’s hobbies include sporting clays, PC modding, science fiction, home automation, and computer gaming.
+The opinions expressed in this blog are those of Rob Enderle and do not necessarily represent those of IDG Communications, Inc., its parent, subsidiary or affiliated companies.
+More from this author
+opinion
+Extended-reality employee training — a beginning for robotic onboarding?
+Oct 19, 2023
+4 mins
+opinion
+Why we need to focus AI on relationships
+Oct 12, 2023
+5 mins
+opinion
+Poly and Nureva make big hybrid conference rooms work at Zoomtopia
+Oct 6, 2023
+5 mins
+opinion
+Wi-Fi 7 could make thin clients much more viable
+Sep 28, 2023
+4 mins
+opinion
+Does Apple’s double-tap gesture solve the mobile/human interface problem?
+Sep 14, 2023
+5 mins
+opinion
+The Donald Trump deep fake ‘interview’ and the problem with avatars
+Sep 8, 2023
+4 mins
+opinion
+Pew Research finds a big problem with AI: People don’t trust it
+Aug 31, 2023
+4 mins
+opinion
+The Republican debate and ChatGPT — room for gen AI in politics?
+Aug 25, 2023
+5 mins
+Show me more
+Popular
+Articles
+Podcasts
+Videos
+opinion
+Apple will be behind on AI — until it isn’t
+By Jonny Evans
+Apr 29, 2026
+5 mins
+Apple
+Siri
+Voice Assistants
+news
+EU lawmakers fail to agree on watered-down AI Act, talks pushed to May
+By Gyana Swain
+Apr 29, 2026
+5 mins
+Artificial Intelligence
+Government
+Laws and Regulations
+tip
+Android reminders, reinvented
+By JR Raphael
+Apr 29, 2026
+11 mins
+Android
+Mobile
+Mobile Apps
+podcast
+RAM Shortage, Teams Impersonation, LinkedIn Crosscheck AI Testing | Ep. 77
+By Arnold Davick
+Apr 29, 2026
+2 mins
+Artificial Intelligence
+podcast
+Windows 365 Discounts, Claude Opus, Zuckerberg AI CEO | Ep. 75
+By Arnold Davick
+Apr 23, 2026
+2 mins
+Artificial Intelligence
+podcast
+Microsoft Copilot, OpenAI Spending, France Linux Government Shift | Ep. 74
+By Arnold Davick
+Apr 22, 2026
+2 mins
+Artificial Intelligence
+video
+RAM Shortage, Teams Impersonation, LinkedIn Crosscheck AI Testing | Ep. 77
+By Arnold Davick
+Apr 29, 2026
+2 mins
+Artificial Intelligence
+video
+AI starts to reshape how scientific discovery happens
+Apr 28, 2026
+47 mins
+Education Industry
+Generative AI
+Science Industry
+video
+Windows 365 Discounts, Claude Opus, Zuckerberg AI CEO | Ep. 75
+By Arnold Davick
+Apr 23, 2026
+2 mins
+Artificial Intelligence

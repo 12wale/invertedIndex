@@ -1,0 +1,302 @@
+https://web.archive.org/web/20120120135135/http://www.pcworld.com/article/137881/uk_data_encryption_disclosure_law_takes_effect.html
+UK Data Encryption Disclosure Law Takes Effect | PCWorld
+foo
+News
+Reviews
+How-To's
+Downloads
+Shop & Compare
+Apps
+Business Center
+Trending:
+Phones
+|
+Tablets
+|
+Games
+|
+Web
+|
+Laptops
+|
+Security
+|
+Legal
+|
+Social Media
+|
+Printers
+|
+Windows
+|
+MORE
+MAGAZINE
+Subscribe & Get a Bonus CD
+Digital Edition
+Customer Service
+Show More
+Hi
+My Account
+Minimize
+Hi
+My Account
+|
+Newsletters
+| Add Connections
+Sign in with
+or
+Create a New Account
+.
+Follow us on:
+PCWorld
+»
+Tech Industry
+Recommend:
+0 Comments
+Print
+UK Data Encryption Disclosure Law Takes Effect
+By
+Jeremy Kirk
+,
+IDG News
+British law enforcement gained new powers on Monday to compel individuals and businesses to decrypt data wanted by authorities for investigations.
+The measure is in the third part of the Regulation of Investigatory Powers Act (RIPA), legislation passed in 2000 by the U.K. Parliament to give law enforcement new investigation powers with respect to evolving communication technologies.
+The government contends law enforcement more frequently encounters encrypted data, which delays investigations. But RIPA Part III wasn't activated when the act was passed due to the less prevalent use of encryption.
+But as of Monday, those served with a "Section 49" notice have to either make decryption keys available or put the data in an intelligible form for authorities. Failure to comply could mean a prison sentence of up to two years for cases not involving national security or five years for those that do.
+A Section 49 request must first be approved by a judicial authority, chief of police, the customs and excise commissioner or a person ranking higher than a brigadier or equivalent. Authorities can also  mandate that the recipient of a Section 49 request not tell anyone except their lawyer that they have received it.
+Critics countered RIPA Part III could put corporate data at risk if mishandled by government officials, although the government wrote a code of practice concerning the handling of encryption keys.
+Spy Blog, a Web site that comments on privacy and data security issues, called on the government to publish regular statistics on the number of Section 49 notices served. The site further
+called for feedback
+from organizations served with notices.
+The U.K. Home Office addresses only one specific type of device and technology in its published
+guidance on RIPA Part III
+: the BlackBerry, the omnipresent handheld for business people.
+E-mails sent to a BlackBerry are decrypted on the device, meaning neither Research in Motion Ltd., the BlackBerry's manufacturer, nor the wireless operator handling the data transfer are privy to the encryption keys, the Home Office guidance said.
+If investigators want encrypted data, they will have to go directly to the device owner, the Home Office said. Also, RIPA Part III only applies to data stored in the U.K., so encrypted data that transited through the U.K. would not fall under the legislation.
+See more like this:
+data encryption
+,
+law
+,
+uk
+,
+data disclosure
+Would you recommend this story?
+YES
+NO
+Recommend:
+0 Comments
+Print
+Comments
+Leave a comment
+Submit Comment
+Once you click submit you will be asked to sign in or register an account if you are not already a member.
+Posting comment ...
+Sort by:
+Oldest First
+|
+Newest First
+|
+Most Recommended
+Resorting
+Show More Comments
+Trade in your old printer & save! A new Xerox ColorQube® can increase print quality and reduce costs. Start saving today.
+Dreaming of $25,000?
+Make your dreams come true with $25k or your choice of hundreds of prizes.
+Enter sweepstakes.
+Stellar Tech Deals
+Don't miss out on great deals from around the web.
+Subscribe to the Bargain Bulletin
+Lenovo Laptop Deals
+ThinkPad Edge E420
+Lenovo Style in an Affordable Package
+Buy now direct from Lenovo
+ThinkPad X220
+Fast and light, with great input ergonomics and battery life, this powerhouse ultraportable is best-of-breed.
+Buy now direct from Lenovo
+ThinkPad X120e
+One of the best netbooks ever, X120e has the best netbook keyboard ever--nothing else comes close
+Buy now direct from Lenovo
+Similar Articles:
+AntiSec Hackers Steal, Post Police Data
+Why GlobalSign Made the Right Move to Suspend New Certificates
+British Police Nab Men Believed Linked to HBGary Data Breach
+FAQ: Will Your ISP Protect Your Privacy?
+Businesses More Concerned With Reputation Than Fines
+California's Proposed Online Privacy Act Faces Stiff Opposition
+Is Smartphone Security Good Enough?
+Best Prices on Printers
+Most Popular
+All Categories
+Envy 114 All-in-One Inkjet Printer
+$179.95 and up
+See All Prices
+Artisan 725 Wireless All-In-One Inkjet Printer
+$99.99 and up
+See All Prices
+Stylus NX430 Inkjet Multifunction Printer - Color - Plain Paper Print - Desktop
+$49.99 and up
+See All Prices
+Photosmart 5510 B111A All-in-One Inkjet Printer (22 PPM, 4800x1200 DPI, Color, PC/Mac)
+$69.99 and up
+See All Prices
+See all Best Prices on Printers »
+See also:
+Best Prices on Laptops
+,
+Best Prices on TVs
+,
+Best Prices on Cameras
+,
+Best Prices on LCD Monitors
+Laptops
+Under $500
+$500 to $1000
+$1000 to $2000
+$2000 to $3000
+Over $3000
+Desktops
+Under $500
+$500 to $1000
+$1000 to $2000
+Over $2000
+Printers
+Inkjet
+B&W Laser
+Color Laser
+Portable Audio
+MP3 Players
+Accessories
+Digital Cameras
+Cameras
+Lenses
+Accessories
+Software
+Design & Multimedia
+Business Productivity
+Utilities
+Operating Systems
+Monitors
+18 to 19 Inches
+20 to 21 Inches
+21 Inches & Up
+Camcorders
+Camcorders
+Batteries & Power
+Bags & Cases
+Televisions
+Plasma & LCD
+Projection
+TV Accessories & Mounts
+Storage
+Hard Drives
+Flash Memory
+DVD-ROM/DVD Writers
+12 Criteria for Selecting the Best ERP System Replacement
+An ERP system is your information backbone and reaches into all areas of your business and value chain. Replacing it can open unlimited business opportunities. This white paper explains the 12 criteria that allow you to identify and select the solution that will meet these expectations.
+Leveraging Social Computing Technologies for ERP Applications
+This white paper details how Web 2.0 technologies support business strategies by improving efficiency, productivity, and collaboration.
+Subscribe to the Daily Technology News Newsletter
+- 7 days a week
+See All Newsletters »
+Today's Special Offers
+Editors' Picks
+How Many Calories Did You Burn Today?  Nike's New FuelBand Shows You
+Facebook Announces 60+ New Apps for 'Timeline'
+Can Anyone Beat Apple at Its Own Game?
+How to Defend Your Android Phone From Annoying Mobile Ads
+AT&T's New Data Plans: What You Need to Know
+With Yang Out, Big Changes Coming to Yahoo?
+Don't Tell the Boss: You Tweet from Work Like a Maniac
+How to Remove Preinstalled Software From Your New PC
+George Lucas Retires From Star Wars
+Best Tablet at CES: Toshiba's Excite X10
+SOPA and PIPA: Just the Facts
+Sponsor: SOPA Markup Hearing to Resume in February
+Home
+Products
+Android App Reviews
+iPhone App Reviews
+Business Center
+Cameras
+Camcorders
+Cell Phones & PDAs
+Consumer Advice
+Desktop PCs
+E-Readers
+Gadgets
+Gaming
+HDTV
+Home Theater
+Laptops
+Macs & iPods
+Monitors
+Printers
+Software
+Spyware & Security
+Storage
+Tablets
+Tech Industry
+Tech Events
+Upgrading
+Windows
+Network Sites
+PCWorld Business Center
+Search for Tech Jobs
+Careers at IDG
+Macworld
+MacUser
+Mac OS X Hints
+iPhone Central
+About PCWorld
+About Us
+Ad Choices
+Advertise
+PCWorld Content Works
+Terms of Service Agreement
+Privacy Policy
+Site Map
+Resources
+Newsletters
+FAQ
+Contact Us
+RSS Feeds
+Magazine Customer Service
+Community Standards
+Visit other IDG sites:
+Select One
+CIO
+Computerworld
+IDG Connect
+CSO
+DEMO
+GamePro
+Games.net
+InfoWorld
+ITworld
+JavaWorld
+Macworld
+MacUser
+Network World
+PC World
+The Industry Standard
+IDG Knowledge Hub
+IDG TechNetwork
+IDG International Sites
+© 1998-2012, PCWorld Communications, Inc.
+Name
+City
+Address 1
+State
+Zip
+Address 2
+E-mail (optional)
+Click Here
+Canadian Residents
+|
+Foreign Residents
+|
+Gift Subscriptions
+Customer Service
+|
+Privacy Policy

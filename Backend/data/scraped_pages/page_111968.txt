@@ -1,0 +1,709 @@
+https://web.archive.org/web/20130511015040/http://online.wsj.com/article/SB10001424052970203674704574332522805119180.html
+Personal Technology: Walter S. Mossberg Reviews the New Toshiba NB205-N310n Netbook - WSJ.com
+Updated Privacy Policy »
+WSJ India
+WSJ India
+Facebook
+Twitter
+WSJ Live
+WSJ Live
+MarketWatch
+MarketWatch
+Barron's
+Barron's
+AllThingsDigital
+AllThingsDigital
+Factiva
+Factiva
+Risk
+Risk
+More
+DJ X - Invitation Only
+New Portfolio
+BigCharts
+Financial News
+Professor Journal
+SmartMoney
+Student Journal
+Virtual Stock Exchange
+WSJ Classifieds
+WSJ Classroom
+WSJ Radio
+WSJ Wine
+SEARCH
+<div>
+<div class="acHeadline hidden">
+</div>
+<div class="dropdownContainerClass">
+<div class="suggestionblock hidden" templatetype="C1">
+<ul role="listbox" class="">
+<li role="menuitem" class="hdrSearchListName">
+headline
+</li>
+<li role="menuitem" class="lineItem">
+<a class="searchResult" href="javascript:void(0);">
+<span class="searchTerm">gold</span>man
+</a>
+</li>
+</ul>
+</div>
+<div class="suggestionblock hidden" templatetype="C3">
+<ul role="listbox" class="hdrSearchListComp">
+<li role="menuitem" class="hdrSearchListName">
+Companies
+</li>
+<li role="menuitem" class="lineItem">
+<a class="searchResult" href="javascript:void(0);">
+<div class="searchListCompTicker">
+<span class="searchTerm">GOLD</span>
+</div>
+<div class="searchListCompName">
+Ran
+<span class="searchTerm">gold</span> Resources Ltd. ADS
+</div>
+<div class="searchListCompMarkets">
+U.S.
+</div>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="acFooter hidden">
+<ul role="listbox" class="hdrSearchListSearch">
+<li role="menuitem" class="">
+<a class="footer" href="#">View All Search Results »</a>
+</li>
+</ul>
+</div>
+<div id="SearchSponsorBox" class="sponsorBox"></div>
+</div>
+Subscribe
+Log In
+India Edition
+U.S.
+Asia
+Europe
+América Latina
+Brasil
+中文-简体
+(China)
+Deutschland
+India
+Indonesia
+日本
+(Japan)
+한국
+(Korea)
+Türkiye
+Home
+World
+» More
+World
+» More
+Loading…
+Asia
+» More
+Asia
+» More
+Loading…
+China
+» More
+China
+» More
+Loading…
+India
+» More
+India
+» More
+Loading…
+Japan
+» More
+Japan
+» More
+Loading…
+SE Asia
+» More
+SE Asia
+» More
+Loading…
+Business
+» More
+Business
+» More
+Loading…
+Markets
+» More
+Markets
+» More
+Loading…
+Tech
+» More
+Tech
+» More
+Loading…
+Life & Style
+» More
+Life & Style
+» More
+Loading…
+Real Estate
+» More
+Real Estate
+» More
+Loading…
+Jobs
+» More
+Jobs
+» More
+Loading…
+Opinion
+» More
+Opinion
+» More
+Loading…
+Digits
+Personal Technology
+All Things Digital
+What They Know
+The Mossberg Solutions
+close
+Email This
+Recipient's Email Address
+(Separate multiple address with commas)
+Your Email Address
+Message
+(Optional)
+Send me a copy
+or
+Cancel
+close
+Thank You
+Your email has been sent.
+close
+Error.
+An error has occured and your email has not been sent.
+Please
+try again
+.
+• Invalid email address.
+• You can't enter more than 20 emails.
+• Seperate multiple addresses with Commas.
+• Must enter an email address.
+• You must enter the verification code below to send.
+• Invalid entry: Please type the verification code again.
+Dow Jones Reprints: This copy is for your personal, non-commercial use only. To order presentation-ready copies for distribution to your colleagues, clients or customers, use the Order Reprints tool at the bottom of any article or visit
+www.djreprints.com
+See a sample reprint in PDF format.
+Order a reprint of this article now
+PERSONAL TECHNOLOGY
+August 6, 2009
+New Netbook Offers Long Battery Life and Room to Type
+By WALTER S. MOSSBERG
+Like this columnist
+Article
+Video
+Comments
+more in
+Tech
+|
+Find New $LINKTEXTFIND$
+»
+smaller
+Larger
+The brightest spot for Windows PC makers in this awful economy has been the relatively new category of small, light, minimalist and cheap laptops called netbooks.
+But there are some significant compromises for consumers who rely on netbooks, which typically sell for between $300 and $500, have screens of 8” or 10,” and weigh under three pounds.
+Mossberg Reviews Toshiba's First Netbook
+5:00
+Toshiba introduces a new netbook in the American market, which comes with the best keyboard Walt Mossberg has seen on a net book. The netbook also boasts a large, responsive touch pad and an impressive battery life.
+Because their screens are not only small, but also tend to offer low resolution, they can’t show as much of a Web page, or document, as a normal laptop screen, so a lot of scrolling is required. Many have cramped, flimsy-feeling keyboards, and undersized touchpads with small, stiff buttons. And many have lousy battery life.
+I’ve been testing a new netbook from Toshiba, the last major Windows brand to join the category in the U.S., but a company with long experience in making diminutive, albeit far costlier, laptops. And this new $400 Toshiba, inelegantly called the NB205-N310, stands out for solving some of these common netbook problems, including offering the best netbook keyboard I’ve tested.
+The Toshiba shares most of the characteristics of competing netbooks. It has a 10” screen; uses the low-power Intel Atom processor; sports a 160-gigabyte hard disk; and has a built-in Webcam. Like almost all netbooks, it runs the aging but familiar Windows XP Home operating system. Its one gigabyte of memory is sub-par for a standard laptop, but generous for a netbook. It has a decent complement of ports and connectors, including three USB ports, one of which can charge accessories like cellphones even while the PC is in sleep mode.
+While not the smallest or lightest competitor on the shelf, the new Toshiba’s overall dimensions qualify it as a true netbook: it weighs 2.9 pounds, and is 10.4 inches wide, 7.6 inches deep, and an inch thick at its thinnest point. It fits nicely on the tray in a coach plane seat, and comes in a variety of colors.
+But this machine breaks from the pack in several areas. First, it has by far the best keyboard I’ve seen in a netbook. The keyboard design resembles that on Apple’s MacBook Pro laptops —big, raised keys with lots of room in between, and good vertical movement. The space bar, and the “Enter” and “Backspace” keys are wide, and there are even dedicated “Page Up” and “Page Down” keys.
+My only major gripe with this keyboard was a baffling decision to shrink the Tab key, which is heavily used to navigate forms on Web pages, to less than half the size of a normal letter key. It is so small I kept hitting the adjacent “Q” key until I got used to it. But, otherwise, this is a great netbook keyboard.
+The company offers a model of the NB205 with a flat keyboard for $50 less, but I think the extra $50 is worth it.
+The Toshiba’s second big plus is its touchpad and buttons. The pad itself is much roomier and easier to use than on any other netbook I’ve tested, a crucial benefit given that its typical low-resolution netbook screen, while bright and crisp, forces you to scroll a lot. (There’s a button that can zoom out, but I found it clumsy to use.) And the twin buttons, in stark contrast to those on many netbooks, are large and very responsive.
+Toshiba
+The Toshiba NB205-N310
+Mossberg’s Mailbox
+Requirements for Windows 7
+The third big plus on this new netbook is battery life, which I found to be outstanding. This model comes standard with one of those protruding, six-cell batteries, though it doesn’t stick out as far as some I’ve seen. Toshiba claims you can get up to an impressive nine hours and five minutes of life between charges. (There’s a $330 model with a battery Toshiba claims lasts just 3.5 hours.)
+In my standard battery test, where I turn off all power-saving features, crank up the screen to full brightness, leave on the Wi-Fi, and play music continuously, the Toshiba NB205-N310 lasted a whopping six hours and 32 minutes. That means you would likely top eight hours, and maybe approach Toshiba’s claim, in a more normal usage pattern.
+The machine properly handled a variety of common programs I tested, including Microsoft Office, Firefox, iTunes, Picasa and the TweetDeck program for using Twitter.
+But there were some drawbacks. One was performance. Streaming of Web videos stuttered a bit more often than I would have liked. Wi-Fi speed was noticeably less than what I get on a standard Windows laptop.
+Startup and reboot speeds were very slow. With one Word document open, two Web sites open in Firefox and iTunes playing a song, it took the Toshiba over two minutes to reboot, compared to about a minute and a half on my last-generation Acer Aspire One netbook running the same things. Starting up cold also took about 30 seconds longer than on the Acer.
+This may be because Toshiba has loaded the machine with software many people won’t use, including the Skype communications program and a networking utility that duplicates some of Windows’ built-in functions. Also, the speakers are feeble, even for a netbook.
+Still, Toshiba has advanced the netbook category in key respects.
+Find all of Walt Mossberg’s columns and videos online, free, at the All Things Digital Web site,
+walt.allthingsd.com
+. Email him at
+mossberg@wsj.com
+.
+Copyright 2012 Dow Jones & Company, Inc. All Rights Reserved
+This copy is for your personal, non-commercial use only. Distribution and use of this material are governed by our
+Subscriber Agreement
+and by copyright law. For non-personal use or to order multiple copies, please contact Dow Jones Reprints at 1-800-843-0008 or visit
+www.djreprints.com
+Join the discussion
+More In
+Tech »
+Subscriber Content
+Read Preview
+Fracking bringt neues Leben              in ein Wüstennest
+Russland liefert weiter Flugabwehrtechnik an Syrien
+Überlebende nach Fabrikeinsturz in Bangladesch gefunden
+close
+Email This
+Recipient's Email Address
+(Separate multiple address with commas)
+Your Email Address
+Message
+(Optional)
+Send me a copy
+or
+Cancel
+close
+Thank You
+Your email has been sent.
+close
+Error.
+An error has occured and your email has not been sent.
+Please
+try again
+.
+• Invalid email address.
+• You can't enter more than 20 emails.
+• Seperate multiple addresses with Commas.
+• Must enter an email address.
+• You must enter the verification code below to send.
+• Invalid entry: Please type the verification code again.
+Back To
+Voltar ao
+Back To
+MSN Money Homepage
+MSN Money Investing
+Available to WSJ.com Subscribers
+Subscriber Content
+Read Preview
+Proxy Wars Put Money Managers on the Hot Seat
+Companies are going to unusual lengths to woo money managers ahead of annual shareholder meetings.
+Subscriber Content
+Read Preview
+Hess Chairman Cedes Title
+Hess Corp. moved to curb the power of CEO John Hess, saying Friday he will soon step down as chairman—an announcement that came days before shareholders decide on the board's makeup in a bitterly fought proxy battle.
+Subscriber Content
+Read Preview
+Fed Maps Exit From Stimulus
+Fed officials have mapped out a strategy for winding down an unprecedented $85 billion-a-month bond-buying program meant to spur the economy—an effort to preserve flexibility and manage highly unpredictable market expectations.
+Subscriber Content
+Read Preview
+How the Rich Play the Market
+Most Popular in India
+A  Cry From the Ruins: 'Sir, Please Help Me!'
+America's Cup Team Feared Capsizing
+Kirk McDonald: Sorry, College Grads, I Probably Won't Hire You
+Rescued but Medically Still at Risk
+Fed Maps Exit From Stimulus
+From the HomePage
+Democracy Is on Ballot in Pakistan
+The election here on Saturday is a fiercely contested three-way race that looks poised to solidify the nuclear-armed nation's transition to democracy even as it could further dent fragile relations with the U.S.
+Subscriber Content
+Read Preview
+In U.S., Pakistanis Eye Election Back Home
+As Pakistan votes Saturday, few are watching with the apprehension felt by hundreds of thousands of Pakistanis in America.
+Subscriber Content
+Read Preview
+Dynasties Shape Course of Pakistan Election
+Politics in Pakistan is often a family business, with parties revolving around charismatic leaders and their offspring—a legacy that could have a significant impact on the outcome of Saturday's election.
+Subscriber Content
+Read Preview
+Pakistani Candidates Easily Hop Parties
+Political party machines are weak in Pakistan, but candidates from political clans stand a good chance of getting voted into office regardless of which party supports them.
+Recent Columns
+An Old Start to a New Windows
+Walt Mossberg: Spring Laptop Guide
+Galaxy S 4 Is a Good, Not Great, Step Up
+About Walt Mossberg
+Walt Mossberg is the author and creator of the weekly Personal Technology column in The Wall Street Journal, which has appeared every Thursday since 1991. The goal of the column is "to take the consumer's side in the struggle to master the machine, to deliver a weekly dose of useful information in plain English, but in a way that never condescends to our readers just because they can't tell one chip from another."
+Mr. Mossberg has written and now edits the Mossberg Solution, which premiered April 9, 2002, and writes Mossberg's Mailbox. He is also the co-producer of the prestigious annual D Conference, and the co-editor of the
+AllThingsDigital
+web site. On television, Mr. Mossberg appears frequently as a technology commentator for the Fox Business network.
+Mr. Mossberg has been a reporter and editor at the Journal since 1970. He is based in the Journal's Washington, D.C., office, where he spent 18 years covering national and international affairs before turning his attention to technology.
+More in Tech
+ESPN May Subsidize Wireless-Data Plans
+Icahn's Alternative Offer: Oust Michael Dell
+Sprint's Clearwire Bid Gets Mixed Reviews
+Ahead of I/O, Google Wallet Drops Plans to Introduce a Physical Card
+How Is Facebook Home  Doing?
+Trending Now
+What's This?
+Close
+Trending content on WSJ.com, based on Facebook, Twitter and email shares, page views and comments.
+1
+Opinion: Sorry, College Grads, I Probably Won't Hire You
+Twitter
+Facebook
+Email
+Comments
+2
+After 16 Days, a Cry From the Ruins: 'Sir, Please Help Me!'
+Twitter
+Facebook
+Email
+Comments
+3
+Opinion: Harrison H. Schmitt and William Happer: In Defense…
+Twitter
+Facebook
+Email
+Comments
+4
+Amazon Is Developing Smartphone With 3-D Screen
+Twitter
+Facebook
+Email
+Comments
+5
+Shrinking Budget Forces Army Into New Battlefield
+Twitter
+Facebook
+Email
+Comments
+Show 5 More
+6
+Malaysian Premier Seeks Unity With Plan to Bolster Economy
+Twitter
+Facebook
+Email
+Comments
+7
+The New Luxury Kids' Rooms
+Twitter
+Facebook
+Email
+Comments
+8
+India Car Sales Fall for Sixth Straight Month
+Twitter
+Facebook
+Email
+Comments
+9
+Gunmen Raid Rally, Seize Son Of Ex-PM
+Twitter
+Facebook
+Email
+Comments
+10
+Will Health-Care Law Beget Entrepreneurs?
+Twitter
+Facebook
+Email
+Comments
+Show Less
+Editors' Picks
+Dan Ariely on House Sales, Netflix
+Weekend Confidential: Jack Ma of Alibaba
+Rumsfeld's Rules for Successful Meetings
+Subscriber Content
+Read Preview
+Fresh-Cut Flowers, Shipped by Sea?
+Now Playing
+Article Excerpt
+BY WALTER S. MOSSBERG
+The brightest spot for Windows PC makers in this awful economy has been the relatively new category of small, light, minimalist and cheap laptops called netbooks.
+But there are some significant compromises for consumers who rely on netbooks, which typically sell for between $300 and $500, have screens of 8” or 10,” and weigh under three pounds.
+Because their screens are not only small, but also tend to offer low resolution, they can’t show as much of a Web page, or document, as a normal laptop screen, so a lot of scrolling is required. Many have cramped, flimsy-feeling keyboards, and ...
+Continue reading article with pop up player
+Video
+previous
+next
+Mossberg's Annual Spring Laptop Buyer's Guide
+4:56
+Mossberg Reviews the Samsung Galaxy S 4
+3:47
+Mossberg Reviews Facebook Home
+3:54
+Most Recommended
+Comments
+Comments
+Commenters
+Commenters
+1.
+“People like Obama are why the...;”
+- Peter Venetoklis
+279 Recommendations
+2.
+“Why not freeze your eggs and the...;”
+- James Domingo
+186 Recommendations
+3.
+“Noonan could not have expressed...;”
+- Anthony De Angelis
+180 Recommendations
+4.
+“Remember when this president...;”
+- jean balloon
+152 Recommendations
+5.
+“In the middle of the US, common...;”
+- Mary Childs
+147 Recommendations
+James Doppelheuer
+3175 Recommendations
+Thomas Boucher
+1930 Recommendations
+Steve Bunten
+1589 Recommendations
+XAVIER L SIMON
+1586 Recommendations
+David Zamos
+1469 Recommendations
+Most Active Discussions
+Journal Community
+Religion & Ethics
+Do we need religion to have ethics? Is it possible that a world without religion can be, on the whole, a better place to live?
+Libertarians
+Please comment on this reasoning supporting progressive taxation
+Libertarians
+Is the immigration reform proposed by the Gang of 8 any good?
+Libertarians
+Libertarian Responses to West, Texas explosion please
+Question of the Day
+Should companies block employees from using online file-sharing services?
+See all Discussion Groups
+More in Tech
+ESPN May Subsidize Wireless-Data Plans
+Icahn's Alternative Offer: Oust Michael Dell
+Sprint's Clearwire Bid Gets Mixed Reviews
+Ahead of I/O, Google Wallet Drops Plans to Introduce a Physical Card
+How Is Facebook Home  Doing?
+<![CDATA[<fb:fan data-dj-widget="onvisible.module" data-dj-module="dj.module.facebook.connect" data-dj-scroll-proximity="120" profile_id="8304333127" stream="0" connections="10" width="377"></fb:fan></div><div id="ffb" style="font-size:8px; padding-left:10px">]>
+null
+Email Newsletters and Alerts
+The latest news and analysis delivered to your in-box. Check the boxes below to sign up.
+WSJ.com Email Features
+Technology Alert
+Technology Update
+Personal Technology
+Submit
+The email address
+null
+is already associated with another account. Please enter a different email address:
+Enter Your Email
+Sign Up
+SIGN UP
+New!
+To sign up for Keyword or Symbol Alerts click
+here.
+To view or change all of your email settings, visit the
+Email Setup Center
+.
+Thank you
+!
+You will receive
+in your inbox.
+To view or change all of your email settings, visit the
+Email Setup Center
+.
+null
+Email Newsletters and Alerts
+The latest news and analysis delivered to your in-box. Check the boxes below to sign up.
+WSJ.com Email Features
+This Week's Most Popular
+On the Editorial Page
+Submit
+The email address
+null
+is already associated with another account. Please enter a different email address:
+Enter Your Email
+Sign Up
+SIGN UP
+Manage Email Preferences
+Thank you
+!
+You will receive
+in your inbox.
+Manage Email Preferences
+Top Groups In Technology
+Journal Community
+Information Technology
+Members:
+1249
+Topics:
+75
+We discuss technology policy, hardware and software.
+See all discussion groups
+Mobile Technology
+Members:
+911
+Topics:
+80
+Discuss mobile business and technology solutions.
+See all discussion groups
+WSJ Editor
+Technology Innovation
+Members:
+241
+Topics:
+69
+This group will discuss (technology) innovation--how companies foster it, manage it and overcome internal barriers to innovation.
+See all discussion groups
+Answer a Question
+Journal Community
+Answers allows you to tap the knowledge of Community members. Answer a question below or
+ask a question
+.
+JAIRO PUENTES
+asks…
+Q:
+What is the best way to cut Medicare and Medicaid costs and provide affordable healthcare to most Americans?
+Please fill out the answer field.
+The language you used does not comply with community standards. Please re-enter.
+Enter your answer
+Answer
+Editors' Picks
+Dan Ariely on House Sales, Netflix
+Weekend Confidential: Jack Ma of Alibaba
+Rumsfeld's Rules for Successful Meetings
+Subscriber Content
+Read Preview
+Fresh-Cut Flowers, Shipped by Sea?
+Journal Community
+close window
+Hello
+Your question to the Journal Community
+Your comments on articles
+will show your real name
+and not a username.
+Why?
+Why use your real name?
+The Journal Community encourages thoughtful dialogue and meaningful connections between real people. We require the use of your full name to authenticate your identity. The quality of conversations can deteriorate when real identities are not provided.
+Please enter your first and last name
+First name:
+Last name:
+Create a
+Journal Community
+profile to avoid this message in the future.
+(As a member you agree to use your
+real name
+when participating in the Journal Community)
+Post
+Cancel
+Privacy Policy
+Community Rules
+Notice:
+Your participation access with Journal Community has been disabled due to violation of
+Journal Community Guidelines.
+If you feel you have reached this status change in error, please contact
+TBD@wsj.com
+WSJ Web Slice
+CONTENT
+LINKS TO ACTUAL PAGE CONTAINING WEB SLICE FUNCTIONALITY.
+15
+Wall Street Journal
+Facebook
+Twitter
+LinkedIn
+FourSquare
+Google+
+YouTube
+Podcasts
+RSS Feed
+AppStore
+Subscribe
+/
+Login
+Back to Top
+«
+Customer Service
+Customer Center
+Contact Us
+WSJ Weekend
+Contact Directory
+Corrections
+Policy
+Privacy Policy
+Data Policy
+Copyright Policy
+Updated: Subscriber Agreement
+& Terms of Use
+Ads
+Your Ad Choices
+Advertise
+Advertise Locally
+Place a Classified Ad
+Tools & Features
+Apps
+Newsletters and Alerts
+Graphics & Photos
+Columns
+Topics
+Guides
+Portfolio
+Old Portfolio
+More
+Register for Free
+Reprints
+E-books
+Content Partnerships
+Conferences
+Academic Partnerships
+Leadership Program
+Events in Asia
+Mobile Site
+Price & Volume
+Keyword & Symbol
+News Archive
+Jobs at WSJ
+Copyright ©2013
+Dow Jones & Company
+, Inc. All Rights Reserved.
+Schließen
+Subscribe Now
+Save to
+↓ More
+Save
+↓ More
+Saved
+↓ More
+Please log in or register for free to use Save This.
+Log In
+Register
+Log In
+Register
+What is Save This?
+Save to
++ New Collection
+Go to Save & Share »
+Name your new Collection and click save.
+Save
+Cancel
+Go to Save & Share »
+Go to Save & Share »
+smaller
+Larger
+facebook
+twitter
+linked in
+Email
+Print
+Save
+↓ More
+facebook
+twitter
+linked in
+Email
+Print
+Save
+↓ More
+Order Reprints
+facebook
+twitter
+linked in
+Email
+Print
+Save
+↓ More
+Order Reprints

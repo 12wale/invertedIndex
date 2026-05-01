@@ -1,0 +1,1296 @@
+https://www.w3schools.com/angular/angular_services.asp
+Angular Services & DI
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+INTRO TO HTML & CSS
+BASH
+RUST
+TOOLS
+Angular
+Tutorial
+Angular Home
+Angular Intro
+Angular Get Started
+Angular First App
+Angular Templates
+Interpolation
+Reference Variables
+Null-Safe Navigation (?.)
+Structural Directives
+ngTemplateOutlet
+Statements and $event
+Alias
+Pipes (|)
+Attribute Binding
+TrackBy
+Angular Components
+Angular Data Binding
+Angular Directives
+Angular Events
+Angular Conditional
+Angular Lists
+Angular Forms
+Angular Router
+Angular Services & DI
+Angular HTTP Client
+Angular Pipes
+Angular Lifecycle Hooks
+Angular Styling
+Advanced Angular
+Angular App Bootstrap
+Angular Control Flow
+Angular Signals
+Angular Change Detection
+Angular Dynamic Comp
+Angular Advanced DI
+Angular Router Advanced
+Angular HTTP Interceptors
+Angular Forms Advanced
+Angular State Management
+Angular Animations
+Angular Testing
+Angular Security
+Angular SSR & Hydration
+Angular Exercises
+Angular Compiler
+Angular Exercises
+Angular Quiz
+Angular Server
+Angular Services & Dependency Injection
+❮ Previous
+Next ❯
+Services organize reusable logic and state outside of components.
+Services & DI Essentials
+What
+: A
+service
+holds reusable logic/state. DI (dependency injection) supplies instances where needed.
+Scope
+: Provide in
+root
+for a shared singleton, or provide in a component for isolated instances.
+Use cases
+: Data fetching, caching, business rules, cross-component state.
+Mental model
+: DI is like a power outlet: you plug in and Angular gives you a ready instance.
+Decorator
+: Use
+@Injectable()
+on classes that inject other services.
+import { Injectable } from '@angular/core';
+@Injectable({ providedIn: 'root' })
+export class CounterService { value = 0; inc() { this.value++; } }
+// Inject in a component
+// constructor(public counter: CounterService) {}
+Notes:
+Related: See
+Components
+to consume services,
+Router
+for guards using services, and
+HTTP
+for services that fetch data.
+Use
+@Injectable({ providedIn: 'root' })
+for app-wide singletons.
+Provide at a component when you need isolated instances.
+Use
+inject()
+in functions like route guards to retrieve dependencies outside constructors.
+Service Basics
+Decorate classes with
+@Injectable()
+(required if they inject other services).
+Inject services into constructors to use them in components.
+Use
+providedIn: 'root'
+for a shared singleton.
+@Injectable({ providedIn: 'root' })
+export class DataService {}
+// class App { constructor(private data: DataService) {} }
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, Injectable } from '@angular/core';
+@Injectable({ providedIn: 'root' })
+export class CounterService {
+value = 0;
+inc() { this.value++; }
+dec() { this.value--; }
+reset() { this.value = 0; }
+}
+@Component({
+selector: 'app-root',
+standalone: true,
+template: `
+<h3>Services</h3>
+<p>Counter: {{ counter.value }}</p>
+<button (click)="counter.inc()">+</button>
+<button (click)="counter.dec()">-</button>
+<button (click)="counter.reset()">Reset</button>
+`
+})
+export class App {
+constructor(public counter: CounterService) {}
+}
+bootstrapApplication(App);
+<app-root></app-root>
+Run Example »
+Example explained
+@Injectable({ providedIn: 'root' })
+: Registers a singleton service available app-wide.
+Inject in constructor
+:
+constructor(public counter: CounterService)
+exposes the service to the template.
+Methods
+: Call
+inc()
+/
+dec()
+/
+reset()
+to update shared state.
+Notes:
+Metadata required when injecting:
+If a service injects other services, add
+@Injectable()
+so DI can generate metadata.
+Keep state minimal:
+Avoid large shared mutable state in services; Use explicit methods and return values.
+Standalone bootstrapping:
+Ensure providers are registered where needed and use
+inject()
+in functional constructs (e.g., guards).
+Shared Service Across Components
+providedIn: 'root'
+shares one instance across the app.
+Updating in one component reflects in others using the same service.
+<counter-a></counter-a>
+<counter-b></counter-b>
+<!-- Both use the same service instance -->
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, Injectable } from '@angular/core';
+@Injectable({ providedIn: 'root' })
+export class CounterService {
+value = 0;
+inc() { this.value++; }
+dec() { this.value--; }
+}
+@Component({
+selector: 'counter-a',
+standalone: true,
+template: `
+<h4>Counter A</h4>
+<p>Value: {{ counter.value }}</p>
+<button (click)="counter.inc()">+1</button>
+<button (click)="counter.dec()">-1</button>
+`
+})
+export class CounterA {
+constructor(public counter: CounterService) {}
+}
+@Component({
+selector: 'counter-b',
+standalone: true,
+template: `
+<h4>Counter B</h4>
+<p>Value: {{ counter.value }}</p>
+<button (click)="counter.inc()">+1</button>
+<button (click)="counter.dec()">-1</button>
+`
+})
+export class CounterB {
+constructor(public counter: CounterService) {}
+}
+@Component({
+selector: 'app-root',
+standalone: true,
+imports: [CounterA, CounterB],
+template: `
+<h3>Shared Service Across Components</h3>
+<counter-a></counter-a>
+<counter-b></counter-b>
+<p><em>Both components use the same CounterService instance.</em></p>
+`
+})
+export class App {}
+bootstrapApplication(App);
+<app-root></app-root>
+Run Example »
+Example explained
+providedIn: 'root'
+shares one instance across the app.
+Shared state
+: Clicking +/− in one component updates the value shown in the other.
+Template access
+: Injected as
+public
+so the template can read
+counter.value
+and call methods.
+Notes:
+Singleton vs local:
+providedIn: 'root'
+yields a single shared instance; providing in a component creates separate instances per subtree.
+Be deliberate about scope:
+Provide at the level that matches your sharing needs to avoid surprises.
+Component-Provided Service (Hierarchical DI)
+Provide a service in a component's
+providers
+to create a local instance for its subtree.
+Sibling subtrees receive separate instances.
+@Component({ providers: [LocalCounterService] })
+export class Panel {}
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, Injectable } from '@angular/core';
+import { CommonModule } from '@angular/common';
+@Injectable()
+export class LocalCounterService {
+id = Math.floor(Math.random() * 10000);
+value = 0;
+inc() { this.value++; }
+}
+@Component({
+selector: 'counter-view',
+standalone: true,
+template: `
+<p>Service #{{ svc.id }} value: {{ svc.value }}</p>
+<button (click)="svc.inc()">+1</button>
+`
+})
+export class CounterView {
+constructor(public svc: LocalCounterService) {}
+}
+@Component({
+selector: 'panel-a',
+standalone: true,
+imports: [CommonModule, CounterView],
+providers: [LocalCounterService],
+template: `
+<h4>Panel A (own provider)</h4>
+<counter-view></counter-view>
+<counter-view></counter-view>
+`
+})
+export class PanelA {}
+@Component({
+selector: 'panel-b',
+standalone: true,
+imports: [CommonModule, CounterView],
+providers: [LocalCounterService],
+template: `
+<h4>Panel B (own provider)</h4>
+<counter-view></counter-view>
+<counter-view></counter-view>
+`
+})
+export class PanelB {}
+@Component({
+selector: 'app-root',
+standalone: true,
+imports: [CommonModule, PanelA, PanelB],
+styles: [`
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+h4 { margin: 0 0 8px; }
+button { margin-top: 6px; }
+`],
+template: `
+<h3>Component-Provided Service (Hierarchical DI)</h3>
+<p>Each panel provides its own service instance.</p>
+<p>Counters inside the same panel share the instance.</p>
+<p>Different panels do not.</p>
+<div class="grid">
+<panel-a></panel-a>
+<panel-b></panel-b>
+</div>
+`
+})
+export class App {}
+bootstrapApplication(App);
+<app-root></app-root>
+Run Example »
+Example explained
+providers: [LocalCounterService]
+: Each panel component gets its own service instance for its subtree.
+Within a panel
+: Multiple
+CounterView
+children share the same local instance.
+Between panels
+: Panel A and Panel B have different instances (see the different
+id
+values).
+Notes:
+Multiple instances expected:
+Each provided component subtree gets its own instance; siblings do not share it.
+Avoid circular dependencies:
+Two services injecting each other will fail; extract common logic into a third service or redesign.
+Service Design Tips
+Keep services focused and easy to test:
+Avoid component coupling:
+Do not inject components into services; keep services UI-agnostic.
+Expose clear APIs:
+Use small methods returning plain values or Observables; keep internal state private.
+Configuration via tokens:
+Use injection tokens (a unique lookup key, often a class or an
+InjectionToken
+object) for configurable values to simplify testing and reuse.
+Scope deliberately:
+Use
+providedIn: 'root'
+for app-wide singletons; provide at a component for isolated instances.
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.
+-->

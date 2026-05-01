@@ -1,0 +1,1096 @@
+https://web.archive.org/web/20190308030428/https://www.top500.org/list/2012/06/100
+Twitter
+Facebook
+Toggle Navigation
+Home
+Lists
+TOP500
+November 2018
+June 2018
+November 2017
+June 2017
+November 2016
+June 2016
+November 2015
+June 2015
+November 2014
+June 2014
+Highlights of the 43rd TOP500 List
+November 2013
+Highlights - November 2013
+June 2013
+Highlights  - June 2013
+November 2012
+Highlights - November 2012
+June 2012
+Highlights: June 2012
+November 2011
+Highlights: November 2011
+June 2011
+Highlights: June 2011
+November 2010
+Highlights: November 2010
+June 2010
+June 2010 - Highlights
+November 2009
+Highlights - November 2009
+June 2009
+Highlights - June 2009
+November 2008
+Highlights - November 2008
+June 2008
+Highlights - June 2008
+November 2007
+Highlights - November 2007
+June 2007
+Highlights - June 2007
+November 2006
+Highlights - November 2006
+June 2006
+Highlights - June 2006
+November 2005
+Highlights - November 2005
+June 2005
+Highlights - June 2005
+HPCG
+HPCG - November 2018
+HPCG - June 2018
+HPCG - November 2017
+GREEN500
+Student Cluster Competition
+SCC Guidelines
+Statistics
+Sublist Generator
+List Statistics
+Development over Time
+Treemaps
+Efficiency, Power, Cores...
+Performance Development
+Resources
+TOP500 Certificates
+TOP #1 Systems
+TOP500 Timeline
+News
+Presentations
+Videos
+Frequently Asked Questions
+TOP500 Logo Usage
+About
+Call for Participation in the TOP500 / Green500 Lists
+Introduction and Objectives
+The Linpack Benchmark
+TOP500 Description
+TOP500 Authors
+Hans Werner Meuer (1936 - 2014†)
+Erich Strohmaier
+Jack Dongarra
+Horst Simon
+Martin Meuer
+Media Kit
+Home
+Lists
+June 2012
+List
+TOP500 List - June 2012
+R
+max
+and
+R
+peak
+values are in TFlops. For more details
+about other fields, check the
+TOP500 description
+.
+R
+peak
+values are calculated using the advertised clock rate of the CPU. For the efficiency of the systems you
+should take into account the Turbo CPU clock rate where it applies.
+previous
+1
+2
+3
+4
+5
+next
+Rank
+Site
+System
+Cores
+Rmax (TFlop/s)
+Rpeak (TFlop/s)
+Power (kW)
+1
+DOE/NNSA/LLNL
+United States
+Sequoia
+- BlueGene/Q, Power BQC 16C 1.60 GHz, Custom
+IBM
+1,572,864
+16,324.8
+20,132.7
+7,890
+2
+RIKEN Advanced Institute for Computational Science (AICS)
+Japan
+K computer, SPARC64 VIIIfx 2.0GHz, Tofu interconnect
+Fujitsu
+705,024
+10,510.0
+11,280.4
+12,660
+3
+DOE/SC/Argonne National Laboratory
+United States
+Mira
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+786,432
+8,162.4
+10,066.3
+3,945
+4
+Leibniz Rechenzentrum
+Germany
+SuperMUC
+- iDataPlex DX360M4, Xeon E5-2680 8C 2.70GHz, Infiniband FDR
+IBM/Lenovo
+147,456
+2,897.0
+3,185.1
+3,423
+5
+National Supercomputing Center in Tianjin
+China
+Tianhe-1A
+- NUDT YH MPP, Xeon X5670 6C 2.93 GHz, NVIDIA 2050
+NUDT
+186,368
+2,566.0
+4,701.0
+4,040
+6
+DOE/SC/Oak Ridge National Laboratory
+United States
+Jaguar
+- Cray XK6, Opteron 6274 16C 2.200GHz, Cray Gemini interconnect, NVIDIA 2090
+Cray Inc.
+298,592
+1,941.0
+2,627.6
+5,142
+7
+CINECA
+Italy
+Fermi
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+163,840
+1,725.5
+2,097.2
+822
+8
+Forschungszentrum Juelich (FZJ)
+Germany
+JUQUEEN
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+131,072
+1,380.4
+1,677.7
+658
+9
+CEA/TGCC-GENCI
+France
+Curie thin nodes
+- Bullx B510, Xeon E5-2680 8C 2.700GHz, Infiniband QDR
+Bull, Atos Group
+77,184
+1,359.0
+1,667.2
+2,132
+10
+National Supercomputing Centre in Shenzhen (NSCS)
+China
+Nebulae
+- Dawning TC3600 Blade System, Xeon X5650 6C 2.66GHz, Infiniband QDR, NVIDIA 2050
+Sugon
+120,640
+1,271.0
+2,984.3
+2,580
+11
+NASA/Ames Research Center/NAS
+United States
+Pleiades
+- SGI Altix ICE X/8200EX/8400EX, Xeon 54xx 3.0/5570/5670/E5-2670 2.93/2.6/3.06/3.0 Ghz, Infiniband QDR/FDR
+HPE
+125,980
+1,243.0
+1,731.8
+3,987
+12
+International Fusion Energy Research Centre (IFERC), EU(F4E) - Japan Broader Approach collaboration
+Japan
+Helios
+- Bullx B510, Xeon E5-2680 8C 2.700GHz, Infiniband QDR
+Bull, Atos Group
+70,560
+1,237.0
+1,524.1
+2,200
+13
+Science and Technology Facilities Council - Daresbury Laboratory
+United Kingdom
+Blue Joule
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+114,688
+1,207.8
+1,468.0
+575
+14
+GSIC Center, Tokyo Institute of Technology
+Japan
+TSUBAME 2.0
+- HP ProLiant SL390s G7 Xeon 6C X5670, Nvidia GPU, Linux/Windows
+NEC/HPE
+73,278
+1,192.0
+2,287.6
+1,399
+15
+DOE/NNSA/LANL/SNL
+United States
+Cielo
+- Cray XE6, Opteron 6136 8C 2.40GHz, Custom
+Cray Inc.
+142,272
+1,110.0
+1,365.8
+3,980
+16
+DOE/SC/LBNL/NERSC
+United States
+Hopper
+- Cray XE6, Opteron 6172 12C 2.10GHz, Custom
+Cray Inc.
+153,408
+1,054.0
+1,288.6
+2,910
+17
+Commissariat a l'Energie Atomique (CEA)
+France
+Tera-100
+- Bull bullx super-node S6010/S6030
+Bull, Atos Group
+138,368
+1,050.0
+1,254.5
+4,590
+18
+Information Technology Center, The University of Tokyo
+Japan
+Oakleaf-FX
+- PRIMEHPC FX10, SPARC64 IXfx 16C 1.848GHz, Tofu interconnect
+Fujitsu
+76,800
+1,043.0
+1,135.4
+1,177
+19
+DOE/NNSA/LANL
+United States
+Roadrunner
+- BladeCenter QS22/LS21 Cluster, PowerXCell 8i 3.2 Ghz / Opteron DC 1.8 GHz, Voltaire Infiniband
+IBM
+122,400
+1,042.0
+1,375.8
+2,345
+20
+University of Edinburgh
+United Kingdom
+DiRAC
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+98,304
+1,035.3
+1,258.3
+493
+21
+National Institute for Computational Sciences/University of Tennessee
+United States
+Kraken XT5
+- Cray XT5-HE Opteron Six Core 2.6 GHz
+Cray Inc.
+112,800
+919.1
+1,173.0
+3,090
+22
+Moscow State University - Research Computing Center
+Russia
+Lomonosov
+- T-Platforms T-Blade2/1.1, Xeon X5570/X5670/E5630 2.93/2.53 GHz, Nvidia 2070 GPU, PowerXCell 8i Infiniband QDR
+T-Platforms
+78,660
+901.9
+1,700.2
+2,800
+23
+IBM Development Engineering
+United States
+DARPA Trial Subset
+- Power 775, POWER7 8C 3.836GHz, Custom
+IBM
+39,680
+886.4
+1,217.7
+2,429
+24
+HWW/Universitaet Stuttgart
+Germany
+HERMIT
+- Cray XE6, Opteron 6276 16C 2.30 GHz, Cray Gemini interconnect
+Cray Inc.
+113,472
+831.4
+1,043.9
+25
+Forschungszentrum Juelich (FZJ)
+Germany
+JUGENE
+- Blue Gene/P Solution
+IBM
+294,912
+825.5
+1,002.7
+2,268
+26
+National Supercomputing Center in Jinan
+China
+Sunway Blue Light
+- Sunway BlueLight MPP, ShenWei processor SW1600 975.00 MHz, Infiniband QDR
+National Research Center of Parallel Computer Engineering & Technology
+137,200
+795.9
+1,070.2
+1,074
+27
+Lawrence Livermore National Laboratory
+United States
+Zin
+- Xtreme-X GreenBlade GB512X, Xeon E5 (Sandy Bridge - EP) 8C 2.60GHz, Infiniband QDR
+Cray Inc.
+46,208
+773.7
+961.1
+924
+28
+National Super Computer Center in Hunan
+China
+Tianhe-1A Hunan Solution
+- NUDT YH MPP, Xeon X5670 6C 2.93 GHz, Proprietary, NVIDIA 2050
+NUDT
+53,248
+771.7
+1,342.8
+1,155
+29
+CNRS/IDRIS-GENCI
+France
+Turing
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+65,536
+690.2
+838.9
+329
+30
+EDF R&D
+France
+Zumbrota
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+65,536
+690.2
+838.9
+329
+31
+Victorian Life Sciences Computation Initiative
+Australia
+Avoca
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+65,536
+690.2
+838.9
+329
+32
+University of Edinburgh
+United Kingdom
+HECToR
+- Cray XE6, Opteron 6276 16C 2.30 GHz, Cray Gemini interconnect
+Cray Inc.
+90,112
+660.2
+829.0
+33
+NOAA/Oak Ridge National Laboratory
+United States
+Gaea C2
+- Cray XE6, Opteron 6276 16C 2.30GHz, Cray Gemini interconnect
+Cray Inc.
+77,824
+565.7
+716.0
+972
+34
+ECMWF
+United Kingdom
+Power 775, POWER7 8C 3.84 GHz, Custom
+IBM
+24,576
+549.0
+754.2
+1,504
+35
+ECMWF
+United Kingdom
+Power 775, POWER7 8C 3.83GHz, Custom
+IBM
+24,576
+549.0
+754.2
+1,504
+36
+High Energy Accelerator Research Organization /KEK
+Japan
+SAKURA
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+49,152
+517.6
+629.1
+247
+37
+Institute of Process Engineering, Chinese Academy of Sciences
+China
+Mole-8.5
+- Mole-8.5 Cluster, Xeon X5520 4C 2.27 GHz, Infiniband QDR, NVIDIA 2050
+IPE, Nvidia, Tyan
+29,440
+496.5
+1,012.6
+540
+38
+DOE/SC/Argonne National Laboratory
+United States
+Intrepid
+- Blue Gene/P Solution
+IBM
+163,840
+458.6
+557.1
+1,260
+39
+Sandia National Laboratories / National Renewable Energy Laboratory
+United States
+Red Sky
+- Sun Blade x6275, Xeon X55xx 2.93 Ghz, Infiniband
+Oracle
+42,440
+433.5
+497.4
+4,344
+40
+Texas Advanced Computing Center/Univ. of Texas
+United States
+Ranger
+- SunBlade x6420, Opteron QC 2.3 Ghz, Infiniband
+Oracle
+62,976
+433.2
+579.4
+2,000
+41
+Center for Computational Sciences, University of Tsukuba
+Japan
+HA-PACS
+- Xtream-X GreenBlade 8204, Xeon E5-2670 8C 2.600GHz, Infiniband QDR, NVIDIA 2090
+Cray Inc.
+20,800
+421.6
+778.1
+407
+42
+DOE/NNSA/LLNL
+United States
+Dawn
+- Blue Gene/P Solution
+IBM
+147,456
+415.7
+501.4
+1,134
+43
+United Kingdom Meteorological Office
+United Kingdom
+Power 775, POWER7 8C 3.836GHz, Custom
+IBM
+18,432
+411.7
+565.6
+1,128
+44
+Norwegian University of Science and Technology
+Norway
+SGI ICE X, Xeon E5-2670 8C 2.600GHz, Infiniband FDR
+HPE
+22,048
+396.7
+458.6
+537
+45
+Bull
+France
+Manny
+- Bullx B510, Xeon E5 (Sandy Bridge - EP) 8C 2.70GHz, Infiniband QDR
+Bull, Atos Group
+20,480
+360.9
+442.4
+46
+Lawrence Livermore National Laboratory
+United States
+Cab
+- Xtreme-X , Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+20,480
+347.4
+426.0
+421
+47
+Los Alamos National Laboratory
+United States
+Luna
+- Xtreme-X GreenBlade GB512X, Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+20,480
+347.4
+426.0
+448
+48
+DOE/NNSA/LLNL
+United States
+Vulcan
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+32,768
+345.1
+419.4
+164
+49
+IBM Rochester
+United States
+BlueGene/Q, Power BQC 16C 1.60 GHz, Custom
+IBM
+32,768
+345.1
+419.4
+164
+50
+Texas A&M University
+United States
+BlueGene/Q, Power BQC 16C 1.60 GHz, Custom
+IBM
+32,768
+345.1
+419.4
+164
+51
+United Kingdom Meteorological Office
+United Kingdom
+Power 775, POWER7 8C 3.84 GHz, Custom
+IBM
+15,360
+343.1
+471.4
+940
+52
+Sandia National Laboratories
+United States
+Pecos
+- Xtreme-X , Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+19,712
+336.8
+410.0
+421
+53
+Air Force Research Laboratory
+United States
+Raptor
+- Cray XE6 8-core 2.4 GHz
+Cray Inc.
+42,712
+336.3
+410.0
+54
+Sandia National Laboratories
+United States
+Chama
+- Xtreme-X GreenBlade GB512X, Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+19,680
+332.0
+409.3
+454
+55
+Korea Meteorological Administration
+Korea, South
+Haedam
+- Cray XE6 12-core 2.1 GHz
+Cray Inc.
+45,120
+316.4
+379.0
+1,712
+56
+Korea Meteorological Administration
+Korea, South
+Haeon
+- Cray XE6 12-core 2.1 GHz
+Cray Inc.
+45,120
+316.4
+379.0
+1,712
+57
+Swiss National Supercomputing Centre (CSCS)
+Switzerland
+Monte Rosa
+- Cray XE6, Opteron 6272 16C 2.10 GHz, Cray Gemini interconnect
+Cray Inc.
+47,840
+316.2
+401.9
+780
+58
+CSIR Fourth Paradigm Institute (CSIR-4PI)
+India
+Cluster Platform 3000 BL460c Gen8, Xeon E5-2670 8C 2.60GHz, Infiniband FDR
+HPE
+17,344
+303.9
+360.8
+387
+59
+Universitaet Frankfurt
+Germany
+LOEWE-CSC
+- Supermicro Cluster, QC Opteron 2.1 GHz, ATI Radeon GPU, Infiniband
+Clustervision/Supermicro
+16,368
+299.3
+508.5
+417
+60
+Government
+United States
+Cray XE6 12-core 2.2 GHz
+Cray Inc.
+45,504
+295.5
+400.4
+1,726
+61
+IT Provider (P)
+United States
+Cluster Platform SL390s G7, Xeon X5650 6C 2.66GHz, Gigabit Ethernet, NVIDIA 2090
+HPE
+31,680
+293.9
+1,049.5
+3,168
+62
+UCSD/San Diego Supercomputer Center
+United States
+Gordon
+- Xtreme-X GreenBlade GB512X, Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+16,160
+285.8
+336.1
+358
+63
+Forschungszentrum Juelich (FZJ)
+Germany
+JUROPA
+- Sun Constellation, NovaScale R422-E2, Intel Xeon X5570, 2.93 GHz, Sun M9/Mellanox  QDR Infiniband/Partec Parastation
+Bull, Atos Group
+26,304
+274.8
+308.3
+1,549
+64
+KISTI Supercomputing Center
+Korea, South
+TachyonII
+- Sun Blade x6048,  X6275, IB QDR M9 switch, Sun HPC stack Linux edition
+Oracle
+26,232
+274.8
+307.4
+1,275
+65
+Sandia National Laboratories
+United States
+Dark Bridge
+- Xtreme-X , Xeon E5-2670 8C 2.600GHz, Infiniband QDR
+Cray Inc.
+14,720
+268.1
+306.2
+316
+66
+SciNet/University of Toronto/Compute Canada
+Canada
+GPC
+- xSeries iDataPlex, Xeon E5540 4C 2.53GHz, Infiniband
+IBM/Lenovo
+30,912
+261.6
+312.8
+1,030
+67
+Texas Advanced Computing Center/Univ. of Texas
+United States
+Lonestar 4
+- Dell PowerEdge M610 Cluster, Xeon 5680 3.3Ghz, Infiniband QDR
+Dell EMC
+22,656
+251.8
+301.8
+68
+Petróleo Brasileiro S.A
+Brazil
+Grifo04
+- Itautec Cluster, Xeon X5670 6C 2.930GHz, Infiniband QDR, NVIDIA 2050
+Itautec
+17,408
+251.5
+563.4
+366
+69
+Institute for Materials Research, Tohoku University (IMR)
+Japan
+Hitachi SR16000 Model M1, POWER7 8C 3.836GHz, Custom
+Hitachi
+10,240
+243.9
+306.4
+556
+70
+Airbus
+France
+HP POD - Cluster Platform 3000 BL260c G6, X5675 3.06 GHz, Infiniband
+HPE
+24,192
+243.9
+296.1
+71
+Calcul Canada/Calcul Québec/Université de Sherbrooke
+Canada
+Rackable C2112-4G3 Cluster, Opteron 12 Core 2.10 GHz, Infiniband QDR
+HPE
+37,728
+240.3
+316.9
+72
+Amazon Web Services
+United States
+Amazon EC2 Cluster Compute Instances
+- Amazon EC2 Cluster, Xeon 8C 2.60GHz, 10G Ethernet
+Self-made
+17,024
+240.1
+354.1
+73
+Kyoto University
+Japan
+Camphor
+- Cray XE6, Opteron 16C 2.50GHz, Cray Gemini interconnect
+Cray Inc.
+30,080
+239.4
+300.8
+74
+Los Alamos National Laboratory
+United States
+Moonlight
+- Xtreme-X , Xeon E5-2670 8C 2.600GHz, Infiniband QDR, NVIDIA 2090
+Cray Inc.
+14,208
+238.2
+492.2
+227
+75
+Grand Equipement National de Calcul Intensif - Centre Informatique National de l'Enseignement Suprieur (GENCI-CINES)
+France
+Jade
+- SGI Altix ICE 8200EX, Xeon E5472 3.0/X5560 2.8 GHz
+HPE
+23,040
+237.8
+267.9
+1,064
+76
+KTH - Royal Institute of Technology
+Sweden
+Lindgren
+- Cray XE6, Opteron 12 Core 2.10 GHz, Custom
+Cray Inc.
+36,384
+237.2
+305.6
+77
+Los Alamos National Laboratory
+United States
+Mustang
+- Xtreme-X 1320H-LANL, Opteron 12 Core 2.30 GHz, Infiniband QDR
+Cray Inc.
+37,056
+230.6
+340.9
+540
+78
+Universitaet Aachen/RWTH
+Germany
+RWTH Compute Cluster (RCC)
+- Bullx B500 Cluster, Xeon X56xx 3.06Ghz, QDR Infiniband
+Bull, Atos Group
+25,448
+219.8
+270.5
+79
+INPE (National Institute for Space Research)
+Brazil
+Tup
+- Cray XE6, Opteron 6172 12C 2.10GHz, Cray Gemini interconnect
+Cray Inc.
+31,104
+214.2
+261.3
+80
+National Super Computer Center in Guangzhou
+China
+Tianhe-1A Guangzhou Solution
+- NUDT YH MPP, Xeon X56xx (Westmere-EP) 2.93 GHz, Proprietary
+NUDT
+13,312
+211.7
+335.7
+289
+81
+Universitaet Mainz
+Germany
+MOGON
+- Saxonid 6100, Opteron 6272 16C 2.100GHz, Infiniband QDR
+MEGWARE
+33,792
+205.0
+283.9
+432
+82
+Sandia National Laboratories
+United States
+Sandia/Cray Red Storm
+- Cray XT3/XT4
+Cray Inc.
+38,208
+204.2
+284.0
+2,506
+83
+NOAA/Oak Ridge National Laboratory
+United States
+Gaea
+- Cray XT6-HE, Opteron 6100 12C 2.1GHz
+Cray Inc.
+30,912
+194.4
+259.7
+610
+84
+Japan Atomic Energy Agency (JAEA)
+Japan
+BX900 Xeon X5570 2.93GHz , Infiniband QDR
+Fujitsu
+17,072
+191.4
+200.1
+831
+85
+King Abdullah University of Science and Technology
+Saudi Arabia
+Shaheen
+- Blue Gene/P Solution
+IBM
+65,536
+190.9
+222.8
+504
+86
+Vikram Sarabhai Space Centre, Indian Space Research Organisation
+India
+SAGA
+- Z24XX/SL390s Cluster, Xeon E5530/E5645 6C 2.40GHz, Infiniband QDR, NVIDIA 2090/2070
+Hewlett Packard/WIPRO
+12,532
+188.7
+394.8
+87
+Max-Planck-Gesellschaft MPI/IPP
+Germany
+iDataPlex DX360M4, Xeon E5-2670 8C 2.600GHz, Infiniband FDR
+Lenovo/IBM
+9,904
+187.4
+206.0
+206
+88
+Purdue University
+United States
+Carter
+- Cluster Platform 3000 SL6500, Xeon E5 (Sandy Bridge - EP) 8C 2.60GHz, FDR Infiniband
+HPE
+10,368
+186.9
+215.7
+252
+89
+Cyfronet
+Poland
+Zeus
+- Cluster Platform SL390/BL2x220, Xeon X5650 6C 2.660GHz, Infiniband QDR, NVIDIA 2050/2090
+HPE
+13,944
+185.3
+271.1
+90
+Environment Canada
+Canada
+Power 775, POWER7 8C 3.84 GHz, Custom
+IBM
+8,192
+185.1
+251.4
+501
+91
+Environment Canada
+Canada
+Power 775, POWER7 8C 3.84 GHz, Custom
+IBM
+8,192
+185.1
+251.4
+501
+92
+DOE/NNSA/LLNL
+United States
+BlueGene/L
+- eServer Blue Gene Solution
+IBM
+81,920
+183.9
+229.4
+93
+University of Cambridge
+United Kingdom
+Darwin
+- Dell PowerEdge C6220, Xeon E5-2670 8C 2.600GHz, Infiniband FDR
+Dell EMC
+9,728
+183.4
+202.3
+975
+94
+Shanghai Supercomputer Center
+China
+Magic Cube
+- Dawning 5000A, QC Opteron 1.9 Ghz, Infiniband, Windows HPC 2008
+Sugon
+30,720
+180.6
+233.5
+95
+Government
+France
+Cluster Platform 3000 BL2x220, L54xx 2.5 Ghz, Infiniband
+HPE
+24,704
+179.6
+247.0
+96
+University of Oslo
+Norway
+Abel
+- MEGWARE MiriQuid, Xeon E5-2670 8C 2.600GHz, Infiniband FDR
+MEGWARE
+10,080
+178.6
+209.7
+227
+97
+Commissariat a l'Energie Atomique (CEA)/CCRT
+France
+airain
+- Bullx B510, Xeon E5-2680 8C 2.700GHz, Infiniband QDR
+Bull, Atos Group
+9,440
+177.5
+203.9
+260
+98
+National Center for High Performance Computing
+Taiwan
+ALPS
+- Acer AR585 F1 Cluster, Opteron 12C 2.2GHz, QDR infiniband
+Acer Group
+26,244
+177.1
+231.9
+99
+DOE/SC/Argonne National Laboratory
+United States
+Vesta
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+16,384
+172.7
+209.7
+82
+100
+DOE/SC/Argonne National Laboratory
+United States
+Cetus
+- BlueGene/Q, Power BQC 16C 1.60GHz, Custom
+IBM
+16,384
+172.7
+209.7
+82
+previous
+1
+2
+3
+4
+5
+next
+TOP500
+Current List
+25 Year Anniversary
+Newsletter Signup
+Tweets by @top500supercomp

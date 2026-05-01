@@ -1,0 +1,703 @@
+http://www.arabterm.org/index.php?id=3&L=1&tx_3m5techdict_pi1%5Bid%5D=87569
+ARABTERM Technical Dictionary - search
+search
+Forum
+Forum
+Collaboration
+Ressources
+Multimedia
+Newsletter
+News Review
+Prom. Material
+Mobile Version
+Questionnaire
+Agenda
+About Us
+ARABTERM
+Funding Partners
+BMZ
+Alecso
+Project Partners
+GJU
+ADK
+Goethe
+Cooperation Partners
+Partners
+Co-Funding Partners
+Implementing Partners
+GIZ
+BCA
+Useful Links
+Terminology
+Standards
+Our Links
+Approach
+Creation
+Arabization
+Congress
+Select ARABTERM volume
+Select ARABTERM volume
+Automotive Engineering
+Civil Engineering
+Climate, Environment and Solid Waste management
+Electrical Engineering
+Information and Communication
+Renewable Energy
+Textiles Industries
+Transport and Infrastructure
+Water Engineering
+Select category
+Select category
+Acoustics
+administration
+Aerodynamics
+Alternative Drive Concepts
+Alternative sources of energy
+Drives with fuel cells
+Hybrid drives
+Natural-gas drives
+Atmosphere and Climate
+Adaptation to Climate change
+Air pollution and emission control
+Causes of Climate Change and impact
+Financing
+Legal framework
+Management of climate risks
+Mitigation of greenhouse gas emissions
+Protection of the Ozone layer
+Basic terminology
+Environmental technologies
+Renewable energies
+Requirements, consumption and prognoses
+Selection of basic technical terms
+Thermodynamics
+Basics of Information Technology
+Data communications
+Data transfer
+Hardware and software
+Internal data representation within the computer
+IPO concept
+Remote data transmission
+Biodiversity
+Access and benefit sharing (ABS)
+Legal framework
+Protected Areas
+Species protection
+Bioenergies, biomass
+Bioenergies, biomass
+Biophysical Laws & Parameters
+Business Organisation, Communications
+Quality management in automotive service operations
+Carpets
+Chassis
+Ackermann steering
+Active Body Control (ABC)
+Antilock-braking system (ABS)
+Basic principles of steering
+Basics of the electronic chassis control systems
+Brake assistant (BAS)
+Brake pads
+Brakes
+Braking
+Braking-force distribution
+Computerised axle alignment
+Diagnosis and maintenance of the hydraulic brake system
+Disc brake
+Driving dynamics
+Drum brake
+Electric power steering Servolectric
+Electro-hydraulic power steering Servotronic
+Hydraulic brake
+Hydraulic rack-and-pinion steering
+Master cylinder
+Mechanically operated brake
+Power-assisted brake
+Sensotronic Brake Control (SBC)
+Steel springs
+Steering gear
+Steering linkage
+Steering systems
+Suspension
+Swinging beam steering
+Traction-Control System (TCS)
+Types of springs
+Tyres
+Vehicle Dynamics Control ESP, DSC
+Vibration dampers
+Vibration dampers in the compound suspension system
+Wheel adjustments
+Wheel suspension
+Wheels
+Wheels and tyres
+Chemical and genetic safety, radiation protection
+Biosafety
+Chemical Safety
+Environmental analysis
+Radiation protection
+Closed-loop control
+Action plan
+Adaptive systems
+Analysis and design of closed-loop control systems
+Closed-loop control terminology
+Control algorithms
+Controller design in the frequency domain
+Controller setting
+D response
+Device technology
+Discontinuous controller
+Dynamic response of control loops
+Dynamic response of control loops
+Frequency characteristic
+Frequency response
+Fuzzy logic
+I response
+Introduction into closed-loop control technology
+Linear time-invariant system (LTI)
+LT
+Neural networks
+Non-linear systems
+P response
+Process-related flowcharts
+PT1 response
+PTk response
+PTt response
+Pulse functions
+Special closed-loop control structures
+Stability
+Steady-state response of control loops
+Step functions
+Clothing Sector and Accessories
+Accessories/Shoes
+cloth
+Shoes
+Comfort and Convenience Technology
+Antitheft systems
+Central locking system
+Comfort and convenience systems
+Convertible roof actuation
+Cruise control system
+Driver assistance systems
+Electric power seats
+Electric power windows
+Electronic windscreen wiper
+Infotainment system
+Mobile phones
+Navigation systems
+Operating and travel data display
+Parking assistance system
+Régulateur de vitesse adaptatif (ACC)
+Vehicle immobiliser
+Ventilation, heating, surrounding air, air conditioning
+Commercial Vehicle Technology
+ABS for air-brake systems
+Air-brake system (brake system with external power source)
+Categorisation
+Chassis
+Components of air-brake system Compressor
+Continuous brake systems
+Drive train
+Dual-circuit, dual-line air-brake system
+EBS with ESP (electronic braking system with electronic stabilisation program)
+Injection system with inline injection pump
+Suspension
+TCS (Traction Control System) for air-brake systems
+Cutting Technique
+Body Measurement
+Cutting Technique
+Desalination Technologies
+Desalination Plants
+Desalination Processes
+Economics
+Emerging Desalination Technologies
+Membranes technologies
+Outputs
+Renewable energies
+Thermal desalination
+Design and Operating principle of a four-stroke engine
+Combustion sequence of diesel engine
+Combustion sequence of sparkignition engine
+Cylinder numbering, firing orders
+Diesel engine
+Engine-performance curves
+Features of a diesel engine
+Features of a spark-ignition engine
+General physical and chemical
+Pressure-volume diagram (p -V diagram)
+Spark-ignition engine
+Stroke-to-bore ratio, power output per litre, weight-to-power ratio
+Timing diagram
+Designs and Fashion Trends
+Design Elements
+Designs and Fashion Trends
+Development Methods
+Drivetrain
+Adaptive transmission control
+All-Wheel drive
+Automated manual gearbox
+Automatic clutch system (ACS)
+Automatic differential locks
+Automatic gearbox
+Bevel-gear final drive
+Clutch
+Continuously variable automatic transmission with pushbelt or link chain
+Differential
+Differential locks
+Electrohydraulic transmission control
+Final drive
+Friction clutch
+Manual variable-speed gearbox
+Multi-plate clutch
+Propeller shafts, drive shafts, joints
+Stepped automatic gearbox with hydrodynamic converter
+Types of drive
+Variable-speed gearbox
+Driving School
+Dyeing
+Dyeing
+Final Wash
+Electrical Engineering
+Adaptation of the ignition point
+Alternating voltage and alternating current
+Alternator
+Circuit diagrams
+Data transfer between the ca and surroundings
+Data transmission in motor vehicles
+DC motors
+Detection of misfiring
+Electric motors
+Electrical current
+Electrical resistance
+Electrical resistance of matter
+Electromagnetic compatibility
+Electronic components
+General of the electrical engineering
+High-frequency technology
+Ignition coils
+Ignition distribution
+Ignition systems
+Integrated circuits
+Lighting in the motor vehicle
+Magnetism
+Measuring, testing, diagnosis
+Ohm's law
+Optical data bus systems (D2B, MOST)
+Power supply and vehicle electrical system
+Protection against the hazards of electrical current
+Relays
+Self-induction
+Sensors
+Signal transmitters
+Signalling system
+Spark plugs
+Standard oscillogram
+Starter
+Starter battery
+Three-phase AC voltage and three-phase current
+Voltage
+Voltage generation
+Energy
+Processes
+Renewable energies
+Energy efficiency
+Building technology, insulation, HVAC etc.
+Cooling
+Electromobility
+Environment
+Environment
+Environment and Water Quality
+Environment and ecology
+Abiotic (non-living) environment
+Biotic (living) environment
+Environmental chemistry and ecotoxicology
+Natural disasters
+Environmental policy
+Basics of environmental economics
+Economic instruments
+Environmental information
+Inter-sectoral policy processes
+Legal instruments
+Other instruments
+Planning instruments
+Environmental Protection, Occupational Safety
+Environmental pollution
+Fabric Types and Designs
+Fabric Types and Designs
+Technical/Industrial Fabrics
+Facilities & Equipments
+Equipments
+Facilities
+Fibers
+animal fiber
+Fiber Preparation
+Fiber Test Procedures
+synthetic fiber
+vegetable fiber
+Forests
+Forest Law Enforcement, Governance and Trade (FLEGT)/ Governance
+Political agreements
+Products
+Reducing Emissions from Deforestation and Degradation (REDD)
+Techniques
+Framework conditions
+Commercial law: national and international
+Cooperations: national and international
+Energy regions: MENA, EU etc.
+Legal framework conditions: German Renewable Energy Law, institutional funding etc.
+Projects: national, international, project development (REEE)
+Standards and norms
+Training programmes and advanced training programmes in REEE
+Friction, Lubrication, Bearings, Seals
+Bearings
+Friction
+Lubrication
+Seals
+Fuel saving
+Gear Technology/ Transmission Technology
+General
+General Concepts
+General Concepts
+Geometry
+Geotechnical Engineering
+Geothermal energy, geothermics
+Geothermal energy, geothermics
+Hardware for Computer Data Processing
+Heat Engine
+Hydraulics
+Hydrogeology, Hydrology and Hydrological Engineering
+hydraulic engineering
+Hydrogeology
+Hydrology
+Industry
+Information technology (IT)
+Interior Textiles
+Leather and Fur
+Natural Leather and Fur
+Synthetic Leather and Fur
+Legal Framework
+Legislation, Regulations and Trademarks
+agreements
+institutions and organisations
+labelling
+Logistics
+Logistics - Basic Concepts
+Logistics - Combined Transport
+Logistics - Material Handling
+Machine elements
+Manufacturing technologies
+Material Science
+Categorisation of materials
+Commercial forms of steel
+Ferrous products
+Heat treatment of ferrous products
+Light metals
+Plastics
+Properties of materials
+Steel
+Measuring
+Abbreviations
+Basics, electrical variables
+Distance and angular measurement
+Expansion measurement
+Flow measurement
+Force measurement
+Measurement of additional parameters
+Measurement of electrical variables
+Measuring circuit
+Pressure measurement
+Random measuring errors
+Signal types
+System of units
+Temperature measurement
+Transfer properties
+Measuring Techniques
+Mechanical Engine Components
+Air cooling
+Charge optimisation
+Connecting rod
+Crankcase
+Crankshaft
+Crankshaft drive
+Cylinder head
+Cylinder, cylinder head
+Cylinder-head gasket
+Design of engine timing gear
+Dual-mass flywheel
+Engine lubricating systems
+Engine suspension
+Engine timing gear
+Engine-cooling systems
+Independent supercharging
+Liquid cooling
+Map-controlled cooling systems
+Map-cooling components
+Piston
+Pump-cooling components
+Supercharging (charge adjustment)
+Timing-gear components
+Types of cooling
+Mechanical Engineering
+Mechanical Vibrations
+Meteorology
+Methods and Techniques
+Mixture Formation
+Axial-piston distributor pump with mechanical control
+Basic principles
+Basic principles of petrol injection
+Carburettor
+Combustion process of direct injection
+Combustion sequence in a diesel engine
+Common-rail system
+Comparison of injection processes
+Components of systems Fuel tank
+Design and function of electronic petrol injection
+Design of systems
+Electronic diesel control (EDC)
+Fuel-supply systems in spark-ignition engines
+Injection systems for passenger-car diesel engines
+Inlet-passage control
+KE-Jetronic
+LH-Motronic
+MED-Motronic
+Mixture formation in diesel engines
+Mixture formation in spark-ignition engines
+Nozzle-holder assembly
+Operating modes with petrol direct injection
+Operating-data acquisition
+Petrol injection
+Radial-piston distributor injection pump (VP4)
+Single-point injection
+Start-assist systems
+Unit-injector system
+Motor Vehicle
+Air filters
+Antifreeze
+Brake fluid
+Classifications of technical systems and subsystems by processing mode
+Diesel fuels
+Filter, body and maintenance
+Fuel filters
+Fuels
+Fuels for spark-ignition engines
+Interior filters
+Motor vehicle classifications
+Oil filters
+Oils and lubricants
+Service and maintenance
+Motorcycle Technology
+Types of motorcycle
+Wheel location, suspension and damping
+Negotiations
+Network
+Open- and Closed-loop Control Technology
+Actuators and drive elements
+Closed-loop control
+Control elements
+Pneumatic and hydraulic control systems
+Signalling devices, signal types and signal conversion
+Structure and components of the open-loop control system
+Open-loop control / Network technology
+Access techniques
+Cables and transmission types
+Communication models
+Data backup
+Electronics
+Fieldbus systems
+Introduction into control technology
+Logical functions
+Network basics
+Network coupling
+Network topologies
+Numerical systems and codes
+PC networks
+PLC technology
+Process control technology
+Production automation
+ordinances and technical rules and standards
+Organisations
+Physics
+Polutant Reduction
+Diagnosis and maintenance (EI)
+European On-Board Diagnosis (EOBD)
+Exhaust system
+Exhaust-gas composition
+Pollutant reduction in a diesel engine
+Pollutant reduction in a spark-ignition engine
+Procedures for reducing pollutants
+Potable Water
+Production Engineering
+Basics of cutting-shaping with machine tools
+Categorisation of connections
+Coating
+Forming under bending conditions
+Gluing
+Joining
+Riveted joints
+Sawing
+Screwed joints
+Sheet-metal working processes
+Snap-in connections
+Soldering
+Threads
+Wedge-action cutting
+Welding
+Regulation
+Safety and Comfort
+Sanitary and Environmental Engineering
+Service/ Repair/ Autoshop
+Societal issues
+Availability of water, energy, local provision
+Climate change and climate protection
+Emissions trading
+Political issues: transformation, public involvement, participation
+Socioeconomics
+Soil and Land
+Land degradation
+Legal framework
+Sustainable land management
+Solar energy
+Photovoltaics
+Solar heat, CSP
+Statistics and Data Management
+Structural Engineering
+Styling
+Surveying Engineering
+Sustainable management
+Agriculture
+Extractive industries
+Fishery, aquaculture
+In-house sustainable management
+Infrastructure
+Other industries
+Political guidance
+Private sector initiatives
+Standards and certifications
+Sustainable production and consumption patterns
+Tourism
+System technology
+AC/DC networks and hybrid networks
+Combined heat and power
+Demand side management
+Electrical networks: low-voltage, medium-voltage and high-voltage networks (HVDC)
+Gas networks
+Hybrid technology
+Interconnected networks: water, energy, gas, heat and Internet
+Smart grids
+Storage technologies
+Test Technology
+Measuring instruments
+Scribing
+Tolerances and fits
+textile parameters
+measurements
+textile parameters
+Thermodynamics
+Traffic
+Training/ Schooling
+Transport Business, Law and Policy
+Transport Engineering, Technology and Infrastructure
+Aircraft Engineering
+Automotive Engineering
+Aviation Infrastructure
+Railway and Public Transport Technology
+Railway Infrastructure
+Railway Vehicle Engineering
+Road Infrastructure
+Road traffic facilities
+Ship Engineering
+Shipping Infrastructure
+Transport Planning
+Transport Safety
+Tuning
+Two-stroke Spark-ignition engine, Rotary engine
+Design
+Particular design features
+Rotary engine
+Two-stroke engine
+Vehicle Body
+Accident repairs to self-supporting bodies
+Corrosion protection on motor vehicles
+Damage assessment and measurement
+Materials in body making
+Safety in vehicle manufacturing
+Vehicle body/bodywork
+Vehicle paintwork
+Vehicle Development
+Vehicle Manufacturing
+Vehicle Test
+Waste Management
+Dumping
+Legal framework
+Material and energetic treatment
+Planning for waste management
+Social and environmental aspects
+Waste categories
+Waste collection
+Wastewater
+Sludge Treatment
+Waste
+Wastewater Management
+Wastewater Treatment
+water management
+Water Chemistry
+Water Distribution
+Water Management
+Water Polution Control
+Water Quality
+water status
+Water Treatment
+Water power, hydro energy (running water, tides)
+Water networks
+Weaving and Knitting
+Knitting and Knitted Fabrics
+Weaving
+Wind power
+Offshore technology
+yarns and twisted yarns
+Only entries with images
+Translations
+Description
+English
+processor
+German
+Prozessor [m.]
+French
+processeur [m.]
+Arabic
+مُعالج (بروسيسور)
+Validated term
+Unified Arabic term validated
+مُعالج (بروسيسور)
+هو رقاقة إلكترونية يُمكن برمجتها، وتتحكم بشكل ذكي في وظائف المركبة، كما تُراقب وتُنظم عمل الأنظمة الإلكترونية والميكانيكية، (انظر: وحدة المُعالجة المركزية (CPU)).
+Welcome to ARABTERM
+The online multilingual technical dictionary
+Click on the volume of your choice
+Trilingual dictionaries in major scientific disciplines
+Questionnaire
+Newsletter
+Project Agenda
+ARABTERM contains, on 31 Dec 2016,
+156.140 entries with 513.950 terms.
+News Review
+News
+ARABTERM is also available in mobile version on an Online-APP at
+www.arabterm.org
+.
+The OPEC Fund for International Development (OFID) supports the project ARABTERM
+(November 2015 – End 2016)
+upcoming volumes:
+Term of the day
+English
+regional groups
+If you want to receive the term of the day via e-mail, please enter your e-mail address.
+There was a technical problem, please try again later.
+This is not a valid email adress.
+Thank you for your subscription.
+Subscribe
+FORUM
+Please communicate remarks of any kind by using the
+Forum
+or Contact.
+TO UN ARABTERM
+FAQ
+LEGAL INFORMATION
+TERMS OF USE

@@ -1,0 +1,46 @@
+https://web.archive.org/web/20131110022104/http://www.aaai.org/ojs/index.php/aimagazine/article/viewArticle/625
+An Assessment of Tools for Building Large Knowledge-Based Systems | Mettrey | AI Magazine
+AI MAGAZINE
+Open Journal Systems
+Journal Help
+User
+Username
+Password
+Remember me
+Journal Content
+Search
+All
+Authors
+Title
+Abstract
+Index terms
+Full Text
+Browse
+By Issue
+By Author
+By Title
+Other Journals
+Font Size
+Information
+For Readers
+For Authors
+Home
+About
+Log In
+Search
+Current
+Archives
+Announcements
+AAAI
+Home
+>
+Vol 8, No 4
+>
+Mettrey
+An Assessment of Tools for Building Large Knowledge-Based Systems
+William Mettrey
+Abstract
+A number of tools that support the development, execution, and maintenance of knowledge-based systems are marketed commercially. Many of these tools, however, are designed for applications that can be executed on personal computers and are not suitable for building large knowledge-based systems. The market for knowledge engineering tools designed for applications that require the computational power of a Lisp machine or an engineering workstation is dominated by a few vendors. This article is an assessment of the current state of tools used to build large knowledge-based systems. This assessment is based on the collective strengths and weaknesses of several tools that have been evaluated. In addition, an estimate is made of the features that will be required in the next generation of tools.
+Full Text:
+PDF
+Copyright © 2013, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved.

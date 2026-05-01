@@ -1,0 +1,1378 @@
+https://www.w3schools.com/angular/angular_http.asp
+Angular HttpClient
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+INTRO TO HTML & CSS
+BASH
+RUST
+TOOLS
+Angular
+Tutorial
+Angular Home
+Angular Intro
+Angular Get Started
+Angular First App
+Angular Templates
+Interpolation
+Reference Variables
+Null-Safe Navigation (?.)
+Structural Directives
+ngTemplateOutlet
+Statements and $event
+Alias
+Pipes (|)
+Attribute Binding
+TrackBy
+Angular Components
+Angular Data Binding
+Angular Directives
+Angular Events
+Angular Conditional
+Angular Lists
+Angular Forms
+Angular Router
+Angular Services & DI
+Angular HTTP Client
+Angular Pipes
+Angular Lifecycle Hooks
+Angular Styling
+Advanced Angular
+Angular App Bootstrap
+Angular Control Flow
+Angular Signals
+Angular Change Detection
+Angular Dynamic Comp
+Angular Advanced DI
+Angular Router Advanced
+Angular HTTP Interceptors
+Angular Forms Advanced
+Angular State Management
+Angular Animations
+Angular Testing
+Angular Security
+Angular SSR & Hydration
+Angular Exercises
+Angular Compiler
+Angular Exercises
+Angular Quiz
+Angular Server
+Angular HttpClient
+❮ Previous
+Next ❯
+HttpClient lets your app fetch and send data over HTTP.
+HTTP Essentials
+Client
+: Use
+HttpClient
+to fetch and send JSON.
+Observables
+: HTTP methods return Observables. Use
+subscribe()
+or the
+async
+pipe.
+UX
+: Show loading and clear error messages.
+Provide once
+: Register
+provideHttpClient()
+at bootstrap.
+import { provideHttpClient, HttpClient } from '@angular/common/http';
+// Bootstrap
+// bootstrapApplication(App, { providers: [provideHttpClient()] });
+// Use in a component
+// http.get<User[]>('/api/users').subscribe({ next: d => users = d });
+Notes:
+Related: See
+Services
+to encapsulate HTTP logic,
+Router
+for navigations after requests, and
+Templates
+for rendering lists and states.
+Provide the client with
+provideHttpClient()
+at bootstrap.
+Use non-blocking UIs with loading and error states; be mindful of CORS (browser security that controls which origins can call an API) when calling public APIs.
+Base URL & env:
+Centralize the API base URL/config in a token or constant and reuse it in services.
+Security:
+Validate untrusted URL parts; avoid interpolating raw user input directly into request URLs.
+GET Requests
+Read data with
+http.get<T>()
+.
+Track
+loading
+and
+error
+state for UX.
+Update component state in the subscription.
+loading = true; error = '';
+http.get<User[]>('/api/users').subscribe({
+next: d => { users = d; loading = false; },
+error: () => { error = 'Failed to load'; loading = false; }
+});
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { provideHttpClient, HttpClient } from '@angular/common/http';
+@Component({
+selector: 'app-root',
+standalone: true,
+imports: [CommonModule],
+template: `
+<h3>HttpClient</h3>
+<button (click)="load()">Load Users</button>
+<p *ngIf="loading">Loading...</p>
+<p *ngIf="error" style="color:crimson">{{ error }}</p>
+<ul>
+<li *ngFor="let u of users">{{ u.name }} ({{ u.email }})</li>
+</ul>
+`
+})
+export class App {
+http = inject(HttpClient);
+users: any[] = [];
+loading = false;
+error = '';
+load() {
+this.loading = true;
+this.error = '';
+this.http.get<any[]>('https://jsonplaceholder.typicode.com/users')
+.subscribe({
+next: (data) => { this.users = data; this.loading = false; },
+error: () => { this.error = 'Failed to load users'; this.loading = false; }
+});
+}
+}
+bootstrapApplication(App, { providers: [provideHttpClient()] });
+<app-root></app-root>
+Run Example »
+Example explained
+provideHttpClient()
+: Registers
+HttpClient
+so requests work.
+inject(HttpClient)
+: Retrieves the client in a standalone component.
+GET
+:
+http.get<any[]>(url)
+returns an Observable;
+subscribe()
+sets
+users
+on success and
+error
+on failure.
+UX flags
+:
+loading
+and
+error
+drive the template (spinner/message).
+Notes:
+Standalone-friendly:
+Use
+provideHttpClient()
+over importing
+HttpClientModule
+.
+Cross-cutting:
+Use interceptors (hooks on each request/response) for auth/logging; register once at the appropriate scope.
+UX:
+Avoid multiple clicks by disabling the button while loading.
+CORS:
+If calls fail in the browser but work in curl, it may be CORS-use APIs that allow your origin or a proxy.
+Typing & options:
+Use
+get<MyType>()
+and build options with
+HttpParams
+/
+HttpHeaders
+.
+POST Requests
+Create data with
+http.post<T>()
+.
+Disable the button while sending to prevent duplicates.
+Render the returned result or an error message.
+loading = true; error = ''; result = null;
+http.post<Post>('/api/posts', { title, body }).subscribe({
+next: r => { result = r; loading = false; },
+error: () => { error = 'Failed to create'; loading = false; }
+});
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { provideHttpClient, HttpClient } from '@angular/common/http';
+@Component({
+selector: 'app-root',
+standalone: true,
+imports: [CommonModule],
+template: `
+<h3>HttpClient POST</h3>
+<button (click)="createPost()" [disabled]="loading">Create Post</button>
+<p *ngIf="loading">Sending...</p>
+<p *ngIf="error" style="color:crimson">{{ error }}</p>
+<div *ngIf="result">
+<p>Created Post ID: {{ result.id }}</p>
+<p>Title: {{ result.title }}</p>
+</div>
+`
+})
+export class App {
+http = inject(HttpClient);
+loading = false;
+error = '';
+result: any = null;
+createPost() {
+this.loading = true;
+this.error = '';
+this.result = null;
+this.http.post<any>('https://jsonplaceholder.typicode.com/posts', {
+title: 'foo',
+body: 'bar',
+userId: 1
+}).subscribe({
+next: (res) => { this.result = res; this.loading = false; },
+error: () => { this.error = 'Failed to create post'; this.loading = false; }
+});
+}
+}
+bootstrapApplication(App, { providers: [provideHttpClient()] });
+<app-root></app-root>
+Run Example »
+Example explained
+POST
+:
+http.post<T>(url, body)
+sends JSON and returns the created object.
+Disable while sending
+: The button binds to
+loading
+to prevent duplicate submissions.
+Result
+: On success, show the returned
+result
+; on error, show a clear message.
+Notes:
+Validate inputs:
+Send the minimal, validated payload the server expects; show field errors clearly.
+Idempotency:
+Avoid duplicate submissions; keep the button disabled while sending and after success if appropriate.
+Handle errors:
+Show a clear error message and let the user retry; keep the UI responsive with a loading flag.
+Error Handling
+Always show a helpful message and allow retry.
+Check
+status
+codes to decide retry vs fail fast.
+Keep the UI responsive with a loading flag.
+error = ''; loading = true;
+http.get('/api/data').subscribe({
+next: r => { data = r; loading = false; },
+error: err => { error = `Request failed (status ${'{'}err?.status ?? 'unknown'{}})`; loading = false; }
+});
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { provideHttpClient, HttpClient, withInterceptors, HttpResponse, HttpErrorResponse, HttpRequest, HttpHandlerFn } from '@angular/common/http';
+import { of, throwError } from 'rxjs';
+// Fake HTTP interceptor so the demo works without external network calls
+function mockHttp(req: HttpRequest<any>, next: HttpHandlerFn) {
+if (req.method === 'GET' && req.url.includes('jsonplaceholder.typicode.com/usersx')) {
+return throwError(() => new HttpErrorResponse({ status: 404, statusText: 'Not Found', url: req.url }));
+}
+if (req.method === 'GET' && req.url.includes('jsonplaceholder.typicode.com/users')) {
+const body = [
+{ id: 1, name: 'Leanne Graham', email: 'leanne@example.com' },
+{ id: 2, name: 'Ervin Howell', email: 'ervin@example.com' }
+];
+return of(new HttpResponse({ status: 200, body }));
+}
+return next(req);
+}
+@Component({
+selector: 'app-root',
+standalone: true,
+imports: [CommonModule],
+styles: [`
+button { margin-right: 8px; }
+.error { color: crimson; }
+.ok { color: seagreen; }
+`],
+template: `
+<h3>HTTP Error Handling</h3>
+<div>
+<button (click)="loadOk()" [disabled]="loading">Load OK</button>
+<button (click)="loadFail()" [disabled]="loading">Load Fail</button>
+<button (click)="retry()" [disabled]="!lastAction || loading">Retry</button>
+</div>
+<p *ngIf="loading">Loading...</p>
+<p *ngIf="error" class="error">{{ error }}</p>
+<p *ngIf="!error && data" class="ok">Loaded {{ isArray(data) ? data.length + ' items' : '1 item' }}</p>
+<ul *ngIf="isArray(data)">
+<li *ngFor="let u of data">{{ u.name }} ({{ u.email }})</li>
+</ul>
+`
+})
+export class App {
+http = inject(HttpClient);
+loading = false;
+error = '';
+data: any[] | null = null;
+lastAction = '';
+isArray(value: unknown): value is any[] { return Array.isArray(value as any); }
+fetch(url: string): void {
+this.loading = true;
+this.error = '';
+this.data = null;
+this.http.get<any[]>(url).subscribe({
+next: (res) => { this.data = res; this.loading = false; },
+error: (err) => {
+const status = err?.status ?? 'unknown';
+this.error = `Request failed (status ${status}). Please try again.`;
+this.loading = false;
+}
+});
+}
+loadOk() {
+this.lastAction = 'ok';
+this.fetch('https://jsonplaceholder.typicode.com/users');
+}
+loadFail() {
+this.lastAction = 'fail';
+this.fetch('https://jsonplaceholder.typicode.com/usersx');
+}
+retry() {
+if (this.lastAction === 'ok') this.loadOk();
+else if (this.lastAction === 'fail') this.loadFail();
+}
+}
+bootstrapApplication(App, { providers: [provideHttpClient(withInterceptors([mockHttp]))] });
+<app-root></app-root>
+Run Example »
+Example explained
+Error message
+: Build a helpful message from
+err.status
+; keep the UI responsive with
+loading
+.
+Retry
+: Store the
+lastAction
+and wire a
+retry()
+button to re-run the last request.
+OK vs Fail
+: Separate methods help demonstrate success and failure flows.
+Notes:
+Don't swallow errors:
+Surface a helpful message to users and log details for debugging.
+Retry strategy:
+Only retry on transient errors (e.g., 5xx); avoid retrying 4xx client errors.
+Feedback:
+Show a clear error message and let the user retry; keep the UI responsive with a loading flag.
+Cancel stale requests:
+On rapid input, switch to the latest stream (e.g.,
+switchMap
+) to avoid races.
+Interceptors:
+Centralize auth headers, logging, and retry to keep components slim.
+HTTP Interceptors
+Run cross-cutting logic on every request/response (e.g., auth headers, logging).
+Register once at bootstrap with
+provideHttpClient(...)
+.
+import { HttpInterceptorFn, provideHttpClient, withInterceptors } from '@angular/common/http';
+export const authInterceptor: HttpInterceptorFn = (req, next) => {
+const cloned = req.clone({ setHeaders: { Authorization: 'Bearer TOKEN' } });
+return next(cloned);
+};
+bootstrapApplication(App, {
+providers: [provideHttpClient(withInterceptors([authInterceptor]))]
+});
+Example
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component } from '@angular/core';
+import { provideHttpClient, withInterceptors } from '@angular/common/http';
+@Component({ selector: 'app-root', standalone: true, template: `<p>Interceptors demo</p>` })
+export class App {}
+bootstrapApplication(App, {
+providers: [provideHttpClient(withInterceptors([]))]
+});
+<app-root></app-root>
+Run Example »
+Example explained
+withInterceptors([...])
+: Registers interceptor functions for all requests.
+Interceptor
+: A function
+(req, next)
+that can
+req.clone(...)
+to modify the request, then calls
+next(req)
+.
+provideHttpClient()
+: Enables HttpClient and composes interceptors at bootstrap.
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.
+-->

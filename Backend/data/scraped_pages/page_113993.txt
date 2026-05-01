@@ -1,0 +1,237 @@
+https://www.theregister.co.uk/2009/11/24/ripa_jfl
+UK jails schizophrenic for refusal to decrypt files • The Register
+Legal
+235
+This article is more than
+1 year old
+UK jails schizophrenic for refusal to decrypt files
+235
+Terror squad arrest over model rocket
+Christopher Williams
+Tue 24 Nov 2009
+//
+11:36 UTC
+Exclusive
+The first person jailed under draconian UK police powers that Ministers said were vital to battle terrorism and serious crime has been identified by
+The Register
+as a schizophrenic science hobbyist with no previous criminal record.
+His crime was a persistent refusal to give counter-terrorism police the keys to decrypt his computer files.
+The 33-year-old man, originally from London, is currently held at a secure mental health unit after being sectioned while serving his sentence at Winchester Prison.
+The Eurostar terminal at St Pancras
+In June the man, JFL, who spoke on condition we do not publish his full name, was sentenced to nine months imprisonment under Part III of the Regulation of Investigatory Powers Act (RIPA). The powers came into force at the beginning of October 2007.
+JFL told
+The Register
+he had scrambled the data on several devices as part of security measures for his business, a small software company.
+He was arrested on 15 September 2008 by officers from the Metropolitan Police's elite Counter-Terrorism Command (CTC), when entering the UK from France. Sniffer dogs at Gare du Nord in Paris detected his
+Estes model rocket
+, which was still in its packaging and did not have an engine.
+On arrival at St Pancras, JFL was detained under the Terrorism Act and taken to Paddington Green police station, a highly secure facility where UK police hold their most dangerous suspects.
+He was returning to the UK for an appointment with customs officials, to surrender after a missed bail appearance. This separate customs investigation - since dropped without charges - surrounded a failed attempt to enter Canada, and JFL missed bail following a move to the Netherlands. This contact with British authorities was apparently part of CTC's decision to arrest JFL.
+While interviewing him, CTC, the unit that in 2006 replaced Special Branch as the UK's national counter-terror police, also seized more luggage. JFL had sent packages separately via Fedex to the Camden Lock Holiday Inn, where he had booked a room.
+Throughout several hours of questioning, JFL maintained silence. With a deep-seated wariness of authorities, he did not trust his interviewers. He also claims a belief in the right to silence - a belief which would later allow him to be prosecuted under RIPA Part III.
+A full forensic examination found nine nanograms of the high explosive RDX on his left hand, but JFL was given police bail. His passport was seized, however.
+JFL says he does not know how the RDX, which has has military and civil applications, came to be on his hand. A result of five nanograms or less is routinely discounted by forensics and no charges were ever brought over his result of nine nanograms.
+He returned to Paddington Green station as appointed on 2 December, and was re-arrested for carrying a pocket knife. During the interview CTC officers told JFL they wanted to examine the encrypted contents of the several hard drives and USB thumb drives they had seized from his Fedex packages.
+Page:
+1
+2
+3
+4
+Next →
+Share
+More about
+Encryption
+Security
+More like these
+×
+More about
+Encryption
+Security
+Narrower topics
+2FA
+Advanced persistent threat
+Application Delivery Controller
+Authentication
+BEC
+Black Hat
+BSides
+Bug Bounty
+CHERI
+Common Vulnerability Scoring System
+Cybercrime
+Cybersecurity
+Cybersecurity and Infrastructure Security Agency
+Cybersecurity Information Sharing Act
+Data Breach
+Data Protection
+Data Theft
+DDoS
+DEF CON
+Digital certificate
+Exploit
+Firewall
+Hacker
+Hacking
+Hacktivism
+Identity Theft
+Incident response
+Infosec
+Kenna Security
+Let's Encrypt
+NCSAM
+NCSC
+Palo Alto Networks
+Password
+Phishing
+Quantum key distribution
+Ransomware
+Remote Access Trojan
+REvil
+RSA Conference
+Signal
+Spamming
+Spyware
+Surveillance
+TLS
+Trojan
+Trusted Platform Module
+Vulnerability
+Wannacry
+Zero trust
+More about
+Share
+235
+COMMENTS
+More about
+Encryption
+Security
+More like these
+×
+More about
+Encryption
+Security
+Narrower topics
+2FA
+Advanced persistent threat
+Application Delivery Controller
+Authentication
+BEC
+Black Hat
+BSides
+Bug Bounty
+CHERI
+Common Vulnerability Scoring System
+Cybercrime
+Cybersecurity
+Cybersecurity and Infrastructure Security Agency
+Cybersecurity Information Sharing Act
+Data Breach
+Data Protection
+Data Theft
+DDoS
+DEF CON
+Digital certificate
+Exploit
+Firewall
+Hacker
+Hacking
+Hacktivism
+Identity Theft
+Incident response
+Infosec
+Kenna Security
+Let's Encrypt
+NCSAM
+NCSC
+Palo Alto Networks
+Password
+Phishing
+Quantum key distribution
+Ransomware
+Remote Access Trojan
+REvil
+RSA Conference
+Signal
+Spamming
+Spyware
+Surveillance
+TLS
+Trojan
+Trusted Platform Module
+Vulnerability
+Wannacry
+Zero trust
+TIP US OFF
+Send us news
+Other stories you might like
+Researchers intercept unencrypted satellite traffic from space blabbermouths
+Updated
+University team picks up voice calls, texts, and corporate data from orbit with off-the-shelf kit
+Cybersecurity Month
+14 Oct 2025
+|
+64
+Suspected Salt Typhoon snoops lurking in European telco's network
+It's Typhoon season…year round
+Cybersecurity Month
+20 Oct 2025
+|
+2
+Vulnerability scores, huh, what are they good for? Almost nothing
+CVE and CVSS systems suffer from misaligned incentives and inconsistency
+Security
+16 Oct 2025
+|
+5
+NeuBird AI plans a bright future for incident response
+Imagine an army of AI minions handling investigations behind the scenes
+Sponsored Feature
+'Highly sophisticated' government goons hacked F5, stole source code and undisclosed bug details
+And they swiped a limited amount of customers' config data
+Cybersecurity Month
+15 Oct 2025
+|
+25
+Leak suggests US government is fibbing over FEMA security failings
+Infosec in brief
+Plus, PAN under attack, IT whistleblowers get a payout, and China kills online scammers
+Cybersecurity Month
+6 Oct 2025
+|
+27
+China blames US for cyber break-in, claims America is world's biggest bit burglar
+'US is … the greatest source of chaos in cyberspace'
+Cybersecurity Month
+20 Oct 2025
+|
+35
+Microsoft kills 9.9-rated ASP.NET Core bug – 'our highest ever' score
+Flaw in Kestrel web server allowed request smuggling, impact depends on hosting setup and application code
+Security
+16 Oct 2025
+|
+3
+Frightful Patch Tuesday gives admins a scare with 175+ Microsoft CVEs, 3 under attack
+Plus: Adobe, SAP, Ivanti offer treats, not tricks
+Cybersecurity Month
+14 Oct 2025
+|
+21
+Android 'Pixnapping' attack can capture app data like 2FA codes
+GPU-based timing attack inspired by decade-old iframe technique
+Cybersecurity Month
+13 Oct 2025
+|
+8
+Ransomware crims that exploited SharePoint 0-days add Velociraptor to their arsenal
+And they’re likely still abusing the same SharePoint flaws for initial access
+Cybersecurity Month
+10 Oct 2025
+|
+How malware vaccines could stop ransomware's rampage
+Feature
+Security pros explore whether infection-spoofing code can immunize Windows systems against attack
+Security
+21 Oct 2025
+|
+24

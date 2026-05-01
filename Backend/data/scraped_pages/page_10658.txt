@@ -1,0 +1,42 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_ref_http
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<table id="id01">
+<tr>
+<th>Customer</th>
+<th>City</th>
+<th>Country</th>
+</tr>
+<tr w3-repeat="customers">
+<td>{{CustomerName}}</td>
+<td>{{City}}</td>
+<td>{{Country}}</td>
+</tr>
+</table>
+<script>
+w3.getHttpObject("customers.js", myFunction);
+function myFunction(x) {
+w3.displayObject("id01", x);
+}
+</script>
+</body>
+</html>

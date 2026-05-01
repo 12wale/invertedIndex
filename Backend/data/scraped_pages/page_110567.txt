@@ -1,0 +1,357 @@
+https://www.dndkm.org/Technology/AdvanceSearch.aspx?Query=Robotics
+Robotics Technologies
+Login to the
+D&D KM-IT.
+Not a registered user?
+click here
+for U.S. registration or
+here
+for international registration.
+Forgot your password?
+Click here
+User name:
+Password:
+Remember me
+Close
+Hotline
+About Hotline
+The hotline allows the decommissioning and dismantlement community to post problems
+in a specific decommissioning and dismantlement (D&D) area and get solutions
+from the subject matter specialists. Users can also search for previously published
+problems and their solutions.
+Technology
+About Technology
+Technology provides information on decommissioning and dismantlement related technologies including robotics
+and any associated demonstrations. It provides technology descriptions, benefits,
+limitations, and associated links and documents. It also provides vendor information,
+technology and demonstration fact sheet reports, and search capabilities.
+Web Crawler
+About Web Crawler
+The custom decommissioning and dismantlement web crawler searches and retrieve information
+from decommissioning and dismantlement related websites. The crawler provides the
+user with a listing of best-matching web pages, usually with a short summary containing
+the document's title or parts of the text.
+Tech Talks
+Tech Talks
+Florida International University (FIU) is conducting a series of D&D Tech Talks focusing on several D&D topics relevant to the DOE EM Complex.
+Lessons Learned
+About Lessons Learned
+Lessons learned provides a repository of documents published by the decommissioning
+and dismantlement community users. This allows them to share their experience with
+the community.
+Best Practices
+About Best Practices
+Best practices provides a repository of decommissioning and dismantlement best practices
+documents that the user community can upload to the system.
+Picture Video Library
+About Picture & Video Library
+The video/picture library allows community users to upload decommissioning and dismantlement
+technology and demonstration videos and pictures to the decommissioning and dismantlement
+KM-IT system. The videos and pictures could then be viewed by the decommissioning
+and dismantlement community.
+Document Library
+About Document Library
+Weekly reports published by the ALARA center include the status of the decommissioning
+and dismantlement activities that have taken place at various centers. It includes
+the list of ALARA center activities for consecutive weeks. This feature makes the
+reports available to the entire decommissioning and dismantlement user community.
+Specialist Directory
+About Specialist Directory
+The specialist directory provides a directory of decommissioning and dismantlement
+experts in different areas along with their contact information. The user can search
+the specialist directory by name or by area of interest.
+Vendors
+About Vendors
+Vendor management provides a directory of decommissioning and dismantlement vendors
+along with their contact information.
+D&D Research
+D&D Research
+D&D Research for DOE EM highlights the recent, current, and ongoing research being
+performed by and for DOE EM as well as international D&D research to support the high
+priority D&D needs to bring the remaining cleanup projects to completion in support
+of site closure. This research includes activities at and through collaborations
+with academic universities, national laboratories, DOE contractor facilities, and
+other organizations.
+Training
+About Training
+The training component provides training videos related to decommissioning and dismantlement
+work, ALARA Centers’ training material and custom training for the decommissioning
+and dismantlement community.
+Share page:
+Technology
+Search
+Advanced Search
+Help
+Technology
+> Advanced Search
+Technology Advanced Search
+Search through deactivation & decommissioning related technologies, applications,
+and vendors.
+Advanced Search Form
+Search by:
+Technology Category
+Vendor
+Keyword
+Group
+Select Group
+All Group
+Characterization
+Decontamination
+Dismantlement
+Robotics
+Waste Management
+Worker Health & Safety
+Demonstrated
+Results
+Per Page:
+5
+10
+15
+20
+Category
+All Category
+Characterization and Inspection
+Decontamination
+Demolition
+Dismantling and Retrieval
+Other
+Too many search parameters? Try
+the
+Basic Search
+.
+Subcategory
+All Subcategory
+183 Records found
+Advance Search Results
+Hydranut
+Source :
+Vendor Website
+The HydraNut® high temperature hydraulic nut is manufactured with metallic seals for high temperature, high strength applications or elastomer seals for low temperature, low strength applications. The...
+Read More
+Category :
+Robotics > Other > End Effector
+Vendor :
+QualTech NP
+I-STIR CNC Series
+Source :
+Vendor Website
+The I-STIR CNC Series comprises an arrayof reliable and cost-effective solutions for medium and thin gauge friction stir welding (FSW) applications. Leveraging precision force and motion control exper...
+Read More
+Category :
+Robotics > Other > Industrial Robot
+Vendor :
+PaR Systems, Inc.
+110 FirstLook
+Source :
+Vendor Website
+The Endeavor Robotics 110 FirstLook is a throwable, rugged, and expandable robot that provides immediate situational awareness, performs persistent observation and investigates dangerous and hazardous...
+Read More
+Category :
+Robotics > Characterization and Inspection > Wheeled/Tracked System
+Vendor :
+Endeavor Robotics
+2F-140 Grippers
+Source :
+Vendor Website
+2F-140 Adaptive Grippers are the world’s best-selling grippers for collaborative robots. Use them to accomplish a complete lineup of applications with a fast time-to-production—no robotics expertise r...
+Read More
+Category :
+Robotics > Other > Manipulator Arm
+Vendor :
+Robotiq
+2F-85 Grippers
+Source :
+Vendor Website
+The 2F-85 Adaptive Grippers are the world’s best-selling grippers for collaborative robots. Use them to accomplish a complete lineup of applications with a fast time-to-production—no robotics expertis...
+Read More
+Category :
+Robotics > Other > Manipulator Arm
+Vendor :
+Robotiq
+3-Finger Adaptive Robot Gripper
+Source :
+Vendor Website
+The 3-Finger Adaptive Gripper is ideal for advanced manufacturing and robotic research. It adapts to the object’s shape for a solid grip, so you can focus on the task and not the grasping.
+Applicat...
+Read More
+Category :
+Robotics > Other > Manipulator Arm
+Vendor :
+Robotiq
+310 SUGV
+Source :
+Vendor Website
+The Endeavor Robotics 310 SUGV is a portable, single-person-lift robot with dexterous manipulation for dismounted and mobile operations. The 310 SUGV provides operators with a highly mobile, less than...
+Read More
+Category :
+Robotics > Other > Wheeled/Tracked System
+Vendor :
+Endeavor Robotics
+473nm ASP-SL-Low Noise Blue Laser 1-500mW
+Source :
+Vendor Website
+All solid state 473nm low noise laser is made of features consisting of ultra-compact, long lifetime and easy operating, which is widely used in fluorescence sensors, Raman spectrum, holography, physi...
+Read More
+Category :
+Robotics > Other > Other
+Vendor :
+Allied Scientific Pro
+510 PackBot
+Source :
+Vendor Website
+Modular, adaptable and expandable, the Endeavor Robotics 510 PackBot can perform bomb disposal, surveillance and reconnaissance, CBRNE detection and HazMat handling operations. Quickly configured base...
+Read More
+Category :
+Robotics > Other > Wheeled/Tracked System
+Vendor :
+Endeavor Robotics
+556nm ASP-SL Green Laser
+Source :
+Vendor Website
+The modulation frequency of high frequency modulation laser system is up to 1MHz. It can be used in the field like laser graphic processing, laser digital communications, etc. It have the feature of h...
+Read More
+Category :
+Robotics > Other > Other
+Vendor :
+Allied Scientific Pro
+593.5nm ASP-SL- DPSS Green Laser 1-200mW
+Source :
+Vendor Website
+- ASP-SL-DPSS 593nm Yellow Laser.
+- Power: 1-200mW.
+- Operating mode: CW.
+- 1 year Warranty....
+Read More
+Category :
+Robotics > Other > Other
+Vendor :
+Allied Scientific Pro
+593.5nm ASP-SL-Lower Noise Green Laser1-100mW
+Source :
+Vendor Website
+- ASP-SL-Lower Noise 593.5nm Laser
+- Power: 1-100mW
+- Noise of amplitude (rms)<2%
+- Operating mode: CW...
+Read More
+Category :
+Robotics > Other > Other
+Vendor :
+Allied Scientific Pro
+710 Kobra
+Source :
+Vendor Website
+The Endeavor Robotics 710 Kobra is designed to provide unmatched strength, power, and payload support in an easy to operate robot package. The 710 Kobra has a lift capacity of 330 lb (150 kg) and inte...
+Read More
+Category :
+Robotics > Other > Wheeled/Tracked System
+Vendor :
+Endeavor Robotics
+A1000S
+Source :
+Vendor Website
+The A1000S is a robotic manipulator arm that can handle heavy loads while offering 3-D simulation and custom programming. The operating arm mimics the natural motion pattern of the human hand, and the...
+Read More
+Category :
+Robotics > Decontamination > Manipulator Arm
+Vendor :
+NuVision Engineering
+A100S
+Source :
+Vendor Website
+The A100S is a computer supported manipulator arm that allows one to work above the horizontal manipulator axis and can also be operated remotely via visualization system. It offers high flexibility a...
+Read More
+Category :
+Robotics > Decontamination > Manipulator Arm
+Vendor :
+NuVision Engineering
+A200
+Source :
+Vendor Website
+The A200 is a articulated arm manipulator that is ideal for handling objects in small to medium boxes and hot cells. The remotely operated manipulator provides accuracy and flexibility and is a perfec...
+Read More
+Category :
+Robotics > Characterization and Inspection > Manipulator Arm
+Vendor :
+NuVision Engineering
+Abrasive Water Cutting System (AWCS)
+Source :
+Vendor Website
+This high-pressure system provides the capability to cut virtually any material. It is used by EOB operators to render safe UXOs of multiple size.  Enables operators to remotely carry out decommission...
+Read More
+Category :
+Robotics > Dismantling and Retrieval > Other
+Vendor :
+AB Precision (Poole) Ltd
+AC-Cell 100 Crawler Inspection System
+Source :
+Vendor Website
+The AC-Cell 100 is a six-wheel all-drive crawler that can be configured with a range of wheel types and sizes to suit differing pipe diameters and terrain. Fitted with a low light front facing color c...
+Read More
+Category :
+Robotics > Characterization and Inspection > Wheeled/Tracked System
+Vendor :
+AC-CESS Co UK Limited
+AC-ROV 3000
+Source :
+Vendor Website
+The AC-ROV 3000 is a deep ocean micro ROV that can operate as a 3000 m depth rated fly-out from a host submersible using the packaged tether management system.
+This technology offers visua...
+Read More
+Category :
+Robotics > Characterization and Inspection > Underwater System
+Vendor :
+AC-CESS Co UK Limited
+Active Target
+Source :
+Vendor Website
+Active Target is a motorized laser tracking target. This spherically mounted retroreflector (SMR) locks on to any API laser tracker and automatically positions itself so it will not lose the beam. The...
+Read More
+Category :
+Robotics > Characterization and Inspection > Sensor
+Vendor :
+API Services
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Popular Links
+Technology: Search
+Vendors: Search
+Hotline: Search
+Document Library: ITSR Archives
+RSS Feeds
+News
+No news availible at this time.
+Developed By:
+Design and Development by
+Applied Research Center
+at
+Florida International University
+with
+Department of Energy Environmental Management
+AI Agent
+AI Agent - Technology
+X
+Back to Top
+More Modules
+Share this page via e-mail
+You are sharing the page
+Label
+.
+The link "
+Label
+"
+will be shared with the e-mail recipient.
+Recipient E-mail:
+Your Name:
+Your E-mail:
+Your Message*:
+I am sharing this page with you, I think it will interest you.
+* Optional field

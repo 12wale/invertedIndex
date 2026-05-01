@@ -1,0 +1,2 @@
+https://ca.wikipedia.org/wiki/Aplicaci%C3%B3_distribu%C3%AFda
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

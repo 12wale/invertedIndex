@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/ISO/IEC_JTC_1/SC_42
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

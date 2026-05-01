@@ -1,0 +1,73 @@
+https://id.loc.gov/authorities/sh95003989
+Evolutionary computation - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Evolutionary computation
+URI(s)
+http://id.loc.gov/authorities/subjects/sh95003989
+http://id.loc.gov/authorities/sh95003989#concept
+Variants
+Computation, Evolutionary
+Broader Terms
+Neural networks (Computer science)
+Narrower Terms
+Genetic algorithms
+Closely Matching Concepts from Other Schemes
+Calcul évolutionnaire
+Computación evolutiva
+Evolutionärer Algorithmus
+evolutionary computation
+Label from public data source Wikidata
+Evolutionary computation
+evoluutiolaskenta
+Sources
+found
+:
+Work cat.: Proceedings of the first IEEE Conference on Evolutionary Computation, 1994:
+p. vii (This unique Congress brings together for the first time the various disciplines that collectively comprise "Computational Intelligence": Neural networks, Fuzzy systems, and Logic, and Evolutionary computation, each with their own conference embedded with the Congress)
+found
+:
+Free on-line dict. of computing, c1995
+(Evolutionary computation: computer-based problem solving systems that use computational models of evolutionary processes as the key elements in design and implementation)
+notfound
+:
+Dict. of computing, c1990;21st century dict. of computing terms, 1994
+LC Classification
+TA347.E96 (Engineering) -- Assigner: DLC
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1995-05-15
+:
+new
+2015-07-24
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

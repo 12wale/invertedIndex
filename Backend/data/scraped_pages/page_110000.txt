@@ -1,0 +1,2 @@
+https://hu.wikipedia.org/wiki/Tud%C3%A1sreprezent%C3%A1ci%C3%B3_%C3%A9s_%C3%A9rvel%C3%A9s
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

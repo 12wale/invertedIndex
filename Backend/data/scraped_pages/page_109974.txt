@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/Technologick%C3%A1_nezam%C4%9Bstnanost
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

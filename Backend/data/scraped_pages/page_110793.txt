@@ -1,0 +1,297 @@
+https://www.sciencedaily.com/releases/2007/02/070222155713.htm
+Experimental Evolution In Robots Probes The Emergence Of Biological Communication | ScienceDaily
+Science News
+from research organizations
+Experimental Evolution In Robots Probes The Emergence Of Biological Communication
+Date:
+February 24, 2007
+Source:
+Cell Press
+Summary:
+Using an ingenious approach involving virtual robots that possess evolvable genomes, researchers have identified key factors that may play important roles in determining the manner in which communication arises during the evolution of social organisms.
+Share:
+Facebook
+Twitter
+Pinterest
+LinkedIN
+Email
+FULL STORY
+Using an ingenious approach involving virtual robots that possess evolvable genomes, researchers have identified key factors that may play important roles in determining the manner in which communication arises during the evolution of social organisms. The findings, reported by a group including Dario Floreano of Ecole Polytechnique Fédérale de Lausanne, in Switzerland, and Laurent Keller of the University of Lausanne, will appear online in the journal Current Biology on February 22nd.
+Communication is critical for social organisms to ensure their ecological success, but the evolution of communication is very challenging to study because of the difficulty of performing experimental evolution with social animals, and the lack of fossil evidence for changes in communication skills over time.
+In the new work, the researchers studied the changing behavior of 100 "colonies" of ten virtual robots over 500 generations, during which their virtual genomes were subjected to mutation and recombination, mimicking the genetic variation introduced by sexual reproduction. Within this experimental system, the robots could forage in a virtual environment containing food and poison sources that could only be discriminated at close range.
+Theoretically, the efficiency of food foraging could be increased if robots transmitted information to one another about food and poison locations--however, under some conditions, such communication could be costly to the individual, who could lose out by advertising the location of a valuable resource. This situation reflects the evolutionary pressures facing social animals in real-world conditions, where communication may be costly or harmful to the individual, but beneficial to the group. Such pressures set up potentially complex evolutionary dynamics that the researchers were able to investigate in their study: For example, they examined how kinship influences the evolution of communication by performing evolution simulations on robot colonies with different levels of relatedness within the group. Similarly, the researchers used the simulations to look at the effect on communication of different "levels of selection"--that is, the scales at which altruism and competition occur within a given group.
+Among the findings was the observation that communication evolves rapidly when colonies contain genetically similar (related) individuals, or when evolutionary selection pressure works primarily on the "group" level. The only scenario in which communication did not result in higher foraging efficiency was when colonies were composed of robots of low relatedness, and in which selection was strongest at the level of the individual--in some cases, these conditions gave rise to the use of deceptive communication signals and a concomitant decrease in colony performance. The researchers also found that once a system of communication became established during the evolution experiments, it tended to constrain the development of more efficient communication systems.
+At the conclusion of the study, the researchers showed that they could implement "evolved" robot genomes in real robots, and that these robots did indeed display the communication and foraging behavior observed in the simulations.
+Floreano et al.: "Evolutionary Conditions for the Emergence of Communication in Robots." Publishing in Current Biology 17, March 20, 2007.
+http://www.current-biology.com
+RELATED TOPICS
+Plants & Animals
+Evolutionary Biology
+New Species
+Biotechnology and Bioengineering
+Matter & Energy
+Nature of Water
+Fossil Fuels
+Nanotechnology
+Computers & Math
+Communications
+Robotics
+Computer Modeling
+Fossils & Ruins
+Evolution
+Lost Treasures
+Charles Darwin
+RELATED TERMS
+Robot
+Anthropology
+Humanoid robot
+Gene
+Antibiotic resistance
+Industrial robot
+Convergent evolution
+Evolution
+Story Source:
+Materials provided by
+Cell Press
+.
+Note: Content may be edited for style and length.
+Cite This Page
+:
+MLA
+APA
+Chicago
+Cell Press. "Experimental Evolution In Robots Probes The Emergence Of Biological Communication." ScienceDaily. ScienceDaily, 24 February 2007. <www.sciencedaily.com
+/
+releases
+/
+2007
+/
+02
+/
+070222155713.htm>.
+Cell Press. (2007, February 24). Experimental Evolution In Robots Probes The Emergence Of Biological Communication.
+ScienceDaily
+. Retrieved April 29, 2026 from www.sciencedaily.com
+/
+releases
+/
+2007
+/
+02
+/
+070222155713.htm
+Cell Press. "Experimental Evolution In Robots Probes The Emergence Of Biological Communication." ScienceDaily. www.sciencedaily.com
+/
+releases
+/
+2007
+/
+02
+/
+070222155713.htm (accessed April 29, 2026).
+Explore More
+from ScienceDaily
+RELATED STORIES
+Oldest Modern Human Genomes Sequenced
+Dec. 12, 2024 
+Few genomes have been sequenced from early modern humans, who first arrived in Europe when the region was already inhabited by Neanderthals. An international team has now sequenced the oldest modern ...
+Using Photos or Videos, These AI Systems Can Conjure Simulations That Train Robots to Function in Physical Spaces
+Aug. 7, 2024 
+Two new studies introduce AI systems that use either video or photos to create simulations that can train robots to function in the real world. This could significantly lower the costs of training ...
+Ant Insights Lead to Robot Navigation Breakthrough
+July 17, 2024 
+Have you ever wondered how insects are able to go so far beyond their home and still find their way? The answer to this question is not only relevant to biology but also to making the AI for tiny, ...
+Novel Approach to Interrogate Tissue-Specific Protein-Protein Interactions
+May 23, 2024 
+Multicellular organisms, like animals and plants, have complex cells with diverse functions. This complexity arises from the need for cells to produce distinct proteins that interact with each other. ...
+Mini-Robots Modeled on Insects May Be Smallest, Lightest, Fastest Ever Developed
+Jan. 18, 2024 
+Two insect-like robots, a mini-bug and a water strider may be the smallest, lightest and fastest fully functional micro-robots ever known to be created. Such miniature robots could someday be used ...
+Researchers Find 'Genetic Baggage' Accumulates in the Genomes of Aging Mutant Animals
+Mar. 3, 2022 
+You are probably familiar with the term that some people carry 'a lot of extra baggage.' Usually that term refers to that person's emotional history, but in genetics and our genomes, ...
+TRENDING AT
+SCITECHDAILY.com
+New Study Challenges Long-Held Assumptions About Cancer and Aging
+Major Review Finds Alzheimer’s Amyloid Drugs Offer No Real Benefit
+Could This New Weight-Loss Pill Disrupt the Entire Market? Here’s What You Should Know About Orforglipron
+Earth’s Crust Is Tearing Open in Africa, and It Could Form a New Ocean
+Print
+Email
+Share
+Breaking
+this hour
+This Mammal Survived the Dinosaur Apocalypse
+“Cosmic Radio” to Listen for Dark Matter
+Quantum “Dance” Inside Superconductors
+Brain Circuit Behind Chronic Pain
+“Safe” Pesticides May Not Be Safe
+A Bizarre Cyclops May Explain Your Eyes
+Scientists Identify the Mezcal Worm
+Blood Vessels Found in T. Rex Bones
+DNA Study Rewrites Human Origins
+Fish Oil May Be Hurting Your Brain
+Trending Topics
+this week
+PLANTS & ANIMALS
+New Species
+Biology
+Evolutionary Biology
+EARTH & CLIMATE
+Global Warming
+Ecology
+Forest
+FOSSILS & RUINS
+Fossils
+Dinosaurs
+Ancient DNA
+Strange & Offbeat
+PLANTS & ANIMALS
+Scientists Just Found a Chilling Way Life May Have Begun
+50-Foot Ancient Snake Discovered in India May Be One of the Largest Ever
+Scientists Think They Finally Know Why Neanderthals Vanished
+EARTH & CLIMATE
+Scientists Finally Solve Mystery of Strange “golden Orb” Found 2 Miles Deep
+Panama’s Ocean Lifeline Vanishes for the First Time in 40 Years
+DNA Research Just Rewrote the Origin of Human Species
+FOSSILS & RUINS
+Blood Vessels Found in T. Rex Bones Are Rewriting Dinosaur Science
+Scientists Just Discovered Africa Is Closer to Breaking Apart Than We Thought
+Giant Octopuses May Have Ruled the Oceans 100 Million Years Ago
+Toggle navigation
+Menu
+S
+D
+S
+D
+Home Page
+Top Science News
+Latest News
+Home
+Home Page
+Top Science News
+Latest News
+Health
+View all the latest
+top news
+in the health sciences,
+or browse the topics below:
+Health & Medicine
+Allergy
+Cancer
+Cold and Flu
+Diabetes
+Heart Disease
+...
+more topics
+Mind & Brain
+ADD and ADHD
+Alzheimer's
+Headaches
+Intelligence
+Psychology
+...
+more topics
+Living Well
+Parenting
+Child Development
+Stress
+Nutrition
+Fitness
+...
+more topics
+Tech
+View all the latest
+top news
+in the physical sciences & technology,
+or browse the topics below:
+Matter & Energy
+Chemistry
+Fossil Fuels
+Nanotechnology
+Physics
+Solar Energy
+...
+more topics
+Space & Time
+Black Holes
+Dark Matter
+Extrasolar Planets
+Solar System
+Space Telescopes
+...
+more topics
+Computers & Math
+Artificial Intelligence
+Mathematics
+Quantum Computers
+Robotics
+Virtual Reality
+...
+more topics
+Enviro
+View all the latest
+top news
+in the environmental sciences,
+or browse the topics below:
+Plants & Animals
+Agriculture and Food
+Biology
+Biotechnology
+Extinction
+Microbes and More
+...
+more topics
+Earth & Climate
+Climate
+Earthquakes
+Geology
+Global Warming
+Pollution
+...
+more topics
+Fossils & Ruins
+Anthropology
+Archaeology
+Dinosaurs
+Evolution
+Paleontology
+...
+more topics
+Society
+View all the latest
+top news
+in the social sciences & education,
+or browse the topics below:
+Science & Society
+Arts & Culture
+Economics
+Privacy Issues
+Public Health
+Sports
+...
+more topics
+Business & Industry
+Computers & Internet
+Energy & Resources
+Engineering
+Medical Technology
+Transportation
+...
+more topics
+Education & Learning
+Creativity
+Educational Psychology
+Infant & Preschool
+Learning Disorders
+STEM Education
+...
+more topics
+Quirky
+Top News
+Human Quirks
+Odd Creatures
+Bizarre Things
+Weird World
+Keyword:
+Search

@@ -1,0 +1,2 @@
+https://pt.wikipedia.org/wiki/Tomada_de_decis%C3%A3o
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

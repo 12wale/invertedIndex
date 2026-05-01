@@ -1,0 +1,145 @@
+https://id.loc.gov/authorities/sh85041666
+Electrical engineering - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Electrical engineering
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85041666
+http://id.loc.gov/authorities/sh85041666#concept
+Variants
+Electric engineering
+Broader Terms
+Engineering
+Narrower Terms
+Classification--Books--Electrical engineering
+Electric circuit analysis
+Electric network analysis
+Electro-acoustics
+Electronics
+Frequency response (Electrical engineering)
+Magnetics
+Plastics in electrical engineering
+Exact Matching Concepts from Other Schemes
+electrical engineering
+Closely Matching Concepts from Other Schemes
+Electric engineering
+electrical engineering
+Label from public data source Wikidata
+Electrical engineering
+Électrotechnique
+Electrotecnia
+Elektrotechnik
+Ingegneria elettrica
+sähkötekniikka
+電気工学
+Broader Concepts from Other Schemes
+Electric engineering--Abstracting and indexing
+Electric engineering--Abstracts
+Electric engineering--Abstracts--Periodicals
+Electric engineering--Audio-visual aids
+Electric engineering--Awards
+Electric engineering--Computer network resources
+Electric engineering--Computer programs
+Electric engineering--Computer simulation
+Electric engineering--Computer-assisted instruction
+Electric engineering--Congresses
+Electric engineering--Dictionaries
+Electric engineering--Examinations
+Electric engineering--Experiments
+Electric engineering--Information services
+Electric engineering--Management
+Electric engineering--Mathematical models
+Electric engineering--Periodicals
+Electric engineering--Research
+Electric engineering--Research grants
+Electric engineering--Simulation methods
+Electric engineering--Social aspects
+Electric engineering--Societies, etc
+Electric engineering--Statistical methods
+Electric engineering--Study and teaching
+Electric engineering--Study and teaching (Continuing education)
+Electric engineering--Study and teaching (Graduate)
+Electric engineering--Study and teaching (Higher)
+Electric engineering--Study and teaching (Secondary)
+Electric engineering--Study and teaching--Audio-visual aids
+Electric engineering--Technological innovations
+Electric engineering--Translating
+Electrical engineering--Abstracting and indexing
+Electrical engineering--Abstracts
+Electrical engineering--Abstracts--Periodicals
+Electrical engineering--Audio-visual aids
+Electrical engineering--Computer network resources
+Electrical engineering--Computer programs
+Electrical engineering--Computer simulation
+Electrical engineering--Computer-assisted instruction
+Electrical engineering--Congresses
+Electrical engineering--Dictionaries
+Electrical engineering--Information services
+Electrical engineering--Notation
+Electrical engineering--Periodicals
+Electrical engineering--Research
+Electrical engineering--Research grants
+Electrical engineering--Simulation methods
+Electrical engineering--Study and teaching
+Electrical engineering--Study and teaching (Higher)
+Electrical engineering--Study and teaching (Secondary)
+Electrical engineering--Technological innovations
+Electrical engineering--Translating
+Earlier Established Forms
+Electric engineering
+Sources
+found
+:
+Random House dict.
+found
+:
+American Heritage dict.
+found
+:
+UMI business vocab.
+(Electrical engineering)
+found
+:
+EI Thesaurus
+found
+:
+TEST
+LC Classification
+TK1-TK9971
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2009-03-10
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

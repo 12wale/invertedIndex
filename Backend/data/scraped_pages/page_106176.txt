@@ -1,0 +1,26 @@
+https://web.archive.org/web/20060621194332/http://www.neuralnetworksolutions.com
+NeuralNetworkSolutions.com | Home
+NeuralNetworkSolutions Home
+Neural networks are a type of artificial intelligence (AI)
+that are designed to mimic the way the brain works. They are particularly
+useful in tasks that conventional computer systems struggle with such
+as pattern recognition, generalisation and trend prediction. Neural networks
+have found uses in everything from market forecasting and real estate
+appraisal to medical diagnosis and quality control.
+At NeuralNetworkSolutions we are developing new approaches
+towards modeling the brain to contribute to the next generation of neural
+network software. It is our goal to develop neural networks that are both
+powerful and flexible, yet remain fast and easy to use.
+To learn more about the technologies that are behind our
+neural networks see our
+neural network resources
+.
+© 2006 Marcus bros
+Message Board released
+We have just opened a new message board that will provide a centre for...
+29 Jul 2005 by marcus
+comments (0)
+Website released
+We have released our new website to provide information about our...
+29 Jul 2005 by marcus
+comments (0)

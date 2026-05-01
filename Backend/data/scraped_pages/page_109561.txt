@@ -1,0 +1,159 @@
+https://id.ndl.go.jp/auth/ndlna/00569072
+パターン認識 - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+パターン認識
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+00569072
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+パターン認識
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+パターンニンシキ
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Patanninshiki
+同義語
+Variant Term(s)
+Pattern perception
+上位語
+Broader Term(s)
+認識
+;
+情報処理
+下位語
+Narrower Term(s)
+バイオメトリクス
+;
+音声認識
+;
+画像認識
+関連語
+Related Term(s)
+人工知能
+;
+パーセプトロン
+分類記号
+Classification Number(s)
+007.13
+(NDC10)
+;
+141.2
+(NDC10)
+;
+007.13
+(NDC9)
+;
+141.2
+(NDC9)
+;
+548.2
+(NDC9)
+;
+M121
+(NDLC)
+;
+SB71
+(NDLC)
+関連リンク
+Related Links
+sh85098789
+(LCSH)
+関連リンク
+Related Links
+00853000
+(BSH4)
+出典
+Sources
+パターン認識 / 飯島泰蔵 著
+世界大百科事典 2004年版
+作成日
+Date Created
+1980-06-20
+最終更新日
+Last Updated
+2018-05-18T12:46:11
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

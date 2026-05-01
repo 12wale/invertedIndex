@@ -1,0 +1,132 @@
+https://www.britannica.com/technology/Moores-law
+Ask the Chatbot
+Games & Quizzes
+History & Society
+Science & Tech
+Biographies
+Animals & Nature
+Geography & Travel
+Arts & Culture
+ProCon
+Money
+Videos
+You have reached Britannica's public website.
+Click here for ad-free access to your Britannica School or Library account.
+Moore’s law
+Introduction
+References & Edit History
+Related Topics
+Images
+Quizzes
+Computers and Technology Quiz
+Contents
+Science
+Mathematics
+CITE
+verified
+Cite
+While every effort has been made to follow citation style rules, there may be some discrepancies.
+Please refer to the appropriate style manual or other sources if you have any questions.
+Select Citation Style
+MLA
+APA
+Chicago Manual of Style
+Copy Citation
+Share
+Share
+Share to social media
+Facebook
+X
+URL
+https://www.britannica.com/technology/Moores-law
+Feedback
+External Websites
+Feedback
+Corrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).
+Feedback Type
+Select a type (Required)
+Factual Correction
+Spelling/Grammar Correction
+Link Correction
+Additional Information
+Other
+Your Feedback
+Submit Feedback
+Thank you for your feedback
+Our editors will review what you’ve submitted and determine whether to revise the article.
+External Websites
+KTH Royal Institute of Technology - Moore's law
+Computer History Museum - Moore's Law
+Workforce LibreTexts - MooreÂ’s Law
+Live Science - What is MooreÂ’s Law and does this decades-old computing prophecy still hold true?
+The Royal Society Publishing - Philosophical Transactions A - The future of computing beyond MooreÂ’s Law
+BBC News - Moore's Law: Beyond the first law of computing
+The Electrochemical Society - Mooreï¿½s Law: The Beginnings
+National Center for Biotechnology Information - PubMed Central - MooreÂ’s Law revisited through Intel chip density
+Center for Strategic and Internatonal Studies - Mooreï¿½s Law and Its Practical Implications
+Nature - The chips are down for Mooreï¿½s law
+International Journal of Computer Applications Technology and Research - Mooreï¿½s Law Effect on Transistors Evolution
+NPR - The challenge to keep up with Moore's law
+University of Houston Open Educational Resources -  Foundations of Management Information Systems - Beyond MooreÂ’s Law
+MIT CSAIL - The Death of MooreÂ’s Law: What it means and what might fill the gap going forward
+ScholarWorks at UARK - Mooreï¿½s Law and Space Exploration: New Insights and Next Steps
+Moore's law
+Gordon Moore observed that the number of transistors on a computer chip was doubling about every 18–24 months. As shown in the logarithmic graph of the number of transistors on Intel's processors at the time of their introduction, his law was being obeyed.
+(more)
+Moore’s law
+computer science
+Ask Anything
+Homework Help
+Written and fact-checked by
+Britannica Editors
+Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....
+Britannica Editors
+Last updated
+Apr. 15, 2026
+•
+History
+Britannica AI
+Ask Anything
+Table of Contents
+Table of Contents
+Ask Anything
+Moore’s law
+,  prediction made by American engineer
+Gordon Moore
+in 1965 that the number of
+transistors
+per
+silicon
+chip
+doubles every year.
+For a special issue of the journal
+Electronics
+, Moore was asked to predict developments over the next decade. Observing that the total number of components in these circuits had roughly doubled each year, he blithely
+extrapolated
+this annual doubling to the next decade, estimating that microcircuits of 1975 would contain an astounding 65,000 components per chip. In 1975, as the rate of growth began to slow, Moore revised his time frame to two years. His revised law was a bit pessimistic; over roughly 50 years from 1961, the number of transistors doubled approximately every 18 months. Subsequently, magazines regularly referred to Moore’s law as though it were inexorable—a technological law with the
+assurance
+of
+Newton’s laws of motion
+.
+Key People:
+Gordon Moore
+(Show more)
+Related Topics:
+computer science
+(Show more)
+On the Web:
+National Center for Biotechnology Information - PubMed Central - MooreÂ’s Law revisited through Intel chip density
+(Apr. 15, 2026)
+(Show more)
+See all related content
+What made this dramatic explosion in circuit complexity possible was the steadily shrinking size of transistors over the decades. Measured in millimetres in the late 1940s, the dimensions of a typical
+transistor
+in the early 2010s were more commonly expressed in tens of nanometres (a nanometre being one-billionth of a metre)—a reduction factor of over 100,000. Transistor features measuring less than a micron (a micrometre, or one-millionth of a metre) were attained during the 1980s, when
+dynamic
+random-access memory
+(DRAM) chips began offering megabyte storage capacities. At the dawn of the 21st century, these features approached 0.1 micron across, which allowed the manufacture of gigabyte memory chips and microprocessors that operate at gigahertz frequencies. Moore’s law continued into the second decade of the 21st century with the introduction of three-dimensional transistors that were tens of nanometres in size.
+Britannica Quiz
+Computers and Technology Quiz
+This article was most recently revised and updated by
+Erik Gregersen
+.

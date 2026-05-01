@@ -1,0 +1,108 @@
+https://id.loc.gov/authorities/n88643438
+Brooks, Frederick P., Jr., 1931-2022 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Name Authority File (LCNAF)
+Brooks, Frederick P., Jr., 1931-2022
+URI(s)
+http://id.loc.gov/authorities/names/n88643438
+Fuller Name
+Frederick Phillips
+Variants
+Brooks, Frederick Phillips
+Brooks, Frederick P. (Frederick Phillips)
+Brooks, Fred, 1931-2022
+Identifies LC/NAF Real World Object (RWO)
+http://id.loc.gov/rwo/agents/n88643438
+Identifies Real World Object (RWO)
+https://isni.org/isni/0000000110530599
+Birth Date
+1931-04-19
+Death Date
+2022-11-17
+Field Of Activity
+Field Of Activity:
+Computer science
+Field Of Activity
+Field Of Activity:
+Software engineering
+Has Affiliation
+Organization:
+University of North Carolina at Chapel Hill
+Has Affiliation
+Organization:
+International Business Machines CorporationБлакитний гігант (Firm)آي‌ بي‌ إمאיי.בי.עם.国际商业机器股份有限公司アイビーエム
+Occupation
+Occupation:
+Computer scientists
+Associated Language
+English
+Exact Matching Concepts from Other Schemes
+http://viaf.org/en/viaf/LC%7Cn%20%2088643438
+Closely Matching Concepts from Other Schemes
+Brooks, Frederick Phillips
+Fred Brooks
+Label from public data source Wikidata
+Earlier Established Forms
+Brooks, Frederick P. (Frederick Phillips)
+Brooks, Frederick Phillips
+Sources
+found
+:
+LC data base, 5-25-88
+(hdg.: Brooks, Frederick Phillips; usage: Frederick P. Brooks, Jr.)
+found
+:
+Automatic data processing: System/360 edition, 1969:
+t.p. (Frederick P. Brooks, Jr.)
+found
+:
+Marquis who's who WWW site, Mar. 26, 2013
+(Frederick Phillips Brooks, Jr.; b. Apr. 19, 1931, Durham, N.C.; professor of computer science, University North Carolina, Chapel Hill)
+found
+:
+Wikipedia, Mar. 26, 2013
+(Fred Brooks; Frederick Phillips Brooks, Jr.; b. Apr. 19, 1931; software engineer and computer scientist, best known for managing the development of IBM's System/360 family of computers and the OS/360 software support package)
+-
+http://en.wikipedia.org/wiki/Fred_Brooks
+found
+:
+Wikipedia, viewed Feb. 22, 2023
+(Frederick Phillips Brooks Jr. (April 19, 1931 - November 17, 2022))
+-
+https://en.wikipedia.org/wiki/Fred_Brooks
+Instance Of
+MADS/RDF PersonalName
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Name Authority File
+Collection Membership(s)
+Names Collection - Authorized Headings
+LC Names Collection - General Collection
+Change Notes
+1988-06-13
+:
+new
+2025-08-04
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

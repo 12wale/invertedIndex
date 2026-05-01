@@ -1,0 +1,87 @@
+https://www.e-booksdirectory.com/details.php?ebook=3685
+Introduction to Modern Cryptography - Download link
+Home
+>>
+Computers & Internet
+»
+Computer Science
+»
+Security & Cryptography
+»
+Cryptography
+Introduction to Modern Cryptography
+by
+Mihir Bellare, Phillip Rogaway
+Publisher
+:
+University of California at Davis
+2005
+Number of pages
+:
+283
+Description
+:
+The viewpoint taken throughout these notes is to emphasize the theory of cryptography as it can be applied to practice. This is an approach that the authors have pursued in their research, and it seems to be a pedagogically desirable approach as well.
+Download or read it online for
+free
+here:
+Download link
+(1.5MB, PDF)
+Similar books
+Visual Cryptography and Its Applications
+by
+Jonathan Weir, WeiQi Yan
+-
+BookBoon
+Visual cryptography provides a technique by which one secret can be distributed into two or more shares. When the shares are xeroxed onto transparencies and then superimposed, the original secret can be discovered without computer participation.
+(
+12812
+views)
+Public-Key Cryptography: Theory and Practice
+by
+Bodo Moeller
+-
+TU Darmstadt
+Multiple aspects of public-key cryptography are examined. The author covers the theory of provably secure public-key cryptography and the implementation of exponentiation and multi-exponentiation. An introduction to provable security is provided.
+(
+15575
+views)
+Cryptography, A Study on Secret Writings
+by
+Andre Langie
+-
+Aegean Park Press
+A classic in cryptographic literature. Text is divided into parts: Descriptions of the principal systems of cryptography; Examples of deciphering (cryptanalysis); Lists and tables with bibliography; plus a section titled 'The Playfair Cipher'.
+(
+23402
+views)
+A brief introduction of quantum cryptography for engineers
+by
+Bing Qi, Li Qian, Hoi-Kwong Lo
+-
+arXiv
+We present the principles behind quantum key distribution and discuss a few well-known QKD protocols. We focus more on the implementation of QKD protocols rather than security analysis. Another topic covered here is the security of QKD systems.
+(
+15870
+views)
+Interesting pages
+Astronomy Books
+Biology Books
+Business Books
+Chemistry Books
+Computer Science Books
+Engineering Books
+Mathematics Books
+Medical Books
+Physics Books
+Programming Books
+More sites like this
+Science Books Online
+Ebooks Directory Blog
+Books Fairy
+Science Bookmarks
+Ebooks Jungle
+Cyber Outsider
+Follow us
+Facebook
+RSS

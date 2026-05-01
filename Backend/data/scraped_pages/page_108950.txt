@@ -1,0 +1,574 @@
+https://web.archive.org/web/20190402204721/https://www.defenseindustrydaily.com/battlefield-robots-to-iraq-and-beyond-0727
+Advertisement
+Defense program acquisition news, budget data, market briefings
+Contact
+Editorial
+Advertising
+Feedback & Support
+Subscriptions & Reports
+Subscribe
+Paid Subscription
+in-depth program analysis & data sets
+Free Email Newsletter
+quick daily updates
+Log in
+Email Address
+Password
+Remember me
+Forgot your password?
+Not yet a subscriber? Find out what you have been missing.
+Table of contents
+Battlefield Robots: to Iraq, and Beyond
+Jun 20, 2005
+02:46 UTC by Defense Industry Daily staff
+Dragon Runner “Throwbot”
+The Joint Robotics Program Working Group meeting at the Sheraton Station Square Hotel in Pittsburgh, PA offered a window into current progress in robotics. EOD robots and reconnaissance robots such as the backpackable Dragon Runner “throwbot” are performing in Iraq, where they’re affecting the direction of future military robotics and saving soldiers’ lives.
+The U.S. Marines deployed a dozen Dragon Runners to Iraq a year ago. The four-wheeled device is only a little more than a foot long and not quite a foot wide and weighs 9 pounds. It can be thrown over walls, out a three-story window or up a flight of stairs; the flat, 5-inch-high machine can operate whichever way it lands.
+Advertisement
+Cliff Hudson, who directs the Joint Robotics Program for the Department of Defense, notes that the Dragon Runner is doing very well, providing a safe means to look around corners or explore rooms. The Dragon Runners have become so effective, in fact, that the enemy has begun to target them. Ironically, Cliff Hudson has noted that one response to recon robots being targeted is to develop cheaper, expendable robots that he likens to radio controlled cars.
+Mr. Hudson,
+your soldiers are way ahead of you
+.
+Automatika Inc. licensed the Dragon Runner technology from Carnegie Mellon University. The company is building more Dragon Runners at the Pentagon’s request and is doubling production capacity in anticipation of a large order later this year.
+The Iraq conflict has increased pressure to deploy battlefield robots, while also serving as a live test bed for the technology. “Throwbots” like the Dragon runner and UAVs like the Raven have performed extremely well, and
+explosive ordnance disposal robots
+have been the biggest success thus far. About 500 EOD robots are currently on duty, and several are credited with saving soldiers’ lives.
+Gladiator recon robot
+Larger robots are proving more challenging. Carnegie Mellon’s
+1-ton Gladiator recon robot
+testbed has longer range, can carry weapons, and is eventually intended to operate autonomously. Robots of this kind are important components of the
+$120+ billion Future Combat System program
+, but that entire program has come in for sustained criticism of late.
+Regardless of what happens with FCS, robots are here to stay on the modern battlefield. The Pentagon is working to develop the production base for robotics. Industry events like the Joint Robotics Program Working Group are part of that, as are mentor-protege programs aimed at matching the small, young companies that pervade the robtics industry with large, experienced military contractors (i.e. Lawrenceville’s re2 with Textron, Kuchera Defense systems with Raytheon).
+Meanwhile, in order to crack the difficult problem of autonomous ground navigation, DARPA’s Grand Challenge race has taken a leaf from the private X-Prize, offering $2 million to the team whose driverless racer can both complete the 175-mile desert race course in under 10 hours, and win first place. No team came close to finishing the first Grand Challenge in 2004, but the Oct 8/05 event has 40 hopefuls (
+and produced some winners!
+).
+UPDATE:
+The US government will spend about $1.7 billion on ground-based military robots between fiscal 2006 and 2012, said Bill Thomasmeyer, head of the National Center for Defense Robotics, a congressionally funded consortium of 160 companies.
+See AP report
+.
+Additional Readings & Sources
+DID FOCUS Article –
+MTRS to the Rescue! RadioShack Replaced? (updated)
+UK MoD (Nov 18/08) –
+I-Balling the battlefield
+. This “throwbot” emerged from the Ministry of Defence’s “Competition of Ideas” in 2007.
+DID (June 1/06) –
+Mighty Mites: MARCbots Add Exponent to IED Land-Mine Detection
+. DID’s MARCbot anchor article.
+DID (Dec 21/05) –
+Radio Shack v2.0: Bombots, Start Your Engines!
+DID’s anchor article for coverage of this MarcBOT competitor, which was explicitly developed as a less-expensive alternative to MTRS.
+Pittsburgh Post-Gazette (June 09/05) –
+Battlefield robots saving lives, proving their worth in Iraq
+DID (May 18/05) –
+Remote Control Toys Used by Iraq Patrols
+Space Daily (Feb 14/05) –
+Carnegie Mellon, United Defense To Provide TUGV’s for US Marine Corps
+Pittsburgh Post-Gazette (Feb. 11/05) –
+CMU Building Armored robot for U.S. Marines
+Winds of Change.NET (Jan 20/03) –
+MILTECH: From UAVs to “Throwbots”
+Categories:
+Conferences & Events
+,
+Field Reports
+,
+General Dynamics
+,
+Industry & Trends
+,
+Middle East - Other
+,
+Other Corporation
+,
+Protective Systems - Aircraft
+,
+Raytheon
+,
+Robots
+,
+Small Business
+,
+Transformation
+,
+University-related
+,
+USA
+,
+Warfare - Lessons
+Stay Up-to-Date on Defense Programs Developments with Free Newsletter
+DID's daily email newsletter keeps you abreast of contract developments, pictures, and data, put in the context of their underlying political, business, and technical drivers.
+Advertisement
+Archives
+MIL
+BIZ
+GEO
+DAY
+Aircraft
+Air Reconnaissance
+Blimps & LTA Craft
+Engines - Aircraft
+Equipment - Other
+Fighters & Attack
+Heavy Bombers
+Helicopters & Rotary
+Protective Systems - Aircraft
+Specialty Aircraft
+Transport & Utility
+UAVs
+Electronics & IT
+Avionics
+ECM
+Electronics - General
+Eng. Control Systems
+IT - Cyber-Security
+IT - General
+IT - Networks & Bandwidth
+IT - Software & Integration
+Radars
+Sensors & Guidance
+Signals Radio & Wireless
+Simulation & Training
+Land Equipment
+Engineering Vehicles
+Engines
+Other Equipment - Land
+Robots
+Soldier's Gear
+Tanks & Mechanized
+Trucks & Transport
+Logistics & Support
+Asstd. Support Equipment
+Bases & Infrastructure
+C4ISR
+Chemicals & HAZMAT
+Clothing
+Engineer Units
+Environmental
+Financial & Accounting
+Food-related
+Fuel & Power
+Intelligence & PsyOps
+Logistics
+Marketing & Advertising
+Medical
+MPs & Justice
+Power Projection
+Public Relations
+Signals Intercept, Cryptography, etc.
+Support & Maintenance
+Support Functions - Other
+Testing & Evaluation
+Military Overall
+Expeditionary Warfare
+Force Structure
+Forces - Air
+Forces - Land
+Forces - Marines
+Forces - Naval
+Forces - Space
+Forces - Special Ops
+Forces - Strategic
+Interoperability
+Leadership & People
+Memoriam
+Policy - Doctrine
+Policy - Personnel
+Policy - Procurement
+Security & Secrecy
+Training & Exercises
+Transformation
+Warfare - Lessons
+Warfare - Trends
+Naval Equipment
+Coastal & Littoral
+Engines & Propulsion - Naval
+Protective Systems - Naval
+Sensors - Aquatic
+Submarines
+Surface Ships - Combat
+Surface Ships - Other
+UUVs & USVs
+Ordnance & Guns
+ABM
+Ammunition
+Bombs - Cluster
+Bombs - General
+Bombs - Smart
+Explosives
+Grenades
+Guns - 20-59 mm direct
+Guns - 60+ mm direct
+Guns - Artillery & Mortars
+Guns - Naval
+Guns - Personal Weapons
+Guns - under 20mm direct
+Laser & EM Weapons
+Mines & Countermine-IED
+Missiles - Air-Air
+Missiles - Anti-Armor
+Missiles - Anti-Ship
+Missiles - Ballistic
+Missiles - Precision Attack
+Missiles - Surface-Air
+Non-Lethal Weapons
+Other Weapons
+Remote Weapons Systems
+Rockets
+Shells & Mortar Rounds
+Underwater Weapons
+Space
+GPS Infrastructure
+Launch Facilities
+Launch Vehicles
+Satellites & Sensors
+Space Warfare
+WMD
+Biological Weapons
+Chemical Weapons
+Nuclear Weapons
+WMD Defenses
+WMD Detection
+WMD Proliferation
+Corporation
+Airbus
+ATK
+BAE
+Boeing
+Consulting Firms
+DCNS
+Elbit Systems
+Finmeccanica
+GE
+General Atomics
+General Dynamics
+HAL
+Honeywell
+IAI
+L3 Communications
+Lockheed Martin
+MBDA
+Navistar
+Northrop-Grumman
+Oshkosh
+Other Corporation
+RAFAEL
+Raytheon
+Rolls Royce
+Rosoboronexport
+Security Contractor
+Small Business
+T&C - Big 5 Firms
+T&C - Booz Allen
+T&C - CSC
+T&C - EDS
+T&C - IBM
+T&C - Microsoft
+T&C - RAND Corp.
+T&C - SAIC
+T&C - SRI
+Textron
+Thales
+United Technologies
+University-related
+DID site
+Daily Rapid Fire
+Early Edition
+FOCUS Articles
+Guest Articles
+Sharpen yourself
+Spotlight articles
+Industry
+Conferences & Events
+Contracts - Awards
+Contracts - Intent
+Contracts - Modifications
+Corporate Financials
+Delivery & Task Orders
+Industry & Trends
+Mergers & Acquisitions
+Partnerships & Consortia
+People
+Pre-RFP
+Projections & Assessments
+RFPs
+Rumours
+Innovation
+After-Action Reviews
+Corporate Innovations
+DARPA
+Design Innovations
+Field Innovations
+Logistics Innovations
+Materials Innovations
+New Systems Tech
+Procurement Innovations
+R&D - Contracted
+R&D - Private
+Science - Basic Research
+News
+Events
+Field Reports
+Politics
+Alliances
+Budgets
+Domestic Security
+Issues - Environmental
+Issues - International
+Issues - Political
+Legal
+Lobbying
+Official Reports
+Public Partnering
+Scandals & Investigations
+Think Tanks
+Projects
+Project Failures
+Project Management
+Project Methodologies
+Project Successes
+Americas
+Americas - Other
+Brazil
+Canada
+USA
+Asia
+Asia - Central
+Asia - Other
+Australia & S. Pacific
+China
+India
+Indonesia
+Japan
+Singapore
+South Korea
+Europe
+Britain/U.K.
+Europe - Other
+European Union (EU)
+France
+Germany
+Russia
+Middle East & Africa
+Africa - Other
+Iraq
+Israel
+Middle East - Other
+Saudi Arabia
+Turkey
+United Arab Emirates (UAE)
+Other Geo
+Oceans - International
+Outer Space
+Polar Regions
+2019
+January
+February
+March
+April
+2018
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2017
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2016
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2015
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2014
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2013
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2012
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2011
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2010
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2009
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2008
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2007
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2006
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+2005
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+White Papers & Events
+Advertisement
+Advertisement
+Stay Up-to-Date on Defense Programs Developments with Free Newsletter
+DID's daily email newsletter keeps you abreast of contract developments, pictures, and data, put in the context of their underlying political, business, and technical drivers.
+One-stop tracking
+Our coverage for each program of record is centralized in one article to save time and provide comprehensive context.
+Catch up with new events
+Recent updates are highlighted upfront to make it easy to stay on top of programs over their lifecycle.
+Table of contents
+The table of contents can be moved on the side or folded to help you navigate within our reports.
+Exec summary
+Quickly catch up with just the latest updates, main events and milestones by hiding more granular details.
+Media gallery
+Each article comes with a gallery of relevant contextual images, charts, and videos.
+Clean printouts
+Our articles print beautifully, without any of the clutter that often gets in the way on the web.
+Save as PDF
+Exporting to the Adobe PDF format lets you read our content offline.
+Subscribe for more
+Check out our
+subscription plans
+to access our extensive defense program coverage.

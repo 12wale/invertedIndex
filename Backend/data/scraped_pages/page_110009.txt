@@ -1,0 +1,2 @@
+https://pl.wikipedia.org/wiki/Reprezentacja_wiedzy_i_rozumowanie
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

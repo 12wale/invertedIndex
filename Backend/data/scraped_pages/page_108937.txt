@@ -1,0 +1,131 @@
+https://web.archive.org/web/20100226202710/http://www.mobilerobots.com:80/AGV.html
+Delivery Robots and Intelligent Guided Vehicle AGVs with Natural Features Navigation
+ROBOT APPLICATIONS
+CONTACT US
+Making
+YOUR
+job easier!
+Since 1995
+Next
+Generation AGVs
+Delivery
+Robots
+powered by
+M
+otivity
+TM
+ADAM
+i-AGV
+by
+RMT Robotics
+and PatrolBot® Gofer
+Videos
+Delivering
+to a destination
+7.6Mb
+Navigating around a
+person
+3.4Mb
+Automatically
+charging
+6.5Mb
+Speci-Minder
+at Christiana Hospital
+Details
+ROI Worksheet
+Platform
+Options
+Control Options
+Control & Instalation Software
+Advanced
+Developer Software
+Technical
+Specifications
+Factories
+and Warehouses
+Offices
+& Public Buildings
+Hospitality
+& Coffee Service
+Does
+your company
+distract
+valuable
+staff
+to drive
+GOLF CARTS
+, ride
+BICYCLES
+, or push
+HAND CARTS
+?
+Does
+product
+pile
+up
+at the
+END OF A GANTRY
+,
+or other critical transfer point?
+CASE STUDY: 38 ROBOTS x 1yr, 24x7 = 1 MILLION MILES!
+This Fortune 500 company needed to automate a manufacturing process that had never before been automated because standard AGVs could not handle the variety of destinations, human and vehicle traffic and dynamic scheduling. The resulting system has been running since early 2008, with productivity gains so dramatic that the company initiated a second installation at an overseas site late that same year.
+Intelligent Guided Vehicles are
+the next
+generation! With
+Motivity
+,
+AGVs deliver
+payloads in a dynamic environment with minimal retrofitting: no lines
+in the floor; no beacons on the ceiling.
+AGVs with Motivity automate:
+Transitions between
+gantries, conveyors and other processes
+Transportation among
+non-sequential processes
+Long-distance
+deliveries along winding and trafficked paths
+Individualized item
+positioning at each station
+Widely varying
+production requirements
+Unreliable manual
+deliveries
+Features
+include:
+Automatic navigation
+without lines or beacons
+Optional restricted
+and one-way zones for protection
+Drives around
+obstacles
+Finding a permitted
+alternative path if the main lane is blocked
+Speaking customized
+responses, with choice
+of male/female voice (optional)
+Flexi
+ibility, with
+options for varying precision:
+For manual or
+sensor-driven loading and unloading: +/-6cm/+-2 degrees unaided
+positioning
+For fixed, automated
+loading & unloading: +/-1.5 cm targetted positioning; with
+mechanically
+positioned top plate +/-1mm
+For fixed, automated
+loading & unloading in clean rooms: +/-1.5cm targetted positioning;
+with sensor-positioned
+top plate +/-1mm
+Repeatability:
+99.9%+
+success rate.
+Typical ROI:
+3-12 month
+Pricing &
+online demo
+Become a
+MobileRobots reseller
+sales@MobileRobots.com
+Copyright
+2008, MobileRobots Inc. All rights reserved.

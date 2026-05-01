@@ -1,0 +1,163 @@
+https://web.archive.org/web/20140302031237/http://pressroom.nvidia.com/easyir/customrel.do?easyirid=A0D622CE9F579F09&version=live&prid=678988&releasejsp=release_157
+NVIDIA Tesla GPUs Power World's Fastest Supercomputer
+- NVIDIA Newsroom
+Download Drivers
+GeForce Drivers
+All NVIDIA Drivers
+Cool Stuff
+Shop
+Products
+GeForce
+Quadro
+Tesla
+Tegra
+ION
+3D Vision
+NVS
+Desktop
+Workstation
+Notebook
+Server
+Tablets
+Smartphones
+Automotive
+Netbook
+High Performance Computing
+NVIDIA Software
+Legacy Products
+Technologies
+3D Surround
+CUDA
+GPUDirect
+MXM
+Optimus
+PhysX
+PureVideo HD
+SLI
+Windows 7
+Communities
+GeForce.com
+TegraZone.com
+3DVision Live
+GTC
+CUDA Zone
+Developer Zone
+NVIDIA Blog
+Forums
+GPU Venture Zone
+PartnerForce
+Research
+Support
+NVIDIA Home
+>
+Press Center
+>
+NVIDIA Tesla GPUs Power World's Fastest Supercomputer
+Share this page
+Facebook
+Reddit
+MySpace
+TwitThis
+Del.icio.us
+Furl
+Stumble It!
+Digg
+Press Center
+Current Press Releases
+Image Gallery
+NVIDIA Blog
+NVIDIA in the News
+Executive Profiles
+GPU Tech Conference Homepage
+SUBSCRIBE
+RSS Feeds
+NVIDIA Newsletter
+CUDA Week-in-Review
+Find us Online
+Facebook
+Twitter
+Youtube
+Flickr
+More NVIDIA Profiles
+NVIDIA Tesla GPUs Power World's Fastest Supercomputer
+Half the Size, Lower Power and 50% Faster Than World's Top Supercomputer
+The Tianhe-1A Supercomputer, located at National Supercomputer Center, Tianjin
+SANTA CLARA, CA --
+(Marketwire) --
+10/27/2010 --
+Tianhe-1A, a new supercomputer revealed today at
+HPC 2010 China
+, has set a new performance record of 2.507 petaflops, as measured by the LINPACK benchmark, making it the fastest system in China and in the world today
+1
+.
+Tianhe-1A epitomizes modern heterogeneous computing by coupling massively parallel GPUs with multi-core CPUs, enabling significant achievements in performance, size and power. The system uses 7,168 NVIDIA® Tesla™ M2050 GPUs and 14,336 CPUs; it would require more than 50,000 CPUs and twice as much floor space to deliver the same performance using CPUs alone.
+More importantly, a 2.507 petaflop system built entirely with CPUs would consume more than 12 megawatts. Thanks to the use of GPUs in a heterogeneous computing environment, Tianhe-1A consumes only 4.04 megawatts, making it 3 times more power efficient -- the difference in power consumption is enough to provide electricity to over 5000 homes for a year.
+Tianhe-1A was designed by the National University of Defense Technology (NUDT) in China. The system is housed at National Supercomputer Center in Tianjin and is already fully operational.
+"The performance and efficiency of Tianhe-1A was simply not possible without GPUs," said Guangming Liu, chief of National Supercomputer Center in Tianjin. "The scientific research that is now possible with a system of this scale is almost without limits; we could not be more pleased with the results."
+The Tianhe-1A supercomputer will be operated as an open access system to use for large scale scientific computations.
+"GPUs are redefining high performance computing," said Jen-Hsun Huang, president and CEO of NVIDIA. "With the Tianhe-1A, GPUs now power two of the top three fastest computers in the world today. These GPU supercomputers are essential tools for scientists looking to turbocharge their rate of discovery."
+NVIDIA Tesla GPUs, based on the CUDA™ parallel computing architecture, are designed specifically for high performance computing (HPC) environments and deliver transformative performance increases across a wide range of HPC fields, including drug discovery, hurricane and tsunami modeling, cancer research, car design, even studying the formation of galaxies.
+For more information on NVIDIA Tesla high performance GPU computing products, go
+here
+About NVIDIA
+NVIDIA (
+NASDAQ
+:
+NVDA
+) awakened the world to the power of computer graphics when it invented the GPU in 1999. Since then, it has consistently set new standards in visual computing with breathtaking, interactive graphics available on devices ranging from tablets and portable media players to notebooks and workstations. NVIDIA's expertise in programmable GPUs has led to breakthroughs in parallel processing which make supercomputing inexpensive and widely accessible. The Company holds more than 1,600 patents worldwide, including ones covering designs and insights that are essential to modern computing. For more information, see
+www.nvidia.com
+.
+Certain statements in this press release including, but not limited to, statements as to: the benefits and impact of NVIDIA Tesla GPUs, based on the CUDA parallel computing architecture; and the impact of the company's patents on modern computing are forward-looking statements that are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: global economic conditions; our reliance on third parties to manufacture, assemble, package and test our products; the impact of technological development and competition; development of faster or more efficient technology; design, manufacturing or software defects; changes in consumer preferences or demands; changes in industry standards and interfaces; unexpected loss of performance of our products or technologies when integrated into systems; as well as other factors detailed from time to time in the reports NVIDIA files with the Securities and Exchange Commission, or SEC, including its Form 10-Q for the fiscal period ended August 1, 2010. Copies of reports filed with the SEC are posted on the company's website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances.
+© 2010 NVIDIA Corporation. All rights reserved. NVIDIA, the NVIDIA logo, Tesla, and CUDA, are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries. Other company and product names may be trademarks of the respective companies with which they are associated. Features, pricing, availability, and specifications are subject to change without notice.
+1
+As compared to performance data submitted for the June 2010
+Top500
+list
+For more information, contact:
+Andrew Humber
+NVIDIA Corporation
+(408) 416 7943
+ahumber@nvidia.com
+Solutions:
+3DTV Play
+|
+3D PCs
+|
+Optimus
+|
+Graphics Cards
+|
+High Performance Computing
+|
+Visualization
+|
+CUDA
+|
+Tegra Android App
+Corporate:
+About NVIDIA
+|
+Newsroom
+|
+Blog
+|
+Events
+|
+Affiliate Program
+|
+Developers
+|
+Channel Partners
+|
+Investor Relations
+Employment
+|
+RSS Feeds
+|
+Newsletter
+Copyright
+©
+2012 NVIDIA Corporation
+Legal Info
+|
+Privacy Policy

@@ -1,0 +1,206 @@
+https://web.archive.org/web/20081216142549/http://www.linuxworld.com.au:80/index.php/id;940707233;fp;2;fpid;1
+LinuxWorld | IDC: Consolidation to Windows won't happen
+Wednesday  |  17 December, 2008
+Distributions
+Desktop
+Server
+Security
+Development/Programming
+Enterprise
+Kernel
+Mobile Linux
+IDC: Consolidation to Windows won't happen
+David Legard
+(IDG News Service)
+27/04/2004 12:03:48
+Microsoft's domination of the client operating systems market will fade over the next few years, according to Avneesh Saxena, vice-president for Asia-Pacific computing systems research at IDC.
+Microsoft currently has around 90 percent share of the client operating system market with Windows but this will fall to 58 percent by 2007 as new devices increasingly appear, Saxena said at the IDC Directions conference last Thursday.
+"Operating systems are not going away and we're not going to one single platform," he said. "Different workloads require different operating systems and the range of new devices will cause Microsoft's market share to fall."
+By 2007, Windows on PCs will account for 58 percent of the client operating system market, with the Symbian OS for communication devices taking 17 percent, according to IDC figures. Only smart mobile phones with the ability to run applications are considered to have true operating systems, in IDC's definition. Windows for communication devices will account for 6 percent of the market and Linux for digital video recorders will account for 5 percent, Saxena said.
+The server market will also remain mixed, with variants of Unix accounting for 36 percent, Windows for 35 percent and Linux for 15 percent, he said.
+The wide range of devices being used in enterprise by IT systems will create major problems of complexity for ITT managers in future, Saxena said.
+"Complexity will rise phenomenally in the next few years," he said. "By a 2012, data transmission to the center (from client devices) will account for about 45 percent of traffic and there will be billions of embedded devices."
+These changes are being driven by four main business imperatives -- the need for faster access to information, greater efficiencies, reduced costs and improved collaboration with partners.
+More about
+Microsoft
+,
+IDC
+,
+Symbian
+Print this story
+Digg this story
+More by
+David Legard
+Top Stories
+Most Popular
+Researcher: Chrome, Safari password managers need work
+OpenSolaris upgrade unveiled
+Mozilla security chief calls it quits
+Red Hat invests in open-source BI vendor JasperSoft
+Thunderbird 3.0 reaches Beta 1, but still not complete
+Researcher: Chrome, Safari password managers need work
+OpenSolaris upgrade unveiled
+Mozilla security chief calls it quits
+Red Hat invests in open-source BI vendor JasperSoft
+Thunderbird 3.0 reaches Beta 1, but still not complete
+Additional Resources
+Newsletter Subscription
+Sign up for our
+LinuxWorld
+newsletters!
+LinuxWorld News [Daily]
+The latest Linux and related information technology news from Australia and the World.
+LinuxWorld Technology List [Weekly]
+A round up of the latest in Linux technology comprising of product reviews, HOW-TOs and editorial.
+RSS Feeds
+Show all RSS feeds
+Login
+or
+register
+to post comments
+Home
+News
+Features
+Case Studies
+Interviews
+Opinions
+Reviews
+Tutorials
++
+Jobs
+Search for Jobs
+Build a Resume
++
+IT Marketing
+Media Releases
++
+Linuxworld Services
+About Linuxworld
+Contact Us
+Privacy Policy
+Email Feedback
+LinuxWorld Member Login
+Username:
+*
+Password:
+*
+Forgotten Password
+Not a member?
+Sign up now for your free membership which will give you access to the latest news, analysis, email newsletter subscriptions and more.
+Signup
+News
+Researcher: Chrome, Safari password managers need work
+OpenSolaris upgrade unveiled
+Mozilla security chief calls it quits
+Red Hat invests in open-source BI vendor JasperSoft
+Thunderbird 3.0 reaches Beta 1, but still not complete
+More >
+Most Popular
+IT Media Releases
+Countdown to IPv6 - its time to plan for migration
+Researcher: Chrome, Safari password managers need work
+Review: Firefox 3.1 Beta 2 adds speed and privacy
+Thunderbird 3.0 reaches Beta 1, but still not complete
+OpenSolaris upgrade unveiled
+HP ProCurve Outpaces Networking Competition in Tough Times
+2008-12-16 14:00:00+11
+Online Sales Enjoy Strong Growth Despite Economic Woes
+2008-12-15 14:46:00+11
+Interactive Intelligence Completes Cisco Interoperability Verification Testing Using SIP Standard
+2008-12-15 08:49:00+11
+VIA Nano Processor Platform Wins WinHEC Award 2008 for Green Technology
+2008-12-11 09:52:00+11
+Capacity and Performance of New Lexar Professional UDMA 300x 16GB CompactFlash Card Improves Digital Photography Experience
+2008-12-10 22:09:00+11
+More >
+Communications Consultant
+** Ask Yourself This Question,...
+Security Administrator...
+Multiple Engineers Required
+System Administrator -- Active...
+Sponsored Links
+Enter Keywords
+City or suburb
+Location
+All states
+NSW
+VIC
+QLD
+WA
+SA
+TAS
+ACT
+NT
+Job seekers
+Get job alerts
+|
+Post your resume online
+|
+Interview tips
+|
+Ask Kate
+Advertisers
+Click here
+to advertise your jobs
+to thousands of job seekers
+monthly.
+Sign up for our
+LinuxWorld
+newsletters!
+LinuxWorld News [Daily]
+The latest Linux and related information technology news from Australia and the World.
+All
+LinuxWorld
+Computerworld
+CIO
+CSO Online
+ARN
+PODCAST
+Download OPML file for import with all IDG RSS feeds
+LinuxWorld News
+LinuxWorld Technology List
+Software Development by Computerworld
+eBusiness by Computerworld
+Computerworld eBusiness In-Depth
+Security Alerts by Computerworld
+Security Weekly by Computerworld
+Linux & Open Source by Computerworld
+Mobility & Wireless by Computerworld
+Networking by Computerworld
+Storage Solutions by Computerworld
+Telecoms by Computerworld
+.NET Centre
+Careers by Computerworld
+Computerworld Today
+CIO Executive Briefing
+CIO Government
+CSO Online Data Security Briefing
+ARN Daily
+ARN PC and Components
+Networking
+ARN Security
+Storage
+ARN Mobility and Wireless
+CIO Live (MP3) RSS Feed
+CIO Live (WMA) RSS Feed
+Computerworld Live (MP3) RSS Feed
+Computerworld Live (WMA) RSS Feed
+Copyright 2008 IDG Communications. ABN 14 001 592 650. All rights reserved. Reproduction in whole or in part in any form or medium without express written permission of IDG Communications is prohibited.
+IDG Sites:
+PC World
+|
+GoodGearGuide
+|
+Australian GamePro
+|
+Computerworld Australia
+|
+CIO Australia
+|
+CSO Online
+|
+Techworld
+|
+ARN
+|
+CIO Executive Council

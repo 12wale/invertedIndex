@@ -1,0 +1,89 @@
+https://web.archive.org/web/20200819180203/https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid=4261462-4
+DNB, Katalog der Deutschen Nationalbibliothek
+Kontakt
+A-Z
+Träger / Förderer
+Datenschutz
+Impressum
+Hilfe
+Mein Konto
+English
+Katalog
+Einfache Suche
+Erweiterte Suche
+Browsen (DDC)
+Suchverlauf
+Meine Auswahl
+Hilfe
+Datenshop
+Mein Konto
+Ablieferung von Netzpublikationen
+Informationsvermittlung
+Über die Deutsche
+Nationalbibliothek
+Katalog der Deutschen Nationalbibliothek
+Gesamter Bestand
+Musikarchiv
+Exilsammlungen
+Buchmuseum
+Suchformular zurücksetzen
+Expertensuche
+?
+Unsere Lesesäle sind unter den geltenden Hygiene- und Abstandsregelungen für den eingeschränkten Benutzungsbetrieb geöffnet. Für den Zutritt ist eine Reservierungsbestätigung zwingend notwendig. Das Reservierungssystem und alle weiteren Hinweise zur Benutzung finden Sie auf der Startseite unserer Homepage. Lösen Sie Bestellungen bitte erst nach der erfolgreichen Reservierung aus.
+Ergebnis der Suche nach:
+nid=4261462-4
+Treffer 1 von 1
+﻿
+Link zu diesem Datensatz
+http://d-nb.info/gnd/4261462-4
+Sachbegriff
+Robotik
+Quelle
+B 1986
+Erläuterungen
+Verwendungshinweis: SW Roboter zur Beschlagwortung technischer Sachverhalte möglichst nicht verwenden,sondern Industrieroboter oder engeren TT.
+Synonyme
+Robotertechnik
+Robotics
+Thematischer Bezug
+Verwandter Begriff:
+Roboter
+DDC-Notation
+629.892
+Systematik
+30 Informatik, Datenverarbeitung
+Typ
+Allgemeinbegriff (saz)
+Untergeordnet
+10 Datensätze
+Biobot
+Robotik
+Biobotik
+Robotik
+...
+Thema in
+467 Publikationen
+Efficient generalizations of probabilistic methods for robot localization and mapping
+Luft, Lukas. - Freiburg : Universität, 2020
+Highly accurate lidar-based mapping and localization for mobile robots
+Schaefer, Alexander. - Freiburg : Universität, 2020
+...
+Maschinell verknüpft mit
+144 Publikationen
+Der Einsatz von Robotern im Gesundheitswesen
+Kaczmar, Nicole. - München : GRIN Verlag, 2020, 1. Auflage, digitale Originalausgabe
+Der Einsatz von Robotern im Gesundheitswesen
+Kaczmar, Nicole. - München : GRIN Verlag, 2020, 1. Auflage
+...
+Treffer 1 von 1
+Aktionen
+In meine Auswahl übernehmen
+Druckansicht
+Versenden
+MARC21-XML-Repräsentation dieses Datensatzes
+RDF (Turtle)-Repräsentation dieses Datensatzes
+Dokumentation RDF (Linked Data Service)
+Nachweis der Quelle
+Administration
+Version 1.7.19.2 / 2020-07-06T12:29:38
+Seitenanfang

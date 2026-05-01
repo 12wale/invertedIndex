@@ -1,0 +1,138 @@
+https://id.ndl.go.jp/auth/ndlna/00561340
+電気工学 - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+電気工学
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+00561340
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+電気工学
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+デンキコウガク
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Denkikogaku
+同義語
+Variant Term(s)
+Electrical engineering
+下位語
+Narrower Term(s)
+無線工学
+関連語
+Related Term(s)
+電気数学
+;
+電気回路
+分類記号
+Classification Number(s)
+540
+(NDC10)
+;
+540
+(NDC9)
+;
+ND21
+(NDLC)
+関連リンク
+Related Links
+sh85041666
+(LCSH)
+関連リンク
+Related Links
+00726100
+(BSH4)
+出典
+Sources
+実用電気工学. 上之巻 (巻1) / 川口勇 著
+広辞苑 第5版
+作成日
+Date Created
+1980-06-20
+最終更新日
+Last Updated
+2017-06-30T13:18:38
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

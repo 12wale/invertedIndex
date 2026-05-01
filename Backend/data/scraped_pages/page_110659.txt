@@ -1,0 +1,146 @@
+https://web.archive.org/web/20120516091401/http://www.botjunkie.com:80/2008/08/05/orbswarm-gets-a-brain
+OrbSwarm Gets A Brain | BotJunkie
+BotJunkie is merging with Automaton to form the best robotics blog on the Net! Please continue
+following our stories at our
+new home
+and update your RSS reader with our
+new feed
+. See you there!
+OrbSwarm Gets A Brain
+Writing by
+Evan Ackerman
+on Tuesday, 5 of August , 2008 at 3:58 am
+Can you think of any reason
+not
+to give a whole bunch of big metal orbs some motors and a mind of their own? I sure can’t.
+OrbSwarm
+, which we checked out last April at
+Yuri’s Night
+, has finally (finally!) gone autonomous:
+That, my friends, is a map of the very first autonomous journey by a self propelled, GPS guided orb wandering around (appropriately enough) a soccer field. A bunch of these things are slated to be autonomously “dancing” at
+Burning Man
+this year, complete with lights and sound. Why? Why
+not
+, they’re awesome. If you don’t believe me, I’ve reposted my video from Yuri’s Night after the jump.
+[
+OrbSwarm
+] VIA [
+Suicide Bots
+]
+Comments (8)
+Category:
+Art
+,
+Artificial Intelligence
+Add this post to
+Del.icio.us
+-
+Digg
+8 Comments
+Comment by
+Iron Man
+Made Tuesday, 5 of August , 2008 at 12:34 pm
+there’s something just so cool about watching a herd of possibly harmful metal orbs move completely according to their own will.
+Comment by
+tom
+Made Wednesday, 6 of August , 2008 at 7:59 am
+now all you need is an action hero and you can be the villain in your own action move “the ball pit of doom” [insert evil laugh!!!!]
+Comment by
+jon
+Made Wednesday, 6 of August , 2008 at 10:43 am
+now if we only change the strobe lights to lasers…. or at least add a few retractable spikes….
+Comment by
+Iron Man
+Made Wednesday, 6 of August , 2008 at 11:33 am
+ooooo retractable spikes
+that’s a good one and easy to do
+just throw some pneumatic cylinders on there
+and if they’re strong enough it could even make the robot jump
+mmmmm flying orbs of death.
+Comment by
+dug
+Made Friday, 8 of August , 2008 at 3:02 pm
+Perhaps a machine gun with a
+synchronizer gear
+could be used to give it more firepower, whilst protecting the mechanism inside the sphere.
+Comment by
+Joseph A Nickence
+Made Monday, 11 of August , 2008 at 10:05 am
+I watched the video on Technovelogy.com just now.  Cool stuff.It seems an oddly appropriate object for the Burning Man event.  Cheap security, even without the spikes, lasers, and machine guns!
+Comment by
+supply chain strategy
+Made Tuesday, 22 of November , 2011 at 9:01 am
+I really like that. You touched my heart!
+Comment by
+laptop repair fresno
+Made Wednesday, 23 of November , 2011 at 3:17 am
+I really like that. You touched my heart!
+Leave a comment
+Name (required)
+Mail
+(will not be published)
+(required)
+Website
+XHTML:
+You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong>
+Home
+RSS Feed
+Contact Us
+What Is BotJunkie?
+From the folks who brought you
+OhGizmo.com
+, BotJunkie obsessively chronicles Man's inevitable descent into cybernetic slavery.
+One robot at a time.
+Categories
+Androids
+Announcements
+Art
+Artificial Intelligence
+Biorobotics
+Competitive
+Concepts
+Consumer
+Cybernetics
+DIY
+Eco-Friendly
+Educational
+Ethics
+General
+Hobby
+Humor
+Industrial
+Jewelry
+Medical
+Military
+Musical
+Nano
+Novelty
+Pop Culture
+Research
+Security
+Space
+Testing
+Toys
+Transforming
+Uncanny Valley
+Uncategorized
+Twitter
+follow us on Twitter
+Links
+Who links to BotJunkie?
+Syndicate
+Bloglines
+Yahoo
+Google
+Credits
+Managing Editor: David Ponce
+Senior Editor: Evan Ackerman
+Design :
+Theme Leia
+from
+Kapikua
+. Modified to fit our needs.
+Site Powered By
+WordPress
+Site rendered with  13 queries to database.
+Time 0.330 seconds.

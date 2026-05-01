@@ -1,0 +1,85 @@
+https://id.loc.gov/authorities/sh89004340
+Philosophy of mind - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Philosophy of mind
+URI(s)
+http://id.loc.gov/authorities/subjects/sh89004340
+http://id.loc.gov/authorities/sh89004340#concept
+Variants
+Mind, Philosophy of
+Mind, Theory of
+Theory of mind
+Broader Terms
+Philosophy
+Narrower Terms
+Externalism (Philosophy of mind)
+Qualia
+Related Terms
+Cognitive science
+Cognitive science
+Metaphysics
+Philosophical anthropology
+Closely Matching Concepts from Other Schemes
+Filosofía de la mente
+Mentalismus
+mielenfilosofia
+Philosophie de l'esprit
+philosophy of mind
+Label from public data source Wikidata
+Philosophy of mind
+Philosophy of Mind
+Subjektive Theorie
+Broader Concepts from Other Schemes
+Philosophy of mind--Data processing
+Sources
+found
+:
+Work cat.: Lehrer, K. Metamind, 1989.
+found
+:
+Britannica Micro.
+(Mind, Philosophy of)
+found
+:
+LC data base, 5/09/90
+(philosophy of mind; theory of mind)
+LC Classification
+BD418-BD418.84
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1989-07-24
+:
+new
+2020-02-20
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

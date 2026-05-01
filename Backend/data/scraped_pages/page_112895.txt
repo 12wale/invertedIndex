@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Oracle/semaine_33_2006
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,1213 @@
+https://www.w3schools.com/appml/appml_amazon_rds.asp
+AppML using Amazon RDS
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+INTRO TO HTML & CSS
+BASH
+RUST
+TOOLS
+AppML
+Tutorial
+AppML HOME
+AppML How To
+AppML Data
+AppML Includes
+AppML Controllers
+AppML Messages
+AppML Models
+AppML API
+AppML Cases
+Case Intro
+Case Text File
+Case XML File
+Case JSON File
+Case Customers
+Case Products
+Case Suppliers
+Case Shippers
+Case Categories
+Case Employees
+AppML Client
+AppML Client
+AppML Prototype
+AppML Lists
+AppML Forms
+AppML WebSQL
+AppML Server
+AppML PHP
+AppML ASP
+AppML Cloud
+Google Cloud SQL
+Amazon RDS SQL
+AppML
+Reference
+AppML Reference
+AppML Datafiles
+AppML Databases
+AppML API
+AppML Architecture
+AppML History
+AppML using Amazon Database
+❮ Previous
+Next ❯
+Amazon RDS is a database cloud service.
+It is easy to set up and manage.
+It is FREE to try!
+What is Amazon Relational Database Service (RDS)
+Amazon Relational Database Service (RDS) is a cloud based database service.
+Why use Amazon RDS?
+Amazon RDS manages many of the challenges of running a database.
+With Amazon RDS you can scale performance and storage as you need it.
+Amazon RDS manages automated backups, patching, and recovery.
+It supports popular database products like:
+MySQL
+PostgreSQL
+Oracle
+Microsoft SQL Server
+and the new, MySQL-compatible Amazon Aurora DB
+engine
+Getting Started
+Before you can start using RDS, you need to sign up for Amazon Web Services,
+and set up a database user and security group.
+Sign Up for Amazon Web Services
+When you sign up for Amazon Web Services (AWS), your AWS account is automatically signed up for all services in AWS, including Amazon RDS.
+If you are a new AWS customer, you can get started with Amazon RDS for
+free.
+The AWS Free Tier is allows you to try AWS for free for 12 months after you sign up.
+For more information, see
+AWS Free Usage Tier
+.
+If you decide to continue with AWS after your free period (or if you need
+more storage or performance than the free usage tier offers), you only pay for the resources you use.
+To create an AWS account
+go to:
+https://aws.amazon.com/
+, and then click Sign Up.
+Follow the on-screen instructions.
+Note your AWS account number, because you'll need it later.
+Create a MySQL Database Instance
+In this example we will set up a free Database instance running MySQL. (This is
+free because it is intended for testing).
+Create a MySQL DB instance:
+Go to Amazon RDS console:
+https://console.aws.amazon.com/rds/
+In the navigation pane, click Instances.
+Click Launch DB Instance
+On the Select Engine page, click the MySQL icon and then click Select
+for the MySQL DB engine
+On the Production? page, click checkbox next to "No, this instance is intended for use outside of production.......", and then click Next
+Step
+On the Specify DB Details page follow the instructions (follow
+these
+instructions
+for setting up a free test database)
+For this option:
+Typical Input
+License Model
+general-public-license
+DB Engine Version
+Select the default version of MySQL
+DB Instance Class
+Select db.t2.micro to select a configuration that is eligible for free test usage
+Multi-AZ Deployment
+Select No
+Storage Type
+Magnetic (Standard)
+Allocated Storage
+5
+DB Instance Identifier
+Type the name of your database instance (this is not the name of your database)
+Master Username
+Type the master username for your database
+Master Password
+Type the password for your master user
+Confirm Password
+Conform the password
+On the Configure Advanced Settings page follow the instructions (follow
+these
+instructions
+for setting up a free test database)
+For this option:
+Typical Input
+VPC
+Default VPC
+Subnet Group
+default
+Publicly Accessible
+Yes
+Availability Zone
+No Preference
+VPC Security Group(s)
+default
+Database Name
+Type the name of your database (in this example, we will show you how to create the northwind database we use for examples in the AppML tutorial)
+Database Port
+3306 (unless you need it to run on a specific port)
+DB Parameter Group
+Keep the default value
+Option Group
+Keep the default value
+Enable Encryption
+No
+Backup Retention Period
+7
+Backup Window
+No Preference
+Auto Minor Version Upgrade
+Yes
+Maintenance Window
+No Preference
+Click Launch DB Instance
+Click View Your DB Instances
+The new DB instance appears in the list of DB instances (it will have a
+"creating" status until it is ready for use)
+When the status changes to "available", you can connect to the database
+Click the details icon to view details and copy the URL from "Endpoint",
+including the port
+The Endpoint URL should look something like this:
+databasename
+.
+aaabbbcccddd
+.
+region
+.rds.amazonaws.com:3306
+Configure Database Connection in AppML
+To configure the database connection, edit the appml_config file:
+PHP example: appml_config.php
+<?php echo("Access Forbidden");exit();?>
+{
+"dateformat" :
+"yyyy-mm-dd",
+"databases" : [{
+"connection" : "
+mydatabase
+",
+"host" : "
+yourDatabaseURL
+",
+"dbname" : "
+yourDatabaseName
+",
+"username" : "
+yourUserName
+",
+"password" : "
+yourPassword
+"
+}]
+}
+Edit the following:
+mydatabase
+- change to whatever you want the database
+connection to be called in your application
+yourDatabaseURL
+- change to the endpoint URL from the previous
+step
+yourDatabaseName
+- change to the name you specified for your
+database in Amazon RDS
+yourUserName
+- change to the username you specified for your
+database in Amazon RDS
+yourPassword
+- change to the password you specified for your
+database in Amazon RDS
+AppML should now be configured to connect to your Amazon RDS database.
+You can now fill your database with data:
+If you have access to a PHP server, this is described in the
+AppML PHP chapter
+If you have access to an ASP.NET server, this is described in the
+AppML .NET chapter
+Optional: Create an IAM User for increased security
+Amazon RDS, require that you provide username and password when you access
+it.
+You can access the account with your Amazon username, but for security
+purposes
+we recommend that you create an Identity and Access Management (IAM) user, for
+your database.
+First, create the Administrators group:
+Sign in to the AWS Management Console and open the IAM console at
+https://console.aws.amazon.com/iam/
+In the menu, click Groups, then click Create New Group
+In the Group Name box, type Administrators and then click Next Step
+In the list of policies, select the check box next to the
+AdministratorAccess policy
+Click Next Step, then click Create Group
+Then create the IAM user, and add it to the Administrators group:
+In the menu, click Users, then click Create New User
+In box 1, enter a user name
+Clear the check box next to "Generate an access key for each
+user", then click Create
+In the list of users, click the name (not the check box) of the user you
+just created
+In the Groups section, click Add User to Groups
+Select the check box next to the Administrators group, then click Add to
+Groups
+Scroll down to the Security Credentials section, and click Manage
+Password
+Select Assign a custom password, then enter a password in the Password
+and Confirm Password boxes, click Apply
+To sign in as this new IAM user, sign out of the AWS console, then use the
+following URL:
+Login with IAM
+https://
+your_aws_account_id
+.signin.aws.amazon.com/console/
+Replace
+your_aws_account_id
+with your AWS account number without the
+hyphens (if your account number is 1234-5678-9012, your AWS account ID is
+123456789012)
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.
+-->

@@ -1,0 +1,304 @@
+https://web.archive.org/web/20081217131938/http://www.hpcwire.com:80/topic/processors/IBM_Roadrunner_Takes_the_Gold_in_the_Petaflop_Race.html
+HPCwire: IBM Roadrunner Takes the Gold in the Petaflop Race
+The Leading Source for Global News and Information Covering the Ecosystem of High Productivity Computing
+View by Topic
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+View by Industry
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+About HPCwire
+Contact Us
+Site Map
+Editorial Calendar
+Reprints
+HPC Horizons
+Tabor Communications
+Tabor Research
+Tabor Publications & Events
+On-Demand Enterprise
+Leading HPC
+Solution Providers
+Home
+News
+Features
+Blogs
+HPC Markets
+Whitepapers
+Multimedia
+Events
+Job Bank
+HPC Horizons
+HPCwire
+>>
+Topic
+>>
+Processors
+June 09, 2008
+IBM Roadrunner Takes the Gold in the Petaflop Race
+by Michael Feldman, HPCwire Editor
+Petaflop. Sure it's just a number, but it's a big number. On June 10, IBM announced that its Roadrunner supercomputer reached a record-breaking one petaflop -- a quadrillion floating point operations per second -- using the standard Linpack benchmark. It is the first general-purpose computer to reach this milestone. The new performance record represents more than twice the computational power of the reigning TOP500 champ, Lawrence Livermore's Blue Gene/L supercomputer.
+The $120 million Roadrunner was built, tested, tuned, and benchmarked in Poughkeepsie, New York. Later this summer the 250 ton machine will be shipped to its final designation at Los Alamos National Laboratory in New Mexico, where it will be used by the National Nuclear Security Administration (NNSA) to ensure the safety and reliability of the U.S. nuclear weapons stockpile. It's been 15 years since the last "live" nuclear weapons test, a period in which the NNSA has relied exclusively on computer simulations to test the nation's nuclear arsenal.
+"In these simulations, there is the confluence of more physics, chemistry and material science than any other scientific enterprise than I'm aware of," says Demitri Kusnezov, director of the Office of Research, Development and Simulation at the NNSA. "It takes the largest systems to try and simulate very complex questions that the nation depends on every year. Roadrunner is our latest tool in trying to do this. It's a monumental achievement."
+When not performing weapons simulation duties, Roadrunner will be tapped for unclassified research in astronomy, energy, human genomics, nanoelectronics, and climatology. An IBM application team has already achieved a petaflop (using single precision floating point) on a simulation code for the human brain. Some of the initial testing planned for early 2009 at Los Alamos will involve a number of open science codes. These include applications that simulate the molecular breakdown of cellulose for biofuels, supernova light curves, 3D magnetic reconnection in plasma physics, and time evolution of metallic nanowires.
+Roadrunner represents a unique architecture that combines AMD dual-core Opteron processors with the new souped-up IBM Cell (PowerXCell 8i) processors. It is the Cell processors that are doing most of the heavy lifting though. The 6000+ Opterons in the compute blades contribute only 44 teraflops, while the 12,000+ Cell chips contribute 1,332 teraflops. Both numbers reflect peak performance. The sustained Linpack result is 1,026 teraflops, or just over one petaflop.
+Drilling down a little, Roadrunner is made up of 17 "connect units (CUs)," each of which is a collection of 180 compute nodes. Each CU sports a 288-port InfiniBand DDR switch that routes 55 miles of optical interconnects throughout the system. A compute node is a "TriBlade," consisting of a single 2-socket dual-core Opteron LS21 blade connected to two dual-socket QS22 Cell blades. Internally, each Opteron core is connected to one Cell chip over a dedicated PCIe link. While the node-to-node communication for the compute units is all InfiniBand, the machine employs 10GbE to talk to 2 petabytes of external storage, which is supplied by Panasas.
+Because most of the compute power relies on the high-performance Cell processor, the system is quite energy efficient. According to IBM, Roadrunner draws 3.9 megawatts, and delivers 376 megaflops/watt, besting even the PowerPC-based Blue Gene/P metric of around 350 megaflops/watt. For comparison, the most energy-efficient Xeon-based supercomputer clusters deliver only about 150 megaflops/watt.
+Despite the exotic hardware design, a lot of the effort for the project went into getting all the software in place to make application porting and development easy. Chief IBM Roadrunner engineer, Don Grice believes that multicore/manycore and heterogeneous computing is "the wave of the future," at least for the next 10 years or so. But, he says, the key to unleashing this power will be developing software that is able to tap into all this processing performance.
+IBM uses its internally-developed SDK as well as open source software for the Roadrunner application platform. The software model is based on standard MPI, where each MPI task makes use of one Opteron core and a Cell processor. Custom MPI implementations could presumably change that mix, depending upon the needs of specific workloads. IBM's SDK DaCS library provides the low-level glue between the Cell and the Opteron pieces, while at the outer level, Red Hat Linux and xCAT cluster management supplies the application's operating environment.
+The ability to optimize memory flow across the system will be the critical factor in unleashing the performance from these hybrid machines. "This feels very similar to the change we made when we went from shared memory to distributed memory...," observed Grice. "Now we have to figure out how to get around this memory bandwidth wall and heterogeneous cores."
+Grice admits that the software model they have constructed is just a start for making hybrid systems, like Roadrunner, easily programmable. When you combine multiple computing technologies (i.e., heterogeneous instruction sets, multicore processors, vector SIMD units, local memory stores, explicit DMA, on-chip CPU/memory networks, remote accelerators and cluster computing) the developer is going to need a framework that provides some level of hardware independence. For the first cut at this, IBM decided to go the library route as a relatively easy way to glue together the different binaries and help take the complexity out of the heterogeneity. Later versions could involve new programming languages and compiler/runtime technologies.
+Roadrunner is part of a larger trend in which supercomputing performance has grown a thousand-fold every ten years. That's about an order of magnitude greater than could be attributed to Moore's Law alone. It forces HPC researchers and industry users to constantly rethink the kinds of applications that can be run on the top systems as older machines are made obsolete. The greater performance means simulations can use higher resolutions or longer time periods to develop ever more accurate models. Says Grice: "A job that would take you about a week to run on Roadrunner would have taken you 20 years to run on a machine just 10 years ago."
+Article Tools
+Email This Article
+Print This Article
+Share & Save Options
+Discussion
+There are 0 discussion items posted.
+Add to the Discussion
+Subject
+(Max Characters: 75)
+:
+Your Reply
+(Max Characters: 1500)
+:
+You have
+characters left
+Join the Discussion
+You must be a
+registered user
+in order to comment on HPCwire stories.
+Members enjoy:
+Access to Special Content, including Podcasts, Webcasts, and Whitepapers and more!
+Ability to take an active role in the discussions that are shaping the HPC technology discipline!
+Special offers available only to HPCwire members!
+Become a Registered User Today!
+Registered Users Log in Here to Comment
+Email Address:
+Password (case sensitive)
+Remember me
+Forgot Password?
+Sponsored Links
+FREE Download: "Going Parallel - An Implementation Guide"
+Breakthrough performance for MATLAB®, Python and other desktop apps... Get 100X speedups, with less than 10% of the development time. Focus is on enabling familiar desktop tools to virtually execute on parallel servers, clusters, and grids.
+Podcast: John West talks with John Lee, Appro’s VP of Advanced Technology Solutions at SC08
+Learn more about Appro, what they showcased at SC08 this year, and where the company is headed. Also joining the conversation was Graeme Hackland, the IT manager for the Renault F1 team, one of Appro's big HPC customers.
+HPC Development Solutions: Sun Studio & Sun HPC ClusterTools
+RSS Feeds
+Feeds by Topic
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+Feeds by Industry
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+Feeds by Content Type
+Top Headlines
+Features
+Blogs
+Whitepapers
+Multimedia
+Off the Wire
+Off the Wire
+Most Read
+Blogs
+Feature Articles
+Aggregating Clusters Through Virtualization; Virtual SMP Benefits
+Virtual SMP systems provide a powerful platform for large-memory workloads, while granting other tangible benefits as well, such as reduced management costs. Low-latency commodity interconnects like InfiniBand, coupled with software virtualization techniques, are a good starting point.
+Read More...
+The Week in Review
+SGI gets cut, makes cuts; Cray gets another debt discount; and Univa UD's UniCloud gets into Amazon's cloud. John West recaps those stories and more in our weekly wrap-up.
+Read More...
+OpenCL: To GPGPU and Beyond
+This week at SIGGRAPH Asia in Singapore, The Khronos Group ratified version 1.0 of the OpenCL specification. In the short term OpenCL is expected to encourage the development of applications that can take advantage of those GPGPUs. But in the long term the implications for HPC may be much more far-reaching.
+Read More...
+Read more HPCwire features...
+Top Headlines
+Environmental Groups, Scientists Cheer Obama Appointments
+Dec 16
+|
+The Los Angeles Times
+| As part of the new energy and environment team at the White House, President-elect Barack Obama has chosen LBNL director Steven Chu to be Secretary of Energy.
+Read more...
+The Fastest Computers are Going Hybrid
+Dec 16
+|
+GCN.com
+| The future of supercomputer design seems to be heading toward using multiple types of processors in a single system.
+Read more...
+How to Stand Out in the Supercomputing Crowd
+Dec 16
+|
+ZDNet.co.uk
+| If you deploy the same high-performance computing systems as everyone else, how can you possibly gain an edge over your rivals?
+Read more...
+Exascale Computing by 2015?
+Dec 15
+|
+IEEE Spectrum
+| IEEE Fellow Peter Kogge explains the findings of a DARPA study on exascale computing.
+Read more...
+Supercomputer Segregates Storage Systems to Provide Large-Scale HPC
+Dec 12
+|
+SearchStorage.com
+| The Sooner supercomputer at the University of Oklahoma employs multiple storage solutions to cater to different users.
+Read more...
+Read more headlines...
+Featured Whitepapers
+Star-P: Parallel Computing Without Parallel Programming
+Dec 15
+|
+| Engineers, scientists, and other domain experts depend on the productivity enabled by very high-level language (VHLL) tools like MATLAB® and Python. However, as datasets grow larger and programs get more sophisticated, ordinary desktop computers can no longer keep up. The paper explores how to run VHLL programs on high-performance platforms without low-level reprogramming. Work with large datasets and complex algorithms without sacrificing ease of use or reducing productivity.
+Virtual Wind Tunnel: Building the ING Renault F1 Team Aerodynamics Research Supercomputer
+Dec 02
+|
+| Learn about Appro’s experience providing a supercomputer for the use of Computational Fluid Dynamics at the ING Renault F1 Team’s technical centre in the United Kingdom. The Appro Xtreme-X™ Supercomputer provides a balanced HPC architecture for scalable performance, power and cooling efficiency, and high availability computing in a redundant and manageable framework.
+View the White Paper Library
+Multimedia
+Webcast: HPC Development Solutions: Sun Studio & Sun HPC ClusterTools
+Sun Studio Compilers and Tools and Sun HPC ClusterTools allow you to create high performance parallel applications for OpenSolaris, Solaris and Linux. Sun Studio Express 11/08 includes MPI performance analysis capabilities and full OpenMP 3.0 compiler support. Learn about all this and the latest in Sun HPC ClusterTools 8.1.
+Webcast: Dell Expands HPC Access and Adoption with Intel Cluster Ready Program
+Source: Addison Snell, GM/VP, Tabor Research; sponsored by Dell
+Many organizations that could benefit from the use of HPC clusters find that it is complicated to get the systems up and running because of limited IT resources or the complexities of the clusters themselves. Learn how the Intel Cluster Ready program, for which Dell was an original partner, seeks to address this challenge for entry level and mid-range HPC users.
+Video White Paper: Architecting a Better Network Storage Solution
+BlueArc's Titan architecture represents an evolutionary step in file servers by creating a hardware-based file system that can scale bandwidth, IOPS, and overall data capacity well beyond conventional software-based devices. With its ability to virtualize a massive storage pool of up to four usable petabytes of tiered storage, Titan can scale with growing data requirements, offering a competitive advantage for businesses, researchers, or other enterprises seeking to better manage data growth while still ensuring optimal performance.
+More Multimedia
+Newsletters
+Stay informed! Subscribe to HPCwire email Newsletters.
+Get updates and insights on the High Productivity Computing industry delivered driectly to your inbox.
+HPCwire Weekly Update
+HPCwire Job Bank
+HPCwire Conference & Event Guide
+HPC Job Bank
+Analyst/Senior Analyst in the User Support Section
+ECMWF
+Sr. Project Coordinator & Planning Liaison
+Raytheon Company
+Computer Operations Analyst / Service Delivery
+ECMWF
+Consultant Programmer / Systems-Analyst for the Data Handling System
+ECMWF
+Sr. IT Analyst-Scientific Programmer
+Duke University
+HPC Systems Administrator
+King Abdullah University of Science and Technology
+Visit the HPCwire Job Bank
+Featured Events
+January 13-14, 2009
+1st European Conference on Software Services and SOKU technologies
+Brussels  Belguim
+February 24-27, 2009
+TradeTech Architecture 2009
+London  England
+April 13-16, 2009
+Symposium 2009: LEAN, CLEAN, and GREEN
+New York , NY
+USA
+View/Search Events
+Post an Event
+Home
+|
+News
+|
+Features
+|
+Blogs
+|
+HPC Markets
+|
+Whitepapers
+|
+Multimedia
+|
+Events
+|
+Job Bank
+|
+HPC Horizons
+|
+Academia & Research
+|
+Financial Services
+|
+Government
+|
+Life Sciences
+|
+Manufacturing
+|
+Oil & Gas
+|
+Retail
+|
+Applications
+|
+Developer Tools
+|
+Interconnects
+|
+Middleware
+|
+Networks
+|
+Processors
+|
+Storage
+|
+Systems
+|
+Visualization
+|
+Subscribe
+|
+About HPCwire
+|
+Contact Us
+|
+Site Map
+|
+Editorial Calendar
+|
+Reprints
+HPCwire
+Tabor Communications
+|
+Tabor Research
+|
+Tabor Publications & Events
+|
+On-Demand Enterprise
+Tabor Communications
+Copyright © 1994-2008 Tabor Communications, Inc. All Rights Reserved.
+HPCwire is a registered trademark of Tabor Communications, Inc. Use of this site is governed by our
+Terms of Use
+and
+Privacy Policy
+.
+Reproduction in whole or in part in any form or medium without express written permission of Tabor Communications Inc. is prohibited.
+Powered by
+Clickability
+.

@@ -1,0 +1,199 @@
+https://web.archive.org/web/20090801062355/http://standards.ieee.org/reading/ieee/std_public/description/se/1220-1998_desc.html
+IEEE Standards Description: 1220-1998
+IEEE Std 1220-1998 IEEE Standard for Application and Management of the Systems Engineering Process  -Description
+Abstract:
+The interdisciplinary tasks, which are required throughout a system's life cycle to transform customer needs, requirements, and constraints into a system solution, are defined. In addition, the requirements for the systems engineering process and its application throughout the product life cycle are specified. The focus of this standard is on engineering activities necessary to guide product development while ensuring that the product is properly designed to make it affordable to produce, own, operate, maintain, and eventually to dispose of, without undue risk to health or the environment.
+Keywords:
+component, hardware, interface, life cycle processes, software, system life cycle, systems engineering
+Content
+1. Overview
+1.1 Scope
+1.2 Purpose
+1.3 Conformance
+1.4 How to use this standard
+1.5 Organization of this standard
+1.6 Assumptions of this standard
+2. References
+3. Definitions and acronyms
+3.1 Definitions
+4. Acronyms
+5. General requirements
+5.1 Systems engineering process (SEP)
+5.2 Policies and procedures for systems engineering
+5.3 Planning the technical effort
+5.3.1 Engineering plan
+5.3.2 Master schedule
+5.3.3 Detail schedule
+5.3.4 Technical plans
+5.4 Development strategies
+5.5 Modeling and prototyping
+5.6 Integrated database
+5.6.1 Data and schema
+5.6.2 Tools
+5.7 Integrated data package
+5.7.1 Hardware
+5.7.2 Software
+5.7.3 Life cycle processes
+5.7.4 Human
+5.8 Specification tree
+5.9 Drawing tree
+5.10 System breakdown structure (SBS)
+5.11 Integration of the systems engineering effort
+5.11.1 Concurrent engineering
+5.11.2 Integrated teams
+5.12 Technical reviews
+5.13 Quality management
+5.14 Product and process improvement
+5.14.1 Re-engineering
+5.14.2 Self assessment
+5.14.3 Lessons learned
+6. Application of systems engineering throughout the system life cycle
+6.1 System definition stage
+6.1.1 System definition
+6.1.2 Specifications
+6.1.3 Configuration baselines
+6.1.4 Technical reviews
+6.2 Preliminary design stage
+6.2.1 Preliminary subsystem definition
+6.2.2 Subsystem specifications
+6.2.3 Configuration baselines
+6.2.4 Technical reviews
+6.3 Detailed design stage
+6.3.1 Detailed subsystem definition
+6.3.2 Specifications
+6.3.3 Configuration baselines
+6.3.4 Technical reviews
+6.4 Fabrication, assembly, integration, and test (FAIT) stage
+6.4.1 System integration and test
+6.4.2 Analyze, fix, and retest
+6.4.3 Project and engineering plans
+6.4.4 Specifications
+6.4.5 Configuration baselines
+6.4.6 Technical reviews
+6.5 Production and customer support stages
+6.5.1 System products
+6.5.2 Technical reviews
+6.5.3 Customer support
+6.5.4 System evolution
+6.6 Simultaneous engineering of life cycle processes
+6.6.1 Life cycle process development
+6.6.2 Specifications
+6.6.3 Baselines
+7. The systems engineering process (SEP)
+7.1 Requirements analysis
+7.1.1 Define customer expectations
+7.1.2 Define project and enterprise constraints
+7.1.3 Define external constraints
+7.1.4 Define operational scenarios
+7.1.5 Define measures of effectiveness (MOEs)
+7.1.6 Define system boundaries
+7.1.7 Define interfaces
+7.1.8 Define utilization environments
+7.1.9 Define life cycle process concepts
+7.1.10 Define functional requirements
+7.1.11 Define performance requirements
+7.1.12 Define modes of operation
+7.1.13 Define technical performance measures (TPMs)
+7.1.14 Define design characteristics
+7.1.15 Define human factors
+7.1.16 Establish requirements baseline
+7.2 Requirements validation
+7.2.1 Compare to customer expectations
+7.2.2 Compare to enterprise and project constraints
+7.2.3 Compare to external constraints
+7.2.4 Identify variances and conflicts
+7.2.5 Establish validated requirements baseline
+7.3 Functional analysis
+7.3.1 Functional context analysis
+7.3.2 Functional decomposition
+7.3.3 Establish functional architecture
+7.4 Functional verification
+7.4.1 Define verification procedures
+7.4.2 Conduct verification evaluation
+7.4.3 Identify variances and conflicts
+7.4.4 Establish verified functional architecture
+7.5 Synthesis
+7.5.1 Group and allocate functions
+7.5.2 Identify design solution alternatives
+7.5.3 Assess safety and environmental hazards
+7.5.4 Assess life cycle quality factors
+7.5.5 Assess technology requirements
+7.5.6 Define design and performance characteristics
+7.5.7 Define physical interfaces
+7.5.8 Identify standardization opportunities
+7.5.9 Identify off-the-shelf availability
+7.5.10 Identify make-or-buy alternatives
+7.5.11 Develop models and prototypes
+7.5.12 Assess failure modes, effects, and criticality
+7.5.13 Assess testability needs
+7.5.14 Assess design capacity to evolve
+7.5.15 Finalize design
+7.5.16 Initiate evolutionary development
+7.5.17 Produce integrated data package
+7.5.18 Establish design architecture
+7.6 Design verification
+7.6.1 Select verification approach
+7.6.2 Conduct verification evaluation
+7.6.3 Identify variances and conflicts
+7.6.4 Verified design architecture
+7.6.5 Verified design architectures of the life cycle process
+7.6.6 Verified system architecture
+7.6.7 Establish specifications and configuration baselines
+7.6.8 Develop system breakdown structure (SBS)
+7.7 Systems analysis
+7.7.1 Assess requirement conflicts
+7.7.2 Assess functional alternatives
+7.7.3 Assess design alternatives
+7.7.4 Identify risk factors
+7.7.5 Define trade-off analysis scope
+7.7.6 Conduct trade-off analysis
+7.7.7 Select risk-handling options
+7.7.8 Select alternative recommendation
+7.7.9 Trade-offs and impacts
+7.7.10 Design effectiveness assessment
+7.8 Control
+7.8.1 Technical management
+7.8.2 Track systems analysis and test data
+7.8.3 Track requirement and design changes
+7.8.4 Track progress against project plans
+7.8.5 Track progress against engineering plans
+7.8.6 Track product and process metrics
+7.8.7 Update specifications and configuration baselines
+7.8.8 Update requirements views and architectures
+7.8.9 Update engineering plans
+7.8.10 Update technical plans
+7.8.11 Integrated database
+Annex A The role of systems engineering within an enterprise
+A.1 The systems engineering process (SEP)
+A.2 Systems engineering internal to an enterprise
+A.2.1 Market opportunity
+A.2.2 New technological advances
+A.2.3 Project environment
+A.2.4 Enterprise environment
+A.2.5 External environment
+A.2.6 Products
+A.3 The systems engineering problem and solution space
+Annex B The systems engineering management plan
+B.1 Engineering plan template
+B.2 Engineering plan structure
+Annex C Bibliography
+links:
+[
+Standard Status
+] - [
+Purchase
+] - [
+PDF
+*
+] - [
+Software Engineering Collection - Description
+]
+available for Standards Online Software Engineering Collection subscribers only
+Copyright
+©2004 IEEE-SA
+Contact IEEE-SA
+(
+m.v.rodriguez@ieee.org
+)
+URL:
+http://standards.ieee.org/reading/ieee/std_public/description/se/1220-1998_desc.html

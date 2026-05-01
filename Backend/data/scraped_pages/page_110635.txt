@@ -1,0 +1,98 @@
+https://web.archive.org/web/20170313102533/http://tudelft.nl/nl/actueel/laatste-nieuws/artikel/detail/tu-delft-ontwikkelt-goedkope-voorzichtige-robothand
+Delft University of Technology: TU Delft ontwikkelt goedkope, voorzichtige robothand
+Laatste nieuws
+Campagne netwerk CESAER
+Archief
+TU Delft
+>
+Actueel
+>
+Laatste nieuws
+>
+TU Delft ontwikkelt goedkope, voorzichtige robothand
+TU Delft ontwikkelt goedkope, voorzichtige robothand
+24 juni 2011 door
+M&C
+Onderzoeker Gert Kragten ontwikkelde een relatief goedkope robothand die een groot aantal verschillende voorwerpen kan pakken en vasthouden, ook als die voorwerpen delicaat zijn. Kragten promoveert op dinsdag 28 juni op dit onderwerp aan de TU Delft.
+Duur
+Er is een toenemende behoefte aan robothanden als vervanging van mensen in gevaarlijke, arbeidsintensieve of eentonige werkzaamheden. De huidige robothanden kunnen deze behoefte niet vervullen, want ze zijn duur, moeilijk aan te sturen en kwetsbaar door de vele motoren en sensoren. Het doel van promovendus Gert Kragten was daarom om eenvoudige handen te ontwikkelen die een grote variëteit aan voorwerpen kunnen pakken en vasthouden. En dat is gelukt.
+Onderactuatie
+Voorzichtig grijpen is eigenlijk een kwestie van een goed mechanisch ontwerp van de robothand, waarbij de kracht van een motor op mechanische wijze over de vingerkootjes wordt verdeeld. Het spier-pezenstelsel van de menselijke hand dient hierbij als inspiratie.
+Kragten ontwikkelde een robothand die delicate producten met variabele vormen kan beetpakken. Dit lukte dankzij de onderactuatie technologie, waar de TU Delft al jaren onderzoek naar doet, onder andere voor handprothesen.
+Deze technologie houdt in dat er meer afzonderlijke bewegende kootjes en vingers zijn dan motoren. Daardoor kan de rotatie van alle kootjes niet individueel worden aangestuurd - maar dat blijkt ook helemaal niet nodig. Een juiste verdeling van de kracht van de motor over de kootjes is voldoende om de vingers afzonderlijk om allerlei productvormen heen te laten vouwen, totdat alle kootjes contact maken.
+De totale contactkracht is direct gerelateerd aan de gekozen motorkracht. Hierdoor zijn de robotgrijpers niet alleen voorzichtig, maar kunnen ze ook zonder problemen omgaan met verschillende soorten producten.
+Bekijk de video online
+Pincetgreep
+Om een heel grote variëteit aan voorwerpgroottes en –vormen te pakken en vast te houden, is het nodig dat een robothand zowel omsluitende grepen als pincetgrepen kan realiseren. Het onderzoek van Kragten toont aan dat ook dit op eenvoudige wijze mogelijk is met ondergeactueerde handen. Het nieuwste prototype beslist op mechanische wijze om een voorwerp in een pincetgreep of omsluitende greep vast te houden. ‘Er zijn geen sensoren, extra bedieningsmechanismen, motoren of aansturing nodig om te schakelen tussen deze twee verschillende grijpconfiguraties.’
+‘De eindconclusie is dat het principe van onderactuatie en de voorgestelde ontwerpmethode effectief zijn om adaptieve, robuuste en goedkope handen te maken die een grote hoeveelheid verschillende voorwerpen kunnen pakken en vasthouden.’
+Spin-off
+Het onderzoek aan de TU Delft heeft inmiddels ook geleid tot een spin-off. Het bedrijf Lacquey is begin vorig jaar gestart. Het richt zich specifiek op de ontwikkeling van robothanden voor de agrosector. Want voor vliegensvlugge, seriematige productie van auto's draaien robots hun hand niet om, maar de eerste de beste paprika blijft nu nog achter met deukjes als deze door robothanden wordt geplukt of gesorteerd.
+Direct naar:
+Science Centre Delft
+TU Delft Library
+Sport & Cultuur
+Contact en bereikbaarheid
+International Staff and Students
+Voorleeshulp Browse aloud
+Disclaimer
+© 2017 TU Delft
+Studeren
+Studeren aan de TU Delft
+Bacheloropleidingen
+Masteropleidingen
+PhD at TU Delft
+Van hbo naar TU Delft
+Onderwijs voor professionals
+Online onderwijs
+Exchange
+Onderzoek
+Onderzoek
+Faculteiten en disciplines
+Thematische samenwerking
+Onderzoeksfaciliteiten
+Resultaten, impact, kwaliteit
+Zakelijk
+Zaken doen met TU Delft
+Investeren in innovaties
+TU Delft Patent portfolio
+Ondernemen
+Opleidingsaanbod voor bedrijven
+Talent scouten
+Onderzoeksprojecten
+Doneren voor onderzoek
+Contact
+Actueel
+Laatste nieuws
+Campagne netwerk CESAER
+Archief
+Agenda
+Universiteitsbladen
+Samenwerking universiteiten
+Studentenprojecten
+Persvoorlichters
+Universiteit van Nederland
+Over TU Delft
+Geschiedenis
+Strategie
+Feiten en cijfers
+Organisatie
+Faculteiten
+Hoogleraren
+Alumni
+Werken bij TU Delft
+Zoek medewerkers
+Contact en bereikbaarheid
+TU Delft
+Zoekfunctie
+Vul hier je zoekterm in
+onderwerp
+persoon
+Metamenu
+TU Delft Studentenportal
+TU Delft Medewerkers
+Nederlands
+English
+Contact
+Uitdagende projecten
+Nieuwe ontwikkelingen
+Lezing of promotie

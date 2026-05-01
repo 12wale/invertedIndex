@@ -1,0 +1,458 @@
+https://web.archive.org/web/20131103022145/http://www.hpcwire.com/hpcwire/2010-07-02/ibm_hot_water-cooled_supercomputer_goes_live_at_eth_zurich.html
+Since 1986 - Covering the Fastest Computers
+in the World and the People Who Run Them
+Top News from Leading HPC Solution Providers
+Translation Disclaimer
+Subscribe
+|
+Sign In
+Home
+News
+Features
+Short Takes
+Off the Wire
+Blogs
+Topics
+Cloud
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+Sectors
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+Resources
+Whitepapers/Special Reports
+Webcasts/Symposia
+Podcasts/Soundbite
+Video
+Photo Gallery
+Special Features
+SC
+2012
+2011
+2010
+2009
+2008
+ISC
+2013
+2012
+2011
+2010
+2009
+2008
+People to Watch
+2013
+2012
+2011
+2010
+Readers Choice Awards
+2012
+2011
+2010
+HPC in the Cloud
+HPC on Wall Street
+2009
+2008
+Market Watch
+Events
+Featured Events
+Media & Event Partnerships
+Photo Gallery
+Job Bank
+About
+About HPCwire
+Partners & Affiliations
+Customer Testimonials
+Editorial Submissions
+Subscribe
+Reprints
+Contact us
+Site map
+Visit additional Tabor Communication Publications
+Top News from
+Leading HPC
+Solution Providers
+July 02, 2010
+IBM Hot Water-Cooled Supercomputer Goes Live at ETH Zurich
+Energy consumption reduced by up to 40 percent; direct utilization of waste heat cuts carbon dioxide emissions by up to 85 percent
+ZURICH, July 2 -- IBM has delivered a first-of-a-kind hot water-cooled supercomputer to the Swiss Federal Institute of Technology Zurich (ETH Zurich), marking a new era in energy-aware computing. The innovative system, dubbed Aquasar, consumes up to 40 percent less energy than a comparable air-cooled machine. Through the direct use of waste heat to provide warmth to university buildings, Aquasar's carbon footprint is reduced by up to 85 percent.
+Building energy efficient computing systems and datacenters is a staggering undertaking. In fact, up to 50 percent of an average air-cooled datacenter's energy consumption and carbon footprint today is not caused by computing but by powering the necessary cooling systems to keep the processors from overheating -- a situation that is far from optimal when looking at energy efficiency from a holistic perspective.
+The development of Aquasar began one year ago as part of IBM's First-Of-A-Kind (FOAK) program, which engages IBM scientists with clients to explore and pilot emerging technologies that address business problems. The supercomputer consists of special water-cooled IBM BladeCenter Servers*, which were designed and manufactured by IBM scientists in Zurich and Boblingen, Germany. For direct comparison with traditional systems, Aquasar also holds additional air-cooled IBM BladeCenter servers. In total, the system achieves a performance of six teraflops** and has an energy efficiency of about 450 megaflops per watt. In addition, nine kilowatts of thermal power are fed into the ETH Zurich's building heating system. With its innovative water-cooling system and direct utilization of waste heat, Aquasar is now fully-operational at the Department of Mechanical and Process Engineering at ETH Zurich.
+"With Aquasar, we make an important contribution to the development of sustainable high performance computers and computer system. In the future it will be important to measure how efficiently a computer is per watt and per gram of equivalent CO2 production," said Professor Dimos Poulikakos, head of the Laboratory of Thermodynamics in New Technologies, ETH Zurich.
+Innovative water-cooling system
+The processors and numerous other components in the new high performance computer are cooled with up to 60 degrees C warm water. This is made possible by an innovative cooling system that comprises micro-channel liquid coolers which are attached directly to the processors, where most heat is generated. With this chip-level cooling the thermal resistance between the processor and the water is reduced to the extent that even cooling water temperatures of up to 60 degrees C ensure that the operating temperatures of the processors remain well below the maximally allowed 85 degrees C. The high input temperature of the coolant results in an even higher-grade heat at the output, which in this case is up to 65 degrees C. Overall, water removes heat 4,000 times more efficiently than air.
+"With Aquasar we achieved an important milestone on the way to CO2-neutral datacenters," said Dr. Bruno Michel, manager of Advanced Thermal Packaging at IBM Research - Zurich. "The next step in our research is to focus on the performance and characteristics of the cooling system which will be measured with an extensive system of sensors, in order to optimize it further."
+Aquasar in the service of research
+Aquasar is part of a three-year collaborative research program called "Direct use of waste heat from liquid-cooled supercomputers: the path to energy saving, emission-high performance computers and datacenters." In addition to ETH Zurich and IBM Research - Zurich, the project also involves ETH Lausanne. It is supported by the Swiss Centre of Competence of support for Energy and Mobility (CCEM).
+*The IBM BladeCenter Cluster is comprised of three IBM BladeCenter H chassis with a total of thirty-three IBM BladeCenter QS22 servers (two IBM PowerXCell 8i Processors each) and nine IBM BladeCenter HS22 servers (two Intel Nehalem EP Processors each). Water-cooled are two IBM BladeCenter H Chassis with in total twenty-two IBM BladeCenter QS22 and six IBM BladeCenter HS22 servers.
+**Based on the High-Performance LINPACK Benchmark.
+For more information, visit
+www.ibm.com/research
+.
+About ETH Zurich
+ETH Zurich has come to symbolise excellent education, groundbreaking basic research and applied results that are beneficial for society as a whole. Founded in 1855, ETH Zurich has more than 15,000 students from approximately 80 countries, 3,400 of whom are doctoral candidates. Today, it offers researchers an inspiring environment and students a comprehensive education as one of the world's leading universities for technology and the natural sciences. 21 Nobel Laureates have studied, taught or conducted research at ETH Zurich, underscoring the excellent reputation of the institute.
+-----
+Source: IBM
+Share Options
+Email
+Facebook
+Twitter
+LinkedIn
+Digg
+Yahoo
+Google Plus
+Stumble Upon
+Live
+Google
+MySpace
+Blogger
+Print
+Subscribe
+Subscribe to HPCwire
+Discussion
+There are 0 discussion items posted.
+Join the Discussion
+Become a Registered User Today!
+Sponsored Links
+Transforming Computational Research and Engineering
+Accelerate your computational research and engineering applications with Exxact’s Tesla GPU solutions, optimized for supercomputing professionals.
+White Paper: Cray CS300™ Clusters Take Aim at Big Computing and Big Data
+PGI 2013: OpenMP 1.5X faster than GCC, new GNU-compatible OpenACC C++ compiler, CUDA 5 and Tesla K20 support, and more.
+IBM Numaserver for Large Memory and Big Data Environments
+Cloud Hosting of ANSYS: Gompute On-Demand Solutions
+Webinar: Putting the Intel Xeon Phi to Productive Use – A Comprehensive Solution
+Cray Ready-To-Go Solutions for Shared Memory and Large Memory
+Improve the Performance of Your Linux Cluster By Up to 75%
+A New Ultra-Dense Hyper-Scale x86 Server Design
+Learn Five Key Ways to Kickstart a Big Data Project
+Addressing Scale-out Storage Needs of the Mid-range HPC Market
+Help Save the World & Win Prizes in The Ocean Cleanup Contest
+Intel Webinars: Improve Application Performance
+RSS Feeds
+Feeds by Topic
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+Feeds by Industry
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+Feeds by Content Type
+Features
+Blogs
+Short Takes
+Off the Wire
+Whitepapers
+Multimedia
+HPC Soundbite Podcasts
+HPCwire Job Bank
+Subscribe to All Content
+All
+Off the Wire
+Most Read
+Blogs
+November 01, 2013
+SC13 to Offer HPC Interconnections Program
+UT Receives Funding From Intel for Supercomputing
+Parallel Universe Computing Challenge Comes To SC13
+Cray Expands Research and Development in Europe
+DDN Named a Leader in Object-Based Storage Market
+AMD to Webcast "APU13" Keynotes
+Reel FX Utilized Dell Technology to Create “Free Birds”
+October 31, 2013
+N8 Supercomputer Tracks First Dinosaur Steps in Over 90 Million Years
+PRACE Event Rallies Support for "Supercomputers for All"
+Cloud Computing 2.0 Flexibility Discussed at Cloud Expo
+Oracle Virtual Networking Enhanced
+ABC Capital Selects IBM PureSystems
+Intel RAID SSD Caching Solutions Brief Now Available
+October 30, 2013
+Cegeka to Utilize IBM Technologies
+Emulex Delivers Connectivity Solutions for HP Servers
+Speakers Set for Invited Talks Program at SC13
+Mellanox Delivers OpenStack Interconnect Cloud Solution
+QuadraNet Offering Intel SSD Series
+Netlist HyperCloud Selected for IBM Solutions
+Rackspace Using Perle Servers
+HGST to Deliver Keynote, Exhibit at Cloud Expo
+EGI Community Forum 2014 to Take Place in Finland
+Gener8 Deploys Aspera's Fasp Software
+October 29, 2013
+RAID Announces Latest Addition to SSD Line
+NERSC Upgrades Storage with DataDirect Networks
+Discovery Science Center Selects GE Energy Storage System
+Eni Launches Green Datacenter
+OCZ Technology Introduces SSD Management Application
+Red Hat Launches New Initiative
+IIT Madras Students Utilize Allinea Tools
+Mellanox to Present at Upcoming Investor Conferences
+Emulex Introduces Gen 5 FC Flash Services
+October 28, 2013
+IEEE to Host Workshop on Cloud Analytics
+Nobel Laureate Launches Wigner Distinguished Lecture Series
+Shell Utilizing Analytics from SAS
+Mellanox Expands MetroX Long-Haul Solutions
+PRACE Announces Winter School 2014
+October 25, 2013
+Spanish Research Group Announces Supercomputer Launch
+IU Center Scores Funds For Supercomputing
+IDC Study Identifies Latest Trends in HPC Usage and Spending
+Astute to Showcase ViSX Performance Storage Appliance
+October 24, 2013
+Notre Dame Scales up HPC with Allinea Software's Tools
+Bright Cluster Manager Deployed by Bingo Software
+Dell Launches Storage Center in India
+October 23, 2013
+Pittsburgh Supercomputing Center Lands $7.6 Million NSF Grant
+Ace Computers to Showcase Custom HPC Products at SC13
+NAG Supercomputing Support Service Passes Milestone of 2,000 Course Attendees
+Cloudian Receives Funding from Intel Capital
+SMART to Showcase Solid-State Storage Solutions
+October 22, 2013
+D-Wave Systems and Cypress Announce Partnership
+Univa Completes Acquisition of Grid Engine Assets
+IBM Opens Federal Cloud Innovation Center
+Idera Increases Focus on Server Backup Solutions
+Fusion-io Expands Relationship With Fujitsu
+HGST Provides Storage Solutions for Verizon Cloud
+Transcend Launches New Memory Modules
+Research and Markets Adds Datacenter Rack Report to Offering
+October 21, 2013
+Stampede's Intel Xeon Phi Coprocessors in Full Production
+Jack Fellows to Direct Climate Change Science Institute at ORNL
+Wales' National Supercomputing Network Honored at Awards Ceremony
+College of Pharmacy Using IBM zEnterprise
+IBM Boosts zEnterprise Capabilities
+IU to Lead $5 Million Science Gateway Project
+SanDisk Optimus SAS SSD Selected by Kaminario
+Mellanox Announces Availability of VMA
+Servergy Launches New Class of Servers
+More Off the Wire...
+Most Read Features
+Behind the Scenes at NASA and Google's Quantum AI Lab
+Shutdown Signals Serious Hit for SGI
+Small TACC Cluster Set to Shatter IOPS Ceiling
+Intel Sparks Program to Push Parallel Future
+TOP500 Founder Erich Strohmaier on the List's Evolution
+A Path to Many-Task Computing on the Xeon Phi
+China's Exascale Ambitions
+EU Calls for Unified Supercomputing Strategy
+NERSC User Martin Karplus Wins Nobel Prize in Chemistry
+Essential Analogies for the HPC Advocate
+More Features...
+Most Read Around the Web
+Personalized Medicine Takes Off in Wales
+The Algorithms That Shape the World
+GPU Database Speeds Big Data Visualization
+Supercomputing Essential to Human Brain Project
+'Ivy Bridge' Up to 1.5X Faster than 'Sandy Bridge'
+Dongarra Honored with Ken Kennedy Award for Contributions to Supercomputing
+Reprising the 13 Dwarfs of OpenCL
+Postal Service Gets $16.7 Million Supercomputing Upgrade
+BP Opens New HPC Facility at Houston Headquarters
+F1 Team Finds Successful Formula in HPC
+More Around the Web...
+Most Read This Just In
+3M Releases New Cable-to-Board Interconnects
+SMART NVDIMMs Compatible on Supermicro Server Board
+Fujitsu and Westcon Enter Distribution Agreement
+Stampede's Intel Xeon Phi Coprocessors in Full Production
+Teletrac Named to List of "20 Most Promising Cloud Computing Companies"
+TACC Receives NSF Grant to Deploy Innovative New Data Resource
+NSF Awards $12 Million to SDSC to Deploy "Comet" Supercomputer
+LSU Receives Record Grant for Supercomputer
+D-Wave Systems and Cypress Announce Partnership
+AMD Announces New Keynote Speakers for APU13
+More This Just In...
+Most Read Blogs
+Podcast: The Furlough Effect; U.S. Shuts Down Science
+Podcast: Nobel Gives Nod to HPC; Spectra Goes Deep With Storage
+Podcast: U.S. Science Back at Work; TACC Wrangles Big Data
+In-Depth Interview Series: Ethernet Alliance Chair John D'Ambrosia
+Podcast: Cray Picks Up the Pieces at Gnodal; BP Gases Up Petaflop Super
+More Blogs...
+Feature Articles
+Addressing the Threat of Silent Data Corruption
+As core counts proliferate, HPC researchers have stepped up efforts to understand the phenomenon of soft errors and silent data corruption, which threaten the integrity of computational findings. Scientists from Los Alamos National Laboratory report early findings from a five-year ﬁeld testing study, designed to measure the prevalence of incorrect results observed on six HPC platforms ...
+Read more...
+LLNL CTO Emphasizes Value of SC13
+By now, you’ve probably already made a final decision about whether or not to attend the Denver event in mid-November. Or more accurately, those holding the pursestrings at your institution have “pushed” your decision along in a particular direction. However, today we wanted to feature the thoughts of Bronis de Supinski, Chief Technology Officer at Lawrence Livermore...
+Read more...
+Back to the Future of Serial Speed?
+For the last few decades we have had great increases in performance. Since going to “off-the-shelf components” and riding on the tails of increasing processor improvements along with ever greater number of chips and cores some have come to realize that this can’t go on forever. Based on his friendship with Seymour Cray, Bill Sembrat takes us through...
+Read more...
+Read more HPCwire features...
+Short Takes
+Why We Remember Some Visualizations and Forget Others
+Nov 01, 2013
+|
+Researchers from Harvard and MIT have teamed up to address an important question: what makes a data visualization memorable?
+Read more...
+Simulations Shed Light on Star Formation
+Nov 01, 2013
+|
+Astrophysics researchers at UC San Diego have advanced their understanding of star formation with the help of some major computational resources.
+Read more...
+GPUs and the Mystery of Flying Snakes
+Oct 31, 2013
+|
+Scientists are using a GPU-accelerated computer model to study the aerodynamic factors that allow snakes to soar through the jungle canopy.
+Read more...
+Swiss Supercomputer Solves Core Mystery
+Oct 30, 2013
+|
+A team of scientists from ETH Zurich and the University of Leeds have solved a 300-year-old riddle about the nature of the Earth's rotation using the Cray XE6 supercomputer, Monte Rosa, installed at CSCS.
+Read more...
+Directing Mira
+Oct 30, 2013
+|
+Susan Coghlan, Deputy Division Director at the Argonne Leadership Computing Facility, opens up about her role working with Mira, the fifth-fastest supercomputer in the world.
+Read more...
+Read more headlines...
+Sponsored Whitepapers
+Breaking I/O Bottlenecks
+10/30/2013
+|
+Cray, DDN, Mellanox, NetApp, ScaleMP, Supermicro, Xyratex
+| Creating data is easy… the challenge is getting it to the right place to make use of it. This paper discusses fresh solutions that can directly increase I/O efficiency, and the applications of these solutions to current, and new technology infrastructures.
+A New Ultra-Dense Hyper-Scale x86 Server Design
+10/01/2013
+|
+IBM
+| A  new trend is  developing in the HPC space that is also affecting enterprise computing productivity  with the arrival of “ultra-dense” hyper-scale servers.
+View the White Paper Library
+Sponsored Multimedia
+Xyratex, presents ClusterStor at the Vendor Showdown at ISC13
+Ken Claffey, SVP and General Manager at Xyratex, presents ClusterStor at the Vendor Showdown at ISC13 in Leipzig, Germany.
+HPCwire Live! Atlanta's Big Data Kick Off Week Meets HPC
+Join HPCwire Editor Nicole Hemsoth and Dr. David Bader from Georgia Tech as they take center stage on opening night at Atlanta's first Big Data Kick Off Week, filmed in front of a live audience. Nicole and David look at the evolution of HPC, today's big data challenges, discuss real world solutions, and reveal their predictions. Exactly what does the future holds for HPC?
+More Multimedia
+HPC Job Bank
+Visit the HPCwire Job Bank
+Featured Events
+November 3, 2013
+- November 05, 2013
+DataCenter Insights -  Transforming IT to Meet Today's Data Center Challenges
+San Diego, CA
+United States
+November 3, 2013
+- November 08, 2013
+LISA '13
+Washington DC, DC
+United States
+November 4, 2013
+- November 07, 2013
+Cloud Expo (Sys Con West)
+Santa Clara, CA
+United States
+November 17, 2013
+- November 22, 2013
+SC'13
+Denver, CO
+United States
+December 9, 2013
+- December 12, 2013
+Gartner Data Center Conference
+Las Vegas, NV
+United States
+April 7, 2014
+- April 07, 2014
+2014 High Performance Computing Linux for Wall Street
+New York City, NY
+United States
+View/Search Events
+Post an Event
+Home
+|
+News
+|
+Features
+|
+Blogs
+|
+HPC Markets
+|
+Whitepapers
+|
+Multimedia
+|
+Events
+|
+Job Bank
+|
+Academia & Research
+|
+Financial Services
+|
+Government
+|
+Life Sciences
+|
+Manufacturing
+|
+Oil & Gas
+|
+Retail
+|
+Applications
+|
+Developer Tools
+|
+Interconnects
+|
+Middleware
+|
+Networks
+|
+Processors
+|
+Storage
+|
+Systems
+|
+Visualization
+|
+Subscribe
+|
+About HPCwire
+|
+Contact Us
+|
+Site Map
+|
+Editorial Calendar
+|
+Reprints
+HPCwire
+Tabor Communications
+|
+Tabor Publications & Events
+Tabor Communications
+Copyright © 1994-2013 Tabor Communications, Inc. All Rights Reserved.
+HPCwire is a registered trademark of Tabor Communications, Inc. Use of this site is governed by our
+Terms of Use
+and
+Privacy Policy
+.
+Reproduction in whole or in part in any form or medium without express written permission of Tabor Communications Inc. is prohibited.

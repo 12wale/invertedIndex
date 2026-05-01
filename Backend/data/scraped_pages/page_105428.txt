@@ -1,0 +1,94 @@
+https://meshb.nlm.nih.gov/record/ui?ui=D000080486
+MeSH Browser
+Toggle navigation
+Search
+Tree View
+MeSH on Demand
+MeSH 2025
+About
+Suggestions
+Contact Us
+Computational Chemistry
+MeSH Descriptor            Data 2026
+Details
+Qualifiers
+MeSH Tree Structures
+Concepts
+MeSH Heading
+Computational Chemistry
+Tree Number(s)
+H01.181.590
+Unique ID
+D000080486
+RDF Unique Identifier
+http://id.nlm.nih.gov/mesh/D000080486
+Scope Note
+A branch of chemistry that utilizes computers as well as principles of chemistry and mathematics to generate data and solve problems related to the properties, structures, and reactions of molecules and materials.
+See Also
+Computational Biology
+Public MeSH Note
+2020
+History Note
+2020
+Date Introduced
+2020/01/01
+Last Updated
+2020/01/01
+Allowable Qualifiers
+classification
+(CL)
+economics
+(EC)
+education
+(ED)
+ethics
+(ES)
+history
+(HI)
+instrumentation
+(IS)
+legislation & jurisprudence
+(LJ)
+methods
+(MT)
+organization & administration
+(OG)
+standards
+(ST)
+statistics & numerical data
+(SN)
+trends
+(TD)
+Natural Science Disciplines [H01]
+Chemistry [H01.181]
+Biochemistry [H01.181.122]
+Cheminformatics [H01.181.169]
+Chemistry, Agricultural [H01.181.216]
+Chemistry, Analytic [H01.181.309]
+Chemistry, Clinical [H01.181.341]
+Chemistry, Inorganic [H01.181.370]
+Chemistry, Organic [H01.181.404]
+Chemistry, Pharmaceutical [H01.181.466]
+Chemistry, Physical [H01.181.529]
+Computational Chemistry [H01.181.590]
+Microchemistry [H01.181.650]
+Expand All
+Collapse All
+Computational Chemistry
+Preferred
+Concept UI
+M000647547
+Scope Note
+A branch of chemistry that utilizes computers as well as principles of chemistry and mathematics to generate data and solve problems related to the properties, structures, and reactions of molecules and materials.
+Terms
+Computational Chemistry
+Preferred Term
+Term UI
+T000952498
+Date
+03/05/2019
+LexicalTag
+NON
+ThesaurusID
+NLM (2020)
+page delivered in 0.162s

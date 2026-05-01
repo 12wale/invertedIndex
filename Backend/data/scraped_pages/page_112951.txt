@@ -1,0 +1,2 @@
+https://hu.wikipedia.org/wiki/Flynn-f%C3%A9le_oszt%C3%A1lyoz%C3%A1s
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

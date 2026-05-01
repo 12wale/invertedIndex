@@ -1,0 +1,81 @@
+https://id.loc.gov/authorities/sh2002000759
+Ubiquitous computing - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Ubiquitous computing
+URI(s)
+http://id.loc.gov/authorities/subjects/sh2002000759
+http://id.loc.gov/authorities/sh2002000759#concept
+Variants
+Pervasive computing
+UbiComp (Computer science)
+Broader Terms
+Electronic data processing--Distributed processing
+Embedded computer systems
+Narrower Terms
+Ambient intelligence
+Context-aware computing
+Cooperating objects (Computer systems)
+Closely Matching Concepts from Other Schemes
+Computación ubicua
+Informatique omniprésente
+sulautettu tietotekniikka
+ubiquitous computing
+Label from public data source Wikidata
+Ubiquitous computing
+Ubiquitous computing
+Ubiquitous Computing
+ユビキタスコンピューティング
+Sources
+found
+:
+Work cat.: 2002032399: UbiComp 2002 (2000 : Göteborg, Sweden). UbiComp2002, 2002:
+CIP t.p. (Ubiquitous computing) pref. (can be called ubiquitous, pervasive, invisible, or disappearing)
+found
+:
+WWW. Yahoo, Aug. 27, 2002
+(Ubiquitous names the third wave in computing, just now beginning. Provides hundreds of wireless computing devices per person per office, of all scales, from 1 inch displays to wall sized. UbiComp is an ecological rather than appliance based approach to design. The box into which solutions are fit is not some appliance on your desk; rather it is the box in which you work; your room, or the desk itself.)
+found
+:
+WWW. Webopedia, Aug. 27, 2002
+(Also called pervasive computing; idea that almost any device, from clothing to tools to appliances to cars to homes to the human body to your coffee mug, can be imbedded with chips to connect the device to an infinite network or other devices)
+found
+:
+WWW.Foldoc, Aug. 27, 2002
+(Computers everywhere; making many computers available throughout the physical environment, while making them effectively invisible to the user)
+LC Classification
+QA76.5915
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+2002-09-25
+:
+new
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

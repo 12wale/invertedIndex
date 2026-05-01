@@ -1,0 +1,88 @@
+https://id.loc.gov/authorities/sh85035046
+Cybernetics - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Cybernetics
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85035046
+http://id.loc.gov/authorities/sh85035046#concept
+Variants
+Mechanical brains
+Broader Terms
+Control theory
+Electronics
+System theory
+Narrower Terms
+Biological control systems
+Biological control systems
+Bionics
+Bionics
+Classification--Books--Cybernetics
+Computers
+Conscious automata
+Conscious automata
+Information theory
+Information theory in aesthetics
+Self-organizing systems
+Closely Matching Concepts from Other Schemes
+Cibernetica
+Cibernética
+cybernetics
+Label from public data source Wikidata
+Cybernetics
+Cybernétique
+kybernetiikka
+Kybernetik
+サイバネチックス
+Broader Concepts from Other Schemes
+Cybernetics--Forecasting
+Cybernetics--International cooperation
+Cybernetics--Mathematical models
+Cybernetics--Mathematics
+Cybernetics--Methodology
+Cybernetics--Moral and ethical aspects
+Cybernetics--Periodicals
+Cybernetics--Philosophy
+Cybernetics--Psychological aspects
+Cybernetics--Research
+Cybernetics--Social aspects
+Cybernetics--Study and teaching
+LC Classification
+Q300-Q390
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2006-08-07
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

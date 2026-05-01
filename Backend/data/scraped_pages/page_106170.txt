@@ -1,0 +1,332 @@
+https://web.archive.org/web/20040603172329/http://www.cogs.susx.ac.uk/users/ezequiel/alife-page/development.html
+Morphogenesis and Development
+Morphogenesis and Development
+Belew,R. K., Kammeyer, T. E., (1993)
+Evolving
+aesthetic sorting networks using developmental grammars.
+In S. Forrest,
+editor,
+Proc. Fifth Intl. Conf. on Genetic Algorithms (ICGA-93)
+,
+page 629, San Mateo, CA, 1993. Morgan Kaufmann.
+Boers, E.J.W. and Kuiper, H. (1992),
+Biological
+metaphors and the design of modular artificial neural networks
+. Master's
+thesis, Dept. of Computer Science and Dept. of Experimental and Theoretical
+Psychology, Leiden University, The Netherlands, 1992.
+Abstract
+Boers, E.J.W. and Kuiper, H. Happel, B.L.M.,
+Sprinkhuize-Kuyper, L.G.,(1993),
+Designing
+modular artificial neural networks
+. In H.A Wijshoff (ed.)
+Proceedings
+of Computer Science in the Netherlands (CSN'93)
+, p. 87-96, SION Stitching
+Mathematisch Centrum, Amsterdam 1993.
+Abstract
+Bull, L., (1997)
+On
+The Evolution of Multicellularity
+Fourth European Conference on
+Artificial Life
+, Phil Husbands and Inman Harvey (editors), MIT Press
+Cangelosi A., Parisi D., Nolfi S. (1994).
+Cell
+division and migration in a 'genotype' for neural networks.
+Network
+,
+5, pp.497-515.
+Abstract
+Cecconi, F. Menczer, F., Belew, R. K., (1995)
+Maturation
+and the evolution of imitative learning in artificial organisms.
+Technical
+Report CSE506, Computer Science &Engr. Dept., UC San Diego, La Jolla,
+CA 92093-0114, 1995.
+Abstract
+Dellaert, F. (1995)
+Toward
+a Biologically Defensible Model of Development.
+Master Thesis, Case
+Western Reserve University, Dept. of Computer Engineering and Science.
+Dellaert, F. and Beer, R.D. (1996)
+A
+Developmental Model for the Evolution of Complete Autonomous Agents.
+SAB '96 Conference Proceedings: Pattie Maes, Maja Mataric, Jean-Arcady
+Meyer, Jordan Pollack, and Stewart W. Wilson, eds.,
+From Animals to
+Animats 4: Proceedings of the Fourth International Conference on Simulation
+of Adaptive Behavior
+, Cambridge, MA: The MIT Press/Bradford Books.
+Dellaert, F. and Beer, R.D. (1994).
+Toward
+an evolvable model of development for autonomous agent synthesis
+. In
+R. Brooks and P. Maes (Eds.),
+Proceedings of Artificial Life IV
+(pp.
+246-257). MIT Press.
+Dellaert, F. and Beer, R.D. (1994).
+Co-evolving
+body and brain in autonomous agents using a developmental model
+. Technical
+Report CES-94-16, Dept. of Computer Engineering and Science, Case Western
+Reserve University.
+Eggenberger, P., Dravid, R. (1999)
+An
+Evolutionary Approach to Pattern Formation Mechanisms on Lepidopteran Wings
+Congress
+on Evolutionary Computation
+1999.
+Eggenberger, P., (1997)
+Creation
+of Neural Networks Based on Developmental and Evolutionary Principles
+International
+Conference on Artificial Neural Networks ICANN'97
+, Lausanne, Switzerland,
+October 8-10, 1997.
+Eggenberger, P., (1997)
+Evolving
+Morphologies of Simulated 3D Organisms Based on Differential Gene Expression
+Fourth
+European Conference on Artificial Life
+, Phil Husbands and Inman Harvey
+(editors), MIT Press.
+Elman, J.L., (1993)
+Learning
+and Development in Neural Networks: The importance of starting small
+.
+Cognition
+48, 71-99.
+Furusawa, C., Kaneko, K,, (1998)
+Emergence
+of Rules in Cell Society: Differentiation, Hierarchy, and Stability
+Bull.
+Math. Biol
+.
+Abstract
+Furusawa, C., Kaneko, K,, (1997)
+Emergence
+of Differentiation Rules leading to Hierarchy and Diversity
+Fourth
+European Conference on Artificial Life
+, Phil Husbands and Inman Harvey
+(editors), MIT Press.
+Gruau, F., Whitley, D. (1993)
+Adding
+Learning to the Cellular Development of Neural Networks.
+Evolutionary
+Computation
+. Volume 1, No. 3 pp. 213-233, 1993.
+Hart, W. E., Kammeyer, T. E., Belew, R. K.,
+(1994)
+The
+role of development in genetic algorithms.
+In D. Whitley and M. Vose,
+editors, Foundations of Genetic Algorithms III. Morgan Kauffman, 1994.
+Abstract
+Hill, S,, (1997)
+Recursive
+Mappings and the Complexity Catastrophes
+Fourth European Conference
+on Artificial Life
+, Phil Husbands and Inman Harvey (editors), MIT Press.
+Menczer, F., Belew, R. K., (1994)
+Evolving
+Sensors in Environments of Controlled Complexity.
+Artificial Life
+IV
+, edited by R. Brooks and P. Maes, MIT Press, 1994.
+Menczer, F., (1994)
+Changing
+Latent Energy Environments: A Case for the Evolution of Plasticity.
+Technical Report CS94-336 University of California, San Diego, January
+1994.
+Nolfi, S. Parisi, D. (in press).
+"Genotypes"
+for Neural Networks.
+In M. A. Arbib (ed.) T
+he Handbook of Brain
+Theory and Neural Networks
+. Bradford Books, MIT Press.
+Abstract
+Nolfi S., and Parisi D. (1995).
+Evolving
+artificial neural networks that develop in time.
+In F. Moran, A. Moreno,
+J.J. Merelo, and P Chacon (Eds.),
+Advances in Artificial Life: Proceedings
+of the Third European Conference on Artificial Life,
+Springer Verlag.
+Abstract
+.
+Nolfi, S., Miglino, O., Parisi, D. (1994).
+Phenotypic
+Plasticity in Evolving Neural Networks.
+In: D. P. Gaussier and J-D.
+Nicoud (Eds.)
+Proceedings of the Intl. Conf. From Perception to Action,
+Los Alamitos, CA: IEEE Press
+Abstract
+.
+Nolfi, S. Parisi, D. (1993).
+Phylogenetic
+recapitulation in the ontogeny of artificial neural networks.
+Technical
+Report, Institute of Psychology, Rome.
+Abstract
+.
+Nolfi, S. Parisi, D. (1992).
+Growing
+neural networks.
+Technical Report, Institute of Psychology, Rome.
+Abstract
+Ochoa, G. (1998)
+On
+Genetic Algorithms and Lindenmayer Systems.
+Fifth International
+Conference on Parallel Problem Solving from Nature
+. T. Baeck and A.
+Eiben (eds). Springer-Verlag.
+Reil, T.,  (1999)
+Dynamics
+of Gene Expression in an Artificial Genome - Implications for Biological
+and Artificial Ontogeny
+,
+5th European Conference on Artificial Life
+,
+Floreano, D., Mondada, F., Nicoud, J.D. (eds.), Springer Verlag, 1999.
+Prusinkiewicz, P., Hammel, M.
+Visual
+Models Of Morphogenesis: A guided tour
+Dept. of Computer Science, University
+of Calgary.
+Rust, A.G., Adams, R., George, S., Bolouri,
+H., (1997)
+Activity­Based
+Pruning in Developmental Artificial Neural Networks
+Fourth European
+Conference on Artificial Life
+, Phil Husbands and Inman Harvey (editors),
+MIT Press
+Spirov, A. (1996)
+Game
+of Morphogenesis: Patter-Form Interplay Models
+.
+ALife V
+, Nara,
+Japan, 16-18 May 1996.
+(HTML)
+Sung­Bae Cho, Shimohara, K., (1997)
+Emergence
+of Structure and Function in Evolutionary Modular Neural Networks
+Fourth
+European Conference on Artificial Life
+, Phil Husbands and Inman Harvey
+(editors), MIT Press.
+Vaario, J., Onitsuka, A., Shimohara, K., (1997)
+Formation
+of Neural Structures
+Fourth European Conference on Artificial Life
+,
+Phil Husbands and Inman Harvey (editors), MIT Press.
+Vaario, J., (1996)
+Modeling
+Environment Sensitive L-systems
+,
+Kyoto Conference on Mathematical
+Biology'96
+, June 9-13, 1996, Kyoto, Japan, 1996.
+Vaario, J., (1996)
+Synthesis
+of Environment Directed and Genetic Growth
+,
+Artificial Life V
+,
+Nara, May 14-16, 1996.
+Vaario, J., (1996)
+Structural
+Formation by Enhanced Diffusion Limited Aggregation Model
+,
+Artificial
+Life V
+, Nara, May 14-16, 1996.
+Vaario, J., (1995)
+On
+Formation of Structures
+, In F. Moran et.al. (eds):
+Advances in Artificial
+Life,
+Lecture Notes in Computer Science, Springer, 1995.
+Vaario, J., (1994)
+Modeling
+Adaptative Self-Organization
+, In Brooks and Maes (eds):
+Artificial
+Life IV
+, The MIT Press, pp. 313-318, 1994.
+Vaario, J., (1994)
+From
+Evolutionary Computation to Computational Evolution
+Informatica,
+18(4):417-434, 1994.
+Vaario, J., (1994)
+Artificial
+Life as Constructivist AI
+Journal of SICE
+(Society of Instrument
+and Control Engineers), 33(1):65-71, 1994.
+Vaario, J., (1993)
+An
+Emergent Modeling Method for Artificial Neural Networks
+, Doctor Dissertation,
+The University of Tokyo, August 1993.
+Vaario, J., (1992)
+On
+growing intelligence
+, In Georg Dorffner (ed):
+Neural Networks and
+a New AI
+, Chapman & Hall.
+Vaario, J., (1992)
+An
+Emergent Construction of Adaptive Neural Architectures
+,
+Heuristics
+- The Journal of Knowledge Engineering
+, 5(2):1-12, 1992.
+Vaario, J., (1991)
+Adaptive
+Neural Architectures through Growth Control
+, In Dagli et.al. (eds):
+Intelligent
+Engineering Systems through Artificial Neural Networks
+, ASM Press,
+pp. 11-16, 1991.
+Vaario, J., (1991)
+Developing
+neural networks through growth
+,
+Proceedings of the 5th Annual Conference
+of JSAI
+(Japanese Society for Artificial Intelligence), Tokyo, June,
+1991.
+Vaario, J., (1991)
+Connectionist
+Modeling Using Lindenmayer Systems
+, In Ohsuga et.al. (eds):
+Information
+Modeling and Knowledge Bases: Foundations, Theory, and Applications
+,
+IOS Press, pp. 496-510, 1991.
+Compiled by
+Ezequiel
+A. Di Paolo
+(c) 2000.
+Suggestions, comments? Please, contact
+me.
+ezequiel@cogs.susx.ac.uk
+Back to the ALife
+Bibliography Page

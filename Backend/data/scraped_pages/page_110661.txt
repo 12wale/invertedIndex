@@ -1,0 +1,108 @@
+https://web.archive.org/web/20120328125529/http://www.botjunkie.com/2009/07/13/rolling-orbital-bluetooth-operated-thing
+Rolling Orbital Bluetooth Operated Thing | BotJunkie
+BotJunkie is merging with Automaton to form the best robotics blog on the Net! Please continue
+following our stories at our
+new home
+and update your RSS reader with our
+new feed
+. See you there!
+Rolling Orbital Bluetooth Operated Thing
+Writing by
+Evan Ackerman
+on Monday, 13 of July , 2009 at 4:29 am
+I have no idea whether Nils V├╢lker, the designer of this LEGO NXT based orb robot, has ever heard of
+OrbSwarm
+. Or, for that matter, if he’s heard of the
+Rotundus Groundbot
+. Either way, Nils has built himself a robot that operates on the same simple principle of steerable mass:
+The robot isn’t autonomous yet, but the plan is to give it a mind of its own. And Nils is the first to admit that the robot might not have a specific purpose, but it’s a lot of fun to play with… We hear ya,
+we love that kind of thing
+.
+[
+Nils V├╢lker
+] VIA [
+DVICE
+]
+Comments (1)
+Category:
+DIY
+,
+Hobby
+Add this post to
+Del.icio.us
+-
+Digg
+1 Comment
+Comment by
+lawn care lancaster
+Made Wednesday, 23 of November , 2011 at 5:20 am
+More people need to read this and understand this aspect of the story. I cant believe you’re not more popular.
+Leave a comment
+Name (required)
+Mail
+(will not be published)
+(required)
+Website
+XHTML:
+You can use these tags: <a href="" title=""> <abbr title=""> <acronym title=""> <b> <blockquote cite=""> <cite> <code> <del datetime=""> <em> <i> <q cite=""> <strike> <strong>
+Home
+RSS Feed
+Contact Us
+What Is BotJunkie?
+From the folks who brought you
+OhGizmo.com
+, BotJunkie obsessively chronicles Man's inevitable descent into cybernetic slavery.
+One robot at a time.
+Categories
+Androids
+Announcements
+Art
+Artificial Intelligence
+Biorobotics
+Competitive
+Concepts
+Consumer
+Cybernetics
+DIY
+Eco-Friendly
+Educational
+Ethics
+General
+Hobby
+Humor
+Industrial
+Jewelry
+Medical
+Military
+Musical
+Nano
+Novelty
+Pop Culture
+Research
+Security
+Space
+Testing
+Toys
+Transforming
+Uncanny Valley
+Uncategorized
+Twitter
+follow us on Twitter
+Links
+Who links to BotJunkie?
+Syndicate
+Bloglines
+Yahoo
+Google
+Credits
+Managing Editor: David Ponce
+Senior Editor: Evan Ackerman
+Design :
+Theme Leia
+from
+Kapikua
+. Modified to fit our needs.
+Site Powered By
+WordPress
+Site rendered with  13 queries to database.
+Time 0.220 seconds.

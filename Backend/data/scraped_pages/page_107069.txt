@@ -1,0 +1,2 @@
+https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%AC%E1%83%90%E1%83%95%E1%83%9A%E1%83%90
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

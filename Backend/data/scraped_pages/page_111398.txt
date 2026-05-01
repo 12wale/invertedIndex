@@ -1,0 +1,2 @@
+https://hu.wikipedia.org/wiki/Mikrovez%C3%A9rl%C5%91
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

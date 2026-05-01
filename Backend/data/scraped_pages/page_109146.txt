@@ -1,0 +1,60 @@
+https://id.loc.gov/authorities/sh2008004640
+Robots - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Robots
+Use as a topical subdivision under military services.
+URI(s)
+http://id.loc.gov/authorities/subjects/sh2008004640
+http://id.loc.gov/authorities/sh2008004640#concept
+Exact Matching Concepts from Other Schemes
+robots
+Closely Matching Concepts from Other Schemes
+Automates
+Automi
+robot
+Label from public data source Wikidata
+Broader Concepts from Other Schemes
+robotit
+General Notes
+Use as a topical subdivision under military services.
+Example Notes
+Reference under [Military robots]
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Subdivisions
+LCSH Collection - Topic Subdivisions
+LCSH Collection - General Collection
+Pattern Heading - Military Services
+Change Notes
+2008-06-20
+:
+new
+2008-06-21
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

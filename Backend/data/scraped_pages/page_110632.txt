@@ -1,0 +1,117 @@
+https://web.archive.org/web/20120203150043/http://www.dbl.tudelft.nl/over-de-faculteit/afdelingen/biomechanical-engineering/onderzoek/dbl-delft-biorobotics-lab/delft-arm-and-hand
+TU Delft: Delft arm and hand
+DBL - Delft Biorobotics Lab
+Biped robots
+Delft arm and hand
+Exoskeletons
+About DBL
+Publications
+People
+Software
+Mechanical, Maritime and Materials Engineering
+>
+About the Faculty
+>
+Departments
+>
+BioMechanical Engineering
+>
+Research
+>
+DBL - Delft Biorobotics Lab
+>
+Delft arm and hand
+Delft arm and hand
+Delft Hand
+We are developing a powerful, versatile, lightweight three-fingered underactuated gripper. We have finished the first proof-of-concept prototype and a patent is pending.
+The three fingers of the hands each have two degrees of freedom, all actuated by a single motor. Clever mechanisms assure a powerful and robust grip on widely varying objects with a minimum of sensing and control.
+Characteristics:
+3 x 2 degrees of freedom
+1 low-power motor
+1 force sensor
+0.6 kg total mass
+8 kg maximum payload
+Video:
+Handling a variety of objects
+(right-click this link to download to your computer)
+Delft Arm
+We are developing a low-power and safe manipulator and have constructed a first proof-of-concept prototype. A patent is pending.
+In contrast with conventional factory robots our arm has a low mass and uses low-power motors. This firstly reduces its cost and secondly makes the arm completely safe. The design is based on the principle of static balancing, whereby adjustable springs compensate for the mass of the arm. Another example of this principle at work is found in a classic desk lamp.
+Characteristics:
+masses are fully balanced using adjustable springs
+4 degrees of freedom
+4 low-power motors
+4 rotary encoders
+10 kg total mass
+2 kg maximum payload
+Video:
+Demonstrating a manipulation task
+(right-click this link to download to your computer)
+Contact
+Feel free to contact us for more information on the hand and arm, press material, availability or in case of other questions. Please direct your enquiry to:
+Mr. Freerk Wilbers, MSc
++31 (0) 15 278 1626
+f.p.wilbers@tudelft.nl
+Direct to:
+Alumni
+Employee portal
+Student portal
+School leavers
+Sitemap
+Vacancies
+Contact
+FAQ
+International staff
+TU Delft library
+© 2012 TU Delft
+Study
+Study at the faculty
+Bachelor of Science programmes
+Master of Science programmes
+Minors and electives
+Open Course Ware
+Post graduate programmes
+Research
+Research portfolio
+Delft Research Initiatives
+Research areas
+Projects
+The 3mE Graduate School
+Publications
+Schools and institutes
+Virtual Knowledge Centre
+Cooperation
+Contract research
+Facilities
+Need an intern or graduate?
+Schoolprojects
+Spin-off businesses
+Excellence
+Current
+Latest news
+Agenda
+Magazines
+Press information
+About the Faculty
+Dean
+Profile
+Professors
+Departments
+Alumni
+Contact and map
+Associations
+Working at the faculty
+TU Delft portal
+Search
+Vul hier je zoekterm in
+subject
+employee
+Metamenu
+Students portal
+Employee portal
+Contact
+Nederlands
+English
+Innovative
+Innovative
+Innovative

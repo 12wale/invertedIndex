@@ -1,0 +1,154 @@
+https://id.ndl.go.jp/auth/ndlna/00948240
+データマイニング - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+データマイニング
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+00948240
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+データマイニング
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+データマイニング
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Detamainingu
+同義語
+Variant Term(s)
+Data mining
+上位語
+Broader Term(s)
+情報検索
+;
+データ処理
+下位語
+Narrower Term(s)
+アクセス解析
+;
+テキストマイニング
+関連語
+Related Term(s)
+データベース
+;
+CRM
+;
+ビッグデータ
+;
+データドリブン
+分類記号
+Classification Number(s)
+007.609
+(NDC10)
+;
+675
+(NDC10)
+;
+007.6
+(NDC9)
+;
+675
+(NDC9)
+;
+DH411
+(NDLC)
+;
+M151
+(NDLC)
+関連リンク
+Related Links
+sh97002073
+(LCSH)
+出典
+Sources
+Webマイニング / George Chang [ほか]著 ; 武田善行, 梅村恭司, 藤井敦 訳
+情報学事典
+作成日
+Date Created
+2004-04-16
+最終更新日
+Last Updated
+2024-01-23T16:14:04
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

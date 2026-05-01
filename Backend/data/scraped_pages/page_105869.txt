@@ -1,0 +1,388 @@
+https://web.archive.org/web/20171016092827/http://www.istqb.org/references/books/istqb-related-books.html
+ISTQB® Related Books - ISTQB® International Software Testing Qualifications Board
+Home
+About us
+ISTQB® Levels and modules
+Vision & Mission
+Facts & Figures
+Values
+ISTQB® Code of Ethics for test professionals
+Value Chain
+Stakeholders
+Working Groups
+Working rules and Management structure
+Benefits
+History
+ISTQB® Summary Slides
+ISTQB® Brochure
+Relationship with ISEB
+FAQs
+ISTQB® Offices
+ISTQB® Worldwide
+Your Local Member Board
+Spanish Software Testing Qualifications Board (SSTQB)
+Sri Lanka Software Testing Board (SLSTB)
+Swedish Software Testing Board (SSTB)
+Swiss Testing Board (STB)
+Tunisian Software Qualifications Board (TSQB)
+Turkish Testing Board (TTB)
+Ukrainian Software Quality Board (USQB)
+UK Testing Board (UKTB)
+Vietnamese Testing Board (VTB)
+Can't see your location in the list?
+Kenya-Software Testing Association
+Ethiopian Software Testing Qualifications Board (ESTQB)
+American Software Testing Qualifications Board (ASTQB)
+Australia and New Zealand Testing Board (ANZTB)
+Austrian Testing Board (ATB)
+Bangladesh Software Testing Board (BSTB)
+Belarus Software Testing Qualifications Board (BySTQB)
+Belgium and Netherlands (BNTQB)
+Brazilian Software Testing Qualifications Board (BSTQB)
+Canadian Software Testing Board (CSTB)
+Chinese Software Testing Qualifications Board (CSTQB)
+Comité Français des Tests Logiciels (CFTL)
+Czech and Slovak Testing Board (CaSTB)
+Danish Software Testing Board (DSTB)
+Egyptian Software Testing Board (ESTB)
+Estonian Testing Board (ETB)
+Finnish Software Testing Board (FiSTB)
+German Testing Board (GTB)
+Hispanic America Software Testing Qualifications Board (HASTQB)
+Hungarian Testing Board (HTB)
+Indian Testing Board (ITB)
+Iranian Testing Qualification Board (ITQB)
+Irish Software Testing Board (ISTB)
+Israeli Testing Certification Board (ITCB)
+Italian Software Testing Qualifications Board (ITA-STQB)
+Japan Software Testing Qualifications Board (JSTQB)
+Korean Software Testing and Qualifications Board (KSTQB)
+Jordan Software Testing Qualifications Board (JOSTQB)
+Latvian Software Testing Qualification Board (LSTQB)
+Luxembourg Testing Board (LTB)
+Malaysian Software Testing Qualifications Board (MSTB)
+Norwegian Testing Board (NTB)
+Polish Testing Board (PTB)
+Portuguese Software Testing and Qualifications Board (PSTQB)
+Russian Software Testing Qualifications Board (RSTQB)
+Singapore Testing Qualifications Board (SGTQB)
+South African Software Testing Qualifications Board (SASTQB)
+South East European Testing Board (SEETB)
+Comité Marocain des Test Logiciels (CMTL)
+Azerbaijan Testing Board (AZTB)
+Pakistan Software Testing Board (PSTB)
+Icelandic Software Qualifications Testing Board (ICE-STQB)
+Greek Software Testing Board (GRTB)
+Armenian Software Testing Qualifications Board  (ArmSTQB)
+Curaçao Testing Qualifications Board
+Philippines Software Testing Qualifications Body
+Caribbean Testing Board (CTB)
+Thailand Software Testing Board (THSTB)
+Find a Training Provider
+Training Provider detail
+Find an Exam Provider
+Geographic coverage
+Certification
+Why ISTQB® Certification?
+Features
+Benefits
+ISTQB® Certification Product Portfolio
+Foundation Level
+Foundation Level in a Nutshell
+Foundation Level Learning Objectives
+Foundation Level Learning Objectives
+Foundation Level Content
+Foundation Level exam structure
+Foundation Level Material for Downloads
+Sample Foundation Level Exam Questions
+Foundation Level exam
+Agile Tester Extension
+Agile Tester Extension in a Nutshell
+Agile Tester Extension Contents
+Agile Tester Extension Business Outcomes
+Agile Tester Extension Learning Objectives
+Agile Tester Extension exam structure
+Agile Tester Extension Material for Download
+Model-Based Tester Extension
+Model-Based Tester Extension in a Nutshell
+Model Tester Extension Contents
+Model Tester Extension Business Outcomes
+Model Tester Extension Learning Objectives
+Model Tester Extension Exam Structure
+Model Tester Extension Material for Download
+Advanced Level
+Advanced Level in a Nutshell
+Advanced Level Test Manager
+Advanced Level Test Analyst
+Advanced Level Technical Test Analyst
+Advanced Level exam structure
+Sunset Rules for CTAL 2007
+Advanced Level Material for download
+Security Tester
+Advanced Security Tester Contents
+Advanced Security Tester Business Outcomes
+Advanced Security Tester Learning Objectives
+Advanced Security Tester Exam Structure
+Test Automation Engineer
+Advanced Level Test Automation Engineer Contents
+Advanced Level Test Automation Engineer Business Outcomes
+Advanced Level Test Automation Engineer Learning Objectives
+Advanced Level Test Automation Engineer Exam Structure
+Expert Level
+Expert Level in a Nutshell
+Expert Level Contents
+Improving the Testing Process
+Assessing Test Processes
+Implementing Test Process Improvement
+Test Management
+Operational Test Management
+Managing the test team
+Strategic Management
+Test Automation Engineering
+Security Testing
+Expert Level exam structure and training
+Expert Level Material for download
+Exams
+Exam questions and pass-rates
+Exam FAQs
+What are K-levels?
+Counterfeit Certificate Warning !
+Get Involved
+Apply as National Board
+Apply as Training Provider
+Submission Form
+Apply as Exam Provider
+Contribute
+Apply as a Partner
+Liaise in conferences/events
+News
+News
+2015
+ISTQB® Certifying the Experts!
+The Release of the Model-Based Testing Foundation Extension Syllabus
+2014
+2013
+2012
+2011
+2010
+2009
+All Events
+2016
+2017
+Press releases
+2011
+2010
+2012
+2013
+2104
+2015
+2016
+2017
+Special Initiatives
+ISTQB® Partner Program
+ISTQB® Award
+ISTQB® Conference Network
+FiSTB Testing Assembly
+iqnite Australia
+Belgium Testing Days
+CzechTest
+Testwarez 2013
+ASTQB Software Testing Conference
+Iqnite 2016
+Testing Portugal 2013
+ANZTB Test 2014
+World Congress for Software Quality (WCSQ)
+South East European Software Testing Conference – SEETEST
+Iqnite Europe
+Italian Software Testing Forum
+iqnite Osterreich
+iqnite Suisse
+SIGiST Israel Conference 2013
+iqnite Schweiz
+Hungarian Software Testing Forum 2012
+SASTQB TEST-IT 2012 International Conference
+CSTQB International Software Testing forum
+Software Quality Days
+Hungarian Software Testing Forum
+FiSTB Testing Assembly 2014
+Hungarian Software Testing Forum 2015
+ANZTB Test 2016
+ISTF 2016
+CzechTest 2016
+SEETEST 2016
+TEST-IT AFRICA 2016
+Belgium Testing Days 2016
+HUSTEF 2016
+TAPOST-2016
+TestIstanbul 2017
+Pakistan Software Quality Conference 2017
+TESTWAREZ 2017
+The Italian Software Testing Forum (STF) 2017
+Agile Testing Days 2017
+JFTL (Journée Française des Tests Logiciels)
+HUSTEF 2017
+Testing Stage 2017
+Computer Vision Validation Conference 2017
+FiSTB Testing Assembly 2017
+TAPOST-2017
+STeP-IN Summit 2017
+TEST-IT AFRICA 2017
+ISACA Conference 2017
+Test Crunch 2017
+Testing Stage, 18
+Testing Summit 2017, "Diversity in Testing"
+ISTQB® Conference Network - Academia
+Academia – Industry Software Quality & Testing summit
+Academia - DSTC 2016
+ICITCS 2016 SW Testing Track
+Academia - STEP Workshop 2017
+ISTQB® Academia Dossier
+Downloads
+Glossary
+Syllabi
+Foundation Level Syllabus
+Agile Tester Extension Syllabus
+Model-Based Tester Extension Syllabus
+Advanced Level Syllabi
+Expert Level Syllabi
+Exam Documents
+E-books
+Survey
+References
+Articles
+ISTQB® Related Articles
+Referenced Articles in ISTQB® Syllabi
+Surveys
+ISTQB® Effectiveness Survey 2013-14
+ISTQB® Worldwide Software Testing Practices Report 2015-2016
+ISTQB® Worldwide Software Testing Practices Report
+Happy Testers
+ISTQB® Effectiveness Survey 2016-2017 - Report
+Books
+ISTQB® Related Books
+Referenced Books in ISTQB® Syllabi
+ISTQB® Web & Mobile Apps
+Web & Mobile Apps Form
+Home
+»
+References
+»
+Books
+»
+ISTQB® Related Books
+Foundation Level - English Language:
+Rex Black, Erik Van Veenendaal,  Dorothy Graham (2012),
+Foundations of Software Testing - ISTQB
+®
+Certification
+, 3rd ed., Cengage Learning
+Peter Morgan, Angelina Samaroo,Brian Hambling (2010),
+Software Testing: An ISTQB
+®
+-ISEB Foundation Guide
+, British Computer Society
+Andreas Spillner, Tilo Linz and Hans Schaefer (2014),
+Software Testing Foundations: A Study Guide for the Certified Tester Exam
+, 4th ed., Rocky Nook
+Bernard Homès (2013),
+Fundamentals of Software Testing
+, ISTE Ltd and John Wiley & Sons Inc
+Daniel Chelliah, David Ross, Sharon Campbell (2013),
+What is Software Testing?: ISTQB Foundation Companion and Study Guide,
+1st ed., BookBaby
+Foundation Level - Other languages:
+Rex Black, Gary Rueda Sandoval (2011),
+Fundamentos de Pruebas de Software
+(Spanish Edition)
+Bernard Homès (2013),
+Les Tests Logiciels: Fondamentaux
+(French Edition), Rocky Nook
+Foundation Level – Model-Based Tester Extension - English Language:
+Anne Kramer, Bruno Legeard, Gualtiero Bazzana (Foreword by), Robert V. Binder (Foreword by) (2016),
+Model-Based Testing Essentials - Guide to the ISTQB Certified Model-Based Tester: Foundation Level
+, WILEY, May 2016
+Advanced Level - Test Analyst:
+Rex Black (2008),
+Advanced Software Testing - Vol. 1: Guide to the ISTQB
+®
+Advanced Certification as an Advanced Test Analyst
+, Rocky Nook
+Graham Bath and Judy McKay (2014),
+The Software Test Engineer's Handbook: A Study Guide for the ISTQB
+®
+Test Analyst and Technical Analyst Advanced Level Certificates
+, 2nd ed., Rocky Nook
+Advanced Level - Technical Test Analyst:
+Rex Black, Jamie Mitchell (2011),
+Advanced Software Testing - Vol. 3: Guide to the ISTQB
+®
+Advanced Certification as an Advanced Technical Test Analyst
+, Rocky Nook
+Graham Bath and Judy McKay (2014),
+The Software Test Engineer's Handbook: A Study Guide for the ISTQB
+®
+Test Analyst and Technical Analyst Advanced Level Certificates
+, 2nd ed., Rocky Nook
+Advanced Level - Test Manager:
+Rex Black (2014),
+Advanced Software Testing - Vol. 2: Guide to the ISTQB
+®
+Advanced Certification as an Advanced Test Manager
+, 2nd ed., Rocky Nook
+Rex Black (2008),
+ISTQB
+®
+Advanced Test Manager Exam Preparation Guide
+, 2nd ed., RBCS
+Andreas Spillner, Tilo Linz, Thomas Rossner and Mario Winter (2007),
+Software Testing Practice: Test Management: A Study Guide for the Certified Tester Exam ISTQB
+®
+Advanced Level
+, Rocky Nook
+Patrick Hendrickx, Chris Van Bael and Alain Bultink (2010),
+Advanced Test Management Based on the ISTQB
+®
+Syllabus
+, Ps_Testware
+Expert Level:
+Graham Bath and Erik van Veenendaal (2014),
+Improving the Test Process
+, Rocky Nook
+Rex Black, Debra Friedenberg (2015),
+The Expert Test Manager: Guide to the ISTQB Expert Level Certification,
+Rocky Nook
+The following books are not related to a particular ISTQB
+®
+Certification Level but they concern Software Testing:
+Anne Mette Jonassen Hass (2008),
+Guide to Advanced Software Testing
+, Artech House
+Umar Saeed and Ansur Mahmood (2010),
+Black Box Testing Strategies For Functional Testing: ISTQB
+®
+Black Box testing Strategies used in Financial Industry for Functional testing
+, Lap Lambert Academic Publishing
+Erik van Veenendaal (2012),
+Practical Risk-Based Testing - The PRISMA Approach,
+UTN Publishers
+Lisa Crispin, Janet Gregory (2009),
+Agile Testing: A Practical Guide for Testers and Agile Teams
+, Addison-Wesley
+Articles
+ISTQB® Related Articles
+Referenced Articles in ISTQB® Syllabi
+ISTQB® Surveys
+Happy Testers
+ISTQB® Effectiveness Survey 2013-14
+ISTQB® Worldwide Software Testing Practices Survey 2015-16
+ISTQB® Effectiveness Survey 2016-2017
+Books
+ISTQB® Related Books
+Referenced Books in ISTQB® Syllabi
+ISTQB® Web & Mobile Apps
+Discover the program designed to support companies that invest in ISTQB® Certifications. Go to the website »»
+Readmore..
+Find out all the ISTQB® related conferences organized world-wide. Read more »»
+Readmore..
+Learn about the annual prize for contributions to the innovation, research and awareness in software quality and testing. Go to the website »»
+Readmore..

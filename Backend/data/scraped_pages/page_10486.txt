@@ -1,0 +1,36 @@
+https://www.w3schools.com/angular/showangular.asp?filename=demo_default
+W3Schools Tryit Editor
+Get your
+own Angular
+server
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+main.ts
+index.html
+import { bootstrapApplication } from '@angular/platform-browser';
+import { Component } from '@angular/core';
+@Component({
+selector: 'app-root',
+standalone: true,
+template: `<h1>Hello Angular!</h1>`
+})
+export class App {}
+bootstrapApplication(App);
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angular App</title>
+</head>
+<body>
+<app-root></app-root>
+</body>
+</html>
+⬤
+⬤
+⬤

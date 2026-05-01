@@ -1,0 +1,2 @@
+https://tr.wikipedia.org/wiki/Problem_%C3%A7%C3%B6zme
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

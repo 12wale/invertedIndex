@@ -1,0 +1,83 @@
+https://id.loc.gov/authorities/sh2020006312
+Computational chemistry - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Computational chemistry
+URI(s)
+http://id.loc.gov/authorities/subjects/sh2020006312
+http://id.loc.gov/authorities/sh2020006312#concept
+Broader Terms
+Chemistry
+Related Terms
+Cheminformatics
+Closely Matching Concepts from Other Schemes
+computational chemistry
+Label from public data source Wikidata
+Computational chemistry
+計算化学
+Sources
+found
+:
+Work cat.: Liu, Y. Structural elucidation of biomolecular ions in the gas phase using novel mass spectrometric and computational methods, 2019:
+abstr. (novel mass spectrometry methods in combination with theoretical computational modeling) p. 73 (computational chemistry)
+found
+:
+2010938715: Lewars, E. Computational chemistry, ©2011.
+found
+:
+80643914: Journal of computational chemistry, spring 1980.
+found
+:
+2005263093: Annual reports in computational chemistry, 2005.
+found
+:
+95649607: Methods in computational chemistry, ©1987-
+found
+:
+Computational chemistry, via American Chemical Society website, July 8, 2020
+(computational chemistry was not generally thought of as its own distinct field of study until 1998, when Walter Kohn and John Pople won the Chemistry Nobel for their work on density functional theory and computational methods in quantum chemistry; Computational chemists use mathematical algorithms, statistics, and large databases to integrate chemical theory and modeling with experimental observations. Some computational chemists create models and simulations of physical processes, and others use statistics and data analysis techniques to extract useful information from large bodies of data. Advances in computer visualization capabilities make it possible for the computational chemist to present complex analyses in a readily understandable form, which they can use to design experiments and new materials and validate the results)
+found
+:
+Overview of computational chemistry, via ChemViz website, July 8, 2020
+(Computational chemistry is simply the application of chemical, mathematical and computing skills to the solution of interesting chemical problems. It uses computers to generate information such as properties of molecules or simulated experimental results; Computational chemistry has become a useful way to investigate materials that are too difficult to find or too expensive to purchase. It also helps chemists make predictions before running the actual experiments so that they can be better prepared for making observations; computational chemistry is a branch of chemistry that generates data which complements experimental data on the structures, properties and reactions of substances)
+found
+:
+Sherrill, C.D. Chemistry 4681 module: Electronic structure of small molecules background handout, via The Sherrill Group, School of Chemistry and Biochemistry, Georgia Institute of Technology website, July 8, 2020
+(Computational chemistry; the use of computers to make chemical predictions; there are two main branches of computational chemistry: one is based on classical mechanics, and the other is based on quantum mechanics)
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+2020-07-08
+:
+new
+2020-09-04
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

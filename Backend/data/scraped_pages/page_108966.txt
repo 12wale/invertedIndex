@@ -1,0 +1,199 @@
+https://web.archive.org/web/20140718093235/http://newsoffice.mit.edu//2014//squishy-robots-0714
+MIT News Office
+Browse
+or
+Browse
+Most Popular
+Squishy robots
+Letter regarding recent deaths of MIT community members
+Getting a charge out of water droplets
+Professor Alberto Rodriguez presents work on robotic extrinsic dexterity
+Coolhunting the secrets of success
+Preventing mosquito-borne disease
+Keeping it simple (for a bioinformatician)
+JoAnn Carmin, expert on cities and climate change, dies at age 56
+By Topic
+Computer Science and Artificial Intelligence Laboratory (CSAIL)
+No-wait data centers
+Professor Seth Teller dies at age 50
+Researchers unveil experimental 36-core chip
+A charging solution for delivery drones: Take after our feathered friends?
+Electrical Engineering & Computer Science (eecs)
+No-wait data centers
+Professor Seth Teller dies at age 50
+Can we see the arrow of time?
+Who’s using your data?
+Faculty
+JoAnn Carmin, expert on cities and climate change, dies at age 56
+Letter regarding recent deaths of MIT community members
+Era of astronomical discovery
+John King, professor emeritus of physics, dies at 88
+Obituaries
+JoAnn Carmin, expert on cities and climate change, dies at age 56
+John King, professor emeritus of physics, dies at 88
+Professor Seth Teller dies at age 50
+After a determined fight with leukemia, Paul Uche ’13 dies at 23
+Mathematics
+Overcoming imperfections
+Mathematical patchwork
+Explained: How does a soccer ball swerve?
+High-performance computing programming with ease
+See All Topics
+By School
+School of Architecture + Planning
+JoAnn Carmin, expert on cities and climate change, dies at age 56
+Mental-health monitoring goes mobile
+Making change
+A "maker" education
+School of Engineering
+Getting a grip on robotic grasp
+Sanofi joins MIT Forum’s manufacturing advisory board
+No-wait data centers
+Startup with MIT roots wins R&D 100 Award
+School of Humanities, Arts, and Social Sciences
+3 Questions: Kenneth Oye on the regulation of genetic engineering
+Preventing mosquito-borne disease
+Time to rethink foreign policy?
+Coco Fusco joins SHASS as an MLK Visiting Scholar for 2014-15
+Sloan School of Management
+Startup with MIT roots wins R&D 100 Award
+Mental-health monitoring goes mobile
+Preventing mosquito-borne disease
+Coolhunting the secrets of success
+School of Science
+Making a wire-free future
+Searching for life
+Ocean microbes display a hidden talent: releasing countless tiny lipid-filled sacs
+Era of astronomical discovery
+By Department
+Music and Theater Arts
+AMPS wins New England Emmy Award for “Awakening”
+Resonating MIT
+MIT AMPS nominated for New England Emmy Award for 'Awakening'
+Gamma sonification: MIT students make music from particle energy
+Business
+Students prepare for real-world product development through hands-on collaboration
+Chinese entrepreneurs visit MIT Sloan
+Study: Ethanol not a major factor in reducing gas prices
+MIT Sloan alumna finds elixir for successful integrative medicine practice
+Foreign Languages and Literatures
+Dedicated professor, lifelong learner
+Bruno Perreau examines the politics of adoption in France
+For MIT graduate student, fluency in the Russian language is transformative
+SHASS welcomes six new faculty members
+nautics and Astronautics
+Let the research begin
+Chemical Engineering
+Let the research begin
+Advancing medicine, layer by layer
+Reif writes to students and recent alumni regarding death of Paul Uche '13
+Novel bromine battery: Small-scale demo, large-scale promise
+See All Departments
+By Center, Lab, & Program
+Computer Science and Artificial Intelligence Laboratory (CSAIL)
+No-wait data centers
+Drone lighting
+Professor Seth Teller dies at age 50
+Researchers unveil experimental 36-core chip
+Building Technology Program
+Graduate student Kaitlin Goldstein dies in India
+Letter to the MIT community regarding the death of Kaitlin Goldstein
+Diagnosing “broken" buildings to make them greener
+Where economy meets ecology
+Computer Science and Artificial Intelligence Laboratory (CSAIL)
+No-wait data centers
+Drone lighting
+Professor Seth Teller dies at age 50
+Researchers unveil experimental 36-core chip
+McGovern Institute
+School of Science honors staff with Infinite Mile Awards
+Noninvasive brain control
+Controlling movement with light
+When good people do bad things
+McGovern Institute
+School of Science honors staff with Infinite Mile Awards
+Noninvasive brain control
+Controlling movement with light
+When good people do bad things
+See All Centers, Labs, & Programs
+Login
+or
+Subscribe Newsletter
+Two 3D-printed soft, flexible scaffolds: The one on the left is maintained in a rigid, bent position via a cooled, rigid wax coating, while the one on the right is uncoated and remains compliant (here, it collapses under a wrench).
+Courtesy of the researchers
+Full Screen
+A 3D-printed soft, flexible scaffold that is coated in wax and is being compressed in a temperature-controlled chamber. Heating a composite whose wax coating has broken can enable the wax to soften and "heal" to restore its original strength and properties.
+Courtesy of the researchers
+Full Screen
+A 3D-printed soft, flexible scaffold that can exhibit "shape memory" properties (like soft foam) after being compressed. (Enlarge to see animation.)
+Courtesy of the researchers
+Full Screen
+Helen Knight | MIT News correspondent
+July 14, 2014
+Press Inquiries
+Share
+Press Contact
+Abby Abazorius
+Email:
+abbya@mit.edu
+Phone: 617-253-2709
+MIT News Office
+Media Resources
+3 images for download
+Access Media
+Media can only be downloaded from the desktop version of this website.
+Share
+Comment
+Leave a comment
+In the movie “Terminator 2,” the shape-shifting T-1000 robot morphs into a liquid state to squeeze through tight spaces or to repair itself when harmed.
+Now a phase-changing material built from wax and foam, and capable of switching between hard and soft states, could allow even low-cost robots to perform the same feat.
+The material — developed by Anette Hosoi, a professor of mechanical engineering and applied mathematics at MIT, and her former graduate student Nadia Cheng, alongside researchers at the Max Planck Institute for Dynamics and Self-Organization and Stony Brook University — could be used to build deformable surgical robots. The robots could move through the body to reach a particular point without damaging any of the organs or vessels along the way.
+Robots built from the material, which is described in a new paper in the journal
+Macromolecular Materials and Engineering
+, could also be used in search-and-rescue operations to squeeze through rubble looking for survivors, Hosoi says.
+Follow that octopus
+Working with robotics company Boston Dynamics, based in Waltham, Mass., the researchers began developing the material as part of the Chemical Robots program of the Defense Advanced Research Projects Agency (DARPA). The agency was interested in “squishy” robots capable of squeezing through tight spaces and then expanding again to move around a given area, Hosoi says — much as octopuses do.
+But if a robot is going to perform meaningful tasks, it needs to be able to exert a reasonable amount of force on its surroundings, she says. “You can’t just create a bowl of Jell-O, because if the Jell-O has to manipulate an object, it would simply deform without applying significant pressure to the thing it was trying to move.”
+What’s more, controlling a very soft structure is extremely difficult: It is much harder to predict how the material will move, and what shapes it will form, than it is with a rigid robot.
+So the researchers decided that the only way to build a deformable robot would be to develop a material that can switch between a soft and hard state, Hosoi says. “If you’re trying to squeeze under a door, for example, you should opt for a soft state, but if you want to pick up a hammer or open a window, you need at least part of the machine to be rigid,” she says.
+Compressible and self-healing
+To build a material capable of shifting between squishy and rigid states, the researchers coated a foam structure in wax. They chose foam because it can be squeezed into a small fraction of its normal size, but once released will bounce back to its original shape.
+The wax coating, meanwhile, can change from a hard outer shell to a soft, pliable surface with moderate heating. This could be done by running a wire along each of the coated foam struts and then applying a current to heat up and melt the surrounding wax. Turning off the current again would allow the material to cool down and return to its rigid state.
+In addition to switching the material to its soft state, heating the wax in this way would also repair any damage sustained, Hosoi says. “This material is self-healing,” she says. “So if you push it too far and fracture the coating, you can heat it and then cool it, and the structure returns to its original configuration.”
+To build the material, the researchers simply placed the polyurethane foam in a bath of melted wax. They then squeezed the foam to encourage it to soak up the wax, Cheng says. “A lot of materials innovation can be very expensive, but in this case you could just buy really low-cost polyurethane foam and some wax from a craft store,” she says.
+A new phase-changing material built from wax and foam developed by researchers at MIT is capable of switching between hard and soft states.
+Video: Melanie Gonick/MIT
+In order to study the properties of the material in more detail, they then used a 3-D printer to build a second version of the foam lattice structure, to allow them to carefully control the position of each of the struts and pores.
+When they tested the two materials, they found that the printed lattice was more amenable to analysis than the polyurethane foam, although the latter would still be fine for low-cost applications, Hosoi says.
+The wax coating could also be replaced by a stronger material, such as solder, she adds.
+Hosoi is now investigating the use of other unconventional materials for robotics, such as magnetorheological and electrorheological fluids. These materials consist of a liquid with particles suspended inside, and can be made to switch from a soft to a rigid state with the application of a magnetic or electric field.
+When it comes to artificial muscles for soft and biologically inspired robots, we tend to think of controlling shape through bending or contraction, says Carmel Majidi, an assistant professor of mechanical engineering in the Robotics Institute at Carnegie Mellon University, who was not involved in the research. “But for a lot of robotics tasks, reversibly tuning the mechanical rigidity of a joint can be just as important,” he says. “This work is a great demonstration of how thermally controlled rigidity-tuning could potentially be used in soft robotics.”
+Topics:
+Robotics
+,
+Robots
+,
+Mechanical engineering
+,
+Biomimetics
+,
+Research
+Comments
+Press Mentions
+NBC News
+reports on the new phase-changing material developed by MIT researchers. The material could be used to develop shape-shifting robots to be used in surgery and search and rescue operations.
+"We wanted produce something that would produce significant volume change, but something that could still be useful, support payloads and enforce payloads on the environment," says Nadia Cheng of the phase-changing material developed by MIT researchers in an interview with
+Mashable
+’s Lance Ulanoff.
+Wired
+reporter Katie Collins writes that MIT researchers have developed a phase-changing material that could allow robots to shift from solid to squishy. Transformable robots, “would allow surgeons to carry out operations less invasively,” Collins writes.
+Related
+Paper: “Thermally tunable, self-healing composites for soft robotic applications.”
+Anette (Peko) Hosoi
+Hosoi Group
+Archives
+Robot builds on insights into Atlantic razor clam dynamics
+Soft robotic fish moves like the real thing
+3 Questions: Anette Hosoi on engineering and the Olympics
+Dig this: RoboClam
+Back to the top

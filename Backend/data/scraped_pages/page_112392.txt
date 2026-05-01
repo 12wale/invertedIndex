@@ -1,0 +1,320 @@
+https://web.archive.org/web/20140823042124/http://www.infoworld.com/d/computer-hardware/china-building-100-petaflop-supercomputer-206072
+China is building a 100-petaflop supercomputer | Computer Hardware - InfoWorld
+App Dev
+Applications
+Big Data
+Cloud Computing
+Consumerization
+Data Center
+Mobile Tech
+Security
+Virtualization
+News
+Blogs
+Test Center
+Technologies
+Tech Watch
+White Papers
+Webcasts
+Deep Dives
+Video
+More
+Our Blogs
+InfoWorld Tech Watch
+InfoWorld New Tech Forum
+InfoWorld Readers: Off the Record
+InfoWorld InfoTube
+Bruzzese: Enterprise Windows
+Cringely: Notes from the Field
+Grimes: Security Adviser
+Gruman: Mobile Edge
+Gruman: Smart User
+Knorr: Modernizing IT
+Kobielus: Extreme Analytics
+Linthicum: Cloud Computing
+Oliver: Strategic Developer
+Phipps: Open Sources
+Snyder: Tech's Bottom Line
+Venezia: The Deep End
+See all Blogs
+Feature
+Review: Microsoft Office 365 vs. Google Apps
+Web browser or Office suite? Microsoft's and Google's office productivity and collaboration clouds pit rich and complex against simple and lean
+more
+Latest Reviews
+Review: Office Online is great for Word and Excel, not PowerPoint
+First look: Famo.us remakes mobile app development
+Big data showdown: Cassandra vs. HBase
+Do more with less: Lambda expressions in Java 8
+Review: VMware VSAN turns storage inside-out
+Test Center Home
+Feature
+Cloud Computing Drives IT and Business Agility Hybrid Cloud Accelerates Time to Value
+What is the main focus for IT in your organization - cost or agility? Many IT discussions today focus on cost controls rather than the greater potential benefit - business agility
+more
+More White Papers
+Cloud Computing Drives IT and Business Agility Hybrid Cloud Accelerates Time to Value
+Infographic:10 Reasons to Choose vCloud Air
+Data Evolution: Data Management Supersedes DI Toolbox
+Bringing the Power to SAS to Hadoop
+5 Hybrid Cloud Starting Points
+Best Practices in SAS Data Management for Big Data
+Understanding Big Data Quality for Maximum Information Usability
+Roles and Responsibilities in Data Management for Big Data
+See all White Papers
+Feature
+Cloud BI in Action: Recorded Webinar of Customer, Kony, Inc.
+See how Kony, Inc., a leading enterprise mobility company, is using TIBCO Jaspersoft for Amazon Web Services and Redshift to achieve embedded analytics within its mobile platform.
+more
+More Webcasts
+Cloud BI in Action: Recorded Webinar of Customer, Kony, Inc.
+Cloud BI Demo: Jaspersoft for AWS
+Cloud BI Overview: Jaspersoft for AWS
+API Management: The Key to Improving the Consumer Travel Experience
+Tips to Simplify Database Administration and Development
+Discover the Top Ten Most Useful Toad Features
+On-Demand Webinar: Transform Your Datacenter with Cisco ACI and Citrix NetScaler
+Cloud and Collaboration: Driving Your Business Value
+See all Webcasts
+Podcasts
+The Virtualization Report
+The SOA Report
+InfoWorld Daily
+See all Podcasts
+Face-to-Face
+See all Face-to-Face
+Virtual Conferences
+See all Virtual Conferences
+InfoClipz
+InfoClipz: Cloud computing
+InfoClipz: Green IT
+InfoClipz: Unified communications
+InfoClipz: Storage virtualization
+InfoClipz: Server virtualization
+Lineups
+Latest
+News
+InfoClipz
+Analysis
+Screencasts
+Sponsored
+InfoWorld Video Home
+Channels
+Application Development
+Big Data
+Applications
+Cloud Computing
+Consumerization of IT
+Data Center
+Mobile Technology
+Security
+The Industry Standard
+Virtualization
+Topic Centers
+Business Intelligence
+Computer Hardware
+Data Explosion
+Data Management
+Enterprise Architecture
+HTML5
+Microsoft Windows
+Networking
+Open Source Software
+Storage
+See all Technologies
+Popular
+About Us
+Apps and Services
+Awards
+Events
+Insider Articles
+IT Jobs
+Multimedia
+Newsletters
+Quizzes
+RSS and Twitter
+Slideshows
+Communities
+A Trusted Foundation for Storage Knowledge Vault
+Capitalizing on IT Operations Intelligence KV
+Delivering Flawless User Experiences Knowledge Vault
+HP DevOps KnowledgeVault
+HP's Cloud Knowledge Vault
+How to Tackle Mobile's Challenges
+IBM Advanced Case Management Knowledge Vault
+Navigating the New Wireless Landscape
+Riverbed Technology and Orange: Providing A Competitive Edge in a Digital World
+The Journey to Hybrid Cloud
+Research
+Attachmate: Legacy Apps Go Mobile!
+Citrix XenMobile
+Good: Unleash Your Mobile Potential
+InnovateThink: Tomorrow's dialogue curated by today's business and IT Leaders
+Pivotal Big Data Suite
+Riverbed Accelerate Business Performance Solution Center
+View all Solution Centers
+InfoWorld Home
+/
+Computer Hardware
+/
+News
+/ China is building a 100-petaflop supercomputer
+October 31, 2012
+China is building a 100-petaflop supercomputer
+The Tianhe-2 supercomputer, slated to be deployed in 2015, could help keep China competitive with the future supercomputers of other countries
+By Michael Kan
+|
+IDG News Service
+Print
+|
+As the U.S. launched what's expected to be the
+world's fastest supercomputer at 20 petaflops
+, China is building a machine that is intended to be five times faster when it is deployed in 2015.
+China's Tianhe-2 supercomputer will run at 100 petaflops (quadrillion floating-point calculations per second), according to the Guangzhou Supercomputing Center, where the machine will be housed.
+[ Keep up on the day's tech news headlines with InfoWorld's
+Today's Headlines: Wrap Up newsletter
+. ]
+Tianhe-2 could help keep China competitive with the future supercomputers of other countries, as industry experts estimate machines will start reaching 1,000-petaflop performance by 2018.
+The Tianhe-2 is not China's first attempt at building a world-beating supercomputer. It briefly
+took the top spot
+on the world's list of most powerful supercomputers in 2010 with the Tianhe-1A. That computer is now ranked fifth in the world with a theoretical peak speed of 4.7 petaflops, and uses processors from Intel and Nvidia.
+Like the Tianhe-1A, the Tianhe-2 will also be designed by China's National University of Defense Technology.
+The Chinese government is pushing the development of the country's supercomputing technology, according to Zhang Yunquan, a professor at the Institute of Software Chinese Academy of Sciences, who also keeps track of China's top supercomputers.
+The government is aiming for China's supercomputers to reach 100 petaflops in 2015, and then 1 exaflop (1,000 petaflops), in 2018, he said. This comes from China's "863 program", which was founded in 1986 and is meant to help accelerate the country's development in key technologies.
+"Taking the top spot in the world's fastest supercomputers gave us a lot of drive, and gave us more confidence to develop better machines," he said. But while China has largely relied on U.S. chips and software to develop its supercomputers, Zhang said this could gradually change as the country invests more in developing its own homegrown technology.
+A clear example of this was when last year China's Sunway Bluelight supercomputer grabbed headlines for using a
+domestically developed processor
+, the Shenwei 1600.
+"This showed that we can make a supercomputer capable of 1 petaflop of performance with our own technology," Zhang said. "I think in the future, as China tries to reach for exascale computing, the designs of these new supercomputers could fully rely on domestic processors. I wouldn't dismiss the possibility."
+"But of course, we could take a different road, and end up using both foreign and domestic chips," he added.
+China isn't the only one aiming to deliver 100-petaflop computing by 2015. The European Union, Japan and the U.S. have similar ambitions, said Jack Dongarra, a computer scientist at the University of Tennessee who also compiles the list of the world's top 500 supercomputers.
+"At this point future statements are easy," he said in an e-mail, noting that there were still technical and financial challenges in building more powerful supercomputers.
+China's homegrown supercomputing industry is also still behind the U.S., said Chen Dexun, a senior engineer at the supercomputing center where China's Sunway Bluelight machine is housed.
+"This was like a trial," he said of the government decision to use domestically developed processors in the Sunway Bluelight. "Before, we were always using U.S. chips, and so we wanted to see our abilities in making these processors."
+As the industry develops, China could also move toward selling its supercomputing technology to places such as Japan and Europe, Chen said.
+"But obviously, this technology would never reach the U.S.," he said, referencing the
+recent U.S. government concerns
+over the security of Chinese telecommunication equipment being used in the country.
+Tags:
+High-Performance Computing
+Print
+|
+14 Must-See Social Media Marketing Success Stories
+How to Clean Up Your IT Resume
+The Top 12 Fitness & Health Apps
+What Is Going Wrong With BYOD?
+»
+Read more at CIO.com
+Slideshow: 7 security mistakes people make with their mobile device
+iOS vs. Android: Which is more secure?
+11 sure signs you've been hacked
+6 tips for smartphone privacy and security
+»
+Read more at CSO Online
+White Paper
+Service Desk Comparative Report
+Gartner's recent magic quadrant for IT Service Support Management included no vendors as leaders or innovators. Learn why and how ITinvolve is delivering an innovative service desk solution that empowers IT staff through social collaboration and visualization to improve incident analysis and triage to speed incident resolution time.
+Read now »
+Our Commenting Policies
+17 ways to hate Microsoft Outlook 2013 less
+11 essential JavaScript tools for Web developers
+What I wish I'd known starting out as a programmer
+Microsoft yanks botched Black Tuesday patches KB 2982791, KB 2970228, KB 2975719, and KB 2975331
+10 ways Tim Cook has made Apple his company
+Today's Headlines: First Look Newsletter
+Find out what will be news for the day, with our first-thing-in-the-morning briefing.
+Cloud Computing Drives IT and Business Agility Hybrid Cloud Accelerates Time to Value | White Paper
+Infographic:10 Reasons to Choose vCloud Air | White Paper
+Data Evolution: Data Management Supersedes DI Toolbox | White Paper
+Bringing the Power to SAS to Hadoop | White Paper
+5 Hybrid Cloud Starting Points | White Paper
+Best Practices in SAS Data Management for Big Data | White Paper
+See all
+White Papers
+/
+Webcasts
+See All Jobs »
+Post a job for $295 »
+Go
+Jobs
+powered by
+Simply
+Hired
+Jaspersoft for AWS Cloud BI: Starting at <$1/hr - Buy Now!
+JAMF Software makes BYOD finally manageable with the Casper Suite
+If you're an Apple admin, you won't want to miss the 2014 JNUC.
+Windows IT Pro Online Conference "Putting Storage to Work"
+Webcast: A Breakthrough in Service Delivery for Data Center Workloads
+A smarter approach to IT is needed. That smarter approach is IBM CloudBurst.
+Article: IBM CloudBurst™: Making Rain in an Economic Dry Spell.
+FREE Data Leakage for Dummies Book from Sophos. Request a book today!
+Complimentary Interactive Brochure: iPhone in the Enterprise
+Jaspersoft for AWS Cloud BI: Starting at <$1/hr - Get Your Free eBook!
+The world's largest data protection company
+Virtualize your Tier-1 Applications Today! Watch the Webcast!
+Storage, speed, security. Lexar Media Enterprise solutions get down to business.
+See IBM CloudBurst's self-service user interface in action
+Video: Simplifying the IT environment for better productivity with IBM
+Archive and search business email in the cloud with Google.
+Bring back the power of UNIX/Linux to Windows.
+©1994-2014 Infoworld, Inc.
+About Us
+|
+Advertise
+|
+Contact Us
+|
+Careers at IDG
+|
+Newsletters
+|
+Privacy Policy
+|
+Reprints, Permissions, Licensing
+|
+Terms of Service
+|
+About Ad Choices
+The IDG Network
+CFOworld
+|
+CIO
+|
+CITEworld
+|
+Computerworld
+|
+CSO
+|
+DEMO
+|
+IDC
+|
+IDG
+|
+IDG Connect
+|
+IDG Knowledge Hub
+|
+IDG TechNetwork
+|
+IDG Ventures
+|
+InfoWorld
+|
+ITwhitepapers
+IT World
+|
+JavaWorld
+|
+LinuxWorld
+|
+Macworld
+|
+Network World
+|
+PC World
+|
+TechHive
+|
+Technology Briefcase

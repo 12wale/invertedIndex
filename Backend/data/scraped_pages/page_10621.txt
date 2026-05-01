@@ -1,0 +1,41 @@
+https://www.w3schools.com/appml/tryit.asp?filename=tryappml_from_xml
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html lang="en-US">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<script src="https://www.w3schools.com/appml/2.0.3/appml.js"></script>
+<body>
+<div class="w3-container" appml-data="appml.php?model=model_cd_from_xml">
+<h1>CD Collection</h1>
+<h3>Displayed from an XML file</h3>
+<div appml-include-html="inc_listcommands_nofilter.htm"></div>
+<table class="w3-table-all">
+<tr>
+<th>Title</th>
+<th>Artist</th>
+<th>Country</th>
+</tr>
+<tr appml-repeat="records">
+<td>{{Title}}</td>
+<td>{{Artist}}</td>
+<td>{{Country}}</td>
+</tr>
+</table>
+</div>
+</body>
+</html>

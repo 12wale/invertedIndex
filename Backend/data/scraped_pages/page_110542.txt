@@ -1,0 +1,352 @@
+https://web.archive.org/web/20201123163903/https://www.robotics.org/content-detail.cfm/Industrial-Robotics-News/Robot-density-rises-globally/content_id/7002
+Robotics News
+- Robot density rises globa...
+Member Login
+Register
+BROWSE BY
+Choose One of Three Ways to Browse:
+1
+By Products:
+ALL
+Cable
+Control
+End-of-Arm Tooling
+Industrial Robots
+Motors & Drive
+Other Accessory Equipment
+Packaging & Palletizing
+Safety Equipment
+Software
+Conveyors
+Camera
+Mobile Robots
+Food and Beverage
+Pharmaceutical
+Education
+Robot Cable Management / Dress Components
+2
+By Companies:
+Supplier
+Integrator
+Educator
+Consultant
+3
+By Services:
+ALL
+Connectioneering
+Conveyors
+Deburring
+Emergency Management
+Food and Beverage
+Integration Services
+Machine Vision Systems
+Marketing & Sales
+Personnel Search & Recruitment
+Pharmaceutical
+Repair/Refurbish
+Researchers
+Safety
+Trade Journals
+Training
+[ CLOSE ]
+RIA & YOU
+About RIA
+Become a Member
+Our Members
+Meet Our New Members
+All of Our Members
+Who's Who
+School and Corporate Sponsors
+Advertise
+Subscribe to Our Newsletter
+ROBOTIC RESOURCES
+Webinars
+Thought Leaders in Automation
+The Robot Industry Podcast
+Free Resources
+ROI Calculator
+Beginner's Guide
+Ask The Experts
+Industry Statistics
+Engelberger Robotics Awards
+Joseph F. Engelberger Foundation
+Online Store
+News
+Industry News
+New Product News
+Industry Statistics
+Newsletter
+Education
+Collaborative Robots White Paper
+RIA Safety Training
+Webinars
+Archived Webinars
+Industry Insights
+Tech Papers
+Case Studies
+Editorials
+Robotics STEM Education Infographic
+Videos
+Career Center
+EMERGING MARKETS
+Service Robots
+Collaborative Robots
+UPCOMING EVENTS
+RIA Robotics Week - Archived
+International Robot Safety Conference - Archived
+Robot Safety and Risk Assessment Training Seminar - VIRTUAL
+Autonomous Mobile Robot Conference - Archived
+AI & Smart Automation Conference - Archived
+MCMA TechCon - Archived
+International Vision Solutions Conference - Archived
+A3 Business Forum 2021
+Automate 2021
+View All Upcoming Events
+Webinars
+Are We There Yet? The Collaboration Between Robots and Vision
+View Webinar Archives
+Webinar Sponsorships
+SAFETY & Standards
+Safety Resources
+Robot Safety Resources
+Collaborative Robot Safety Training
+Robot Safety Training Seminars
+International Robot Safety Conference
+In-House Safety Training
+Safety Webinars
+Safety Webinar Archives
+Standards
+Global Robot Standards
+Subscribe to our Standards Newsletter
+View Standards Newsletter Archives
+Participate in a Committee
+Upcoming Standards Meetings
+Purchase Safety Standards
+INTEGRATOR CERTIFICATION
+Become Certified
+Meet the Certified Integrators
+Why Use A Certified Integrator
+About the Program
+Certified Integrator Testimonials
+BECOME A MEMBER
+BLOG
+Font Size:
+A
+A
+A
+Robotics Industry News
+VIEW CATEGORIES
+Industry Insights
+Case Studies
+Tech Papers
+Editorials
+News
+Videos
+News
+»
+More News
+»
+Back to Robotic Resources
+Robot density rises globally
+Robotic Industries Association
+Posted 02/08/2018
+Frankfurt
+— The automation of production is accelerating around the world: 74 robot units per 10,000 employees is the new average of global robot density in the manufacturing industries (2015: 66 units). By regions, the average robot density in Europe is 99 units, in the Americas 84 and in Asia 63 units.
+The top 10 most automated countries in the world are: South Korea, Singapore, Germany, Japan, Sweden, Denmark, USA, Italy, Belgium and Taiwan. This is according to the 2017 World Robot Statistics, issued by the International Federation of Robotics (IFR).
+“Robot density is an excellent standard for comparison in order to take into account the differences in the automation degree of the manufacturing industry in various countries,” says Junji Tsuda, President of the International Federation of Robotics. “As a result of the high volume of robot installations in Asia in recent years, the region has the highest growth rate. Between 2010 and 2016, the average annual growth rate of robot density in Asia was 9 percent, in the Americas 7 percent and in Europe 5 percent.”
+Asia
+The development of robot density in China was the most dynamic in the world. Due to the significant growth of robot installations, particularly between 2013 and 2016, the density rate rose from 25 units in 2013 to 68 units in 2016. Today, China’s robot density ranks 23rd worldwide. And the government intends to forge ahead and make it into the world’s top 10 most intensively automated nations by 2020. By then, its robot density is targeted to rise to 150 units. Furthermore, the aim is to sell a total of 100,000 domestically produced industrial robots by 2020 (2017: 27,000 units from Chinese robot suppliers, 60,000 from foreign robot suppliers).
+Worldwide, the Republic of Korea has by far the highest robot density in the manufacturing industry – a position the country has held since 2010. The country’s robot density exceeds the global average by a good eight-fold (631 units). This high growth rate is the result of continued installations of a high volume of robots particularly in the electrical/electronics industry and in the automotive industry.
+Singapore follows in second place with a rate of 488 robots per 10,000 employees in 2016. About 90 percent of robots are installed in the electronics industry in Singapore.
+Japan ranked fourth in the world: In 2016, 303 robots were installed per 10,000 employees in the manufacturing industry – following Germany ranking 3rd (309 units). Japan is the world´s predominant industrial robot manufacturer: The production capacity of Japanese suppliers reached 153,000 units in 2016 – the highest level ever recorded. Today, Japan´s manufacturers deliver 52 percent of the global supply.
+North America
+Robot density in the United States increased significantly to 189 robots in 2016 – the country ranks seventh in the world. Since 2010, the necessary modernization of domestic production facilities has boosted robot sales in the United States. The main driver of this growth was the ongoing trend to automate production in order to strengthen American industries on the global market and to keep manufacturing at home, and in some cases, to bring back manufacturing that had previously been sent overseas. The automotive industry still leads as the main customer of industrial robots with about 52 percent of total sales in 2016. Robot sales in the United States will continue to increase between 2017 and 2020 by at least 15 percent on average per year.
+Robot density in Canada has been on the rise and reached 145 units in 2016 (ranking 13th worldwide). Growth was mainly driven by installations in the automotive industry.
+Mexico is predominantly a production hub for car manufacturers and automotive parts suppliers that export to the United States and increasingly to South America. The automotive industry in Mexico is by far the main robot customer with a share of 81 percent in 2016. Robot density is at 33 units, which is still far below the world average of 74 units, ranking 31st on the global scale.
+Europe
+Europe´s most automated country is Germany - ranking 3rd worldwide with 309 units. The annual supply and the operational stock of industrial robots in 2016 had a share of 36 percent and 41 percent respectively of total robot sales in Europe. Between 2018 and 2020, the annual supply in Germany will continue to grow by at least 5 percent on average per year due to the increasing demand for robots in the general industry and in the automotive industry.
+France has a robot density of 132 units (ranking 18th in the world), which is well above the global average of 74 robots – but relatively weak compared to other EU countries. EU members like Sweden (223 units), Denmark (211 units), Italy (185 units) and Spain (160 units) enjoy a much higher degree of automation using industrial robots in the manufacturing segment. But under the new government, France is in the process of regaining competitiveness in its manufacturing sectors. This may, to a certain extent, promote installations of new robots in the next few years. In 2017, the number of robot installations in France is expected to increase by about 10 percent. Between 2018 and 2020, an average annual growth rate between 5 and 10 percent is likely.
+As the only G7 country – the UK has a robot density below the world average of 74 units with 71 units, ranking 22nd. The general industry is highly in need of necessary investment in order to modernize and increase productivity. The low robot density rate is indicative of this fact. Despite the decision to leave the EU, there are currently many suggested investment plans for capacity expansion and modernization of foreign and local automotive companies. It is not evident though whether companies will hold back investments due to uncertainties concerning customs duties.
+The eastern European countries Slovenia (137 units, ranking 16th in the world) and Slovakia (135 units, ranking 17th worldwide), both have a robot density that is above Switzerland’s (128 units, ranking 19th in the world). The Czech Republic is ranking 20th on the global scale with 101 units. Robot supplies in the Czech Republic and Slovakia mainly depend on the automotive industry’s demand. Slovenia is the most successful among the Balkan countries with 60 percent of the total robot supply used mainly for the automotive industry (387 units, 33 percent more than in 2015).
+Related Content
+ATI to host an Automation Expo at its newly expanded headquarters in Apex, NC
+02/28/2019
+Robotic Challenge 4.0 Request for Submittals is Now Open
+05/11/2016
+Quad Robotic Water Jet Trim Cell
+08/20/2014
+Removing Production Bottlenecks through Automation
+08/07/2018
+Brian Huse, Former Director of Marketing & PR of RIA, Passes Away at 50
+07/21/2015
+MAG Case Study
+11/25/2019
+Digital Twin Powered by FASTSUITE & FANUC & MAKINO
+08/28/2018
+J. Schmalz GmbH - Expert in Vacuum Technology
+04/27/2015
+Europlacer Project Case Study: Designing Total Line Solutions in a Flash
+05/12/2020
+Back to Top
+JOIN OUR MAILING LIST
+and Get the Latest Robotics News!
+Copyright © 2008-2020
+Robotic Industries Association
+900 Victors Way, Suite 140
+,
+Ann Arbor, Michigan
+,
+USA
+48108
+T:
+(734) 994-6088
+- F:
+(734) 994-3338
+https://www.robotics.org/images/ria/logo.png
+https://www.robotics.org
+RIA & You
+Resources
+Events
+Webinars
+Safety
+Certification
+Join
+Blog
+Website Design and Development by AIMG.
+|
+Site Map
+|
+Privacy Policy
+|
+Online Terms of Use
+Visit our other association websites
+RIA & YOU
+RIA & YOU
+About RIA
+Become a Member
+Our Members
+Meet Our New Members
+All of Our Members
+Who's Who
+School and Corporate Sponsors
+Advertise
+Subscribe to Our Newsletter
+ROBOTIC RESOURCES
+ROBOTIC RESOURCES
+Webinars
+Thought Leaders in Automation
+The Robot Industry Podcast
+Free Resources
+ROI Calculator
+Beginner's Guide
+Ask The Experts
+Industry Statistics
+Engelberger Robotics Awards
+Joseph F. Engelberger Foundation
+Online Store
+News
+Industry News
+New Product News
+Industry Statistics
+Newsletter
+Education
+Collaborative Robots White Paper
+RIA Safety Training
+Webinars
+Archived Webinars
+Industry Insights
+Tech Papers
+Case Studies
+Editorials
+Robotics STEM Education Infographic
+Videos
+Career Center
+EMERGING MARKETS
+EMERGING MARKETS
+Service Robots
+Collaborative Robots
+UPCOMING EVENTS
+UPCOMING EVENTS
+RIA Robotics Week - Archived
+International Robot Safety Conference - Archived
+Robot Safety and Risk Assessment Training Seminar - VIRTUAL
+Autonomous Mobile Robot Conference - Archived
+AI & Smart Automation Conference - Archived
+MCMA TechCon - Archived
+International Vision Solutions Conference - Archived
+A3 Business Forum 2021
+Automate 2021
+View All Upcoming Events
+Webinars
+Webinars
+Are We There Yet? The Collaboration Between Robots and Vision
+View Webinar Archives
+Webinar Sponsorships
+SAFETY & Standards
+SAFETY & Standards
+Safety Resources
+Robot Safety Resources
+Collaborative Robot Safety Training
+Robot Safety Training Seminars
+International Robot Safety Conference
+In-House Safety Training
+Safety Webinars
+Safety Webinar Archives
+Standards
+Global Robot Standards
+Subscribe to our Standards Newsletter
+View Standards Newsletter Archives
+Participate in a Committee
+Upcoming Standards Meetings
+Purchase Safety Standards
+INTEGRATOR CERTIFICATION
+INTEGRATOR CERTIFICATION
+Become Certified
+Meet the Certified Integrators
+Why Use A Certified Integrator
+About the Program
+Certified Integrator Testimonials
+BECOME A MEMBER
+BECOME A MEMBER
+BLOG
+BLOG
+Browse by Product:
+ALL
+Cable
+Control
+End-of-Arm Tooling
+Industrial Robots
+Motors & Drive
+Other Accessory Equipment
+Packaging & Palletizing
+Safety Equipment
+Software
+Conveyors
+Camera
+Mobile Robots
+Food and Beverage
+Pharmaceutical
+Education
+Robot Cable Management / Dress Components
+Browse by Company:
+Supplier
+Integrator
+Educator
+Consultant
+Browse by Services:
+ALL
+Connectioneering
+Conveyors
+Deburring
+Emergency Management
+Food and Beverage
+Integration Services
+Machine Vision Systems
+Marketing & Sales
+Personnel Search & Recruitment
+Pharmaceutical
+Repair/Refurbish
+Researchers
+Safety
+Trade Journals
+Training

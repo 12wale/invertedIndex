@@ -1,0 +1,10 @@
+http://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX4576288
+Exlibris Alma - Error report
+HTTP Status 404 - /uhtbin/authoritybrowse.cgi
+type
+Status report
+message
+/uhtbin/authoritybrowse.cgi
+description
+The requested resource is not available.
+Exlibris Alma

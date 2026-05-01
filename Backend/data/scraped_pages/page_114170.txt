@@ -1,0 +1,283 @@
+https://doi.org/10.1007%2F978-1-4939-1711-2
+Skip to main content
+Advertisement
+Home
+Textbook
+An Introduction to Mathematical Cryptography
+Textbook
+©
+2014
+Latest edition
+Access provided by Egyptian Knowledge Bank
+Download
+book PDF
+Download
+book EPUB
+Save textbook
+View saved research
+Accessibility Information
+An Introduction to Mathematical Cryptography
+Download
+book PDF
+Download
+book EPUB
+Overview
+Authors:
+Jeffrey Hoffstein
+0
+,
+Jill Pipher
+1
+,
+Joseph H. Silverman
+2
+Jeffrey Hoffstein
+Department of Mathematics, Brown University, Providence, USA
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Jill Pipher
+Department of Mathematics, Brown University, Providence, USA
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Joseph H. Silverman
+Department of Mathematics, Brown University, Providence, USA
+View author publications
+Search author on:
+PubMed
+Google Scholar
+New edition extensively revised and updated
+Includes new material on lattice-based signatures, rejection sampling, digital cash, and homomorphic encryption
+Presents a detailed introduction to elliptic curves and how they're used in cryptography, including the "hot" topic of elliptic curve pairing-based cryptography
+May be used in a classroom setting or independent study, and as a standard reference for researchers in the field
+Request lecturer material:
+sn.pub/lecturer-material
+Part of the book series:
+Undergraduate Texts in Mathematics
+(UTM)
+299k
+Accesses
+134
+Citations
+22
+Altmetric
+Buy print copy
+Softcover Book
+EUR 69.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 69.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+About this book
+This self-contained introduction to modern cryptography emphasizes the mathematics behind the theory of public key cryptosystems and digital signature schemes. The book focuses on these key topics while developing the mathematical tools needed for the construction and security analysis of diverse cryptosystems. Only basic linear algebra is required of the reader; techniques from algebra, number theory, and probability are introduced and developed as required. This text provides an ideal introduction for mathematics and computer science students to the mathematical foundations of modern cryptography. The book includes an extensive bibliography and index; supplementary materials are available online.
+The book covers a variety of topics that are considered central to mathematical cryptography. Key topics include:
+classical cryptographic constructions, such as Diffie
+–
+Hellmann key exchange, discrete logarithm-based cryptosystems, the RSA cryptosystem, anddigital signatures;
+fundamental mathematical tools for cryptography, including primality testing, factorization algorithms, probability theory, information theory, and collision algorithms;
+an in-depth treatment of important cryptographic innovations, such as elliptic curves, elliptic curve and pairing-based cryptography, lattices, lattice-based cryptography, and the NTRU cryptosystem.
+The second edition of
+An Introduction
+to Mathematical Cryptography
+includes a significant revision of the material on digital signatures, including an earlier introduction to RSA, Elgamal, and DSA signatures, and new material on lattice-based signatures and rejection sampling. Many sections have been rewritten or expanded for clarity, especially in the chapters on information theory, elliptic curves, and lattices, and the chapter of additional topics has been expanded to include sections on digital cash and homomorphic encryption. Numerous new exercises have been included.
+Similar content being viewed by others
+Essential Number Theory and Discrete Math
+Chapter
+© 2022
+Essential Number Theory and Discrete Math
+Chapter
+© 2021
+A public key cryptosystem and signature scheme based on numerical series
+Article
+01 January 2020
+Explore related subjects
+Discover the latest articles, books and news in related subjects.
+Cryptology
+Data Structures and Information Theory
+Mathematical Applications in Computer Science
+Number Theory
+Order, Lattices, Ordered Algebraic Structures
+Attribute-Based Encryption in Cloud Computing Security
+Search within this book
+Search
+Table of contents (8 chapters)
+Front Matter
+Pages i-xvii
+Download chapter
+PDF
+An Introduction to Cryptography
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 1-59
+Download chapter
+PDF
+Discrete Logarithms and Diffie–Hellman
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 61-115
+Download chapter
+PDF
+Integer Factorization and RSA
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 117-191
+Download chapter
+PDF
+Digital Signatures
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 193-205
+Download chapter
+PDF
+Combinatorics, Probability, and Information Theory
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 207-298
+Download chapter
+PDF
+Elliptic Curves and Cryptography
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 299-371
+Download chapter
+PDF
+Lattices and Cryptography
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 373-470
+Download chapter
+PDF
+Additional Topics in Cryptography
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Pages 471-501
+Download chapter
+PDF
+Back Matter
+Pages 503-538
+Download chapter
+PDF
+Back to top
+Reviews
+“This book explains the mathematical foundations of public key cryptography in a mathematically correct and thorough way without omitting important practicalities. … I would like to emphasize that the book is very well written and quite clear. Topics are well motivated, and there are a good number of examples and nicely chosen exercises. To me, this book is still the first-choice introduction to public-key cryptography.” (Klaus Galensa, Computing Reviews, March, 2015)
+“This is a text for an upper undergraduate/lower graduate course in mathematical cryptography. … It is very well written and quite clear. Topics are well-motivated, and there are a good number of examples and nicely chosen exercises. … An instructor of a fairly sophisticated undergraduate course in cryptography who wants to emphasize public key cryptography should definitely take a look at this book.” (Mark Hunacek, MAA Reviews, October, 2014)
+Authors and Affiliations
+Department of Mathematics, Brown University, Providence, USA
+Jeffrey Hoffstein,
+Jill Pipher,
+Joseph H. Silverman
+About the authors
+Dr. Jeffrey Hoffstein has been a professor at Brown University since 1989 and has been a visiting professor and tenured professor at several other universities since 1978. His research areas are number theory, automorphic forms and cryptography. He has authored more than 50 publications.
+Dr. Jill Pipher has been a professor at Brown University since 1989. She has been an invited lecturer and has received numerous awards and honors. Her research areas are harmonic analysis, elliptic PDE, and cryptography. She has authored over 40 publications.
+Dr. Joseph Silverman has been a professor at Brown University since 1988. He served as the Chair of the Brown Mathematics department from 2001–2004. He has received numerous fellowships, grants and awards and is a frequently invited lecturer. His research areas are number theory, arithmetic geometry, elliptic curves, dynamical systems and cryptography. He has authored more than 130 publications and has had more than 20 doctoral students.
+Accessibility Information
+Accessibility information for this book is coming soon. We're working to make it available as quickly as possible. Thank you for your patience.
+Bibliographic Information
+Book Title
+:
+An Introduction to Mathematical Cryptography
+Authors
+:
+Jeffrey Hoffstein, Jill Pipher, Joseph H. Silverman
+Series Title
+:
+Undergraduate Texts in Mathematics
+DOI
+:
+https://doi.org/10.1007/978-1-4939-1711-2
+Publisher
+:
+Springer New York, NY
+eBook Packages
+:
+Mathematics and Statistics
+,
+Mathematics and Statistics (R0)
+Copyright Information
+:
+Springer Science+Business Media New York 2014
+Hardcover ISBN
+:
+978-1-4939-1710-5
+Published: 11 September 2014
+Softcover ISBN
+:
+978-1-4939-3938-1
+Published: 10 September 2016
+eBook ISBN
+:
+978-1-4939-1711-2
+Published: 11 September 2014
+Series ISSN
+:
+0172-6056
+Series E-ISSN
+:
+2197-5604
+Edition Number
+:
+2
+Number of Pages
+:
+XVII, 538
+Number of Illustrations
+:
+32 b/w illustrations
+Topics
+:
+Number Theory
+,
+Data Structures and Information Theory
+,
+Cryptology
+,
+Mathematical Applications in Computer Science
+,
+Order, Lattices, Ordered Algebraic Structures
+Keywords
+coding theory
+digital signatures
+discrete logarithms
+elliptic curves
+information theory
+lattices and cryptography
+probability theory
+information and communication, circuits
+Publish with us
+Policies and ethics
+Back to top
+Buy print copy
+Softcover Book
+EUR 69.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 69.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

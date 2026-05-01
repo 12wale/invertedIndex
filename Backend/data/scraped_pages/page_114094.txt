@@ -1,0 +1,36 @@
+https://ui.adsabs.harvard.edu/abs/2017Natur.549..188B
+Post-quantum cryptography - ADS
+Now on home page
+ads
+Enable full ADS
+view
+Abstract
+Citations
+(248)
+References
+(1)
+Co-Reads
+Similar Papers
+Volume Content
+Graphics
+Metrics
+Export Citation
+ADS
+Post-quantum cryptography
+Bernstein, Daniel J.
+;
+Lange, Tanja
+Abstract
+Cryptography is essential for the security of online communication, cars and implanted medical devices. However, many commonly used cryptosystems will be completely broken once large quantum computers exist. Post-quantum cryptography is cryptography under the assumption that the attacker has a large quantum computer; post-quantum cryptosystems strive to remain secure even in this scenario. This relatively young research area has seen some successes in identifying mathematical operations for which quantum algorithms offer little advantage in speed, and then building cryptographic systems around those. The central challenge in post-quantum cryptography is to meet demands for cryptographic usability and flexibility without sacrificing confidence.
+Publication:
+Nature
+Pub Date:
+September 2017
+DOI:
+10.1038/nature23461
+Bibcode:
+2017Natur.549..188B
+full text sources
+Publisher
+|
+🌓

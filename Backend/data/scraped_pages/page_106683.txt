@@ -1,0 +1,2 @@
+https://hu.wikipedia.org/wiki/Adapt%C3%A1ci%C3%B3
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

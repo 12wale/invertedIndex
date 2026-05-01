@@ -1,0 +1,2 @@
+https://ko.wikipedia.org/wiki/%EC%9D%91%EC%9A%A9%EC%88%98%ED%95%99
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

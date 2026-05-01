@@ -1,0 +1,71 @@
+https://id.loc.gov/authorities/sh85003429
+Algebra, Boolean - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Algebra, Boolean
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85003429
+http://id.loc.gov/authorities/sh85003429#concept
+Variants
+Boolean algebra
+Boole's algebra
+Broader Terms
+Algebraic logic
+Set theory
+Narrower Terms
+Boolean rings
+Caratheodory measure
+Lattice theory
+Post algebras
+Closely Matching Concepts from Other Schemes
+Algebra booleana
+Álgebra de Boole
+Algebra, Boolean
+Algèbre de Boole
+Boolean algebra
+Label from public data source Wikidata
+Boolen algebra
+Boolesche Algebra
+Boolesche Gleichung
+ブール代数
+Broader Concepts from Other Schemes
+Algebra, Boolean--Computer-assisted instruction
+Algebra, Boolean--Data processing
+LC Classification
+QA10.3
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1986-02-11
+:
+new
+2010-09-07
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

@@ -1,0 +1,2 @@
+https://en.wikibooks.org/wiki/Cyberbotics%27_Robot_Curriculum/What_are_Robots%3F
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

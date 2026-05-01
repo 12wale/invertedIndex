@@ -1,0 +1,2 @@
+https://da.wikipedia.org/wiki/Time_Machine_(macOS)
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,220 @@
+http://www.iso.org/iso/catalogue_detail?csnumber=62996
+ISO/TS 15066:2016 - Robots and robotic devices — Collaborative robots
+Skip to main content
+Applications
+OBP
+English
+español
+français
+русский
+Reference number
+ISO/TS 15066:2016
+© ISO 2026
+Technical Specification
+ISO/TS 15066:2016
+Robots and robotic devices — Collaborative robots
+Edition 1
+2016-02
+Technical Specification
+Read sample
+ISO/TS 15066:2016
+62996
+ISO/TS 15066:2016
+Robots and robotic devices — Collaborative robots
+Published
+(Edition 1, 2016)
+This publication was last reviewed and confirmed in 2022.
+Therefore this version remains current.
+ISO/TS 15066:2016
+ISO/TS 15066:2016
+62996
+Language
+English
+Format
+PDF
+Paper
+Add to cart
+* Shipping costs not included
+Convert Swiss francs (CHF) to
+your currency
+Abstract
+ISO/TS 15066:2016 specifies safety requirements for collaborative industrial robot systems and the work environment, and supplements the requirements and guidance on collaborative industrial robot operation given in ISO 10218‑1 and ISO 10218‑2.
+ISO/TS 15066:2016 applies to industrial robot systems as described in ISO 10218‑1 and ISO 10218‑2. It does not apply to non-industrial robots, although the safety principles presented can be useful to other areas of robotics.
+NOTE          This Technical Specification does not apply to collaborative applications designed prior to its publication.
+General information
+Status
+:
+Published
+Publication date
+:
+2016-02
+Stage
+: International Standard to be revised [
+90.92
+]
+Edition
+: 1
+Number of pages
+: 33
+Technical Committee :
+ISO/TC 299
+ICS
+:
+25.040.30
+RSS
+updates
+Life cycle
+Now
+Published
+ISO/TS 15066:2016
+A standard is reviewed every 5 years
+Stage:
+90.92
+(To be revised)
+00
+Preliminary
+10
+Proposal
+10.99
+2013-12-05
+New project approved
+20
+Preparatory
+30
+Committee
+30.00
+2013-12-05
+Committee draft (CD) registered
+30.20
+2013-12-06
+CD consultation initiated
+30.60
+2014-02-08
+Close of comment period
+30.92
+2014-03-06
+CD referred back to Working Group
+30.20
+2015-10-02
+CD consultation initiated
+30.99
+2015-10-13
+CD approved for registration as DIS
+40
+Enquiry
+50
+Approval
+50.00
+2016-01-12
+Final text received or FDIS registered for formal approval
+50.20
+2016-01-14
+Proof sent to secretariat or FDIS ballot initiated: 8 weeks
+50.60
+2016-01-25
+Close of voting. Proof returned by secretariat
+60
+Publication
+60.00
+2016-01-25
+International Standard under publication
+60.60
+2016-02-04
+International Standard published
+90
+Review
+90.20
+2019-01-15
+International Standard under systematic review
+90.60
+2019-06-05
+Close of review
+90.93
+2019-06-18
+International Standard confirmed
+90.20
+2022-04-15
+International Standard under systematic review
+90.60
+2022-09-03
+Close of review
+90.93
+2022-12-22
+International Standard confirmed
+90.92
+2025-06-26
+International Standard to be revised
+90.93
+International Standard confirmed
+90.99
+Withdrawal of International Standard proposed by TC or SC
+95
+Withdrawal
+95.99
+Withdrawal of International Standard
+Will be replaced by
+Under development
+ISO/AWI 15066-1
+This standard contributes to the following
+Sustainable Development Goal
+9
+Industry, Innovation and Infrastructure
+Got a question?
+Check out our
+Help and Support
+Store
+Store
+ICS
+25
+25.040
+25.040.30
+ISO/TS 15066:2016
+Sitemap
+Standards
+Benefits
+Popular standards
+Conformity assessment
+SDGs
+Sectors
+Health
+IT & related technologies
+Management & services
+Security, safety & risk
+Transport
+Energy
+Environmental sustainability
+Materials
+About ISO
+What we do
+Structure
+Members
+Events
+Strategy
+Insights & news
+Insights
+All insights
+Healthcare
+Artificial intelligence
+Climate change
+Transport
+News
+Expert talk
+Standards world
+Media kit
+Resources
+ISO 22000 explained
+ISO 9001 explained
+ISO 14001 explained
+ISO 42001 explained
+ISO 45001 explained
+Taking part
+Who develops standards
+Deliverables
+Get involved
+Collaborating to accelerate effective climate action
+Resources
+Drafting standards
+Store
+Store
+Publications and products
+Add to cart

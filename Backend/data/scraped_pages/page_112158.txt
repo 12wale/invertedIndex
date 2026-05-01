@@ -1,0 +1,2 @@
+https://my.wikipedia.org/wiki/%E1%80%85%E1%80%B0%E1%80%95%E1%80%AB_%E1%80%80%E1%80%BD%E1%80%94%E1%80%BA%E1%80%95%E1%80%BB%E1%80%B0%E1%80%90%E1%80%AC
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

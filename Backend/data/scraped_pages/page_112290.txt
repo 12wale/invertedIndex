@@ -1,0 +1,180 @@
+https://web.archive.org/web/20190120101653/https://www.theregister.co.uk/2010/05/31/top_500_supers_jun2010
+Top 500 supers – The Dawning of the GPUs • The Register
+Serverless
+M³
+CLL
+Events
+Whitepapers
+The Next Platform
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+Lectures
+Servers
+HPC
+Cloud
+Storage
+Networks
+Virtualization
+BOFH
+IBM HR made me lie to US govt, says axed VP in age-discrim legal row: I was ordered to cover up layoffs of older workers
+Veritas bowls two for Tooley, not out: Northern Europe role split
+WD you like to know the damage? Analyst predicts sales dip ahead for Western Digital
+Black Horse slowed down: Lloyds Banking Group confirms problem with 'Faster' payments
+Tens to be disappointed as Windows 10 Mobile death date set: Doomed phone OS won't see 2020
+Red Hat gets heebie-jeebies over MongoDB's T&Cs squeeze: NoSQL database dropped from RHEL 8B over license
+It’s baaack – Microsoft starts pushing out the Windows 10 October 2018 Update
+Oracle exec: Open-source vendors locking down licences proves 'they were never really open'
+DDoS sueball, felonious fonts, leaky Android file manager, blundering building security, etc etc
+The Iceman cometh, his smartwatch told the cops: Hitman jailed after gizmo links him to Brit gangland slayings
+US midterms barely over when Russians came knocking on our servers (again), Democrats claim
+Microsoft partner portal 'exposes 'every' support request filed worldwide' today
+Atlassian barges into the billion dollar club with a cheery G'Day!
+The DevOps Salary Report is in, and is great news for American men
+Non-profit? Into DevOps, CI/CD, Containers? There’s a CLL ticket with your name on it
+Kubernetes co-founder Joe Beda to kick off our Continuous Lifecycle London conference
+Policy
+The Channel
+Protestors beg Google not to build censored Project Dragonfly search engine
+Say GDP-aaaRrrgh, streamers: Max Schrems is coming for you, Netflix and Amazon
+Vodafone signs $550m deal with IBM to offload cloud biz
+Tech giant to spend $500m dealing with housing crisis caused by tech giants
+Most munificent Apple killed itself with kindness. Oh. Really?
+Three quarters of US Facebook users unaware their online behavior gets tracked
+US prosecutors: Hey, you know how we said 'net gambling was OK? LMAO, we were wrong
+FCC's answer to scandal of AT&T, Sprint, T-Mobile US selling people's location data: Burying its head in the ground
+Geek's Guide
+Friday fun fact: If Stegosauruses had space telescopes, they wouldn't have seen any rings around Saturn
+RIP 2019-2019: The first plant to grow on the Moon? Yeah, it's dead already, Chinese admit
+Iran satellite fails: ICBM test drive or microsat test? Opinion is divided...
+The Large Hadron Collider is small beer. Give us billions more for bigger kit, say boffins
+Artificial Intelligence
+Internet of Things
+Amazon shareholders revolt on Rekognition, Nvidia opens robotics lab, and hot AI chips on Google Cloud
+DNAaaahahaha: Twins' 23andMe, Ancestry, etc genetic tests vary wildly, surprising no one
+Watch an AI robot program itself to, er, pick things up and push them around
+Having AI assistants ruling our future lives? That's so sad. Alexa play Despacito
+Verity Stob
+Oracle boss's Brexit Britain trip shutdown due to US government shutdown
+Fake news? More like ache news. Grandma, grampa 'more likely' to share made-up articles during US election
+Smartphones gateway drug to the Antichrist, says leader of Russian Orthodox Church
+Reg Standards Bureau introduces the Devon fatberg as coastal town menaced by oily blob
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+BOFH
+Lectures
+Data Centre
+HPC
+Top 500 supers – The Dawning of the GPUs
+Coiled for the 10 petaflops spring
+By
+Timothy Prickett Morgan
+31 May 2010 at 14:06
+21
+SHARE
+▼
+With the International Super Computing conference underway this week, the Top 500 ranking of the world's most powerful supercomputers is out, and the bi-annual is just starting to be transformed by the advent of cheap flops embodied in graphics co-processing engines from Nvidia and Advanced Micro Devices.
+While the 1.76 petaflops "Jaguar" Opteron cluster built by Cray for the Oak Ridge National Laboratory held onto its top spot on the list without any changes since last November, the "Nebulae" cluster made by Dawning for the National Supercomputing Center in Shenzhen in China is nipping at Jaguar's tail with a blade machine that marries Intel's Xeons to Nvidia's GPU co-processors.
+As you will see from perusing the
+Top 500 list
+, Jaguar is an XT5 massively parallel cluster with a 3D torus interconnect that currently has six-core Opteron 8400 processors and uses Cray's SeaStar2+ interconnect. It has 224,162 cores to deliver a peak theoretical performance of 2.33 petaflops and delivers 1.76 petaflops of sustained performance on the Linpack Fortran matrix math benchmark. Jaguar could be upgraded with the twelve-core XT6 Opteron blades and the new "Gemini" interconnect, which Cray
+debuted last week
+as the XE6 super, formerly code-named "Baker" and easily doubling performance.
+Thus far, Oak Ridge has not divulged its plans, but is
+monkeying around
+with x64 clusters and Nvidia next-generation "Fermi" GPUs. It would be interesting to see what a next-generation "Cascades" super from Cray, using the "Aries" interconnect (a kicker to the just-announced Gemini), Intel Xeon processors (very likely "Sandy Bridge" Xeons with eight or more cores each), and Nvidia GPUs might do in terms of sustained performance. We'll have to wait a few years to see that, and it may be at Oak Ridge and it may not.
+But for the moment, China's NSCS is enthusiastically adopting Dawning's TC3600 blade servers, equipped with Intel's six-core X5650 processors and Nvidia's C2050 GPUs. The exact configuration of the Nebulae machine at NSCS was not available at press time, but the TC3600 blade server is a 10U chassis that holds ten two-socket blades. The C2050s are PCI-Express GPU co-processors with 448 cores and 3 GB of their own GDDR5 memory, rated at 515 gigaflops doing double-precision floating point math and 1.03 teraflops doing single-precision. The Top 500 ranking for Nebulae does not provide blade or GPU count, but the word on the street is that it has 4,700 nodes. What the Top 500 does say the machine has 120,640 cores in total for a peak theoretical performance of 2.98 petaflops and 1.27 petaflops sustained running the Linpack test. All of the nodes in the Dawning blade cluster are linked by quad data rate (40 Gb/sec) InfiniBand switches.
+The first thing to notice about the Jaguar and Nebulae supers is the difference between peak and sustained performance. For the Cray Jaguar Opteron cluster, 75.5 per cent of the flops contained in the box end up doing real Linpack work, while on the Dawning Xeon-Tesla hybrid, only 42.6 per cent of the peak performance embodied in the CPUs and GPUs actually push Linpack math. So it would seem that the all-X64 machine has the edge, right? Wrong. Jaguar cost around $200m to build and burns around 7 megawatts of juice, while the Nebulae machine probably costs on the order of $50m (that's an
+El Reg
+estimate) and burns only 2.55 megawatts of juice.
+When you do the math, as far as Linpack is concerned, Jaguar takes just under 4 watts to deliver a megaflops at a cost of $114 per megaflops for the iron, while Nebulae consumes 2 watts per megaflops at a cost of $39 per megaflops for the system. And there is little doubt that the CUDA parallel computing environment is only going to get better over time and hence more of the theoretical performance of the GPU ends up doing real work. (Nvidia is not there yet. There is still too much overhead on the CPUs as they get hammered fielding memory requests for GPUs on some workloads.)
+The power efficiency from using math co-processors is, of course, why Los Alamos National Laboratory had IBM build the "Roadrunner" hybrid Opteron-Cell massively parallel super, which marries blades using dual-core Opterons with blades using IBM's PowerXCell 8i co-processors to create what is now a one petaflops sustained super. (A year and a half ago, Roadrunner had a few more nodes, was rated at 1.1 petaflops, and it was the fastest super in the world, but that was before most of the machine was taken out of public view and began its classified nuclear simulations).
+Number four on the Top 500 is another Cray Opteron cluster called "Kracken" that is sitting at Oak Ridge, which is owned by the University of Tennessee but operated by the US Department of Energy. Kracken is an XT5 parallel box with 98,928 cores and comprised of AMD's six-core Opteron 8400s; it weighs in at just over 1 petaflops of peak performance and is rated at 831.7 teraflops on the Linpack test. Number five on the list is the "Jugene" BlueGene/P cluster built by IBM for the Forschungszentrum Juelich in Germany, which has 294,912 PowerPC cores and is rated at 825.5 teraflops sustained and has a peak theoretical performance of just over a petaflops, too.
+Two other petaflops-class machines are on the list. At number seven is the "Tianhe-1" supercomputer build by the Chinese government and that entered the Top 500 last fall. The box has not changed at all in the past six months. It is comprised of Xeon server nodes using a mix of E5540 and E5450 processors, with each node configured with two of AMD's Radeon HD 4870 graphics cards to be used as co-processors. The machine has 71,680 cores, and it's rated at 563.1 of sustained teraflops and 1.2 petaflops of peak theoretical performance. Again, there's that wide gap between peak and sustained performance with CPU-GPU combos — a gap that has to close. Number six on the list this time around is the "Pleiades" Altix ICE cluster at NASA Ames, which has lower peak performance at 973.3 teraflops, but bests the Tianhe-1 (short for "River in the Sky" in Chinese) on the Linpack test, with 772.7 sustained teraflops of performance.
+Rounding out the top ten at number eight is IBM's BlueGene/L super at Lawrence Livermore National Laboratory, which ruled the roost for a number of years, with its 478.2 teraflops of sustained performance, followed by the "Intrepid" BlueGene/P box at Argonne National Laboratory, rated at 458.6 teraflops. Number ten was made by Oracle (well, really Sun Microsystems back when it cared about supercomputing), the "Red Sky" 433.5 teraflops blade super at Sandia National Laboratory. The "Ranger" Sun blade super at the University of Texas, rated at nearly the same speed on Linpack (but with 62,976 cores and a slower interconnect), was pushed down to number eleven.
+Next page:
+The politics of the Top 500
+Page:
+1
+2
+Next →
+Tips and corrections
+21
+Comments
+MORE
+Hpc
+Supercomputer
+Top 500
+Most read
+IBM HR made me lie to US govt, says axed VP in age-discrim legal row: I was ordered to cover up layoffs of older workers
+I used to be a dull John Doe. Thanks to Huawei, I'm now James Bond!
+Microsoft partner portal 'exposes 'every' support request filed worldwide' today
+Black Horse slowed down: Lloyds Banking Group confirms problem with 'Faster' payments
+DNAaaahahaha: Twins' 23andMe, Ancestry, etc genetic tests vary wildly, surprising no one
+Whitepapers
+Planning for Office 365 Gaps
+Plan your risk management strategy - don’t just hope your email and data is protected in the cloud.
+Gartner Report: State of the Operational DBMS Market, 2018
+Learn how Gartner evaluates the major trends in operational database management systems. We believe you’ll find out how to assess vendors for innovative data management features and exploit database platform as a service (dbPaaS) offerings.
+Managing All Devices with Unified Endpoint Management (UEM)
+The evolution of UEM and the most useful characteristics in a UEM product. Ideas on unifying endpoint management for all devices in their organizations.
+NetOps meets DevOps: The state of Network Automation
+opportunities where NetOps teams can learn from DevOps.
+More from The Register
+What's big, blue, and short on Intel? The supercomputer world's podium: USA tops Top500 with IBM Power9
+Arm gets a look-in with first petascale machine, China slips into third
+Cray's pre-exascale Shasta supercomputer gets energy research boffins hot under collar
+US DoE sees multiple CPU, GPU, interconnect support and snaps one up for $146m
+Nvidia just can't grab a break. Revenues up, profit nearly doubles... and stock down 20%
+Ongoing Bitcoin woes left the channel holding all the cards, and that's not a good thing
+Linux 4.19 lets you declare your trust in AMD, IBM and Intel
+Wave the CPU trust flag if you're feeling safe enough
+WekaIO almost, but not quite, summits Summit supercomputer on storage performance
+Takes second place in IO-500 10 Node Challenge
+Love Microsoft Teams? Love Linux? Then you won't love this
+Updated
+Learn to love the browser instead
+Arm cozies up to Intel for second time in a week – this time to borrow tools from Yocto Project for Mbed Linux
+Aww, ain't that sweet
+SUSE and Microsoft give enterprise Linux an Azure tune-up
+Veteran penguin botherer feels the need. For speed
+Sponsored links
+Get The Register's Headlines in your inbox daily - quick signup!
+About us
+Who we are
+Under the hood
+Contact us
+Advertise with us
+More content
+Week’s headlines
+Top 20 stories
+Alerts
+Whitepapers
+Situation Publishing
+The Next Platform
+Continuous Lifecycle London
+M-cubed
+Webinars
+The Register
+- Independent news and views for the tech community. Part of Situation Publishing
+Sign up to our Newsletters
+Join our daily or weekly newsletters, subscribe to a specific section or set
+News alerts
+Subscribe
+Biting the hand that feeds IT © 1998–2019
+Cookies
+Privacy
+Ts&Cs

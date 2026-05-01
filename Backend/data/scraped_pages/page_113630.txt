@@ -1,0 +1,2 @@
+https://sv.wikipedia.org/wiki/Petrin%C3%A4t
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

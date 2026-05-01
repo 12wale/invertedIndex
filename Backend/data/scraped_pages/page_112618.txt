@@ -1,0 +1,2 @@
+https://ar.wikipedia.org/w/index.php?title=Open_Source_For_You&action=edit&redlink=1
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

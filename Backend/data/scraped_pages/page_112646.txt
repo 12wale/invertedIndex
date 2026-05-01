@@ -1,0 +1,101 @@
+https://catalogue.bnf.fr/ark:/12148/cb120021513
+Aller au contenu
+Tout
+Gallica
+Haut-de-jardin
+Salle Ovale
+Lancer la recherche
+Recherche avancée
+Recherches ciblées
+Autres recherches
+Recherches ciblées
+Auteurs A-Z
+Sujets A-Z
+Périodiques
+Cote
+Notices d'autorité
+dans univers
+Dans les univers
+jeunesse
+images et cartes
+musique
+Accueil
+Univers musique
+Rameau
+Notice RAMEAU
+Notice
+Au format public
+Au format Intermarc
+Au format Unimarc
+Grands ordinateurs
+Vedette matière nom commun.
+S'emploie en tête de vedette.
+Sous cette vedette, on trouve les documents sur les machines capables d'effectuer
+des centaines de millions d'opérations en virgule flottante par seconde, et qui utilisent
+des mots de l'ordre de 64 bits et une mémoire principale de plusieurs millions de
+mots
+<Employé pour :
+Grands systèmes (informatique)
+Ordinateurs, Grands
+Ordinateurs de grande puissance
+Super-ordinateurs
+Superordinateurs
+<<Terme(s) générique(s) :
+Ordinateurs
+>><<Terme(s) associé(s) :
+Calcul intensif (informatique)
+>>Terme(s) spécifique(s) :
+Ordinateurs HTMT
+Deep Blue (ordinateur)
+iWarp (ordinateur)
+Source(s) :
+Introduction aux grands ordinateurs scientifiques / A. Herscovici, 1986
+Domaine(s) :
+621
+Correspondance(s) :
+- LCSH
+(Library of Congress Subject Headings) :
+Supercomputers
+http://id.loc.gov/authorities/subjects/sh85130580
+Identifiant de la notice  :
+ark:/12148/cb120021513
+Notice n° :
+FRBNF12002151
+Création :
+86/10/16
+Mise à jour :
+01/12/05
+Fermer ce volet Outils
+Ouvrir ce volet Outils
+Outils
+Citer
+la notice :
+Voir la notice dans le catalogue actuel
+Télécharger/Imprimer
+Envoyer par courriel
+Exporter dans un tableau
+Transférer pour un SGB
+Ajouter à mes références
+Signaler une erreur sur cette notice
+Notices bibliographiques liées
+Voir les notices liées en tant que :
+sujet (51)
+Voir toutes les notices liées (51)
+Transférer pour un SGB
+Vous allez obtenir un fichier au format d'échange ISO2709 à importer dans votre catalogue de bibliothèque informatisé.
+Format bibliographique :
+Unimarc
+Intermarc
+Encodage des caractères :
+Unicode-UTF8
+:
+jeu de caractères pour tous les systèmes d'écriture
+ISO 5426
+:
+jeu de caractères latins
+Ajouter à mes références
+La sélection a bien été ajoutée.
+> Accéder à mes références
+Information
+Veuillez sélectionner au moins une notice dans la liste de résultats.
+Haut de page

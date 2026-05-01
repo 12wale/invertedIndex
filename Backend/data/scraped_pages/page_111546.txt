@@ -1,0 +1,2 @@
+https://az.wikipedia.org/wiki/F%C9%99rdi_komp%C3%BCter
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

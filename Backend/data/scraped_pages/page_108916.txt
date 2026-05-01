@@ -1,0 +1,106 @@
+https://www.wired.com/2000/12/look-up-in-the-sky-robofly
+Look, Up in the Sky: Robofly | WIRED
+Skip to main content
+Security
+Politics
+The Big Story
+Business
+Science
+Culture
+Reviews
+Chevron
+More
+Expand
+The Big Interview
+Magazine
+Events
+WIRED Insider
+WIRED Consulting
+Newsletters
+Podcasts
+Video
+Livestreams
+Merch
+Search
+Search
+Save Story
+Save this story
+Save Story
+Save this story
+In the future,
+some of those flies that splatter on your windshield as you speed down the freeway may be of the mechanical variety.
+Researchers at the University of California, Berkeley, are aiming to create biologically inspired "roboflies" – tiny, inexpensive, quick-moving robots they can send into space for planetary exploration.
+"The idea here is, rather than build one super-fancy 'Rover' that may fall under a rock and destroy the whole mission, you could release thousands of these things and if some of them were lost or destroyed it really wouldn't make a difference," said Michael Dickinson, assistant professor at the Department of Integrative Biology at
+Cal
+.
+Dickinson and his colleagues believe robots that can mimic insects will have a much greater ability to cover difficult terrain at high speeds than larger robots. They believe this new class of "bot" will be substantially more compliant and stable than current models.
+At a projected $10 a pop, losing a robofly or two is not going to put much of a dent in Uncle Sam's pocket.
+Space exploration isn't the only application the roboflies are slated to perform. They're also expected to be deployed on search-and-rescue missions.
+"Flies are really good at finding large, warm, smelly, carbon-dioxide-emitting things. It's how mosquitoes and black flies make a living," Dickinson said.
+For example, roboflies could be used to search for survivors in earthquake-damaged buildings.
+"This would require something agile and small enough to move around and within very confined spaces," said Theresa McMullen, program officer at the Office of Naval Research, in an e-mail interview.
+McMullen, who describes the robofly as a "stealth flyer," also has some military uses planned. Agent fly may well be ordered out on reconnaissance missions.
+Squads of roboflies could be sent to search out targets, collect and provide information on damage assessment, search for chemical and biological warfare agents, or track the source of chemical plumes.
+A superfly indeed. The only question that remains is: Can it actually be built?
+"I don't know if this design will work," said Thomas Consi, senior lecturer at the
+Massachusetts Institute of Technology
+'s Department of Ocean Engineering. "The general approach, to build a complete system like this, is a good idea. It's looking at robotics through less of a tunnel vision of programming and algorithms only. Whether the project fails or succeeds, we'll learn a lot from it."
+What's clear is that making small robots is a big endeavor.
+"It's entirely possible they will be successful. Their limitation is in the power source," said
+Stanford University
+engineering researcher Beth Pruitt. "At the moment they don't have a lightweight power source needed for sustainable flight."
+The Berkeley team is confident without being Pollyanna-ish.
+"It's been a tremendous challenge all along. It's very complicated and intricate," said Ron Fearing, head of the research team and vice chairman for undergraduate matters at Berkeley.
+Dickinson, who describes himself as "the biological inspiration" of the project, studies real flies and works out what fly traits can be mechanically copied. From this research, a replica is constructed.
+"One of the problems of building something as small as a fly is that you can't use conventional things like pulleys and gears and pistons," Dickinson said.
+The fly will weigh 100 milligrams and have a wingspan of 2 centimeters.
+"Making it is sort of like elaborate origami. We actually cut out, with a laser, patterns in stainless steel and then we fold them into complicated shapes," Dickinson added.
+The thorax of the fly is built of steel with little flexure joints made out of polyester. The artificial muscles are made from a single crystal piezoelectric material, a ceramic substance that deforms in the presence of a voltage field.
+The voltage field causes the crystal to bend, and the shape of the crystal determines the way it bends. This bending motion simulates muscle movement, and causes the wings to beat.
+"From a power point of view we need the crystal to make enough energy – mechanical power – that will actually keep the device in the air," said Dickinson. The wings must move at 150 beats per second.
+Energy creation is not the only problem facing the Berkeley team. Flight stabilization is also a major challenge. Larger aircraft achieve stability through aerodynamics.
+The robofly, because it is so small and has flapping wings, doesn't possess this property, making it especially hard to achieve stable hovering.
+"Animals and human-built devices that can hover are really part of an exclusive club. If we can solve the hovering problem a lot of the other stuff will be much easier," Dickinson said.
+Once these problems are solved, the next step will be to look at the power source. The team hopes the final version will be powered by light-harnessing photo cells.
+Robofly will have to carry a small on-board capacitor, or battery, that would enable flight even when light conditions are not favorable.
+To detect its surroundings, the fly will have two types of sensors. One will be an optic-flow sensor analogous to a fly's compound eyes, the other will be an on-board gyroscope, also analogous to a real fly's sensory organs.
+"These things are not going to be able to carry super-fancy surveillance cameras, so the information they collect is going to be relatively simple and signal bandwidth," Dickinson said.
+Once the prototype is up and running the testing will begin.
+"We expect to have it flying in the lab by 2002. We may get it flying on a tether before this in still conditions," Fearing said.
+The research is sponsored jointly by the Office of Naval Research and the Defense Advanced Research Project Agency to a tune of $500,000 per year with a total of $1.785 million spent to date.
+The Trajectory of the Artemis II Moon Mission Is a Feat of Engineering
+The astronauts will arrive about 10,300 kilometers beyond our satellite, breaking all previous records for distance from Earth. But how was their route chosen?
+Luca Nardi
+NASA Wants to Put Nuclear Reactors on the Moon
+The White House has announced that NASA will work with the Departments of Defense and Energy to put nuclear reactors in orbit and on the surface of the moon.
+Jorge Garay
+Even Artemis II Astronauts Have Microsoft Outlook Problems
+The mission commander’s email inbox failed during the journey to the moon. Have they tried turning the computer off and back on again?
+Jeremy White
+Artemis II: Everything We Know as Its Crew Approaches the Far Side of the Moon
+Artemis II remains on course for its lunar flyby as the crew shares historic photos of Earth, tests key systems for future lunar missions, and attempts to fix the toilet.
+Javier Carbajal
+A Hot-Air Balloon Landed in a California Backyard. The Owner Says It's a 'Very Rare' Event
+The CEO of Magical Adventures Balloon Rides tells WIRED how the pilot made a safe landing after they got stranded over a neighborhood.
+Brian Barrett
+Bremont Is Sending a Watch to the Moon’s Surface
+Bremont’s Supernova Chronograph will be attached to the chassis of Astrolab’s FLIP rover, which will land on the moon later this year.
+Tim Barber
+New York Bans Government Employees from Insider Trading on Prediction Markets
+A new executive order seen by WIRED prohibits New York state employees from using insider knowledge to enrich themselves with prediction market bets.
+Kate Knibbs
+You Can Soon Buy a $4,370 Humanoid Robot on AliExpress
+Unitree is bringing its R1 to international markets. It arrives with some aerobatic capabilities and an entry-level price, but the question of what you'd actually do with it remains open.
+Marco Trabucchi
+A Startup Says It Grew Human Sperm in a Lab—and Used It to Make Embryos
+Paterna Biosciences says it has determined the set of instructions needed to turn sperm-making stem cells into "normal, mature" sperm.
+Emily Mullin
+US Senate Candidate Caught Insider Trading on Kalshi Says He Did It on Purpose
+Mark Moran, an underdog Senate candidate from Virginia, claims he wanted to get caught violating the prediction market platform’s rules.
+Kate Knibbs
+Cole Allen Charged With Attempting to Assassinate Trump
+The suspected shooter at Saturday night’s White House Correspondents’ Dinner faces three felony charges. He remains in custody following Monday’s hearing.
+Dell Cameron
+How Can Astronauts Tell How Fast They’re Going?
+Weirdly, spaceships have no direct way to gauge their own speed. Luckily, we can use some physics tricks to figure it out.
+Rhett Allain

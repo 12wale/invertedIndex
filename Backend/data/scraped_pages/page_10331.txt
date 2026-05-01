@@ -1,0 +1,124 @@
+https://www.w3schools.com/jquery/exercise_jq.asp?filename=exercise_jq_selectors1
+Exercise v3.0
+Menu
+×
+×
+Correct!
+Exercise:
+Use the correct selector to hide all <p> elements.
+$("@(1)").hide();
+$("p").hide();
+Not Correct
+Click
+here
+to try again.
+Correct!
+Next ❯
+Show Answer
+Hide Answer
+Submit Answer ❯
+Show Answer
+Hide Answer
+Go to w3schools.com
+Reset Score
+Close This Menu
+jQuery Selectors
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Exercise 5
+Exercise 6
+Go to jQuery Selectors Tutorial
+jQuery Events
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Exercise 5
+Go to jQuery Events Tutorial
+jQuery Hide and Show
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Hide and Show Tutorial
+jQuery Fade
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Fade Tutorial
+jQuery Slide
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Slide Tutorial
+jQuery Animate
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Animate Tutorial
+jQuery Stop
+Exercise 1
+Go to jQuery Stop Tutorial
+jQuery Get
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Get Tutorial
+jQuery Set
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery Set Tutorial
+jQuery Add
+Exercise 1
+Exercise 2
+Go to jQuery Add Tutorial
+jQuery Remove
+Exercise 1
+Exercise 2
+Exercise 3
+Go to jQuery Remove Tutorial
+jQuery CSS Classes
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery CSS Classes Tutorial
+jQuery CSS
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Go to jQuery CSS Tutorial
+jQuery Dimensions
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Exercise 5
+Go to jQuery Dimensions Tutorial
+jQuery Traversing
+Exercise 1
+Exercise 2
+Exercise 3
+Exercise 4
+Exercise 5
+Exercise 6
+Go to jQuery Traversing Tutorial
+This will reset the score of ALL 60 exercises.
+Are you sure you want to continue?
+Reset
+Cancel
+You have finished all 60 jQuery exercises.
+Share your score:
+Get Certified!
+Take our jQuery Developer Certificate to prove that you have fundamental knowledge of jQuery.
+Get Certified Now!
+Close

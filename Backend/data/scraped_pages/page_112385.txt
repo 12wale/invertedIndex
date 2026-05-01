@@ -1,0 +1,436 @@
+https://web.archive.org/web/20130515092217/http://blogs.nvidia.com/2011/06/chinas-investment-in-gpu-supercomputing-begins-to-pay-off-big-time
+CHINA’S INVESTMENT IN GPU SUPERCOMPUTING BEGINS TO PAY OFF BIG TIME!
+USA - United States
+USA - United States
+ARG - Argentina
+BRA - Brasil
+CHL - Chile
+CHN - China
+CLM - Colombia
+DEU - Germany
+ESP - Spain
+FRA - France
+GBR - United Kingdom
+IND - India
+ITA - Italy
+JPN - Japan
+KOR - Korea
+MEX - Mexico
+POL - Poland
+RUS - Russia
+TWN - Taiwan
+THA - Thailand
+TUR - Turkey
+USA - United States
+VEN - Venezuela
+Change default
+Drivers
+GeForce Drivers
+All NVIDIA Drivers
+Products
+Processors
+GeForce
+Quadro
+Tegra
+Tesla
+NVIDIA GRID
+NVS
+Legacy
+Technologies
+SLI
+PhysX
+Optimus
+Maximus
+CUDA
+Windows 8
+All Technologies
+NVIDIA GRID
+Visual Computing Appliance
+Enterprise Virtualization
+Cloud Gaming
+3D Vision
+Platforms
+Desktops
+Notebooks
+Tablets
+Smartphones
+Workstations
+Servers
+High Performance Computing
+Automotive
+Project SHIELD
+Communities
+GeForce.com
+TegraZone.com
+3D Vision Live
+GPU Technology Conference
+CUDA Zone
+Developer Zone
+Forums
+GPU Venture Zone
+PartnerForce
+NVIDIA Research
+Support
+Shop
+About NVIDIA
+Company Information
+Newsroom
+NVIDIA Blog
+Investors
+Citizenship
+Blog Home
+Home
+Auto
+Corporate
+Gaming
+Mobile
+Enterprise
+Cloud
+Featured Post
+CHINA’S INVESTMENT IN GPU SUPERCOMPUTING BEGINS TO PAY OFF BIG TIME!
+By
+Sumit Gupta
+on Jun 9 2011
+In
+Supercomputing
+8 Comments
+8 Comments
+[Updated: 6/13/2011 - Changed 25 microseconds to 25 milliseconds]
+When the National Supercomputing Center in Tianjin, China, announced that they built Tianhe-1A — the world’s fastest supercomputer based on NVIDIA Tesla GPUs — there were a lot of folks who questioned whether this system was just a stunt machine or a true deep investment in science and technology.
+Well, it looks like GPU supercomputers, like the Tianhe-1A, are just a small part of the investments that China is making in science and technology sectors – especially the high-performance computing (HPC) space.
+Tianhe-1A has proven today
+that it’s more than just a record-breaking machine – it’s a true scientific tool.
+Scientists at the Institute of Process Engineering (IPE) at the Chinese Academy of Sciences (CAS) today announced a record-breaking scientific simulation on the Tianhe-1A GPU supercomputer that furthers their research in solar energy. CAS-IPE scientists ran a complex molecular dynamics (MD) simulation on all 7,168 NVIDIA Tesla GPUs to achieve a performance of 1.87 petaflops per second – that’s about the same performance as 130,000 laptops. These scientists are simulating the structure of crystalline silicon which is used in solar panels and also in the semiconductor industry.   And they were able to accomplish this world’s fastest MD simulation by writing just 2,000 lines of CUDA code.
+The Tianhe-1A supercomputer. Powered by NVIDIA Tesla GPUs.
+Some technical facts for the scientists among you (everyone else can safely skip this paragraph):
+The researchers used a multi-body, bond-order potential (BOP) application that they developed at CAS-IPE.
+The simulation was run using single precision floating point calculation since it was sufficient for their problem. CAS-IPE researchers verified this by calculating various physical quantities from the end result and found them out to be physically correct against actual materials.
+They simulated a system with 110.1 billion atoms and the simulation ran for about 500,000 time steps to simulate a physical time of 0.116 nanoseconds of the system evolution (it seems this is a meaningful time span for the physical problem at hand).  Each step takes 25 milliseconds to compute, so the whole simulation takes about 3 hours on the Tianhe-1A system.
+China wants to expand their economy from being manufacturing-based to also focusing on product design. Supercomputing enables better science and engineering, which in turn leads to higher quality product design along with faster manufacturing, and reduced costs. Policy makers in China realize that supercomputing is a fundamental tool in the global competition for economic growth, and are pursuing GPU-based supercomputers to realize their goals.
+This record-breaking simulation of the materials used in solar panels is just a first step. We’ll keep you posted on the next giant leaps in GPU supercomputing.
+Tagged:
+CUDA
+,
+parallel computing
+,
+Supercomputing
+,
+Tesla
+8 Comments
+Post a Comment
+Similar Stories
+Students Use GPUs to Sweep Asian Supercomputing Competition, Top Green500
+By
+Roy Kim
+on Apr 24 2013
+A Batch of Firsts for Tegra 4 Processor Family at Annual Investor Day Event
+By
+Bob Sherbin
+on Apr 11 2013
+Going Boldly: Modeling the Cosmos with GPUs
+By
+Tony Kontzer
+on Mar 21 2013
+http://www.facebook.com/profile.php?id=1839708869
+Sonny Maitland-Smith
+can it run crysis?
+Thales Luis Sabino Sabino
+Probably not. Supercomputers like that one do not have a graphical output.
+I’m wondering if they count the data transmission time on the 25 microseconds.
+http://www.facebook.com/creamean
+Ted Creamean
+I would think they track it by calculations per second on a floating point number to the power of 2.
+http://www.facebook.com/rlclarkson
+Robert Clarkson
+how fast can it mine a bitcoin block?
+http://profiles.google.com/pixelscience
+Scott Bell
+From my rough calculations without knowing the exact tesla GPU, i came up with 1.075 petahashes per second.
+http://pulse.yahoo.com/_JS5G5YLCUYTW34TBYYCM6GWFVE
+Jon
+Go back to Tom’s Hardware!!!
+Sumit Gupta
+First, it should have been 25 milliseconds per step – typo fixed above.
+And yes, 25 ms is total time per step (wall clock)
+http://www.facebook.com/profile.php?id=1665427457
+Jalel Zghonda
+i can make it with my “intel core 2 Quad Q9400″  :p
+Subscribe via:
+RSS
+Email
+Connect & Share:
+Find us on Facebook
+Follow us on Twitter
+Find us on Flickr
+Watch us on YouTube
+X
+Enter your email address:
+Subscribe
+Most Discussed
+59 Comments
+Be Among the First to Wield SHIELD: Taking Pre-Orders Now
+posted May 14 2013 at 06:00:24 AM
+58 Comments
+NVIDIA To Build A New Home, 20 Years After Our Founding
+posted Feb 20 2013 at 10:00:30 AM
+37 Comments
+Lara Croft Joins GeForce with 45% Performance Gain
+posted Mar 15 2013 at 18:24:51 PM
+Latest Tweets
+Going to Google I/O? We'll be out in force at Google's developer conference. Don't miss us.
+http://t.co/Ny7CqY8SFX
+posted May 14 2013 at 14:44:54 PM
+A look at five cutting-edge games that will rock on SHIELD
+http://t.co/pasGXao6wD
+posted May 14 2013 at 12:04:23 PM
+Featured Series
+Inner Geek
+NVIDIA employees telling personal stories of how technology affects their lives
+GPU Technology Conference
+The latest GPU Technology Conference updates
+Kizuna Profiles
+Stories on how NVIDIA is helping Japanese small businesses recover after the 2011 tsunami.
+Posts by Author
+Select an author...
+Adam Pintek
+Adelina Nohrnberg
+Alain Tiquet
+Alessandra Mastrobuono Battisti
+Alfred Chew
+Andrea Hutchison
+Andrew Cresci
+Andrew Fear
+Andrew Humber
+Andrew Page
+Andrew Sheppard
+Andy Keane
+Andy Walsh
+Anthony Noguera
+Arnaldo Tavares
+Ashley McBroom
+Ashlie Feffer
+Ashu Rege
+Axel Koehler
+Bill Dally
+Bill Henry
+Bill Rehbock
+Bob Sherbin
+Brian Burke
+Brian Caulfield
+Brian Choi
+Brian Harvey
+Brian Kelleher
+Bruce Chan
+Bryan Del Rizzo
+Calisa Cole
+Can Ozdoruk
+Carlos Garcia-Sierra
+Cathy Chang
+Chandra Cheij
+Chris Daniel
+Chris Gonzales
+Chris Malachowsky
+Chris Pedersen
+Curtis Beeson
+Cyril Crassin
+Dan Doherty
+Dan Vivoli
+Daniel Simon
+Danny Shapiro
+David Helmly
+David Lifka
+David Marsiglia
+David Ragones
+David Watters
+David Wright
+Denis Gerrer
+Devang Sachdev
+Dominick Spina
+Donal Murphy
+Drew Henry
+Dwight Diercks
+Ed Turkel
+Eswara Van Sharma
+Fabrice Moizan
+Gallagher Pryor
+Gary Rainville
+Geoff Ballew
+George Millington
+Gerald Luiz
+Greg Estes
+Hassan Anjum
+Heather Mackey
+Hector Marinez
+Helen Yu
+Helena Farnham
+Ian Buck
+Igor Stanek
+Irina Shekhovtsova
+James Grunke
+James Scott
+James Wang
+Jason Paul
+Jason Sanders
+Jeff Collins
+Jeff Herbst
+Jen-Hsun Huang
+Jennifer Deauville
+Jerry Chen
+Joachim Zell
+Joe Greco
+Joe McCloud
+Joe Stam
+Joe Vo
+John Archdeacon
+John Spitzer
+John Storms
+Jon Barad
+Jordan Dodge
+Joshua Wise
+Justin Walker
+Keith Wymbs
+Ken Brown
+Kenji Hall
+Kenneth Wong
+Kevin Krewell
+Kimberly Powell
+Kingsley Nwaogu
+Kris Duggan
+Kris Rey
+Laura Clemmensen
+Lee Hirsch
+Leo De Biase
+Leslie Pirritano
+Linda Barney
+Liz Austin
+Liza Gabrielson
+Lorena Barba
+Lutz Eigenfeld
+Manju Hegde
+Marco Piattelli
+Mark Aevermann
+Mark Ebersole
+Mark Garlanger
+Mark Lange
+Mark Priscaro
+Martin Hendess
+Martin Peniak
+Mathias Halliger
+Matt Wuebbling
+Michael Diamond
+Michael McSorley
+Michael Rayfield
+Michael Steele
+Mike DeNeffe
+Mike Han
+Mike Herauf
+Mike Skolones
+Nadeem Mohammad
+Ned Finkle
+Neil Trevett
+Nick Stam
+Noah Kravitz
+NVIDIA
+Oguzhan Oguz
+Olivier Giroux
+Patrick Beaulieu
+Paul Jastrzebski
+Peter Messmer
+Peter Varhol
+Phil Atkin
+Phil Carmack
+Phil Eisler
+Phil Miller
+Phil Scholz
+Pierre Spatz
+Randy Martin
+Rene Haas
+Rob Csongor
+Rodney Jones
+Ross Cunniff
+Roy Kim
+Sam Liccardo
+Sanford Russell
+Sasha Ostojic
+Scott Blakeslee
+Scott Herkelman
+Sean Cleveland
+Sean Pelletier
+Sean Varah
+Shanee Ben-Zur
+Sheryl Huynh
+Spode
+Stan Boland
+Steffanee Taylor
+Stephen Jones
+Stephen Jones
+Steve Furney-Howe
+Steve Klett
+Steve Scott
+Steve Wildstrom
+Sumit Gupta
+Sunny Lee
+Susanna Tatar
+Sylvia Ross
+Tom Petersen
+Tonie Hansen
+Tony Kontzer
+Tony Tamasi
+Ujesh Desai
+Victoria Crimmins
+Vishal Lulla
+Warren Ponder
+Wayne Young
+Wen-mei Hwu
+Will Park
+Will Ramey
+Will Wade
+Wolfram Alderson
+Yuriko Nagano
+NVIDIA Blog Comment Policy
+While we encourage you to interact with us by leaving comments, we reserve the right, in our sole discretion, to remove comments or block readers if they violate any of the following conditions.
+To read the NVIDIA Blog commenting guidelines and privacy policy, click
+here
+.
+Disclaimer
+All company and product names appearing in the NVIDIA Blog are trademarks and/or registered trademarks of NVIDIA Corporation or of their respective owners.
+Solutions:
+3DTV Play
+|
+3D PCs
+|
+Optimus
+|
+Graphics Cards
+|
+High Performance Computing
+|
+Visualization
+|
+CUDA
+|
+Tegra Android App
+|
+Cool Stuff
+Corporate:
+Events
+|
+Affiliate Program
+|
+Developers
+|
+Channel Partners
+|
+Careers
+|
+RSS Feeds
+|
+Newsletter
+|
+Contact Us
+|
+Security
+Copyright © 2013 NVIDIA Corporation |
+Legal Info
+|
+Privacy Policy

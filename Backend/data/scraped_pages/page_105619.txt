@@ -1,0 +1,2 @@
+https://en.wikipedia.org/wiki/American_Association_for_Medical_Systems_and_Informatics
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

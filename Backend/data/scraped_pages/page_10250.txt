@@ -1,0 +1,1814 @@
+https://www.w3schools.com/react/react_class.asp
+React Class Components
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+INTRO TO HTML & CSS
+BASH
+RUST
+TOOLS
+React
+Tutorial
+React Home
+React Intro
+React Get Started
+React First App
+React Render HTML
+React Upgrade
+React ES6
+React ES6
+ES6 Classes
+ES6 Arrow Functions
+ES6 Variables
+ES6 Array map()
+ES6 Destructuring
+ES6 Spread Operator
+ES6 Modules
+ES6 Ternary Operator
+ES6 Template Strings
+React JSX Intro
+React JSX Expressions
+React JSX Attributes
+React JSX If Statements
+React Components
+React Class
+React Props
+React Props Destructuring
+React Props Children
+React Events
+React Conditionals
+React Lists
+React Forms
+React Forms Submit
+React Textarea
+React Select
+React Multiple Inputs
+React Checkbox
+React Radio
+React Portals
+React Suspense
+React CSS Styling
+React CSS Modules
+React CSS-in-JS
+React Router
+React Transitions
+React Forward Ref
+React HOC
+React Sass
+React
+Hooks
+What is Hooks?
+React useState
+React useEffect
+React useContext
+React useRef
+React useReducer
+React useCallback
+React useMemo
+React Custom Hooks
+React Cert
+React Certificate
+React Exercises
+React Compiler
+React Quiz
+React Exercises
+React Syllabus
+React Study Plan
+React Server
+React Interview Prep
+React Bootcamp
+React Class Components
+❮ Previous
+Next ❯
+Before React 16.8, Class components were the only way to track state and lifecycle on a React component.
+Function components were considered "state-less".
+With the addition of Hooks, Function components are now almost equivalent to Class components.
+The differences are so minor that you will probably never need to use a Class component in React.
+Even though Function components are preferred, there are no current plans on removing Class components from React.
+This section will give you an overview of how to use Class components in React.
+Feel free to skip this section, and use Function Components instead.
+React Components
+Components are independent and reusable bits of code.
+They serve the same purpose as JavaScript functions,
+but work in isolation and return HTML via a
+render
+function.
+Components come in two types, Class components and Function components, in
+this chapter you will learn about Class components.
+Create a Class Component
+When creating a React component, the component's name must start with an
+upper case letter.
+The component has to include the
+extends React.Component
+statement, this statement creates an inheritance to
+React.Component, and gives your component access to React.Component's functions.
+The component also requires a
+render()
+method,
+this method returns HTML.
+Example
+Create a Class component called
+Car
+class Car extends React.Component {
+render() {
+return <h2>Hi, I am a Car!</h2>;
+}
+}
+Now your React application has a component called
+Car
+, which returns a
+<h2>
+element.
+To use this component in your application, use similar syntax as normal HTML:
+<Car />
+Example
+Display the
+Car
+component in the "root" element:
+createRoot(document.getElementById('root')).render(
+<Car />
+);
+Run
+Example »
+Component Constructor
+If there is a
+constructor()
+function in your component, this function will be called when the
+component gets initiated.
+The constructor function is where you initiate the component's properties.
+In React, component properties should be kept in an object called
+state
+.
+You will learn more about
+state
+later in
+this tutorial.
+The constructor function is also where you honor the inheritance of the
+parent component by including the
+super()
+statement, which executes the parent component's constructor function, and your component has access to all the functions of
+the parent component (
+React.Component
+).
+Example
+Create a constructor function in the
+Car
+component, and add a color property:
+class Car extends React.Component {
+constructor() {
+super();
+this.state = {color: "red"};
+}
+render() {
+return <h2>I am a Car!</h2>;
+}
+}
+Use the color property in the
+render
+function:
+Example
+class Car extends React.Component {
+constructor() {
+super();
+this.state = {color: "red"};
+}
+render() {
+return <h2>I am a {this.state.color} Car!</h2>;
+}
+}
+Run
+Example »
+Props
+Another way of handling component properties is by using
+props
+.
+Props are like function arguments, and you send them into the component as attributes.
+You will learn more about
+props
+in the next chapter.
+Example
+Use an attribute to pass a color to the
+Car
+component, and use it in the
+render
+function:
+class Car extends React.Component {
+render() {
+return <h2>I am a {this.props.color} Car!</h2>;
+}
+}
+createRoot(document.getElementById('root')).render(
+<Car color="red"/>
+);
+Run
+Example »
+Props in the Constructor
+If your component has a constructor function,
+the props should always be passed to the
+constructor
+and also to the
+React.Component
+via the
+super()
+method.
+Example
+class Car extends React.Component {
+constructor(props) {
+super(props);
+}
+render() {
+return <h2>I am a {this.props.model}!</h2>;
+}
+}
+createRoot(document.getElementById('root')).render(
+<Car model="Mustang"/>
+);
+Run
+Example »
+Components in Components
+We can refer to components inside other components:
+Example
+Use the
+Car
+component inside the
+Garage
+component:
+class Car extends React.Component {
+render() {
+return <h2>I am a Car!</h2>;
+}
+}
+class Garage extends React.Component {
+render() {
+return (
+<div>
+<h1>Who lives in my Garage?</h1>
+<Car />
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Garage />
+);
+Run
+Example »
+Components in Files
+React is all about re-using code, and it can be smart to insert some of your
+components in separate files.
+To do that, create a new file with a
+.jsx
+file extension and put the code inside it:
+Note that the file must start by importing React (as before), and it has to
+end with the statement
+export default Car;
+.
+Example
+This is the new file, we named it
+Vehicle.jsx
+:
+import React from 'react';
+class Car extends React.Component {
+render() {
+return <h2>Hi, I am a Car!</h2>;
+}
+}
+export default Car;
+To be able to use the
+Car
+component, you have to import the
+Vehicle.jsx
+file in your
+application.
+Example
+Now we import the
+Vehicle.jsx
+file in the application, and we can use the
+Car
+component as if it was created here.
+import { createRoot } from 'react-dom/client'
+import Car from './Vehicle.jsx';
+createRoot(document.getElementById('root')).render(
+<Car />
+);
+Run
+Example »
+React Class Component State
+React Class components have a built-in
+state
+object.
+You might have noticed that we used
+state
+earlier in the component constructor section.
+The
+state
+object is where you store property values that belongs to the component.
+When the
+state
+object changes, the component re-renders.
+Creating the state Object
+The
+state
+object is initialized in the
+constructor
+:
+Example
+Specify the
+state
+object in the
+constructor
+method:
+class Car extends React.Component {
+constructor(props) {
+super(props);
+this.state = {brand: "Ford"};
+}
+render() {
+return (
+<div>
+<h1>My Car</h1>
+</div>
+);
+}
+}
+The
+state
+object can contain as many properties as you like:
+Example
+Specify all the properties your component need:
+class Car extends React.Component {
+constructor(props) {
+super(props);
+this.state = {
+brand: "Ford",
+model: "Mustang",
+color: "red",
+year: 1964
+};
+}
+render() {
+return (
+<div>
+<h1>My Car</h1>
+</div>
+);
+}
+}
+Using the
+state
+Object
+Refer to the
+state
+object anywhere in the component by using the
+this.state.
+propertyname
+syntax:
+Example:
+Refer to the
+state
+object in the
+render()
+method:
+class Car extends React.Component {
+constructor(props) {
+super(props);
+this.state = {
+brand: "Ford",
+model: "Mustang",
+color: "red",
+year: 1964
+};
+}
+render() {
+return (
+<div>
+<h1>My {this.state.brand}</h1>
+<p>
+It is a {this.state.color}
+{this.state.model}
+from {this.state.year}.
+</p>
+</div>
+);
+}
+}
+Run
+Example »
+Changing the
+state
+Object
+To change a value in the
+state
+object, use the
+this.setState()
+method.
+When a value in the
+state
+object changes,
+the component will re-render, meaning that the output will change according to
+the new value(s).
+Example:
+Add a button with an
+onClick
+event that
+will change the color property:
+class Car extends React.Component {
+constructor(props) {
+super(props);
+this.state = {
+brand: "Ford",
+model: "Mustang",
+color: "red",
+year: 1964
+};
+}
+changeColor = () => {
+this.setState({color: "blue"});
+}
+render() {
+return (
+<div>
+<h1>My {this.state.brand}</h1>
+<p>
+It is a {this.state.color}
+{this.state.model}
+from {this.state.year}.
+</p>
+<button
+type="button"
+onClick={this.changeColor}
+>Change color</button>
+</div>
+);
+}
+}
+Run
+Example »
+Always use the
+setState()
+method to change the state object,
+it will ensure that the component knows its been updated and calls the
+render()
+method
+(and all the other lifecycle methods).
+Lifecycle of Components
+Each component in React has a lifecycle which you can monitor and manipulate during its
+three main phases.
+The three phases are:
+Mounting
+,
+Updating
+, and
+Unmounting
+.
+Mounting
+Mounting means putting elements into the DOM.
+React has four built-in methods that gets called, in this order, when
+mounting a component:
+constructor()
+getDerivedStateFromProps()
+render()
+componentDidMount()
+The
+render()
+method is required and will
+always be called, the others are optional and will be called if you define them.
+constructor
+The
+constructor()
+method is called before anything else,
+when the component is initiated, and it is the natural
+place to set up the initial
+state
+and other
+initial values.
+The
+constructor()
+method is called with the
+props
+, as arguments, and you should always
+start by calling the
+super(props)
+before
+anything else, this will initiate the parent's constructor method and allows the
+component to inherit methods from its parent (
+React.Component
+).
+Example:
+The
+constructor
+method is called, by
+React, every time you make a component:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+render() {
+return (
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+getDerivedStateFromProps
+The
+getDerivedStateFromProps()
+method is
+called right before rendering the element(s) in the DOM.
+This is the natural place to set the
+state
+object based on the initial
+props
+.
+It takes
+state
+as an argument, and returns an object with changes to the
+state
+.
+The example below starts with the favorite color being
+"red", but the
+getDerivedStateFromProps()
+method updates the favorite color based on the
+favcol
+attribute:
+Example:
+The
+getDerivedStateFromProps
+method is called
+right before the render method:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+static getDerivedStateFromProps(props, state) {
+return {favoritecolor: props.favcol };
+}
+render() {
+return (
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header favcol="yellow"/>
+);
+Run
+Example »
+render
+The
+render()
+method is required, and is the
+method that actually outputs the HTML to the DOM.
+Example:
+A simple component with a simple
+render()
+method:
+class Header extends React.Component {
+render() {
+return (
+<h1>This is the content of the Header component</h1>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+componentDidMount
+The
+componentDidMount()
+method is called after the
+component is rendered.
+This is where you run statements that requires that the component is already placed in the DOM.
+Example:
+At first my favorite color is red, but give me a second, and it is yellow
+instead:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+componentDidMount() {
+setTimeout(() => {
+this.setState({favoritecolor: "yellow"})
+}, 1000)
+}
+render() {
+return (
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+Updating
+The next phase in the lifecycle is when a component is
+updated
+.
+A component is updated whenever there is a change in the component's
+state
+or
+props
+.
+React has five built-in methods that gets called, in this order, when a component
+is updated:
+getDerivedStateFromProps()
+shouldComponentUpdate()
+render()
+getSnapshotBeforeUpdate()
+componentDidUpdate()
+The
+render()
+method is required and will
+always be called, the others are optional and will be called if you define them.
+getDerivedStateFromProps
+Also at
+updates
+the
+getDerivedStateFromProps
+method is
+called. This is the first method that is called when a component gets updated.
+This is still the natural place to set the
+state
+object based on the initial props.
+The example below has a button that changes the favorite color to blue, but
+since the
+getDerivedStateFromProps()
+method is called,
+which updates the state with the color from the favcol attribute, the favorite color is
+still
+rendered as yellow:
+Example:
+If the component gets updated, the
+getDerivedStateFromProps()
+method is called:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+static getDerivedStateFromProps(props, state) {
+return {favoritecolor: props.favcol };
+}
+changeColor = () => {
+this.setState({favoritecolor: "blue"});
+}
+render() {
+return (
+<div>
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+<button type="button" onClick={this.changeColor}>Change color</button>
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header favcol="yellow" />
+);
+Run
+Example »
+shouldComponentUpdate
+In the
+shouldComponentUpdate()
+method
+you can return a Boolean value that specifies whether React should continue with the rendering or not.
+The default value is
+true
+.
+The example below shows what happens when the
+shouldComponentUpdate()
+method returns
+false
+:
+Example:
+Stop the component from rendering at any update:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+shouldComponentUpdate() {
+return false;
+}
+changeColor = () => {
+this.setState({favoritecolor: "blue"});
+}
+render() {
+return (
+<div>
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+<button type="button" onClick={this.changeColor}>Change color</button>
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+Example:
+Same example as above, but this time the
+shouldComponentUpdate()
+method returns
+true
+instead:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+shouldComponentUpdate() {
+return true;
+}
+changeColor = () => {
+this.setState({favoritecolor: "blue"});
+}
+render() {
+return (
+<div>
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+<button type="button" onClick={this.changeColor}>Change color</button>
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+render
+The
+render()
+method is of course called when a component gets
+updated
+,
+it has to re-render the HTML to the DOM, with the new changes.
+The example below has a button that changes the favorite color to blue:
+Example:
+Click the button to make a change in the component's state:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+changeColor = () => {
+this.setState({favoritecolor: "blue"});
+}
+render() {
+return (
+<div>
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+<button type="button" onClick={this.changeColor}>Change color</button>
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+getSnapshotBeforeUpdate
+In the
+getSnapshotBeforeUpdate()
+method
+you have access to the
+props
+and
+state
+before
+the update, meaning that
+even after the update, you can check what the values were
+before
+the
+update.
+If the
+getSnapshotBeforeUpdate()
+method
+is present, you should also include the
+componentDidUpdate()
+method, otherwise you will get an error.
+The example below might seem complicated, but all it does is this:
+When the component is
+mounting
+it is rendered with the favorite
+color "red".
+When the component
+has been mounted,
+a timer changes the state, and
+after one second, the favorite color becomes "yellow".
+This action triggers the
+update
+phase, and since this component has a
+getSnapshotBeforeUpdate()
+method, this method is executed, and writes a
+message to the empty DIV1 element.
+Then the
+componentDidUpdate()
+method is
+executed and writes a message in the empty DIV2 element:
+Example:
+Use the
+getSnapshotBeforeUpdate()
+method to find out
+what the
+state
+object looked like before
+the update:
+class Header extends React.Component {
+constructor(props) {
+super(props);
+this.state = {favoritecolor: "red"};
+}
+componentDidMount() {
+setTimeout(() => {
+this.setState({favoritecolor: "yellow"})
+}, 1000)
+}
+getSnapshotBeforeUpdate(prevProps, prevState) {
+document.getElementById("div1").innerHTML =
+"Before the update, the favorite was " + prevState.favoritecolor;
+}
+componentDidUpdate() {
+document.getElementById("div2").innerHTML =
+"The updated favorite is " + this.state.favoritecolor;
+}
+render() {
+return (
+<div>
+<h1>My Favorite Color is {this.state.favoritecolor}</h1>
+<div id="div1"></div>
+<div id="div2"></div>
+</div>
+);
+}
+}
+createRoot(document.getElementById('root')).render(
+<Header />
+);
+Run
+Example »
+❮ Previous
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.
+-->

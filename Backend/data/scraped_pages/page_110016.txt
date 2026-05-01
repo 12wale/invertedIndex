@@ -1,0 +1,2 @@
+https://tr.wikipedia.org/wiki/Bilgi_temsili_ve_ak%C4%B1l_y%C3%BCr%C3%BCtme
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

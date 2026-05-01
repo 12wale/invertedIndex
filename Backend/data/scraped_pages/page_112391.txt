@@ -1,0 +1,318 @@
+https://web.archive.org/web/20111212020252/http://www.hpcwire.com/hpcwire/2011-11-07/fujitsu_unveils_post-k_supercomputer.html
+Since 1986 - Covering the Fastest Computers
+in the World and the People Who Run Them
+Leading HPC Solution Providers
+Translation Disclaimer
+Subscribe
+|
+Sign In
+Visit additional Tabor Communication Publications
+View by Topic
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+View by Industry
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+About HPCwire
+Contact Us
+Site Map
+Editorial Calendar
+Reprints
+Tabor Communications
+Tabor Publications & Events
+Leading HPC
+Solution Providers
+Home
+News
+Features
+Blogs
+HPC Markets
+Whitepapers
+Multimedia
+Events
+Job Bank
+Special Features
+Photo Gallery
+November 07, 2011
+Fujitsu Unveils Post-K Supercomputer
+Michael Feldman
+With news of its world record-beating 10-petaflop K Computer still buzzing about the internet, Fujitsu has announced it's next-generation supercomputer architecture that will leave the K machine in the dust. The new system, called PRIMEHPC FX10, will scale up to 23.2 petaflops and is intended to be available commercially outside of Japan.
+The platform is aimed at traditional capability supercomputing for big science application. According to the
+press release
+, PRIMEHPC FX10 is suitable for simulations that are associated with "drug discovery and medical research, analysis of earthquakes and weather phenomena, and development of new sources of energy."
+PRIMEHPC FX10 will employ Fujitsu's newest SPARC processor, the SPARC64 IXfx, a 16-core chip that delivers 236.5 peak gigaflops. That's nearly twice as powerful as the 8-core SPARC64 VIIIfx CPUs that are used in the 10-petaflop K machine.
+The PRIMEHPC platform will use the basic architecture of the K Computer, including the custom-built 6-dimensional mesh/torus Tofu interconnect. It will also keep the original design of a single CPU per node. The software environment, as well, is built on the K model, with the intent to maintain application compatibility between the two systems.
+Scaled to the maximum number of racks (1024), a PRIMEHPC FX10 will contain more than 98 thousand CPUs, 6 PB of memory, and deliver 23.2 petaflops. At the other end of the spectrum, systems as small as 4 racks (90.8 teraflops) can also be constructed.
+Unlike the K Computer, which was essentially a one-off machine for Japan's Ministry of Education, Culture, Sports, Science and Technology (MEXT), the PRIMEHPC is slated to be sold to customers both inside and outside of Japan. "The new system will be available worldwide," states the press release, which goes on to say that Fujitsu is aiming to sell 50 systems over the next three years.
+Pricing was not disclosed.
+Share Options
+Facebook
+Twitter
+Digg
+Yahoo
+Google Plus
+Stumble Upon
+Live
+Google
+MySpace
+Blogger
+Print
+Subscribe
+Subscribe to HPCwire
+Discussion
+There are 0 discussion items posted.
+Join the Discussion
+Become a Registered User Today!
+Registered Users Log in join the Discussion
+Sponsored Links
+2X in 4 Weeks.  Guaranteed.
+Appro to Deliver 800TFLOPs Supercomputer to University of Tsukuba
+Try this three-step process for C/C++ and Fortran developers
+Altair Knows HPC
+Effectively applying high-performance computing (HPC) to imaging
+Convey Expands Bioinformatics Suite with BWA Personality
+Debugging CUDA-Accelerated Parallel Applications with TotalView
+Technical Computing Solution Marketplace
+Mellanox FDR 56Gb/s InfiniBand is Here!
+High Performance Exascale Storage for HPC
+RSS Feeds
+Feeds by Topic
+Applications
+Developer Tools
+Interconnects
+Middleware
+Networks
+Processors
+Storage
+Systems
+Visualization
+Feeds by Industry
+Academia & Research
+Financial Services
+Government
+Life Sciences
+Manufacturing
+Oil & Gas
+Retail
+Feeds by Content Type
+Features
+Blogs
+Around the Web
+Off the Wire
+Whitepapers
+Multimedia
+HPC Soundbite Podcasts
+HPCwire Job Bank
+Subscribe to All Content
+All
+Off the Wire
+Most Read
+Blogs
+December 09, 2011
+French Atomic Energy Authority Releases NFS Server with HPC Features
+IBM Contributes Massive Chemical Database to NIH
+ACM Names Indiana University's Geoffrey Fox 2011 Fellow
+December 08, 2011
+RENCI and Duke to Build Experimental Network
+SKIF Aurora SUSU Supercomputer is Most Energy-Efficient HPC System in Russia
+ANSYS Launches Version 14.0 of Engineering Simulation Technology Suite
+Association for Computing Machinery Names 2011 ACM Fellows
+AccelerEyes Releases Jacket 2.0
+December 07, 2011
+University of Bordeaux Installs Dell HPC Cluster
+TACC Expands Datacenter for Stampede Supercomputer
+RAID Inc. Announces Study on How HPC Clusters, Big Data Can Benefit From Parallel File Systems
+NASA Team Demos Data Superhighway of the Future
+NVIDIA Announces Initial Results of Directives-Based GPU Computing Program
+TACC Generates Insights from Data-Driven Science
+ORNL Supercomputer Reveals Nature of Drug Detoxification Enzymes
+HPC Integrators Intros 'One Rack Service Pack' for Small Clusters
+Cornell Receives IDC Innovation Award for MATLAB-Powered Research
+December 06, 2011
+Avetec DICE Program Delivers Report on eXludus Multicore Manager
+Texas Memory Systems Intros RamSan-720
+HPC Center in Poland Acquires GPU Cluster from SGI
+Boeing Deploys Bright Cluster Manager on HPC Clusters
+Phoenix to License Unused Network Capacity from National LambdaRail
+December 05, 2011
+IBM Researchers Demo Advancements in Graphene, Racetrack Memory and Carbon Nanotube Computing
+SeaMicro Receives 'Rising Star' Award for Low-Power Server Technology
+More Off the Wire...
+Most Read Features
+IBM Will Chip in on Micron's 3D Hybrid Memory Cube
+NVIDIA Tegra Processors Blaze the Way for ARM in Supercomputing
+NVIDIA Eyes Post-CUDA Era of GPU Computing
+Lustre Vendors Consider File System's Future
+Revisiting Supercomputer Architectures
+Software Tools Will Need Refresh for ORNL's Titan Supercomputer
+Flash Forward: SDSC Launches Data-Intensive Supercomputer
+HPC Experts Provide Glue Between Supercomputers and Climate Science
+More Features...
+Most Read Around the Web
+We Need More Than Multicore
+Living Earth Simulator: The Ultimate HPC Big Data Application
+Genomics Drowning in Data
+Argonne's Peter Beckman on the Race to Exascale
+A Computer Cluster for Those Cold Winter Nights
+HPC Going Embedded
+Blue Genes and GPU Clusters Top the Latest Green500
+China Flexes High-Tech Muscles
+More Around the Web...
+Most Read This Just In
+Japan's K Computer Retains TOP500 Crown
+Cycle Computing Reveals CycleCloud BigScience Challenge Finalists at SC11
+Appro, Sandia Deploy Experimental Cluster Based on Intel MIC Architecture for Highly-Parallel HPC Workloads
+Microway Announces Integrated NVIDIA Tesla SimCluster and 'Free Trial' Program at SC11
+Bull Unveils New Supercomputer Platform
+Dell Says Latest Opteron-Based PowerEdge Servers Outperform Competition
+NCSA, Cray Partner on New Blue Waters Supercomputer
+Purdue Has Fastest Campus Supercomputer in US
+GPU Systems Releases Libra Generic Accelerated Computing with Libra SDK
+NVIDIA Announces Initial Results of Directives-Based GPU Computing Program
+More This Just In...
+Most Read Blogs
+Podcast: Big Data Rains Down on Seattle; Green500 Goes Blue; SC11 Winners and Losers
+Podcast: Vendors Open New Bag of Supercomputing Toys; A Look Ahead to SC11
+Podcast: Top Products, Technologies and Vendors in HPC; The HPCwire Readers' and Editors' Choice Awards
+Podcast: Blue Waters 2.0; Chip Wars at SC11
+Podcast: IBM Adds New Dimension to Computer Memory; Supercomputing for Home Heating
+Podcast: Supercomputing Welcomes Flash Gordon; Possible Q4 Slump in HPC
+More Blogs...
+Feature Articles
+Revisiting Supercomputer Architectures
+Additional performance increases for supercomputers are being confounded by three walls: the power wall, the memory wall and the datacenter wall (the "wall wall"). To overcome these hurdles, the market is currently looking to a combination of four strategies: parallel applications development, adding accelerators to standard commodity compute nodes, developing new purpose-built systems, and waiting for a technology breakthrough.
+Read more...
+NVIDIA Eyes Post-CUDA Era of GPU Computing
+Lost in the flotilla of vendor news at the Supercomputing Conference (SC11) in Seattle last month was the announcement of a new directives-based parallel programming standard for accelerators. Called OpenACC, the open standard is intended to bring GPU computing into the realm of the average programmer, while making the resulting code portable across other accelerators and even multicore CPUs.
+Read more...
+Flash Forward: SDSC Launches Data-Intensive Supercomputer
+Gordon, the largest flash memory-based computer on the planet, was officially launched at a ceremony that took place on Monday at the San Diego Supercomputer Center (SDSC). Two years in the making, and backed by a $20 million Track 2 grant from the National Science Foundation (NSF), Gordon represents the first really big purpose-built supercomputer for data-intensive applications.
+Read more...
+Read more HPCwire features...
+Sponsored Whitepapers
+Optimizing Data Centers for Big Infrastructure Applications
+12/08/2011
+|
+StackIQ
+| Today's application workloads have grown to encompass hundreds or thousands of servers and massive amounts of data. Organizations such as Google and Facebook have developed proprietary tools and techniques to manage their compute environments. But what about the rest of us? This white paper provides an overview of the growing wave of large-scale, ‘Big Infrastructure’ applications and explores the challenges inherent in provisioning, configuring, and deploying software for clusters running massive data workloads.
+Debugging CUDA-Accelerated Parallel Applications with TotalView
+11/21/2011
+|
+Rogue Wave Software
+| CUDA introduces developers to a number of new concepts (such as kernels, streams, warps and explicitly multi-level memory) that are not encountered in serial or other parallel programming paradigms. In addition, CUDA is frequently used alongside MPI parallelism and host-side multi-core and multi-thread parallelism. The TotalView parallel debugger provides developers with methods to handle these CUDA-specific constructs, as well as an integrated view of all three levels of parallelism within a single debugging session.
+View the White Paper Library
+Sponsored Multimedia
+More Multimedia
+Newsletters
+HPC Job Bank
+Visit the HPCwire Job Bank
+Featured Events
+December 13, 2011
+- December 14, 2011
+HPC 360 “Innovation through Modeling and Simulation"
+Champaign, IL
+United States
+December 14, 2011
+- December 15, 2011
+GTC Asia
+Beijing,
+China
+December 18, 2011
+- December 21, 2011
+International Conference on High Performance Computing (HiPC 2011)
+Bangalore,
+India
+June 17, 2012
+- June 21, 2012
+ISC '12 - The HPC Event
+Hamburg,
+Germany
+View/Search Events
+Post an Event
+Home
+|
+News
+|
+Features
+|
+Blogs
+|
+HPC Markets
+|
+Whitepapers
+|
+Multimedia
+|
+Events
+|
+Job Bank
+|
+Academia & Research
+|
+Financial Services
+|
+Government
+|
+Life Sciences
+|
+Manufacturing
+|
+Oil & Gas
+|
+Retail
+|
+Applications
+|
+Developer Tools
+|
+Interconnects
+|
+Middleware
+|
+Networks
+|
+Processors
+|
+Storage
+|
+Systems
+|
+Visualization
+|
+Subscribe
+|
+About HPCwire
+|
+Contact Us
+|
+Site Map
+|
+Editorial Calendar
+|
+Reprints
+HPCwire
+Tabor Communications
+|
+Tabor Publications & Events
+Tabor Communications
+Copyright © 1994-2011 Tabor Communications, Inc. All Rights Reserved.
+HPCwire is a registered trademark of Tabor Communications, Inc. Use of this site is governed by our
+Terms of Use
+and
+Privacy Policy
+.
+Reproduction in whole or in part in any form or medium without express written permission of Tabor Communications Inc. is prohibited.
+Powered by
+Xtenit

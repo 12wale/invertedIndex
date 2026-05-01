@@ -1,0 +1,74 @@
+https://id.loc.gov/authorities/sh93008808
+Turing test - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Turing test
+URI(s)
+http://id.loc.gov/authorities/subjects/sh93008808
+http://id.loc.gov/authorities/sh93008808#concept
+Broader Terms
+Artificial intelligence
+Machine theory
+Related Terms
+CAPTCHA (Challenge-response test)
+Closely Matching Concepts from Other Schemes
+Test de Turing
+Turing test
+Turing test
+Label from public data source Wikidata
+Turingin testi
+Sources
+found
+:
+Work cat.: 93-9050: Crockett, L. Turing test and the frame problem, 1994.
+found
+:
+Dict. artific. intel. & robotics
+(A test whereby an experimenter asks questions and, based on the responses, determines whether the respondent is a human or a machine.)
+found
+:
+Encyc. artific. intel.
+found
+:
+Artific. intel. & expert sys. sourcebk.
+notfound
+:
+NASA;INIS:Thes.;INSPEC;McGraw-Hill dict. sci. tech.
+LC Classification
+Q341
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1993-11-18
+:
+new
+2009-05-04
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

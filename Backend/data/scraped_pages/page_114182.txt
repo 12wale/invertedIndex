@@ -1,0 +1,252 @@
+https://doi.org/10.1007%2F978-981-19-0920-7
+Skip to main content
+Advertisement
+Home
+Book
+Modern Cryptography Volume 1
+A Classical Introduction to Informational and Mathematical Principle
+Book
+Open Access
+©
+2022
+You have full access to this
+open access
+Book
+Download
+book PDF
+Download
+book EPUB
+Save book
+View saved research
+Accessibility Information
+Modern Cryptography Volume 1
+Download
+book PDF
+Download
+book EPUB
+Overview
+Authors:
+Zhiyong Zheng
+0
+Zhiyong Zheng
+School of Mathematics, Renmin University of China, Beijing, China
+View author publications
+Search author on:
+PubMed
+Google Scholar
+This book is open access, which means that you have free and unlimited access
+Connects cryptography with information theory
+Builds the theory stemming from technology
+Simplifies and combs the theory and technology of lattice cryptography
+Part of the book series:
+Financial Mathematics and Fintech
+(FMF)
+48k
+Accesses
+21
+Citations
+8
+Altmetric
+Buy print copy
+Softcover Book
+EUR 39.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 49.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+About this book
+This open access book systematically explores the statistical characteristics of cryptographic systems, the computational complexity theory of cryptographic algorithms and the mathematical principles behind various encryption and decryption algorithms. The theory stems from technology. Based on Shannon's information theory, this book systematically introduces the information theory, statistical characteristics and computational complexity theory of public key cryptography, focusing on the three main algorithms of public key cryptography, RSA, discrete logarithm and elliptic curve cryptosystem. It aims to indicate what it is and why it is. It systematically simplifies and combs the theory and technology of lattice cryptography, which is the greatest feature of this book.
+It requires a good knowledge in algebra, number theory and probability statistics for readers to read this book. The senior students majoring in mathematics, compulsory for cryptography and science and engineering postgraduates will find this book helpful. It can also be used as the main reference book for researchers in cryptography and cryptographic engineering areas.
+Similar content being viewed by others
+Mathematical Foundation for Classical and Modern Cryptography
+Chapter
+© 2023
+Conclusions
+Chapter
+© 2020
+Essential Number Theory and Discrete Math
+Chapter
+© 2022
+Explore related subjects
+Discover the latest articles, books and news in related subjects.
+Mathematics of Computing
+Mathematics in Business, Economics and Finance
+Financial Technology and Innovation
+Blockchain Technology Applications in Security and Privacy
+Search within this book
+Search
+Table of contents (7 chapters)
+Front Matter
+Pages i-xi
+Download chapter
+PDF
+Preparatory Knowledge
+Zhiyong Zheng
+Pages 1-33
+Open Access
+Download chapter
+PDF
+The Basis of Code Theory
+Zhiyong Zheng
+Pages 35-89
+Open Access
+Download chapter
+PDF
+Shannon Theory
+Zhiyong Zheng
+Pages 91-151
+Open Access
+Download chapter
+PDF
+Cryptosystem and Authentication System
+Zhiyong Zheng
+Pages 153-196
+Open Access
+Download chapter
+PDF
+Prime Test
+Zhiyong Zheng
+Pages 197-228
+Open Access
+Download chapter
+PDF
+Elliptic Curve
+Zhiyong Zheng
+Pages 229-251
+Open Access
+Download chapter
+PDF
+Lattice-Based Cryptography
+Zhiyong Zheng
+Pages 253-351
+Open Access
+Download chapter
+PDF
+Back Matter
+Pages 353-359
+Download chapter
+PDF
+Back to top
+Authors and Affiliations
+School of Mathematics, Renmin University of China, Beijing, China
+Zhiyong Zheng
+About the author
+Zhiyong Zheng is Dean of School of Mathematics, Renmin University of China. He got Ph.D from Shandong University in 1991 and was awarded as Distinguished Paper Award (ICCM 2018), Qiu Shi Outstanding Young Scholar Award (1997), Distinguished Young Scholars (NSF, 1996). His research areas include Diophantine approximation, character sum, cryptography.
+Accessibility Information
+Accessibility information for this book is coming soon. We're working to make it available as quickly as possible. Thank you for your patience.
+Bibliographic Information
+Book Title
+:
+Modern Cryptography Volume 1
+Book Subtitle
+:
+A Classical Introduction to Informational and Mathematical Principle
+Authors
+:
+Zhiyong Zheng
+Series Title
+:
+Financial Mathematics and Fintech
+DOI
+:
+https://doi.org/10.1007/978-981-19-0920-7
+Publisher
+:
+Springer Singapore
+eBook Packages
+:
+Economics and Finance
+,
+Economics and Finance (R0)
+Copyright Information
+:
+The Editor(s) (if applicable) and The Author(s) 2022
+Hardcover ISBN
+:
+978-981-19-0919-1
+Published: 17 April 2022
+Softcover ISBN
+:
+978-981-19-0922-1
+Published: 17 April 2022
+eBook ISBN
+:
+978-981-19-0920-7
+Published: 16 April 2022
+Series ISSN
+:
+2662-7167
+Series E-ISSN
+:
+2662-7175
+Edition Number
+:
+1
+Number of Pages
+:
+XI, 359
+Number of Illustrations
+:
+11 b/w illustrations
+Topics
+:
+Financial Engineering
+,
+Applications of Mathematics
+,
+Mathematics of Computing
+Keywords
+Open Access
+Modern Cryptography
+Computational Complexity
+Hamming Distance
+Shannon Theorem
+Source Coding Theorem
+Optimal Code Theory
+Statistical Characteristics of Cryptosystem
+Elliptic Curve Public Key Cryptosystem
+Integer Lattice and Q-ary Lattice
+NTRU Cryptosystem and Ajtai/Dwork Cryptosystem
+Publish with us
+Policies and ethics
+Back to top
+Buy print copy
+Softcover Book
+EUR 39.99
+Price excludes VAT (Egypt)
+Compact, lightweight edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Softcover Book
+Hardcover Book
+EUR 49.99
+Price excludes VAT (Egypt)
+Durable hardcover edition
+Dispatched in 3 to 5 business days
+Free shipping worldwide -
+see info
+Buy Hardcover Book
+Tax calculation will be finalised at checkout
+Licence this eBook for your library
+Learn about institutional subscriptions
+Search
+Search by keyword or author
+Search
+Navigation
+Find a journal
+Publish with us
+Track your research

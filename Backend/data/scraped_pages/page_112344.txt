@@ -1,0 +1,76 @@
+https://web.archive.org/web/20120305234455/http://www.top500.org/overtime/list/32/os
+Operating System Share Over Time | TOP500 Supercomputing Sites
+Project
+Introduction
+Linpack Benchmark
+TOP500 Details
+Call for Participation
+Lists
+November 2011
+June 2011
+November 2010
+June 2010
+November 2009
+June 2009
+November 2008
+June 2008
+November 2007
+June 2007
+November 2006
+June 2006
+November 2005
+June 2005
+Statistics
+Sublist Generator
+List Statistics
+List Charts
+Historical Charts
+Resources
+Reports
+Recent Supercomputers
+Papers
+Books
+FAQ
+News
+Processor Whispers
+Contact
+Submissions
+Links
+Home
+Recent Releases
+November 2011
+June 2011
+November 2010
+June 2010
+November 2009
+Inside HPC
+Video: What Would You Do with the World’s Most Powerful Computer?
+Job of the Week: Lustre Engineer at Whamcloud
+PGI Adds Support for OpenACC & Native CUDA C/C++ for Multi-core x86
+Podcast: Interview with Penguin Computing and DDN on their New Alliance for HPC
+The International Race to Exascale
+Video: Mathematics Gives You Wings
+Slidecast: ExtraHop – The Evolution of Application Performance Management (APM)
+Video: Blue Waters Completes Early Science System Installation Phase
+LUG 2012 Conference – More Lustre than ever
+Jaguar Jumps to 3.3 Petaflops with Phase 1 Titan Upgrade
+Kracken Super Models Transport Explosions for Safer Roads
+Big Data to Dwarf HPC Market by 2017 – This Week on inside* Publications
+New “Research HPC” Podcast from Intel Labs Looks at Graph Computing
+Open Fabrics Workshop to Focus on HPC, Big Data, and the Cloud
+AMD Snaps Up Server Upstart SeaMicro
+Search
+Hard disks have disappointed me more than most technologies.
+Steve Wozniak
+Home
+Statistics
+Historical Charts
+Operating System Share Over Time
+In addition to the charts below, you can view the the data used to generate this chart in table format using the
+statistics
+page. A direct link to the statistics is also
+available
+.
+Charts.
+Charts.
+Copyright (c) 2000-2011 TOP500.Org | All trademarks and copyrights on this page are owned by their respective owners.

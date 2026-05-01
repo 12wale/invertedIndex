@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

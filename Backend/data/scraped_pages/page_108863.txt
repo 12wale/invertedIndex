@@ -1,0 +1,131 @@
+https://web.archive.org/web/20080919122322/http://www.robotshop.ca/home/products/robot-parts/sensors/all-robot-sensors/devantech-8-pixel-thermal-array-sensor.html
+Devantech 8 Pixel Thermal Array Sensor - RobotShop.ca
+Search
+:
+Advanced search
+Home
+Previous Page
+Currency :
+Canadian dollar
+United States dollar
+Open a session
+Home
+»
+Products
+»
+Robot Parts
+»
+Sensors
+»
+All Robot Sensors
+Qty
+Price
+1
+x
+USD $110.99
+10
+x
+USD $99.99
+25
+x
+USD $96.00
+Quantity :
+Availability :
+In stock
+Devantech 8 Pixel Thermal Array Sensor
+Product Number :
+RB-Dev-14
+• Thermopile array detecting infra-red in the 2um-22um range
+• Can detect a candle flame at a range 2 metres (6ft)
+• Can measure the temperature of 8 adjacent points simultaneously
+• Can also control a servo to pan the module and build up a thermal image
+Detect Human Body heat with your
+robot
+! The
+Devantech 8 pixel Thermal Array Sensor
+can detect a candle flame at a range 2 metres (6ft) - unaffected by ambient light - and also offers
+servo control
+for image construction!
+The
+TPA81 sensor
+is a thermopile array detecting infra-red in the 2um-22um range. This is the wavelength of radiant heat. The Pyro-electric
+sensors
+that are used commonly in burglar alarms and to switch on outside lights, detect infra-red in the same waveband. These Pyro-electric
+sensors
+can only detect a change in heat levels though - hence they are movement detectors. Although useful in robotics, their applications are limited as they are unable to detect and
+measure the temperature
+of a static heat source. Another type of sensor is the
+thermopile array
+. These are used in non-contact infra-red thermometers. They have a very wide detection angle or field of view (FOV) of around 100° and need either shrouding or a lens or commonly both to get a more useful FOV of around 12°. Some have a built in lens. More recently
+sensors
+with an array of thermopiles, built in electronics and a silicon lens have become available. This is the type used in the
+TPA81
+.
+It has a array of eight thermopiles arranged in a row. The
+TPA81
+can measure the temperature of 8 adjacent points simultaneously. The
+TPA81
+can also control a
+servo motor
+to pan the module and build up a thermal image.
+What kind of robot application will you build with this
+sensor
+?
+Useful links
+Web Site
+Devantech Thermal Array Sensor Technical Data
+PDF Files
+Devantech Thermal Array Sensor Specifications
+Home
+»
+Products
+»
+Robot Parts
+»
+Sensors
+»
+All Robot Sensors
+Robotics Connection Sharp IR Sensor Mount
+Visit the RobotShop
+Support Center
+Free Shipping for
+purchases exceeding 250$ (Canada and U.S.)
+Home
+|
+New Arrivals
+|
+On Sale
+|
+Conditions
+|
+Shopping Cart
+|
+Version française
+|
+Contact Us
+|
+Site map
+|
+RobotShop USA
+Products
+|
+Domestic Robots
+|
+Professional Robots
+|
+Robot Parts
+|
+Robot Kits
+|
+Robot Toys
+|
+Robot Repair
+|
+Robot Books
+Learning Center
+|
+Dealer Program
+Devantech 8 Pixel Thermal Array Sensor
+Copyright © 2003-2008 RobotShop Distribution inc.
+Robotics at your service, We bring robots back to life, are trademarks of RobotShop Distribution inc.
+(Server:FOXTROT)

@@ -1,0 +1,412 @@
+https://archive.org/details/cryptographyintr0000unse
+Cryptography : an introduction : Free Download, Borrow, and Streaming : Internet Archive
+Skip to main content
+Ask the publishers
+to restore access to 500,000+ books.
+Hamburger icon
+An icon used to represent a menu that can be
+toggled by interacting with this icon.
+Internet Archive logo
+A line drawing of the Internet Archive headquarters
+building façade.
+Web icon
+An illustration of a computer
+application window
+Wayback Machine
+Texts icon
+An illustration of an open book.
+Texts
+Video icon
+An illustration of two cells of a film
+strip.
+Video
+Audio icon
+An illustration of an audio speaker.
+Audio
+Software icon
+An illustration of a 3.5" floppy
+disk.
+Software
+Images icon
+An illustration of two photographs.
+Images
+Donate icon
+An illustration of a heart shape
+Donate
+Ellipses icon
+An illustration of text ellipses.
+More
+Donate icon
+An illustration of a heart shape
+"Donate to the archive"
+User icon
+An illustration of a person's head and chest.
+Sign up
+|
+Log in
+Upload icon
+An illustration of a horizontal line over an up
+pointing arrow.
+Upload
+Search icon
+An illustration of a magnifying glass.
+Search the Archive
+Search icon
+An illustration of a magnifying glass.
+Internet Archive Audio
+Live Music
+Archive
+Librivox
+Free Audio
+Featured
+All Audio
+Grateful Dead
+Netlabels
+Old Time Radio
+78 RPMs
+and Cylinder Recordings
+Top
+Audio Books
+& Poetry
+Computers,
+Technology and Science
+Music, Arts
+& Culture
+News &
+Public Affairs
+Spirituality
+& Religion
+Podcasts
+Radio News
+Archive
+Images
+Metropolitan Museum
+Cleveland
+Museum of Art
+Featured
+All Images
+Flickr Commons
+Occupy Wall
+Street Flickr
+Cover Art
+USGS Maps
+Top
+NASA Images
+Solar System
+Collection
+Ames Research
+Center
+Software
+Internet
+Arcade
+Console Living Room
+Featured
+All Software
+Old School
+Emulation
+MS-DOS Games
+Historical
+Software
+Classic PC
+Games
+Software
+Library
+Top
+Kodi
+Archive and Support File
+Vintage
+Software
+APK
+MS-DOS
+CD-ROM
+Software
+CD-ROM
+Software Library
+Software Sites
+Tucows
+Software Library
+Shareware
+CD-ROMs
+Software
+Capsules Compilation
+CD-ROM Images
+ZX Spectrum
+DOOM Level CD
+Texts
+Open Library
+American
+Libraries
+Featured
+All Texts
+Smithsonian
+Libraries
+FEDLINK (US)
+Genealogy
+Lincoln
+Collection
+Top
+American
+Libraries
+Canadian
+Libraries
+Universal
+Library
+Project
+Gutenberg
+Children's
+Library
+Biodiversity
+Heritage Library
+Books by
+Language
+Folkscanomy
+Government Documents
+Video
+TV News
+Understanding
+9/11
+Featured
+All Video
+Prelinger
+Archives
+Democracy Now!
+Occupy Wall
+Street
+TV NSA Clip
+Library
+Top
+Animation
+& Cartoons
+Arts & Music
+Computers
+& Technology
+Cultural
+& Academic Films
+Ephemeral Films
+Movies
+News &
+Public Affairs
+Spirituality
+& Religion
+Sports Videos
+Television
+Videogame
+Videos
+Vlogs
+Youth Media
+Search the history of more than
+1 trillion
+web pages
+.
+Search the Wayback Machine
+Search icon
+An illustration of a magnifying
+glass.
+Mobile Apps
+Wayback Machine (iOS)
+Wayback Machine (Android)
+Browser Extensions
+Chrome
+Firefox
+Safari
+Edge
+Archive-It Subscription
+Explore the Collections
+Learn More
+Build Collections
+Save Page Now
+Capture a web page as it appears now for use as a trusted
+citation in the future.
+Enter a URL to save
+Please enter a valid web address
+About
+Blog
+Events
+Projects
+Help
+Donate
+Contact
+Jobs
+Volunteer
+Sign up for free
+Log in
+Search
+metadata
+Search
+text contents
+Search
+TV news captions
+Search
+radio transcripts
+Search
+archived web sites
+Advanced Search
+About
+Blog
+Events
+Projects
+Help
+Donate
+Donate icon
+An illustration of a heart shape
+Contact
+Jobs
+Volunteer
+Cryptography : an introduction
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+EMBED
+<iframe src="https://archive.org/embed/cryptographyintr0000unse" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+EMBED (for Archive.org item Description fields)
+[archiveorg cryptographyintr0000unse width=560 height=384 frameborder=0 webkitallowfullscreen=true mozallowfullscreen=true]
+Want more?
+Advanced embedding details, examples, and help
+!
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Cryptography : an introduction
+Publication date
+2002
+Topics
+Computer security
+,
+Cryptography
+Publisher
+[Providence, RI] : American Mathematical Society
+Collection
+internetarchivebooks
+;
+inlibrary
+;
+printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+582.0M
+ix, 229 p. : 22 cm
+Includes bibliographical references (p. 225-229)
+Notes
+obscured leaf3.
+Access-restricted-item
+true
+Addeddate
+2022-12-08 07:11:39
+Associated-names
+I︠A︡shchenko, V. V
+Autocrop_version
+0.0.14_books-20220331-0.2
+Boxid
+IA40791010
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:cryptographyintr0000unse:epub:157a6a3e-4f2b-410b-b612-e2c00b839e52
+urn:lcp:cryptographyintr0000unse:lcpdf:aecc113b-90df-45e4-ba9c-e9849ccd1a0e
+urn:oclc:record:1357618729
+Foldoutcount
+0
+Identifier
+cryptographyintr0000unse
+Identifier-ark
+ark:/13960/s26jzptrvxk
+Invoice
+1652
+Isbn
+0821829866
+Lccn
+2002027740
+Ocr
+tesseract 5.2.0-1-gc42a
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9916
+Ocr_module_version
+0.0.18
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-2000105
+Openlibrary_edition
+OL3561766M
+Openlibrary_work
+OL19540482W
+Page-progression
+lr
+Page_number_confidence
+94
+Page_number_module_version
+1.0.5
+Pages
+246
+Pdf_module_version
+0.0.20
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20221208115417
+Republisher_operator
+associate-teresita-fernandez@archive.org
+Republisher_time
+315
+Scandate
+20221207032536
+Scanner
+station53.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780821829868
+Tts_version
+5.4-initial-3-gae281fbc
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle
+Add Review
+comment
+Reviews
+85
+Previews
+8
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station53.cebu
+on
+December 7, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)

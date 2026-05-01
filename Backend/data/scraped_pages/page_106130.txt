@@ -1,0 +1,2 @@
+https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o_bioinspirada
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

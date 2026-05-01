@@ -1,0 +1,98 @@
+https://catalogue.bnf.fr/ark:/12148/cb11991261q
+Aller au contenu
+Tout
+Gallica
+Haut-de-jardin
+Salle Ovale
+Lancer la recherche
+Recherche avancée
+Recherches ciblées
+Autres recherches
+Recherches ciblées
+Auteurs A-Z
+Sujets A-Z
+Périodiques
+Cote
+Notices d'autorité
+dans univers
+Dans les univers
+jeunesse
+images et cartes
+musique
+Accueil
+Univers musique
+Rameau
+Notice RAMEAU
+Notice
+Au format public
+Au format Intermarc
+Au format Unimarc
+Représentation des connaissances
+Vedette matière nom commun.
+S'emploie en tête de vedette.
+<Employé pour :
+Connaissances, Représentation des
+<<Terme(s) générique(s) :
+Théorie de l'information
+Intelligence artificielle
+>>Terme(s) spécifique(s) :
+Graphes de connaissances
+Ontologies (informatique)
+Apprentissage basé sur l'explication
+Connaissance déclarative
+Source(s) :
+Base terminologique de l'intelligence artificielle.../ Y. Kodratoff..., 1991
+. - Rens. tél., 1985-11-04, INRIA
+Domaine(s) :
+000
+Correspondance(s) :
+- LCSH
+(Library of Congress Subject Headings) :
+Knowledge representation (Information theory)
+http://id.loc.gov/authorities/subjects/sh90004869
+Correspondance(s) exacte(s) :
+- RVMLaval
+(Répertoire Vedettes-Matière de l'Université Laval (Québec)) :
+Représentation des connaissances
+Identifiant de la notice  :
+ark:/12148/cb11991261q
+Notice n° :
+FRBNF11991261
+Création :
+86/01/09
+Mise à jour :
+03/11/15
+Fermer ce volet Outils
+Ouvrir ce volet Outils
+Outils
+Citer
+la notice :
+Voir la notice dans le catalogue actuel
+Télécharger/Imprimer
+Envoyer par courriel
+Exporter dans un tableau
+Transférer pour un SGB
+Ajouter à mes références
+Signaler une erreur sur cette notice
+Notices bibliographiques liées
+Voir les notices liées en tant que :
+sujet (204)
+Voir toutes les notices liées (204)
+Transférer pour un SGB
+Vous allez obtenir un fichier au format d'échange ISO2709 à importer dans votre catalogue de bibliothèque informatisé.
+Format bibliographique :
+Unimarc
+Intermarc
+Encodage des caractères :
+Unicode-UTF8
+:
+jeu de caractères pour tous les systèmes d'écriture
+ISO 5426
+:
+jeu de caractères latins
+Ajouter à mes références
+La sélection a bien été ajoutée.
+> Accéder à mes références
+Information
+Veuillez sélectionner au moins une notice dans la liste de résultats.
+Haut de page

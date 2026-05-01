@@ -1,0 +1,1018 @@
+http://cgm.cs.mcgill.ca/~godfried/teaching/pr-web.html
+Pattern Recognition on the Web
+"To understand is to perceive patterns"
+- Isaiah Berlin
+Go to
+Specific
+Links
+for COMP-644 (Pattern Recognition course)
+General
+Links:
+Pattern Recognition:
+Pattern
+Recognition Course on the Web
+(by Richard O. Duda)
+Introduction
+to Machine Learning
+(by Nils J. Nilsson)
+Image
+Processing Course
+Classification
+Society
+of North America
+The
+Pattern Recognition Files
+Pattern
+Recognition Journals
+Machine
+Learning Resources
+Morphing
+Bibliography of Mark Grundland
+Neural
+Network Information
+Neural
+Network
+FAQ's
+Applets
+for Neural Networks
+Face
+Recognition Home Page
+Handwriting
+Recognition
+Java
+Demos for Handwriting Recognition
+Multivariate
+Analysis
+Iris Data
+Software
+and Hardware for Pattern Recognition Research
+Typography
+Music Meter
+Recognition
+(PS file)
+Combinatorial
+Geometric
+Problems in Pattern Recognition (compressed PS file)
+Statistics:
+Elementary
+Statistics Course
+Statistics
+Glossary
+Statistics
+Java Applets
+More
+Statistics Java Applets
+Java
+Demos for Learning Statistics
+Virtual
+Laboratory
+in Probability & Satistics (with applets)
+Interactive
+Statistics on the Web
+Exploratory
+Data Analysis
+Statistics
+Glossary
+Introductory
+Statistics Course
+Bare
+Bones of
+Statistics
+Statistics
+On-line
+Statistics
+Resources
+Statistics
+Teaching Resources
+Demos
+for Learning Statistics
+Statistics
+Virtual Library
+Statistics
+Software
+Classification
+Society
+Random
+Number Generation Tutorial
+Luc
+Devroye's
+Random Number Generation Links
+Computer Vision and Graphics:
+Geometric
+Feature Extraction Methods
+Image
+Processing Learning Resources
+Computer
+Vision Bibliography
+Computer Vision Links
+Computer
+Vision Home Page
+Computer
+Vision On-Line
+Web
+Resources
+in Computer Vision
+Computer
+Vision Handbook
+Sussex
+Computer Vision Course
+Another
+on-line Computer Vision Course
+Computer
+Graphics
+Home Page
+Graphics
+Conference Papers Online
+Illusions
+Image
+Processing Algorithms
+Image
+Processing Fundamentals (Delft University Course)
+Image
+Manipulation and Storage
+Interactive
+Imaging
+Machines
+3D-Vision:
+3D
+Vision
+More
+3D Vision
+Making
+Stereoscopic
+Images
+Information Theory:
+Information
+Theory links
+Information
+Theory
+Home Page
+Lectures
+on Information Theory, Pattern Recognition and Neural Networks
+Introduction
+to Information Theory
+Entropy
+Computational Linguistics:
+Computational
+Linguistics Page
+Survey
+of Human Language Technology
+Specific
+Chapter Links:
+Introduction
+to Pattern
+Recognition via Character Recognition
+Smoothing,
+Approximation,
+Data-Compression and Fitting
+Differentiation,
+Sharpening,
+Enhancement, Caricatures and Shape Morphing
+Moment and
+Fourier
+Descriptors
+of Shape
+Distance, Medial
+Axis Transforms
+and Skeletons
+Shape Decomposition,
+Geometric and
+Topological Features
+Processing Line Drawings
+Detection of Structure
+in
+Noisy Pictures
+and Dot-Patterns
+Simple Classifiers and
+Neural
+Networks
+Bayesian Decision Theory
+Feature Selection:
+Independence of
+Measurements, Redundancy and Synergism
+Non-Parametric
+Learning
+Estimation of
+Densities,
+Parameters
+and Classifier Performance
+Nearest Neighbor Decision
+Rules
+Using Contextual
+Information
+in Pattern
+Recognition
+Cluster-Analysis and
+Unsupervised Learning
+Support Vector Classifiers
+Music Information Retrieval
+1.
+Introduction
+to Pattern Recognition via Character Recognition
+Notes
+on Methods of Proof
+Introduction
+to
+pattern
+recognition
+(PostScript)
+Digital images
+Image
+Processing Basic Operators
+Optical character recognition (brief
+introduction)
+Magnetic
+Ink Character Recognition Fonts
+Bank
+Check Recognition
+System with E-13B Font (PostScript - 70 pages)
+Handwritten
+address recognition demonstration
+Tessellation
+Resources
+Tessellation
+Tutorials
+Grids:
+Grids,
+connectivity
+and contour
+tracing
+(PostScript)
+Contour
+tracing by radial sweep
+Contour
+Representations
+Shapes
+of unit area in a square unit grid
+Contour
+Tracing
+Algorithms: Tutorial by Abeer Ghuneim
+Digital lines and circles:
+A
+tutorial on the midpoint algorithm
+Interactive
+Java applet of the midpoint algorithm
+M.I.T.
+reading
+machine
+for the blind
+What is
+hysteresis
+?
+Zacharia
+Nkgau's
+tutorial on hysteresis smoothing of monotonic polygons
+(with
+interactive
+Java applet)
+Artistic Image
+Processing:
+Mark
+Grundland's Fractals from Voronoi Diagrams
+Image Segmentation:
+Image
+segmentation tutorial
+2. Smoothing,
+Approximation,
+Data-Compression and Fitting
+Minkowski
+addition and subtraction (dilation and erosion)
+Interactive
+Java applet
+Regularization
+Logical smoothing
+Local averaging
+Median filtering:
+Median
+filtering introduction
+Median
+filtering and salt-and-pepper noise
+Adaptive
+weighted median filtering
+Gaussian
+smoothing
+More about
+Carl
+Friedrich Gauss
+Polygonal
+Approximation:
+Midpoint smoothing
+Tutorial
+and Interactive Java applet by Ziad Hafed and Diana Hernandez
+Ramer-Douglas-Peucker algorithm (Iterative
+End-Points
+Fit):
+Guirlyn
+Olivar's interactive Java applet
+David
+Douglas tutorial on the Ramer-Douglas-Peucker algorithm
+Speeding
+up the Ramer-Douglas-Peucker algorithm with computational geometry
+More
+about David
+Douglas
+Interactive
+Java applets by Steve Robbins
+Relative Convex Hull Smoothing:
+Steve
+Robbins' Tutorial on Relative Convex Hulls
+Relative
+Convex Hull applet
+Computing
+the Relative Convex Hull and other geodesic properties in a polygon
+(PostScript)
+Graph-theoretic methods:
+Shuichi's
+Applet for Iri-Imai algorithm
+Smoothing
+by Curvature Flow(Java applet)
+Smoothing basics
+(PostScript)
+Tutorial
+on polygonal approximation (Iri-Imai algorithm, Melkman-O'Rourke
+algorithm)
+Curve
+Approximation Java Applet
+Line Fitting:
+Least-Squares
+Linear Fit Java Calculator
+Data
+Fitting Between Data Ranges
+Smoothing with splines:
+Cubic
+Spline Interactive Java applet
+Function Approximation:
+Interactive
+Java applet
+3. Differentiation,
+Sharpening, Enhancement, Caricatures and Shape Morphing
+Differentiation and
+Edge
+Detection:
+Edge
+detection and the Sobel operator
+More
+on
+the Sobel oparator
+More
+edge detection
+Edge
+detection tutorial (Wolfram Research)
+Roberts
+cross operator
+More
+on the Roberts operator
+Enhancement and
+Lateral
+Inhibition:
+Sharpening,
+the
+Laplacian
+and lateral inhibition in neural networks
+(PostScript)
+Eye
+and retina
+Mach
+bands and lateral inhibition
+The
+retina and lateral inhibition
+The
+Lateral Inhibition Simulator
+(interactive Java applet)
+Another
+Lateral Inhibition Java demo
+Limulus-the
+horseshoe crab
+The Laplacian:
+The
+Laplacian in edge detection
+Laplacian
+edge detector applet
+Caricature Generation:
+Ian
+Garton's tutorial and interactive Java applet
+Fundamentals of Visual
+Perception:
+The Joy of
+Visual Perception
+Shape Morphing:
+Mark
+Grundland's morphing bibliography
+More
+morphing references
+4. Measurement of Shape
+Affine
+transformations
+Affine
+Geometry
+More
+on affine transformations
+Moment
+Invariants
+Moments in
+Pattern
+Recognition
+(PostScript)
+Moments of area & perimeter
+Moments for feature extraction
+Moments for pre-processing
+Moments as predictors of discrimination
+performance
+Adam
+Ramadan's tutorial on moments in pattern recognition
+Computing
+Higher
+Moments of Polygons
+(Post Script)
+Affine
+and Other Geometric Transformations
+Fourier Descriptors:
+Recosntruction
+of closed curves from Fourier descriptors (Java applet)
+Fourier
+synthesis
+(Java applet)
+Other Measures of
+Shape:
+A
+Mathematical
+Theory
+of Layout Aesthetics
+5. Distance, Medial Axis
+Transforms
+and Skeletons
+What is Distance?
+Manhattan Metric (Taxicab Geometry)
+Pascal
+Tesson's tutorial on taxicab geometry
+(with Java applet)
+Minkowski metrics
+More about
+Hermann
+Minkowski
+Distance between sets:
+Distance
+between strings
+The Maximum Distance
+The Minimum Distance
+The
+Hausdorff Distance
+Normand
+Gregoire
+& Mikael Bouillot's Tutorial on the Hausdorff distance and its
+applications
+(with
+interactive Java applet)
+The Grenander Distance
+Dynamic
+programming algorithm for edit-distance between strings
+Discrete
+Fourier Transforms made very easy!
+Skeletons
+(PostScript)
+Hilditch's algorithm
+Danielle
+Azar's tutorial
+Rosenfeld's algorithm
+Laleh
+Tajrobehkar's tutorial
+More about
+Azriel
+Rosenfeld
+Skeletonization
+software
+Medial Axis of
+Polygonal
+Sets
+(prairie-fire transformation)
+Morphological Shape Analysis via Medial Axis
+Medial Axis tutorial by Hang Fai Lau (with
+interactive Java
+applet)
+Martin
+Held's Fire Propagation Algorithm
+Distance
+transforms
+Skeleton clean-up via distance transforms
+Medial axes via distance transforms
+Medial
+axis transform
+Medial
+axis in
+3D with applications
+Medial
+axis software
+Medial Axis of Pont
+Sets
+(also known as
+Nearest Point Voronoi Diagrams
+)
+Voronoi
+diagram applet of points in the plane
+Voronoi
+diagram applet of points on the sphere
+Medial
+Axis in 3D and the Power Crust
+6. Shape Decomposition,
+Geometric and Topological Features
+Polygon Decomposition:
+Star-shaped
+decompositions
+(compressed PostScript: star.ps.gz)
+Convex hulls, concavities and enclosures:
+Interactive
+Java convex hull algorithms in 2D
+Clarkson's
+code for 2D convex hulls
+Geometric
+Feature Extraction Methods
+7. Processing Line Drawings
+Basics
+of Freeman
+Chain Coding
+(PostScript)
+More
+about
+Herbert Freeman
+Square, circular, and grid-intersect
+quantization
+Probability of obtaining diagonal elements
+Geometric
+Probability
+Bertrand's
+paradox.
+More
+on Bertrand's paradox
+(with Java applet simulations)
+More about
+Joseph
+Bertrand
+Difference encoding & chain correlation
+functions
+Minkowski metric quantization
+8. Detection of Structure
+in Noisy Pictures and Dot Patterns
+What
+is a line?
+Point-to-curve
+transformations (Hough transform)
+Point-Line duality
+Interactive
+Java Demo
+Hough Transforms:
+Hough
+Transform tutorial
+Improving
+the Hough Transform (paper by M. Cohen and G. Toussaint)
+Line
+and circle
+detection
+Hypothesis
+testing approach
+Maximum-entropy
+quantization
+Hough
+Transform home page
+(and software)
+Hough
+Transform publications
+More
+Hough Transform code
+Interactive
+histogram with Java applet
+Another
+nice tutorial on the Hough transform
+GraphTheory:
+Graphs
+Graph
+theory terminology
+Basic
+Graph Theory
+Proximity graphs:
+A
+Survey
+of Proximity Graphs
+Minimal spanning tree (MST) of a dot pattern
+MST
+interactive
+Java applet
+Delaunay
+Triangulations and Voronoi diagrams
+More about
+Boris
+Delaunay
+The shape of a set of
+points:
+The
+relative
+neighbourhood
+graph of a finite planar set
+Sphere-of-influence
+graphs and applet
+Alpha
+shapes
+François
+Bélair's
+Tutorial on Alpha Shapes
+(with interactive Java applet and a
+super-duper
+automated guided-tour demo)
+Introduction
+to alpha shapes
+Gallery
+of alpha shapes
+Code
+for computing alpha-shapes (and convex hulls)
+Beta skeletons:
+Xiaoming
+Zhong's Tutorial on Beta Skeletons
+(with interactive Java applet)
+Voronoi Diagram
+Based
+Methods:
+The Crust
+of  set of points
+9. Simple Classifiers and
+Neural
+Networks
+Simple Classifiers
+Template matching
+Minimum-distance classifiers
+Minkowski
+metric classifiers
+Inner products
+Linear discriminant functions
+Decision boundaries
+Mahalanobis
+Distance Classifiers
+Learning
+from Examples
+Neural Networks:
+A
+Brief Tour of the Brain
+Introduction
+to Neural Networks
+Another
+Introduction to Neural Networks
+Dr.
+Gurney's course on neural networks
+Real
+and artificial neurons
+Threshold
+logic units, perceptrons and simple learning rules
+A
+brief history of Neural Networks
+Neural
+Network
+Basics
+(FAQ's)
+Formal neurons, linear machines &
+perceptrons
+Separability:
+Linear separability
+Separating
+points with circles
+Pierre
+Lang
+'s Neural Network for Character Recognition
+(with
+interactive
+Java applet that recognizes the characters you draw on the screen!)
+10.
+Bayesian
+decision Theory
+Bayesian
+Decision Theory with Gaussian Distributions
+- A tutorial by Erin
+Mcleish
+Bayes
+Theory: Discrete Features
+Introductory
+Statistics Course
+Another
+Introduction to Probability and Statistics
+Bayes'
+Theorem
+More about
+Thomas
+Bayes
+A
+Bayesian Puzzle
+The
+three-door puzzle (Monty Hall problem)
+Basics
+of Statistical Pattern Recognition
+(by Richard O. Duda)
+More about
+Richard
+Duda
+Minimum risk classification
+Minimum error classification
+Discriminant functions (linear, quadratic,
+polynomial)
+Quadric
+surfaces
+Geometry
+formulas and facts
+Discriminant
+analysis code in MATLAB
+The
+bivariate Gaussian probability density function
+Multivariate
+statistics
+Lecture
+Notes on Statistical Pattern Recognition
+Occam's Razor:
+Jacob
+Eliosoff's Tutorial on Occam's Razor in Decision Rules (with JAVA
+applet)
+Occam's
+Razor
+Occam's
+Razor and Machine Learning
+Simplicity,
+Cross-Validation and Occam's Razor
+More
+about William of Occam
+11. Feature Selection:
+Independence of Measurements, Redundancy, and Synergism
+Independent
+and conditionally independent events
+Class-conditional
+and unconditional independence assumptions in pattern recognition
+(Tutorial
+by Simon-Pierre Desrosiers)
+Independence,
+uncorrelation
+and Gaussian distributions
+(PostScript notes by Julio Peixoto)
+Information
+theory:
+A
+primer
+on information
+theory
+(PostScipt)
+Basic
+properties of Shannon's entropy and mutual informatio
+n
+Relative
+entropy and mutual information
+From
+Euclid to entropy
+(PostScript)
+Shannon's equivocation and the Fano bound
+More about
+Claude
+Shannon
+The
+Claude
+Shannon
+Home Page
+Calculating
+Information and Complexity
+Feature Selection:
+Independence,
+Redundancy and Synergism: A Tutorial
+by Irina Kezele
+Feature
+Selection:
+Evaluation, Application, and Small Sample Performance
+(PostScipt)
+Toward
+Optimal Feature Selection
+(PostScipt)
+Dimensiobality
+Reduction: Francois Labelle's tutorial
+(with interactive Java
+applets)
+Simon
+Plain's tutorial on feature selection
+(with interactive Java
+applets)
+Feature evaluation criteria:
+Kullback-Liebler
+information
+The Divergence
+The Affinity
+The
+Mutual-Information
+criterion
+(PDF file)
+Discrimination
+information and Kolmogorov variational distance
+(PDF file)
+The Fisher Information
+More
+about Sir Ronald Fisher
+Pictures
+of Fisher
+Feature
+selection methods (Richard Duda's course notes)
+A
+survey of feature selection methods
+The
+best K
+independent
+measurements are not the K best
+(PDF file)
+Models of spatial dependence between features
+Space-filling
+curves (Hilbert and Peano)
+Sierpinski
+curves
+12. Non-parametric
+Learning
+General
+Learning Resources
+Perceptrons:
+Simple
+perceptrons and the exclusive OR problem
+Applet
+for Perceptron learning in the exclusive OR problem
+Non-parametric
+training of linear machines
+(Nilsson's book - Chapter 4)
+Error-correction procedures
+Rosenblatt's
+Perceptron Learning Algorithm
+(an interactive Java applet)
+The fundamental learning theorem
+Multi-layer networks
+Competitive Learning:
+Applet
+illustrating many competitive learning algorithms
+13. Estimation of
+Density
+Functions, Parameters and Classifier Performance
+Estimation of
+Parameters:
+Robust
+estimators of location
+(Tutorial by Greg Aloupis)
+Bias
+and variance of estimators
+Maximum
+likelihood estimation
+Density Estimation:
+Kernel
+density estimation applet
+Estimators
+and Bias (Wolfram Research)
+Dimensionality and sample size
+Estimation
+of the probability of misclassification
+Estimation
+of
+misclassification before 1974
+Resubstitution
+Holdout
+Data Shuffling
+Leave-One-Out
+Bootstrap
+Methods
+Ensembles
+of Classifiers
+Boosting
+Comparing
+the performance of several classifiers (the pitfalls)
+14. Nearest Neighbor
+Decision
+Rules
+Nearest Neighbor
+Decision
+Rules:
+The
+nearest neighbor rule: a tutorial
+The nearest neighbor rule with a reject option
+The
+k-nearest neighbor rule applet
+The Cover-Hart
+bounds
+and Jensen's
+inequality:
+Convexity
+and Jensen's inequality
+(proof by induction)
+A
+Visual Explanation of Jensen's Inequality
+Convexity
+and Jensen's Inequality
+A
+Simple Proof of the Jensen-Steffensen Inequality
+More about
+Johan
+Ludwig William Valdemar Jensen
+More about
+Thomas
+Cover
+More about
+Peter
+Hart
+Efficient search
+methods
+for nearest
+neighbors:
+The
+projection method for searching nearest neighbors (algorithm of
+Friedman,
+Baskett and Shustek)
+More
+about
+Jerome Friedman
+Nearest
+neighbor searching papers
+Approximate
+nearest neighbor searching
+Editing nearest
+neighbor
+rules to
+reduce storage:
+Reducing the
+size of training
+sets with proximity graphs
+(PostScript)
+Sergei
+Savchenko's
+tutorial on nearest neighbor condensing rules
+Chris
+Cocosco's tutorial on nearest neighbor editing rules for smoothing
+decision
+rules
+Nearest
+neighbor editing
+and condensing tools
+(PostScript)
+Nearest
+neighbor computation software
+Bibliography
+on Nearest Neighbor Methods
+15. Using Contextual
+Information
+in Pattern Recognition
+Using
+Context in Visual Perception
+Infinite
+Monkey Theorem
+Introduction
+to Markov Processes
+More about
+Andrei
+Markov
+Forward dynamic
+programming and
+the Viterbi algorithm:
+A
+tutorial on the Viterbi algorithm
+Viterbi
+algorithm demo
+for sentence recognition
+Combined bottom-up and top-down algorithms
+16. Unsupervised Learning
+&
+Cluster Analysis
+Unsupervised Learning:
+Decision-directed
+learning (the K-means algorithms)
+K-Means
+Interactive Java Applet by Laurent Bonnefille and Nicolas Didier.
+Graph-theoretic
+methods:
+Minimal spanning tree methods
+Tutorial
+and Java applet by Mike Soss and Chrislain Razafimahefa
+Hierarchical
+clustering:
+Pascal
+Poupart's
+tutorial with interactive Java applet
+Phylogenetic
+Trees
+(A Tutorial)
+Clustering
+software on the Web
+Cluster
+Analysis: What is it? (Fantastic tutorial!)
+Clustering
+Calculator
+17. Support Vector
+Classifiers
+Support
+Vector Classifiers: A First Look
+Tutorial
+on Support Vector Machines and Vapnik-Chervonenkis (VC) Dimension for
+Pattern
+Recognition (PostScript)
+Support
+Vector
+Applet and References
+18. Music Information
+Retrieval
+Measures
+of Rhythmic Similarity
+Measures
+of Melodic Similarity
+Features
+for Music Classification
+Phylogenetic
+Analysis Tools

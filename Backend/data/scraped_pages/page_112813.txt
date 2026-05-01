@@ -1,0 +1,176 @@
+https://validator.w3.org/check?uri=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FSpecial%3AFilepath%2FNOR_ANSI.svg&doctype=Inline
+[Valid]
+Markup Validation of https://upload.wikimedia.org/wikipedia/commons/6/6c/NOR_ANSI.svg - W3C Markup Validator
+Markup Validation Service
+Check the markup (HTML, XHTML, …) of Web documents
+Jump To:
+Notes and Potential Issues
+Congratulations · Icons
+This document was successfully checked as
+SVG + URL + HTML + MathML!
+Result:
+Passed,
+1 warning(s)
+Address
+:
+Encoding
+:
+utf-8
+(detect automatically)
+utf-8 (Unicode, worldwide)
+utf-16 (Unicode, worldwide)
+iso-8859-1 (Western Europe)
+iso-8859-2 (Central Europe)
+iso-8859-3 (Southern Europe)
+iso-8859-4 (North European)
+iso-8859-5 (Cyrillic)
+iso-8859-6-i (Arabic)
+iso-8859-7 (Greek)
+iso-8859-8 (Hebrew, visual)
+iso-8859-8-i (Hebrew, logical)
+iso-8859-9 (Turkish)
+iso-8859-10 (Latin 6)
+iso-8859-11 (Latin/Thai)
+iso-8859-13 (Latin 7, Baltic Rim)
+iso-8859-14 (Latin 8, Celtic)
+iso-8859-15 (Latin 9)
+iso-8859-16 (Latin 10)
+us-ascii (basic English)
+euc-jp (Japanese, Unix)
+shift_jis (Japanese, Win/Mac)
+iso-2022-jp (Japanese, email)
+euc-kr (Korean)
+gb2312 (Chinese, simplified)
+gb18030 (Chinese, simplified)
+big5 (Chinese, traditional)
+Big5-HKSCS (Chinese, Hong Kong)
+tis-620 (Thai)
+koi8-r (Russian)
+koi8-u (Ukrainian)
+iso-ir-111 (Cyrillic KOI-8)
+macintosh (MacRoman)
+windows-1250 (Central Europe)
+windows-1251 (Cyrillic)
+windows-1252 (Western Europe)
+windows-1253 (Greek)
+windows-1254 (Turkish)
+windows-1255 (Hebrew)
+windows-1256 (Arabic)
+windows-1257 (Baltic Rim)
+Doctype
+:
+SVG + URL + HTML + MathML
+(detect automatically)
+HTML5 (experimental)
+XHTML 1.0 Strict
+XHTML 1.0 Transitional
+XHTML 1.0 Frameset
+HTML 4.01 Strict
+HTML 4.01 Transitional
+HTML 4.01 Frameset
+HTML 4.01 + RDFa 1.1
+HTML 3.2
+HTML 2.0
+ISO/IEC 15445:2000 ("ISO HTML")
+XHTML 1.1
+XHTML + RDFa
+XHTML Basic 1.0
+XHTML Basic 1.1
+XHTML Mobile Profile 1.2
+XHTML-Print 1.0
+XHTML 1.1 plus MathML 2.0
+XHTML 1.1 plus MathML 2.0 plus SVG 1.1
+MathML 2.0
+SVG 1.0
+SVG 1.1
+SVG 1.1 Tiny
+SVG 1.1 Basic
+SMIL 1.0
+SMIL 2.0
+Root Element:
+svg
+Root Namespace:
+http://www.w3.org/2000/svg
+Options
+Show Source
+Show Outline
+List Messages Sequentially
+Group Error Messages by Type
+Validate error pages
+Verbose Output
+Clean up Markup with HTML-Tidy
+Help
+on the options is available.
+Notes and Potential Issues
+The following notes and warnings highlight missing or conflicting information which caused the validator to perform some guesswork prior to validation, or other things affecting the output below. If the guess or fallback is incorrect, it could make validation results entirely incoherent. It is
+highly recommended
+to check these potential issues, and, if necessary, fix them and re-validate the document.
+No Character encoding declared at document level
+No character encoding information was found within the document, either in an HTML
+meta
+element or an XML declaration. It is often recommended to declare the character encoding in the document itself, especially if there is a chance that the document will be read from or saved to disk, CD, etc.
+See
+this tutorial on character encoding
+for techniques and explanations.
+Congratulations
+The document located at
+<
+https://upload.wikimedia.org/wikipedia/commons/6/6c/NOR_ANSI.svg
+>
+was successfully checked as
+SVG + URL + HTML + MathML.
+This means that the resource in question identified itself as
+"SVG + URL + HTML + MathML" and that we successfully
+performed a formal validation of it.
+The parser implementations we used for this check are based on
+Compound XML
+and
+libxml2
+(XML).
+Linking to this result
+If you would like to create a link to
+this
+page (i.e., this
+validation result) to make it easier to revalidate this page in the
+future or to allow others to validate your page, the URI is
+<
+https://validator.w3.org/check?uri=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6c%2FNOR_ANSI.svg
+>
+(or you can just add the current page to your bookmarks or hotlist).
+Validating CSS Style Sheets
+If you use
+CSS
+in your document,
+you can
+check
+it
+using the W3C
+CSS Validation Service
+.
+↑ Top
+Home
+|
+About...
+|
+News
+|
+Docs
+|
+Help &
+FAQ
+|
+Feedback
+|
+Contribute
+|
+Copyright © 2024
+World Wide Web Consortium
+.
+W3C
+®
+liability
+,
+trademark
+and
+permissive license
+rules apply.

@@ -1,0 +1,99 @@
+https://id.loc.gov/authorities/sh85042293
+Electronic data processing--Distributed processing - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Electronic data processing--Distributed processing
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85042293
+http://id.loc.gov/authorities/sh85042293#concept
+Components
+Electronic data processing
+Distributed processing
+Variants
+Distributed computer systems in electronic data processing
+Distributed computing
+Distributed processing in electronic data processing
+Narrower Terms
+Autonomous distributed systems
+Choreographic programming (Computer science)
+Client/server computing
+Cloud computing
+Cyberinfrastructure
+DDLCN (Computer system)
+Distributed shared memory
+Edge computing
+Heterogeneous distributed computing systems
+JavaSpaces technology
+Local area networks (Computer networks)
+Medusa (Computer system)
+Mentat (Computer system)
+Metropolitan area networks (Computer networks)
+Mobile agent systems
+RMI (Computer architecture)
+Ubiquitous computing
+Wide area networks (Computer networks)
+Related Terms
+Computer networks
+Computer networks
+Exact Matching Concepts from Other Schemes
+Dezentrale Datenverarbeitung
+Closely Matching Concepts from Other Schemes
+distributed computing
+Label from public data source Wikidata
+Elaborazione distribuita
+Electronic data processing--Distributed processing
+Proceso distribuido (Informática)
+Traitement réparti
+Verteiltes System
+分散処理 (コンピュータ)
+Broader Concepts from Other Schemes
+Electronic data processing--Distributed processing--Computer programs
+Electronic data processing--Distributed processing--Equipment and supplies
+Electronic data processing--Distributed processing--Evaluation
+Electronic data processing--Distributed processing--Mathematical models
+Electronic data processing--Distributed processing--Reliability
+Electronic data processing--Distributed processing--Security measures
+Electronic data processing--Distributed processing--Simulation methods
+Sources
+found
+:
+UMI business vocab.
+(Distributed computing Use Distributed processing)
+LC Classification
+QA76.9.D5 -- Assigner: DLC
+Instance Of
+MADS/RDF ComplexSubject
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1986-02-11
+:
+new
+1994-08-19
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

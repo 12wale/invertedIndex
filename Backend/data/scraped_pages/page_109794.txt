@@ -1,0 +1,2 @@
+https://en.wikibooks.org/wiki/Sensory_Systems/Computer_Models/NeuralSimulation
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

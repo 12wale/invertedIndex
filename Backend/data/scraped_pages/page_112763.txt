@@ -1,0 +1,83 @@
+https://nationallibraryopac.nvli.in/cgi-bin/koha/opac-authoritiesdetail.pl?authid=286596&marc=1
+Entry Personal Name › National Library of India catalog
+Skip to main content
+National Library of India
+Lists
+Public lists
+mahajan1
+raja ram mohun roy
+Sarkar, Jadunath
+Judicial History and Legal System
+Sunil Gangopadhyay
+Rabindranath Tagore - Hindi
+Buddhism and Politics
+New Arrivals
+View all
+Your lists
+Log in to create your own lists
+Log in to your account
+Your cookies
+Search history
+Clear
+Library catalog
+Title
+Author
+Subject
+ISBN
+ISSN
+Series
+Call number
+Advanced search
+Authority search
+Recent comments
+Tag cloud
+Most popular
+Library
+Log in to your account
+×
+Login:
+Password:
+Forgot your password?
+Home
+Authority search
+Entry Personal Name
+Staff Login
+About Library
+Digital Database
+Who's Who
+Contact Us
+Collection List
+Choose Collection
+All Books
+Hindi Books
+Reference Books
+Serials
+E-Books
+Bound Volume
+Normal view
+MARC view
+Entry Personal Name
+Number of records used in: 1
+001  - CONTROL NUMBER
+control field:
+286596
+003  - CONTROL NUMBER IDENTIFIER
+control field:
+005  - DATE AND TIME OF LATEST TRANSACTION
+control field:
+20210601212424.0
+008  - FIXED-LENGTH DATA ELEMENTS
+fixed length control field:
+210601|| aca||aabn           | a|a     d
+040 ## - CATALOGING SOURCE
+Original cataloging agency:
+Transcribing agency:
+100 ## - HEADING--PERSONAL NAME
+Personal name:
+Brooks, Frederick P.
+Fuller form of name:
+(Frederick Phillips)
+670 ## - SOURCE DATA FOUND
+Source citation:
+Work cat.: (): Blaauw, Gerrit A. 286595, Computer architecture :, c1997
+Copyright ©2020 The National Library of India, Govt. of India ↔ Hosted by NVLI, MOC ↔ Technology and Design by National Library of India, Ministry of Culture, Govt. of India

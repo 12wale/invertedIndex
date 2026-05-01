@@ -1,0 +1,101 @@
+https://web.archive.org/web/20120403022945/http://www-03.ibm.com/ibm/history/ibm100/us/en/icons/ibm700series/transform
+IBM100 - The IBM 700 Series
+Skip to main content
+IBM100
+Icons of Progress
+United States
+[ Change ]
+Home
+Icons of Progress
+Celebration of Service
+Films
+Book
+Lectures and Colloquia
+THINK exhibit
+Forum
+Choose your Country and Language:
+Select
+Argentina (Spanish)
+Bolivia (Spanish)
+Chile (Spanish)
+Colombia (Spanish)
+Ecuador (Spanish)
+France (French)
+Italy (Italian)
+Japan (Japanese)
+Korea, Republic of (Korean)
+Mexico (Spanish)
+Peru (Spanish)
+Paraguay (Spanish)
+United Kingdom (English)
+United States (English)
+Uruguay (Spanish)
+Venezuela (Spanish)
+Global (English)
+Back to All Icons
+Previous: Smarter Water Management
+Next: Building an Equal Opportunity Workforce
+Previous
+Next
+The IBM 700 Series
+Computing Comes to Business
+Overview
+Transforming the World
+Cultural Impacts
+The Team
+In Their Words
+By the numbers
+20,480
+Electrostatic storage capacity for the IBM 701 was 20,480 digits.
+81,920
+Magnetic drum capacity for the 701 was 81,920 digits.
+8,000,000
+The 701 had a magnetic tape capacity of more than 8 million digits without changing tape.
+16,000
+The 701 could perform more than 16,000 addition and subtraction operations per second.
+2000
+The 701 could perform more than 2000 multiplication and division operations per second.
+12,500
+The 701 had a tape reading and writing speed of 12,500 digits per second.
+8000
+The 701 had a drum reading and writing speed of 8000 digits per second.
+180
+The 701 could print 180 letters or numbers per second.
+600
+The 701 had a punched card input of 600 digits per second.
+400
+The 701 had a punched card output of 400 digits per second.
+The Defense Calculator
+The IBM 701 was the first production computer developed by IBM. Referred to as the “Defense Calculator” prior to its announcement, the IBM 701 was designed primarily for scientific computing.
+The IBM 701 operator’s panel
+The 701 could be manually controlled from the operator's panel through various buttons, keys, switches and signal lights. Operators controlled the insertion of data into electrostatic storage or the various registers, and could then observe the contents which would display in neon lights.
+The IBM
+®
+701 was a landmark product for the company and the world. It was IBM’s first commercially available scientific computer, and its first large-scale electronic computer manufactured in quantity. Previously, the company’s large-scale systems were designed for use by specific companies or organizations, and manufactured individually.
+Developed and produced in record time—less than two years from “first pencil on paper” to installation—the IBM 701 was the first of the pioneering line of IBM 700 series computers that would revitalize the company and bring electronic computing to the world. IBM initially had ten confirmed orders for the IBM 701 in May 1952, and ended up manufacturing and installing a total of nineteen units from 1952 through 1955.
+Vacuum tubes
+The IBM 701 used electrostatic storage, consisting of 72 Williams tubes with a capacity of 1024 bits each. The total memory was 2048 words of 36 bits each.
+The components
+The IBM 701 Electronic Data Processing System included the IBM 701 electronic analytical control unit, IBM 706 electrostatic storage unit, IBM 711 punched card reader, IBM 716 printer, IBM 721 punched card recorder, IBM 726 magnetic tape reader/recorder, IBM 727 magnetic tape unit, IBM 731 magnetic drum reader/recorder, IBM 736 power frame #1, IBM 737 magnetic core storage unit, IBM 740 cathode ray tube output recorder, IBM 741 power frame #2, IBM 746 power distribution unit and IBM 753 magnetic tape control unit.
+IBM 700 series: scientific line
+IBM 704
+The IBM 704 was introduced in 1955 as the first machine in the IBM 700 series scientific line—it was designed specifically for engineering and scientific calculations. It was the first machine with magnetic core memory and the first to use the FORTRAN programming language. When an IBM 704 was installed in France in 1957, it was called “the most powerful electronic brain.”
+IBM 709
+The IBM 709 succeeded the IBM 704 in 1957. It had more magnetic core memory, added a variety of new instructions and used independent input/output (I/O) channels.
+IBM 7090
+In 1959, IBM introduced the IBM 7090. This machine was a transistorized version of the IBM 709, with computing speeds of up to five times faster than the 709.
+IBM 7094
+In 1962, the IBM 7094 was released. This machine could perform 500,000 logical decisions, 250,000 additions or subtractions, 100,000 multiplications or 62,500 divisions in one second—1.4 to 2.4 times faster than the IBM 7090.
+IBM 700 series: commercial line
+IBM 702
+Announced in 1953, the IBM 702 machine had less computational power than the IBM 701, so it was favored for commercial computing, rather than scientific calculations.
+IBM 705
+In 1954, IBM announced the IBM 705, which succeeded the IBM 702 as the next in the commercial line of 700 series systems. Unlike the IBM 702, which used CRT memory, the IBM 705 featured magnetic core memory.
+IBM 7080
+The IBM 7080 was introduced in 1961. This was a transistorized version of the IBM 705, and it was developed to be completely backward compatible with the IBM 705 machines.
+Cultural Impacts
+IBM Home
+About IBM
+Privacy
+Contact
+Terms of use

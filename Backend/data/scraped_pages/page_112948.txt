@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/Single_instruction_multiple_data
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

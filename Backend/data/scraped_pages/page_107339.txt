@@ -1,0 +1,95 @@
+https://id.loc.gov/authorities/sh85075520
+Learning - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Learning
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85075520
+http://id.loc.gov/authorities/sh85075520#concept
+Variants
+Learning process
+Broader Terms
+Comprehension
+Education
+Narrower Terms
+Active learning
+Adult learning
+Blended learning
+Cognitive apprenticeship
+Cognitive learning
+Experiential learning
+Learning contracts
+Mastery learning
+Meaningful learning
+Open learning
+Organizational learning
+Prior learning
+Reflective learning
+Social learning
+Transformative learning
+Visible learning
+Visual learning
+Closely Matching Concepts from Other Schemes
+Apprendimento
+Apprentissage
+learning
+Label from public data source Wikidata
+Learning
+Lernen
+Lernverhalten
+oppiminen
+Broader Concepts from Other Schemes
+Learning--Audio-visual aids
+Learning--Computer programs
+Learning--Computer simulation
+Learning--Computer-assisted instruction
+Learning--Data processing
+Learning--Econometric models
+Learning--Graphic methods
+Learning--Methodology
+Learning--Psychology
+Learning--Research
+Learning--Social aspects
+Learning--Study and teaching
+Learning--Study and teaching (Elementary)
+Learning--Study and teaching (Preschool)
+Learning--Technique
+LC Classification
+LB1060
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+2010-06-25
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

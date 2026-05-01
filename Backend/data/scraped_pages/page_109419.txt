@@ -1,0 +1,2 @@
+https://meta.wikimedia.org/wiki/Special:CentralAuth/AnAj
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

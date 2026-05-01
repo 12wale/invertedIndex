@@ -1,0 +1,137 @@
+http://web.archive.org/web/20250305232501/https://www.britannica.com/technology/Moores-law
+Ask the Chatbot
+Games & Quizzes
+History & Society
+Science & Tech
+Biographies
+Animals & Nature
+Geography & Travel
+Arts & Culture
+ProCon
+Money
+Videos
+Moore’s law
+Table of Contents
+Introduction
+References & Edit History
+Related Topics
+Images
+Quizzes
+Computers and Technology Quiz
+Related Questions
+Who are the most well-known computer scientists?
+Is computer science used in video games?
+How do I learn computer science?
+Read Next
+Navajo Code Talkers Infographic
+Unusual Counting Systems
+Influential Computer Programming Languages
+Is Zero an Even or an Odd Number?
+Discover
+Who Votes for the Academy Awards?
+10 Greatest Baseball Players of All Time
+Holi: Festival of Colors
+Which Waters Do You Pass Through When You “Sail the Seven Seas”?
+The Top COVID-19 Vaccine Myths Spreading Online
+12 Greek Gods and Goddesses
+9 of the World’s Deadliest Spiders
+Contents
+Science
+Mathematics
+Moore's law
+Moore's law. Gordon Moore observed that the number of transistors on a computer chip was doubling about every 18–24 months. As shown in the logarithmic graph of the number of transistors on Intel's processors at the time of their introduction, his “law” was being obeyed.
+(more)
+Moore’s law
+computer science
+Ask the Chatbot a Question
+More Actions
+Print
+Cite
+verified
+Cite
+While every effort has been made to follow citation style rules, there may be some discrepancies.
+Please refer to the appropriate style manual or other sources if you have any questions.
+Select Citation Style
+MLA
+APA
+Chicago Manual of Style
+Copy Citation
+Share
+Share
+Share to social media
+Facebook
+X
+URL
+https://www.britannica.com/technology/Moores-law
+Feedback
+External Websites
+Feedback
+Corrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).
+Feedback Type
+Select a type (Required)
+Factual Correction
+Spelling/Grammar Correction
+Link Correction
+Additional Information
+Other
+Your Feedback
+Submit Feedback
+Thank you for your feedback
+Our editors will review what you’ve submitted and determine whether to revise the article.
+External Websites
+BBC News - Moore's Law: Beyond the first law of computing
+ScholarWorks at UARK - Moore’s Law and Space Exploration: New Insights and Next Steps
+The Electrochemical Society - Moore’s Law: The Beginnings
+Center for Strategic and Internatonal Studies - Moore’s Law and Its Practical Implications
+Academia - Establishing Moore's Law
+KTH Royal Institute of Technology - Moore's law
+Nature - The chips are down for Moore’s law
+Computer History Museum - Moore's Law
+GlobalSecurity.org - Moore's Law
+International Journal of Computer Applications Technology and Research - Moore’s Law Effect on Transistors Evolution
+Business LibreTexts - Moore’s Law- Fast, Cheap Computing and What It Means for the Manager
+Ask the Chatbot a Question
+Written and fact-checked by
+The Editors of Encyclopaedia Britannica
+Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree. They write new content and verify and edit content received from contributors.
+The Editors of Encyclopaedia Britannica
+Article History
+Table of Contents
+Table of Contents
+Ask the Chatbot
+Key People:
+Gordon Moore
+(Show more)
+Related Topics:
+computer science
+(Show more)
+See all related content
+Moore’s law
+,  prediction made by American engineer
+Gordon Moore
+in 1965 that the number of
+transistors
+per
+silicon
+chip
+doubles every year.
+For a special issue of the journal
+Electronics
+, Moore was asked to predict developments over the next decade. Observing that the total number of components in these circuits had roughly doubled each year, he blithely
+extrapolated
+this annual doubling to the next decade, estimating that microcircuits of 1975 would contain an astounding 65,000 components per chip. In 1975, as the rate of growth began to slow, Moore revised his time frame to two years. His revised law was a bit pessimistic; over roughly 50 years from 1961, the number of transistors doubled approximately every 18 months. Subsequently, magazines regularly referred to Moore’s law as though it were inexorable—a technological law with the
+assurance
+of
+Newton’s laws of motion
+.
+What made this dramatic explosion in circuit complexity possible was the steadily shrinking size of transistors over the decades. Measured in millimetres in the late 1940s, the dimensions of a typical
+transistor
+in the early 2010s were more commonly expressed in tens of nanometres (a nanometre being one-billionth of a metre)—a reduction factor of over 100,000. Transistor features measuring less than a micron (a micrometre, or one-millionth of a metre) were attained during the 1980s, when
+dynamic
+random-access memory
+(DRAM) chips began offering megabyte storage capacities. At the dawn of the 21st century, these features approached 0.1 micron across, which allowed the manufacture of gigabyte memory chips and microprocessors that operate at gigahertz frequencies. Moore’s law continued into the second decade of the 21st century with the introduction of three-dimensional transistors that were tens of nanometres in size.
+Britannica Quiz
+Computers and Technology Quiz
+This article was most recently revised and updated by
+Erik Gregersen
+.

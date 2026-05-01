@@ -1,0 +1,493 @@
+https://web.archive.org/web/20150416025558/http://www.emc.com/emc-plus/rsa-labs/standards-initiatives/cryptographic-policies-countries.htm
+RSA Laboratories - 6.5.1 What are the cryptographic policies of some countries?
+Global Sales Contact List
+Contact
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+Skip Navigation
+My Account
+United States
+Cookie & Privacy Policy
+My Account
+Welcome,
+Log out
+View or Edit Profile
+Request a Quote
+SHARE
+Bookmark & Share
+Close
+Contact Sales
+866-438-3622
+Email Us
+Close
+Contact Sales
+1-781-515-5000
+Email Us
+RSA LABORATIORIES
+11 Cambridge Center
+Cambridge, MA 02142 - USA
+Close
+«
+RSA Industry Perspectives
+RSA Laboratories
+OVERVIEW
+STAFF & ASSOCIATES
+Dr. Alina Oprea
+Dr. Andrés Molina-Markham
+Kevin Bowers
+Full Publication List
+Dr. Zhou Li
+Dr. Nikos Triandopoulos
+Prof. Ronald L. Rivest
+John Brainard
+Todd S. Leetham
+RESEARCH AREAS
+Cloud Security
+Proofs Of Retrievability
+Remote Assessment of Fault Tolerance
+Hourglass
+High Availability and Integrity Layer
+HomeAlone
+Anti-Threat
+RFID Privacy and Security
+A Primer on RFID
+RFID, a Vision of the Future
+Securing RFID Tags From Eavesdropping
+Protecting Consumer Privacy
+FAQ on RFID and RFID privacy
+Technical Characteristics of RFID
+RSA Laboratories RFID Research In the News
+RSA Laboratories RFID Professional Services
+STANDARDS INITIATIVES
+Public-Key Cryptography Standards (PKCS)
+PKCS #1: RSA Cryptography Standard
+Section Index
+Foreword
+PKCS #3: Diffie-Hellman Key Agreement Standard
+PKCS #5: Password-Based Cryptography Standard
+Chapter 1 Introduction
+Chapter 2 Cryptography
+PKCS #6: Extended-Certificate Syntax Standard
+PKCS #7: Cryptographic Message Syntax Standard
+Chapter 3 Techniques in Cryptography
+Chapter 4 Applications of Cryptography
+PKCS #8: Private-Key Information Syntax Standard
+PKCS #9: Selected Attribute Types
+Chapter 5 Cryptography in the Real World
+Chapter 6 Laws Concerning Cryptography
+PKCS #10: Certification Request Syntax Standard
+PKCS #11: Cryptographic Token Interface Standard
+Chapter 7 Miscellaneous Topics
+Chapter 8 Further Reading
+PKCS #12: Personal Information Exchange Syntax Standard
+PKCS #13: Elliptic Curve Cryptography Standard
+Appendix A Mathematical concepts
+Appendix B Glossary
+PKCS #15: Cryptographic Token Information Format Standard
+PKCS Mailing Lists
+Appendix C References
+Workshops
+PKCS News Archives
+Guidelines for Contributions to the Public-Key Cryptography Standards (PKCS)
+One-Time Password Specifications (OTPS)
+CT-KIP: Cryptographic Token Key Initialization Protocol
+OTP-PKCS #11: PKCS #11 mechanisms for One-Time Password tokens
+OTP-CAPI: Microsoft CryptoAPI Profile for One-Time Password Tokens
+OTP-Kerberos: Using OTPs in Kerberos pre-authentication
+OTP-TLS: OTP Methods for TLS
+EAP-POTP: The Protected One-Time Password EAP method
+OTP-WSS-Token: Web Services Security One-Time Password Token Profile
+OTP-ValidationService
+Guidelines for Contributions to the One-Time Password Specifications (OTPS)
+OTPS Mailing List
+OTPS Workshops
+HISTORICAL
+Crypto FAQ
+RSA Algorithm
+Recent Results on OAEP Security
+RSAES-OAEP Dictionary
+Documents
+Cryptographic Challenges
+The RSA Factoring Challenge
+The RSA Laboratories Secret-Key Challenge
+DES Challenge III
+CryptoBytes Technical Newsletter
+About CryptoBytes
+Technical Notes and Reports
+Enhancing One-Time Passwords for Protection against Real-Time Phishing Attacks
+SHA1 Collisions can be Found in 2^63 Operations
+How These Discoveries Affect RSA Security's Products: Frequently Asked Questions
+Hash Function Update Due to Potential Weakness Found in SHA-1
+Recent Improvements in the Efficient Use of Merkle Trees: Additional Options for the Long Term
+TWIRL and RSA Key Size
+Raising the Standard for RSA Signatures: RSA-PSS
+RSA Laboratories Submits New AES Mode to NIST
+Has the RSA algorithm been compromised as a result of Bernstein's Paper?
+RSA Security Response to Weaknesses in Key Scheduling Algorithm of RC4
+Flaw in NTRU Signature Scheme (NSS)
+Countermeasures against Buffer Overflow Attacks
+Recommendations on Elliptic Curve Cryptosystems
+Overview of Elliptic Curve Cryptosystems.
+RSA Hardware Implementation, TR 801
+Bulletins
+6.5.1 What are the cryptographic policies of some countries?
+This section gives a very brief description of the cryptographic policies in twelve countries. We emphasize that the laws and regulations are continuously changing, and the information given here is not necessarily complete or accurate. For example, export regulations in several countries are likely to change in the near future in accordance with the new U.S. policy. Moreover, some countries might have different policies for tangible and intangible products; intangible products are products that can be downloaded from the Internet. Please consult with export agencies or legal firms with multi-national experience in order to comply with all applicable regulations.
+Australia
+The Australian government has been critized for its lack of coordination in establishing a policy concerning export, import, and domestic use of cryptographic products. Recent clarifications state that there are no restrictions on import and domestic use, but that export is controlled by the Department of Defense in accordance with the Wassenaar Arrangement.
+Brazil
+While there are no restrictions of any kind today, there are proposals for a new law requiring users to register their products. Brazil is not part of the Wassenaar Arrangement.
+Canada
+There are no restrictions on import and domestic use of encryption products in Canada today . The Canadian export policy is in accordance with the policies of countries such as United States, United Kingdom, and Australia in the sense that Canada's Communications Security Establishment (CSE) cooperates with the corresponding authorities in the mentioned countries.
+China
+China is one of the countries with the strongest restrictions on cryptography; a license is required for export, import, or domestic use of any cryptography product. There are several restrictions on export regulations, and China is not participating in the Wassenaar Arrangement.
+The European Union
+The European Union strongly supports the legal use of cryptography and is at the forefront of counteracting restrictions on cryptography as well as key escrow and recovery schemes. While this policy is heavily encouraged by Germany, there are a variety of more restrictive policies among the other member states.
+France
+France used to have strong restrictions on import and domestic use of encryption products, but the most substantial restrictions were abolished in early 1999. Export regulations are pursuant to the Wassenaar Arrangement and controlled by Service Central de la Sécurité des Systèmes d'Information (SCSSI).
+Germany
+There are no restrictions on the import or use of any encryption software or hardware. Furthermore, the restrictions on export regulations were removed in June 1999.
+Italy
+While unhindered use of cryptography is supported by the Italian authorities, there have been proposals for cryptography controls. There are no import restrictions, but export is controlled in accordance with the Wassenaar Arrangement by the Ministry of Foreign Trade.
+United Kingdom
+The policy of United Kingdom is similar to that of Italy, but with even more outspoken proposals for new domestic cryptography controls. Export is controlled by the Department of Trade and Industry.
+Israel
+Domestic use, export, and import of cryptographic products are tightly controlled in Israel. There have been proposals for slight relaxations of the regulations, but only for cryptographic products used for authentication purposes.
+Japan
+There are no restrictions on the import or use of encryption products. Export is controlled in accordance with the Wassenaar Arrangement by the Security Export Control Division of the Ministry of International Trade and Industry.
+Russia
+The Russian policy is similar to the policies of China and Israel with licenses required for import and domestic use of encryption products. Unlike those countries, however, Russia is a participant of the Wassenaar Arrangement. Export of cryptographic products from Russia generally requires a license.
+South Africa
+There are no restrictions on the domestic use of cryptography, but import of cryptographic products requires a valid permit from the Armaments Control Division. Export is controlled by the Department of Defense Armaments Development and Protection. South Africa does not participate in the Wassenaar Arrangement.
+In the table below, 75 countries have been divided into five categories according to their cryptographic policies as of 1999. Category 1 includes countries with a policy allowing for unrestricted use of cryptography, while category 5 consists of countries where cryptography is tightly controlled. The table and most other facts in this answer are collected from [
+EPIC99
+], which includes extensive lists of references. Countries with their names in
+italics
+are participants in the Wassenaar Arrangement (see Question
+6.5.3
+).
+1
+Canada
+, Chile, Croatia, Cyprus, Dominica, Estonia,
+Germany
+, Iceland, Indonesia,
+Ireland
+, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lithuania, Mexico, Morocco, Papua New Guinea, Philippines, Slovenia, Sri Lanka,
+Switzerland
+, Tanzania, Tonga, Uganda, United Arab Emirates.
+2
+Argentina
+, Armenia,
+Australia
+,
+Austria
+,
+Belgium
+, Brazil,
+Bulgaria
+,
+Czech Republic
+,
+Denmark
+,
+Finland
+,
+France
+,
+Greece
+,
+Hungary
+,
+Italy
+,
+Japan
+, Kenya,
+South Korea
+,
+Luxembourg
+,
+Netherlands
+,
+New Zeeland
+,
+Norway
+,
+Poland
+,
+Portugal
+,
+Romania
+, South Africa,
+Sweden
+, Taiwan,
+Turkey
+,
+Ukraine
+, Uruguay.
+3
+Hong Kong, Malaysia,
+Slovakia
+,
+Spain
+,
+United Kingdom
+,
+United States
+.
+4
+India, Israel, Saudi Arabia.
+5
+Belarus, China, Kazakhstan, Mongolia, Pakistan,
+Russia
+, Singapore, Tunisia, Venezuela, Vietnam.
+Top of the page
+Notes:
+EMC REDEFINES:
+CLOUD COMPUTING
+»
+BIG DATA
+»
+TRUSTED INFRASTRUCTURE
+»
+FLASH STORAGE
+»
+SOCIAL@EMC
+»
+EMC Pulse News Blog
+EMC Reflections Executive Blog
+All EMC Blogs
+EMC Community Network
+Facebook
+Twitter
+YouTube
+LinkedIn
+Flickr
+LEARNING
+»
+Training and Certification
+RSA Security Training
+EMC Academic Alliance
+EMC Proven Professional
+Partner Readiness
+Events
+Resource Library
+EMC Glossary
+POPULAR
+About EMC
+Investor Relations
+Careers @ EMC
+Newsroom
+Sustainability
+EMC TV
+EMC MOBILE
+EMC Store
+Product Security
+SHARE
+RSS
+CONTACT
+FEEDBACK
+SITE MAP
+PRIVACY POLICY
+LEGAL NOTICES
+EMC builds information infrastructures and virtual infrastructures to help people and businesses around the world unleash the power of their digital information. EMC offerings in backup and recovery, enterprise content management, unified storage, big data, enterprise storage, data federation, archiving, security, and deduplication help customers move to and build IT trust in their next generation of information management and enable them to offer IT-as-a-Service as part of their journey to cloud computing.
+We are an
+Equal Employment Opportunity
+employer that values the strength diversity brings to the workplace.  All qualified applicants, regardless of race, color, religion, gender, sexual orientation, marital status, gender identity or expression, national origin, genetics, age, disability status, protected veteran status, or any other characteristic protected by applicable law, are strongly encouraged to apply.
+© 2015 EMC Corporation. All rights reserved.
+Connect with EMC
+Chat with Sales
+Chat with Support
+Request a Quote
+Email Sales
+866-GET-EMC2
+866-438-3622
+Need help immediately? EMC Sales Specialists are standing by to answer your questions real time.
+Use Live Chat for fast, direct access to EMC Customer Service Professionals to resolve your support questions.
+Explore and compare EMC products in the EMC Store, and get a price quote from EMC or an EMC partner.
+We're here to help. Send us your sales inquiry and an EMC Sales Specialist will get back to you within one business day.
+Want to talk? Call us to speak with an EMC Sales Specialist live.
+Share & Follow
+Share
+Facebook
+Twitter
+Google+
+LinkedIn
+ECN
+More...
+Follow
+Follow EMC on our
+Social page »
+Categories
+Industries
+Platforms
+Applications
+All Products
+Storage
+Cloud
+Big Data
+Data Protection
+Security
+Content Management
+Infrastructure Management
+Communications, Media, and Entertainment Solutions
+Energy Solutions
+Healthcare and Life Sciences Solutions
+Public Sector Solutions
+Mainframe
+VSPEX
+Vblock
+VMware
+Microsoft
+Oracle
+SAP
+SHOP ONLINE
+Storage
+Cloud
+Security
+Data Protection
+All Products
+HOW TO BUY
+>
+CHAT WITH SALES
+>
+INTERNATIONAL SALES
+>
+866-GET-EMC2
+Services
+Global Services
+Training and Certification
+Customer Service
+More Information
+EMC Global Services
+Cloud Services: Accelerate Your IT Transformation
+Call Us
+866-438-3622
+Let's talk about your consulting and IT service needs.
+Online Support Home
+My Support
+Support by Product
+Downloads
+Support Community on ECN
+Service Center
+Live Chat
+Advanced »
+Learn about EMC Customer Service
+»
+Discover the industry's best customer service experience.
+Ask the Expert
+»
+Discuss specific issues with EMC experts.
+Follow us @EMCsupport
+»
+Find communities by:
+Category
+Product
+Interest
+Storage
+Backup and Recovery
+Cloud
+Big Data
+Security
+Content Management
+Infrastructure Management
+Archiving
+Education
+Platform Solutions
+Programs
+Partners
+A
+AppSync
+Application Xtender
+Atmos
+Avamar
+C
+Captiva
+Celerra
+Centera
+CLARiiON
+Cloud Tiering Appliance
+D
+Data Protection Advisor
+Disk Library
+DiskXtender
+Documentum
+E
+eRoom
+F
+Folio
+G
+Greenplum
+H
+Host Systems
+I
+Infrastructure Connectivity
+Isilon
+ISIS Document Imaging
+N
+NetWorker
+P
+PowerPath
+R
+RecoverPoint
+Replication
+RSA
+S
+Secure Remote
+Smarts
+SourceOne & EmailXtender
+Symmetrix
+U
+Unified Storage
+X
+XML Technologies
+XtremIO
+V
+ViPR
+VNX
+VPLEX
+VSPEX
+Connect
+Support
+Developer
+Partner
+Find EMC
+Partners
+EMC Business Partner Program
+Become an
+EMC Reseller
+Partner
+Community
+Partner Portal
+RSA Partners
+EMC+
+The best of EMC+ from breaking news and technology stories to in depth reporting all in one place.
+EMC TV
+Cutting-edge video productions investigating Data Science, IT Transformation & Security.
+Featured Content
+Leadership & Innovation
+RSA Industry Perspectives
+CIO Connect
+EMC TV

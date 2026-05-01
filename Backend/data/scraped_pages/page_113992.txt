@@ -1,0 +1,201 @@
+https://web.archive.org/web/20150326053131/http://www.theregister.co.uk/2009/11/24/ripa_jfl
+UK jails schizophrenic for refusal to decrypt files • The Register
+Skip to content
+Cash'n'Carrion
+Whitepapers
+The Channel
+The Platform
+Data Center
+Software
+Networks
+Security
+Business
+Hardware
+Science
+Bootnotes
+Video
+Forums
+Weekend Edition
+Alerts
+Newsletters
+Columnists
+Mobile
+Samsung forgets fingerprints, focuses its eye on YOURS
+NASA plans EARTH DEFENCE by giving the Moon a Moon
+Intel details more of its Xeon Phi HPC future
+Cisco patches IOS to stop automation exploitation
+Servers
+HPC
+Cloud
+Storage
+Data Networking
+Virtualisation
+BOFH
+Intel details more of its Xeon Phi HPC future
+Cisco patches IOS to stop automation exploitation
+Big barrier to 5G cracked by full-duplex chippery
+When will ROBOTS start chatting on WhatsApp? Don't hold your breath, says co-founder
+Operating Systems
+Applications
+Developer
+Verity Stob
+And the prize for LEAST SECURE BROWSER goes to ... Chrome!
+When will ROBOTS start chatting on WhatsApp? Don't hold your breath, says co-founder
+Facebook hopes devs will 'Like' how mobile SDKs, Graph API have scrubbed up
+Facebook welcomes THINGS to its network with Parse IoT push
+Mobile
+Broadband
+Big barrier to 5G cracked by full-duplex chippery
+Tennessee sues FCC: Giving cities free rein to provide their own broadband is 'unlawful'
+BT STORMS back to mobe biz with cheap SIM-only swoop
+EU digital veep: If you like America's radical idea of net neutrality, you're in luck, Europe
+Samsung forgets fingerprints, focuses its eye on YOURS
+Cisco patches IOS to stop automation exploitation
+And the prize for LEAST SECURE BROWSER goes to ... Chrome!
+PATRIOT Act axed, NSA spying halted ... wake up, Neo, it's just a dream in the US House of Reps
+Financial News
+Small Biz
+CIO
+Media
+Law
+Government
+Jobs
+Wall Street tips fedora to Red Hat: Sales up, profit flat, everybody dance
+Google-gate: 'Toothless' watchdog FTC nibbles furiously on journalists
+Tennessee sues FCC: Giving cities free rein to provide their own broadband is 'unlawful'
+EXPOSED: Google, Obama caught doing it once a week
+Laptops and Tablets
+Phones
+Games
+Samsung forgets fingerprints, focuses its eye on YOURS
+Bloodborne
+: An immersively thick cut above its gaming rivals
+Ford: Our latest car gizmo will CHOKE OFF your FUEL if you're speeding
+ROBOT INVASION has already STARTED in HIPSTERLAND
+SPB
+Geek's Guide
+NASA plans EARTH DEFENCE by giving the Moon a Moon
+Marathon race ace FOUND ON MARS – NASA boffins overjoyed
+SCARESTEROID of the week to miss Earth on Friday
+Amazon fires rocket up FAA for dithering on drone approval
+Blockhead fugitive Snapchats himself into police custody
+Drug drone not high enough: Brit lags' copter snared on prison wire
+Layla
+enjoys a Sanskrit makeover: Clapton set to become one of several Gods
+Woman caught on CCTV performing drunken BJ blew right to privacy
+Business
+/
+Law
+Related topics
+Encryption
+,
+Security
+UK jails schizophrenic for refusal to decrypt files
+Terror squad arrest over model rocket
+235
+24 Nov 2009 at 11:36,
+Christopher Williams
+Christopher Williams
+Get email alert when this author posts
+Common Topics
+Exclusive
+The first person jailed under draconian UK police powers that Ministers said were vital to battle terrorism and serious crime has been identified by
+The Register
+as a schizophrenic science hobbyist with no previous criminal record.
+His crime was a persistent refusal to give counter-terrorism police the keys to decrypt his computer files.
+The 33-year-old man, originally from London, is currently held at a secure mental health unit after being sectioned while serving his sentence at Winchester Prison.
+The Eurostar terminal at St Pancras
+In June the man, JFL, who spoke on condition we do not publish his full name, was sentenced to nine months imprisonment under Part III of the Regulation of Investigatory Powers Act (RIPA). The powers came into force at the beginning of October 2007.
+JFL told
+The Register
+he had scrambled the data on several devices as part of security measures for his business, a small software company.
+He was arrested on 15 September 2008 by officers from the Metropolitan Police's elite Counter-Terrorism Command (CTC), when entering the UK from France. Sniffer dogs at Gare du Nord in Paris detected his
+Estes model rocket
+, which was still in its packaging and did not have an engine.
+On arrival at St Pancras, JFL was detained under the Terrorism Act and taken to Paddington Green police station, a highly secure facility where UK police hold their most dangerous suspects.
+He was returning to the UK for an appointment with customs officials, to surrender after a missed bail appearance. This separate customs investigation - since dropped without charges - surrounded a failed attempt to enter Canada, and JFL missed bail following a move to the Netherlands. This contact with British authorities was apparently part of CTC's decision to arrest JFL.
+While interviewing him, CTC, the unit that in 2006 replaced Special Branch as the UK's national counter-terror police, also seized more luggage. JFL had sent packages separately via Fedex to the Camden Lock Holiday Inn, where he had booked a room.
+Throughout several hours of questioning, JFL maintained silence. With a deep-seated wariness of authorities, he did not trust his interviewers. He also claims a belief in the right to silence - a belief which would later allow him to be prosecuted under RIPA Part III.
+A full forensic examination found nine nanograms of the high explosive RDX on his left hand, but JFL was given police bail. His passport was seized, however.
+JFL says he does not know how the RDX, which has has military and civil applications, came to be on his hand. A result of five nanograms or less is routinely discounted by forensics and no charges were ever brought over his result of nine nanograms.
+He returned to Paddington Green station as appointed on 2 December, and was re-arrested for carrying a pocket knife. During the interview CTC officers told JFL they wanted to examine the encrypted contents of the several hard drives and USB thumb drives they had seized from his Fedex packages.
+Sponsored:
+Today’s most dangerous security threats
+Page:
+1
+2
+3
+4
+Next →
+Tips and corrections
+235
+Comments
+More from The Register
+A Bombe Called Christopher, or A Very Poor Imitation
+Stob
+Verity publishes the real script of Turing biopic
+The Imitation Game
+57 Comments
+CIOs should fear the IP police ... have your get-out-of-jail files ready
+Opinion
+Let's hope nobody wins this, it's disaster either way
+71 Comments
+Councils 'fessed up to just 55 of 1,035 data loss shockers
+Watchdog kept in the dark by town halls, wants new powers
+6 Comments
+Olympic builders hit with biometrics - local residents next?
+If your face don't fit, you're for the high jump
+34 Comments
+Florida man faces trial for feeding homeless
+Defies Orlando ban on nosh for dossers
+57 Comments
+MPs launch probe of massive net snooping project
+Unrealistic, disproportionate and misleading, experts say
+23 Comments
+Whitepapers
+Today’s most dangerous security threats
+This paper describes the impact of data centre threats and it reveals the latest methods, tools and techniques used by attackers to exploit data centre resources.
+Cyber Risk Report 2015
+A broad view of the 2014 threat landscape, ranging from industry-wide data down to a focused look at different technologies, including open source, mobile, and the IoT.
+Accelerate backup operations with actionable insights
+When your backup and recovery is based on operational analytics, you can create a more adaptive core IT function that is just as elastic as your datacenter.
+Worldwide hyperconverged systems 2014 vendor assessment
+Hyperconverged systems are an emerging breed of solutions that natively collapse core storage, compute, and storage networking functions into a single software solution or appliance.
+Most read
+Page File
+Becoming Steve Jobs
+biography: ‘Much of it was chutzpah and self delusion’
+BT Home Hub SIP backdoor blunder blamed for VoIP fraud
+Ford: Our latest car gizmo will CHOKE OFF your FUEL if you're speeding
+Make up your mind: Microsoft puts a bullet in Internet Explorer after all
+Greedy web borg Facebook to SLURP news websites' golden nuggets
+Spotlight
+UK Supreme Court waves through indiscriminate police surveillance
+Switch it off and on again: How peers failed to sneak Snoopers' Charter into terror bill
+OnePlus vs Micromax: Dream of Google-less Android now further away
+Freedom of Info at 10: Tony Blair's WORST NIGHTMARE
+Becoming Steve Jobs
+biography: ‘Much of it was chutzpah and self delusion’
+Distribution of cream among EMC executive fat cats revealed
+Millions of voters are missing: It’s another #GovtDigiShambles
+Speaking in Tech: Tinder Plus: 4 times pricier... if you're an OVER-28 wrinkly
+Mummy, what's the point of Evgeny Morozov's tedious columns?
+Sponsored links
+Sign up to The Register to receive newsletters and alerts
+Follow us
+More content
+Newsletters
+Top 20 stories
+Week’s headlines
+Archive
+eBooks
+Webcasts
+About us
+Privacy
+Company info
+Advertise with us
+Syndication
+Send us news tips
+The Register
+Biting the hand that feeds IT © 1998–2015
+Independent news, views, opinions and reviews on the latest in the IT industry. Offices in London, Edinburgh, San Francisco and Sydney.

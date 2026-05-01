@@ -1,0 +1,2 @@
+https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B5%D0%B6%D1%96_%D0%9F%D0%B5%D1%82%D1%80%D1%96
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

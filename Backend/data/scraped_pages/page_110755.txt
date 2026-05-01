@@ -1,0 +1,303 @@
+https://web.archive.org/web/20200308074554/https://dl.acm.org/doi/10.1145/1859799.1859804
+Designing the emotional content of a robotic speech signal | Proceedings of the 5th Audio Mostly Conference: A Conference on Interaction with Sound
+research-article
+Designing the emotional content of a robotic speech signal
+Share on
+Authors:
+Sandra Pauletto
+The University of York, Heslington, York
+The University of York, Heslington, York
+View Profile
+,
+Tristan Bowles
+The University of York, Heslington, York
+The University of York, Heslington, York
+View Profile
+Authors Info & Affiliations
+Publication:
+AM '10: Proceedings of the 5th Audio Mostly Conference: A Conference on Interaction with Sound
+September 2010
+Article No.: 5
+Pages   1–8
+https://doi.org/10.1145/1859799.1859804
+0
+citation
+137
+Downloads
+Metrics
+Total Citations
+0
+Total Downloads
+137
+Last 12 Months
+4
+Last 6 weeks
+0
+Get Citation Alerts
+New Citation Alert added!
+This alert has been successfully added and will be sent to:
+You will be notified whenever a record that you have chosen has been cited.
+To manage your alert preferences, click on the button below.
+Manage my Alerts
+New Citation Alert!
+Please
+log in to your account
+Save to Binder
+Save to Binder
+Create a New Binder
+Name
+Cancel
+Create
+Export Citation
+Publisher Site
+Get Access
+AM '10: Proceedings of the 5th Audio Mostly Conference: A Conference on Interaction with Sound
+Designing the emotional content of a robotic speech signal
+Pages   1–8
+Previous
+Chapter
+Next
+Chapter
+ABSTRACT
+This project examines how the emotional content of a synthesised and robotic-sounding speech signal can be modified by manipulating high-level acoustic parameters using commonly available sound design digital tools. Stimuli were created on the basis of trends described by the literature and verified via our own analysis of emotional speech produced by actors. A listening test was run to verify whether the emotions expressed by the stimuli were discriminated by the listeners. Neutral and sad sentences were successfully identified. Happy sentences were identified with a lower degree of success, while angry sentences were, for the majority of cases, confused with happy. From the analysis of the test results and the stimuli we formulated hypotheses on why the identification of certain emotions was not successful and how this result could be improved in further work.
+References
+}}Bowles, T. and Pauletto, S. 2010
+Emotions in the Voice: Humanising a Robotic Voice
+, Proceedings of the 7th Sound and Music Computing Conference, Barcelona, Spain.
+Google Scholar
+}}Pinker, S. 1995.
+The Language Instinct
+St Ives: Penguin Books pp. 158--191.
+Google Scholar
+}}Scherer, K. R. 1995. Expression of emotion in voice and music,
+Journal of Voice
+9(3): 235--248.
+Google Scholar
+Cross Ref
+}}Davitz, J. R. 1964.
+Personality, perceptual, and cognitive correlates of emotional sensitivity
+. In J. R. Davitz (Ed.), The communication of emotional meaning (pp. 57--68). New York: McGraw-Hill.
+Google Scholar
+}}Scherer, K. 1979
+Personality markers in speech
+, in K. Scherer, and H. Giles, (eds.)
+Social markers in speech
+, London: Cambridge University Press, pp. 147--210.
+Google Scholar
+}}Murray, I. R. and Arnott, J. L. 1993. Toward the simulation of emotion in synthetic speech: a review of the literature on human vocal emotion,
+Journal of the Acoustical Society of America
+93 (2), 1097--1108.
+Google Scholar
+Cross Ref
+}}Schröder, M. 2001.
+Emotional speech synthesis: a review
+. In: Proceedings of Eurospeech 2001, Aalborg, Denmark.
+Google Scholar
+}}Juslin, P. N. and Laukka, P. 2003. Communication of Emotions in Vocal Expression and Music Performance: Different Channels, Same Code?,
+Psychological Bulletin
+, 2003, Vol. 129, No. 5, 770--814
+Google Scholar
+}}Scherer, K. R. 2003. Vocal communication of emotion: A review of research paradigms,
+Speech Communication
+, 40: 227--256.
+Google Scholar
+Digital Library
+}}Bänzinger, T. and Scherer, K. 2005. The role of intonation in emotional expressions,
+Speech Communication
+46: 252--267.
+Google Scholar
+Cross Ref
+}}Ekman, P. 1999.
+Basic Emotions
+, in T. Dalgleish, and M. Power,
+Handbook of Cognition and Emotion
+, Chichester: John Wiley &amp; Sons. p. 45--60.
+Google Scholar
+}}Fónagy, I. 1981.
+Emotions, voice and music
+, in: J. Sundberg (Ed.), Research Aspects On Singing: Proceedings From A Seminar Organised By The Committee For The Acoustics Of Music, vol. 33. Royal Swedish Academy of Music, pp. 51--79.
+Google Scholar
+}}Murray, I. R. and Arnott, J. L. 2008. Applying an analysis of acted vocal emotions to improve the simulation of synthetic speech,
+Computer Speech and Language
+22, 107--129.
+Google Scholar
+Digital Library
+}}Murray, I. R. and Arnott, J. L. 1995. Implementation and testing of a system for producing emotion-by-rule in synthetic speech,
+Speech Communication
+16: 369--390.
+Google Scholar
+Digital Library
+}}Logic Pro Studio software. Available at &lt;http://www.apple.com/logicstudio/> {Last accessed 6 June 2010}
+Google Scholar
+}}Skatta software. Available at &lt;http://sourceforge.net/projects/skatta/> {Last accessed 6 June 2010}
+Google Scholar
+}}SPSS software. Available at &lt;http://www.spss.com/uk/> {Last accessed 6 June 2010}
+Google Scholar
+}}Wavesurfer software. Available at &lt;http://www.speech.kth.se/wavesurfer/> {Last accessed 6 June 2010}
+Google Scholar
+Index Terms
+(auto-classified)
+Designing the emotional content of a robotic speech signal
+Applied computing
+Arts and humanities
+Sound and music computing
+Hardware
+Communication hardware, interfaces and storage
+Signal processing systems
+Robustness
+Hardware reliability
+Signal integrity and noise analysis
+Comments
+Login options
+Check if you have access through your login credentials or your institution to get full access on this article.
+Sign in
+Full Access
+Get this Publication
+Information
+Contributors
+Published in
+AM '10: Proceedings of the 5th Audio Mostly Conference: A Conference on Interaction with Sound
+September 2010
+156  pages
+ISBN:
+9781450300469
+DOI:
+10.1145/1859799
+Conference Chair:
+Katarina Delsing
+The Interactive Institute
+,
+Program Chair:
+Mats Liljedahl
+The Interactive Institute
+Copyright © 2010 ACM
+Sponsors
+In-Cooperation
+Publisher
+Association for Computing Machinery
+New York, NY, United States
+Publication History
+Published: 15 September 2010
+Permissions
+Request permissions about this article.
+Request Permissions
+Author Tags
+voice
+emotion
+design of vocal expression
+robotic voice
+Qualifiers
+research-article
+Conference
+Funding Sources
+Contributor Metrics
+Expand All
+Sandra  Pauletto
+University of York
+Publication Years
+2004 - 2014
+Publication counts
+11
+Available for Download
+7
+Citation count
+50
+Downloads (cumulative)
+2,670
+Downloads (6 weeks)
+30
+Downloads (12 months)
+127
+Average Citation per Article
+4.545
+Average Downloads per Article
+381.429
+View Full Profile
+Tristan  Bowles
+University of York
+Publication Years
+2010 - 2010
+Publication counts
+1
+Available for Download
+1
+Citation count
+0
+Downloads (cumulative)
+137
+Downloads (6 weeks)
+0
+Downloads (12 months)
+4
+Average Citation per Article
+0
+Average Downloads per Article
+137
+View Full Profile
+Authors:
+Sandra Pauletto
+The University of York, Heslington, York
+The University of York, Heslington, York
+View Profile
+,
+Tristan Bowles
+The University of York, Heslington, York
+The University of York, Heslington, York
+View Profile
+Authors Info & Affiliations
+Other Metrics
+View Article Metrics
+Bibliometrics
+Citations
+0
+Article Metrics
+0
+Total Citations
+View Citations
+137
+Total Downloads
+Downloads (Last 12 months)
+4
+Downloads (Last 6 weeks)
+0
+Other Metrics
+View Author Metrics
+Cited By
+This publication has not been cited yet
+PDF Format
+View or Download as a PDF file.
+PDF
+eReader
+View online with eReader.
+eReader
+Digital Edition
+View this article in digital edition.
+View Digital Edition
+Figures
+Other
+Share this Publication link
+https://dl.acm.org/doi/10.1145/1859799.1859804
+Copy Link
+Share on Social Media
+Share on
+0
+References
+Zoom out
+Close Figure Viewer
+Browse All
+Return
+Previous Figure
+Next
+Caption
+View Table of Contents
+Export Citation
+Select Citation format
+BibTeX
+EndNote
+ACM Ref
+Download citation
+Copy citation
+About Cookies On This Site
+We use cookies to ensure that we give you the best experience on our website.
+Learn more
+Got it!

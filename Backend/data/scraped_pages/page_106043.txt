@@ -1,0 +1,60 @@
+https://web.archive.org/web/20170627111834/http://dl.acm.org/citation.cfm?id=681473
+Laws of Software Evolution Revisited
+SIGN IN
+SIGN UP
+Laws of Software Evolution Revisited
+Author:
+M. M. Lehman
+Published in:
+· Proceeding
+EWSPT '96 Proceedings of the 5th European Workshop on Software Process Technology
+Pages  108-124
+October 09 - 11, 1996
+Springer-Verlag
+London
+, UK
+©1996
+table of contents
+ISBN:3-540-61771-X
+1996 Article
+Bibliometrics
+· Citation Count: 91
+· Downloads (cumulative): n/a
+· Downloads (12 Months): n/a
+· Downloads (6 Weeks): n/a
+Recent authors with related interests
+Concepts in this article
+powered by
+Concepts in
+Laws of Software Evolution Revisited
+Lehman's laws of software evolution
+In Software engineering, the Laws of Software Evolution refer to a series of laws that Lehman and Belady formulated starting in 1974 with respect to Software evolution. The laws describe a balance between forces driving new developments on one hand, and forces that slow down progress on the other hand.
+more from Wikipedia
+Software evolution
+Software evolution is the term used in software engineering to refer to the process of developing software initially, then repeatedly updating it for various reasons.
+more from Wikipedia
+Tools and Resources
+Save to Binder
+Export Formats:
+BibTeX
+EndNote
+ACM Ref
+Share:
+|
+Contact Us
+|
+Switch to
+single page view
+(no tabs)
+Powered by
+The ACM Digital Library is published by the Association for Computing Machinery. Copyright © 2017 ACM, Inc.
+Terms of Usage
+Privacy Policy
+Code of Ethics
+Contact Us
+Did you know the ACM DL App is now available?
+Did you know your Organization can subscribe to the ACM Digital Library?
+The ACM Guide to Computing Literature
+All Tags
+Export Formats
+Save to Binder

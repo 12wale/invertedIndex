@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_des_syst%C3%A8mes
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

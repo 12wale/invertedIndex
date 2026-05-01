@@ -1,0 +1,2 @@
+https://ja.wikipedia.org/wiki/%E5%AD%A6%E7%BF%92
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,2 @@
+https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Le_Bistro/23_f%C3%A9vrier_2017
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

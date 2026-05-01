@@ -1,0 +1,2 @@
+https://en.wikipedia.org/wiki/WRSC_(World_Robotic_Sailing_Championship)
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

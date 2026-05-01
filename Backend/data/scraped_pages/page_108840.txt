@@ -1,0 +1,488 @@
+https://web.archive.org/web/20080922151136/http://www.instrumentationews.com:80/daily_news/actuator_devices
+Actuator devices | Instrumentation and Control News
+Instrumentation and Control News
+Instrumentation,  Measurements & Automatic Control:  Daily News and Press Releases
+Glossary
+|
+Contact us
+|
+Contribute
+Home
+Actuator devices
+Electric Drives
+Electric Drives
+Motors
+Pumps
+Relays
+Switch
+Ultrasonic Transducers
+Valves
+Three speed dryer blower
+Submitted by
+nestorb
+on Thu, 2007-06-07 17:35.
+The Three Speed Dryer Blower is now available from Cleaners Supermarket
+Posted in
+Motors
+|
+Actuator devices
+|
+read more
+»
+D&M Europe Launches Dedicated Division for CI Market at CEDIA Expo (Stand J6, CEDIA UK Expo 2007)
+Submitted by
+nestorb
+on Tue, 2007-06-05 13:47.
+DMi offers a comprehensive portfolio of products from DENON, DENON professional, Marantz and Marantz professional ranges, alongside Escient digital music servers, Opus multi-room systems, and Boston Acoustics' wall, ceiling and outdoor speakers.
+Posted in
+Sensors
+|
+Acoustic Sensors
+|
+Data Communications
+|
+Instruments
+|
+Actuator devices
+|
+read more
+»
+IEEE approves 2 transducer standards, starts work on integrating sensor networks
+Submitted by
+nestorb
+on Sat, 2007-05-12 23:37.
+IEEE approved two smart transducer standards for common interfaces among sensors, actuators, instruments and networks. The standards allow for interoperable and interchangeable transducers
+Posted in
+Sensors
+|
+Smart Sensors
+|
+Actuator devices
+|
+read more
+»
+CeoTronics to deliver noise protection helmets and CT-DECT digital radio systems to German Air Force
+Submitted by
+nestorb
+on Tue, 2007-04-10 12:18.
+CeoTronics to deliver noise protection helmets and CT-DECT digital radio systems to German Air Force worth approximately EUR5.5 million // largest single order and biggest order backlog in Group's history
+Posted in
+Sensors
+|
+Acoustic Sensors
+|
+Devices
+|
+Actuator devices
+|
+read more
+»
+Platform to develop three-phase motor control apps
+Submitted by
+nestorb
+on Wed, 2007-04-04 22:13.
+A development platform for automotive and industrial motor-control applications built around a 32bit microcontroller is designed to simplify development of three-phase motor-control systems.
+Posted in
+Controllers
+|
+Embedded
+|
+Motors
+|
+Software
+|
+Actuator devices
+|
+read more
+»
+DSP based servodrives for precision motion control
+Submitted by
+nestorb
+on Mon, 2007-04-02 17:50.
+The ArtDrive-S XVy-Evolution series high performance DSP based servodrives for precision motion control applications have been launched by Gefran.
+Posted in
+4-20mA
+|
+Controllers
+|
+Digital signal processing
+|
+Electric Drives
+|
+Motors
+|
+PLCs
+|
+Actuator devices
+|
+read more
+»
+Avago Advances Gate Drive Optocoupler Portfolio
+Submitted by
+nestorb
+on Sun, 2007-04-01 18:43.
+Avago’s integrated ACPL-332J and -331J intelligent gate drivers improve precision motor inverters by featuring Active Miller Clamp, integrated Vce desaturation detection, under voltage lockout protection, built-in IGBT shut down, and isolated open collector fault feedback. Active Miller clamping eliminates the need for a negative gate drive, saving negative power supply and PCB space.
+Posted in
+Controllers
+|
+Devices
+|
+Motors
+|
+Optocouplers
+|
+Actuator devices
+|
+read more
+»
+Epson Develops a Next-Generation Inkjet Print Head
+Submitted by
+nestorb
+on Tue, 2007-03-27 19:04.
+Epson Develops a Next-Generation Inkjet Print Head Using an Original Thin-Film Piezo Element That Has the World’s Highest Degree of Distortion
+Posted in
+Microelectromechanical (MEMS)
+|
+Actuator devices
+|
+read more
+»
+Sample Filter System by LFE - Ultrasonic cleaning guarantees excellent sample filtration
+Submitted by
+nestorb
+on Sat, 2007-03-24 14:28.
+The ultrasound generator creates cavitation in the water sample which serves as the coupling medium. The implosions of a tremendous number of micro cavitation bubbles results in the familiar excellent cleaning effect. The particles loosened from the filter element are carried away by the main sample stream.
+Posted in
+Laboratory Equipment
+|
+Measurement
+|
+Ultrasonic Transducers
+|
+Actuator devices
+|
+read more
+»
+Nakanishi introduces E3000 Brushless Motor and Spindle
+Submitted by
+nestorb
+on Fri, 2007-03-23 23:08.
+The microprocessor based control unit can be integrated with a machine's controller to allow for automatic, unattended operation and monitoring. Automatic control of spindle On/Off, rotating direction, speed, spindle selection and system reset is possible. Automatic monitoring of, spindle rotation, speed, direction of rotation, load, warning signals, error signal, motor current, and command speed achieved is available.
+Posted in
+Controllers
+|
+Electric Drives
+|
+Motors
+|
+Actuator devices
+|
+read more
+»
+1
+2
+3
+4
+5
+6
+7
+8
+9
+...
+next page
+last page
+Menu
+Daily news
+Editorial articles
+Sensors
+Acoustic Sensors
+Microphones
+Ultrasonic Sensors
+Sonar Sensors
+Bio Sensors
+Biological Sensors
+Biometric Sensors
+Capacitive Sensors
+Chemical Sensors
+Fire Sensors
+Flame Sensors
+Gas Sensors
+Hydrogen Sensor
+Oxygen Sensors
+pH Sensors
+Smoke Sensors
+Electric Sensors
+Current Sensors
+Phase Sensors
+Power Sensors
+Voltage Sensors
+Flow Sensors
+Airflow Sensors
+Force Sensors
+Pressure Sensors
+Torque Sensors
+Health Sensors
+Medical Sensors
+Inductive Sensors
+Magnetic Sensors
+Hall Effect Sensors
+Magneto Resistive Sensors
+Microelectromechanical (MEMS)
+Moisture Sensors
+Water Detector Sensors
+Motion Sensors
+Acceleration Sensor
+Vibration Sensors
+Position Sensors
+Altitude Sensors
+Level Sensors
+LVDT
+Proximity Sensors
+Velocity Sensors
+Wind Sensors
+Nano Sensors
+Optical Sensors
+Image Sensors
+Infrared Sensors
+Laser Sensors
+Photoelectric Sensors
+Turbidity Sensors
+Ultraviolet Sensors
+Piezoelectric Sensors
+Radiation Sensors
+Radar Sensors
+X-Ray Sensors
+Sensor Networks
+Wireless Sensors Network
+Bluetooth
+ZigBee
+Smart Sensors
+Temperature Sensors
+Thermistors
+Thermocouples
+Touch Sensors
+Viscosity Sensors
+Calibration
+Color Calibration
+Pressure Calibration
+Temperature Calibration
+Data acquisition
+Analog Digital Converter
+Analog processing
+Amplifier
+Signal Conditioning
+Digital Analog Converter
+Digital signal processing
+Digital Filters
+Embedded
+Readers
+RFID
+Data Communications
+4-20mA
+Ethernet
+Power over Ethernet
+Fieldbus
+Infiniband
+Profibus
+Routers
+RS-232
+RS-485
+USB
+Wireless
+802.11
+Bluetooth
+3G
+Devices
+Isolators
+Optocouplers
+Optoisolators
+Microcontrollers
+Modems
+Power Supplies
+Instruments
+Acoustic Instruments
+Acoustic Doppler Meters
+Leak Detectors
+Sonometers
+Sound Level Meters
+Electrical & Electronic Instruments
+Amperimeters
+Conductivity Meters
+Display
+Electricity Meters
+Frecuencimeters
+Impedance Meters, Ohmmeters
+Multimeters
+Panel Meters
+Potentiometer
+Power Meters
+Scopes
+Signal Generators
+Voltmeters
+Encoder
+Flow Instruments
+Flowmeters
+Force Instruments
+Accelerometers
+Dynamometers
+Inclinometers
+Scales
+Health Instruments
+Glucose Meters
+Oximeters
+Laboratory Equipment
+Capnometers
+ph meters
+Radiometers
+Rheometers
+Spectrum Analizers
+Viscometers
+Magnetic Instruments
+Magnetic Field Meters
+Magnetometers
+Teslameters
+Metal Detectors
+Microscopes
+Electron Microscopes
+Optical Microscopes
+Moisture Instruments
+Dewpoint Meters
+Hygrometers
+Motion Instruments
+Gyroscopes
+Speed Meters
+Tachometers
+NMR Instruments
+Optical Instruments
+Cameras
+Chromatographs
+HPLC
+Colorimeters
+Interferometers
+Laser Instruments
+Polarimeters
+Refractometers
+Spectrometers
+Spectroscopes
+Position-Displacement Instruments
+GPS
+Pressure Instruments
+Pressure Gauge
+Smart Instruments
+Temperature Instruments
+Calorimeters
+Pyrometers
+Radiation Thermometers
+Temperature Meters
+Thermographs
+Thermometers
+Measurement
+Current Measurement
+Distance Measurement
+Frequency Measurement
+Particle Size Measurement
+Power Measurement
+Temperature Measurement
+Voltage Measurement
+Metrology
+Software
+Testing
+Automatic control
+Building Automation Systems
+Cad/Cam
+CNC
+Controllers
+M2M
+PLCs
+Remote Control
+Thermostats
+Actuator devices
+Electric Drives
+Piezoelectric Motors
+Motors
+Linear Motors
+Piezoelectric Motors
+Servomotors
+Pumps
+Relays
+Switch
+Breakers
+Ultrasonic Transducers
+Valves
+Robotics
+Forums
+Search
+Browse archives
+«
+September 2008
+Su
+Mo
+Tu
+We
+Th
+Fr
+Sa
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+Send your news!
+Submit your Press release »
+You could submit your company news or press releases totally free. We will distribute your news using RSS technology among  several partner sites.
+To submit your press release you should register first, you could also send it by mail to:
+instrumentationews@gmail.com
+.
+User login
+Username:
+Password:
+Create new account
+Request new password
+Navigation
+Contact us
+site map
+site map
+Related links
+Sensors Web
+- All about sensors and transducers.
+Data Acquisition Web
+- PC data acquisition guide.
+GPIB Web
+- GPIB, IEEE488 interface guide
+Measurement and Control
+- Measurement, data acquisition and automatic control.
+RFID Tutor
+- Radio Frequency Identification tutorials and articles.
+Instrumentation News
+- Instrumentation is defined as "the art and science of measurement and control". Instrumentation can be used to refer to the field in which Instrument technicians and engineers work, or it can refer to the available methods of measurement and control and the instruments which facillitate this.
+Content reproduction is strictly forbiden.
+Developed & Hosted by
+SolutionsDepot.com
+- Affordable
+Web Business Solutions
+RSS

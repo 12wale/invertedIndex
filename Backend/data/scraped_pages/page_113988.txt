@@ -1,0 +1,137 @@
+https://web.archive.org/web/20170307204724/https://www.schneier.com/essays/archives/2001/08/arrest_of_computer_r.html
+Blog
+Newsletter
+Books
+Essays
+News
+Talks
+Academic
+About Me
+Search
+Powered by
+DuckDuckGo
+blog
+essays
+whole site
+Subscribe
+Essays
+>
+Arrest of Computer Researcher Is Arrest of First Amendment Rights
+Bruce Schneier
+InternetWeek
+August  6, 2001
+The arrest of a Russian computer security researcher was a major setback for computer security research. The FBI nabbed Dmitry Sklyarov after he presented a paper at DefCon, the hacker community convention in Las Vegas, on the strengths and the weaknesses of software to encrypt an electronic book.
+Although I'm certain the FBI's case will never hold up in court, it shows that free speech is secondary to the entertainment industry's paranoia about copyright protection.
+Sklyarov is accused of violating the Digital Millennium Copyright Act (DMCA), which makes publishing critical research on this technology more serious than publishing design information on nuclear weapons.
+I've been a longstanding DMCA critic because of the futility of using technical solutions to prevent digital copying. Basically, DMCA forbids invention and distribution of "circumvention devices" and "reverse engineering of document protection." It's illegal to break- or to show how to break-the technology used to protect digital copyright.
+Technically, the law protects only "effective" copy protection technology. This is a wonderful piece of circular logic because surely if it's been broken, it's been ineffective. The complaint against Sklyarov sidestepped this problem: Because the e-book is sold in encrypted form, is accessible only through the eBook Reader and can't be duplicated, it's in the copyright holder's interest for the e-book to be protected, the FBI's complaint said. But if that were true, there would be no grounds for the case.
+There are also provisions in the DMCA to allow for security research, provisions that I and others fought hard to have included. But these provisions are being ignored.
+What the DMCA has done is create a new controlled technology. In the United States, there are several technologies that citizens are prohibited from buying and selling without proper credentials: lock picks, fighter aircraft, pharmaceuticals, explosives. The DMCA goes one step further. Not only are circumvention tools controlled, but so is the information about them.
+I attended Sklyarov's talk. He did legitimate security research, determining the security of several popular e-book reader products and notifying the respective firms of his findings. His company, Elcomsoft, in Russia published software that circumvented the ineffectual security systems.
+The Def Con talk was a clear, evenhanded presentation of the facts. Sklyarov said, in effect: "This security is weak, and here's why." One company he mentioned stored the password in plain text inside the executable. So anyone with Notepad and a few minutes of scrolling could have the e-book modified for easy distribution.
+The FBI held Sklyarov without bail after Adobe Systems wanted him for breaking the security on Acrobat's E-Reader API.
+How could Sklyarov be convicted, especially given that the U.S. government more than 20 years ago let The Progressive magazine publish an article providing details on how to build a hydrogen bomb? Despite government concerns about "grave, direct, immediate and irreparable harm" to national security, the magazine published the article after six months of legal maneuvering.
+Yet now here we are in 21st-century America, where the profits of the major record labels, movie houses and publishing companies are more important than First Amendment rights.
+In many ways, we're seeing the legacy of the National Security Agency's long war against cryptographic information. Until the late 1990s, the NSA used the threat of national security to prevent the dissemination of encryption technologies. Many people believed the NSA's primary rubric, export controls, wouldn't stand up to a constitutional challenge, but it was never tested. The NSA eventually gave up, but every day it could delay the failure was a day of victory.
+The entertainment industry is behaving the same way. The DMCA is unconstitutional, but until it's ruled as such, the industry wins. The charges against Sklyarov won't stick, but their chilling effect on other researchers will.
+Categories:
+Computer and Information Security
+,
+Laws and Regulations
+,
+National Security Policy
+Tags:
+InternetWeek
+← Testimony before the Senate Subcommittee on Science, Technology, and Space
+The Real Lesson of Code Red: Insecurity Is a Way of Life →
+Photo of Bruce Schneier by Per Ervland.
+Schneier on Security is a personal website.  Opinions expressed are not necessarily those of
+Resilient
+, an IBM Company.
+About Bruce Schneier
+I've been writing about security issues on my
+blog
+since 2004, and in my monthly
+newsletter
+since 1998. I write
+books
+,
+articles
+, and
+academic papers
+. Currently, I'm the Chief Technology Officer of
+Resilient, an IBM Company
+, a fellow at Harvard's
+Berkman Center
+, and a board member of
+EFF
+.
+Featured Essays
+The Value of Encryption
+Data Is a Toxic Asset, So Why Not Throw It Out?
+How the NSA Threatens National Security
+Terrorists May Use Google Earth, But Fear Is No Reason to Ban It
+In Praise of Security Theater
+Refuse to be Terrorized
+The Eternal Value of Privacy
+Terrorists Don't Do Movie Plots
+more essays
+Essay Archives
+Archives by Year
+Restaurant Reviews
+Essay Categories
+Featured
+Airline Travel
+Business of Security
+Computer and Information Security
+Cyberwar and Cyberterrorism
+Disasters
+Economics of Security
+Elections
+ID Cards
+Identity Theft
+Internet and Society
+Laws and Regulations
+National Security Policy
+Non-Security Articles
+Physical Security
+Privacy and Surveillance
+Psychology of Security
+Social Engineering
+Terrorism
+Theory of Security
+Trust
+Essay Tags
+Wired
+CNN
+Guardian
+Information Security
+IEEE Security & Privacy
+Atlantic
+MacWEEK
+Forbes
+Communications of the ACM
+Minneapolis Star Tribune
+Wall Street Journal
+InternetWeek
+Computerworld
+Network World
+Sydney Morning Herald
+CNET News.com
+Motherboard
+New York Daily News
+New York Times Room for Debate
+Washington Post
+Dark Reading
+eWeek
+MIT Technology Review
+Newsday
+Salon
+San Francisco Chronicle
+Threatpost
+ZDNet
+AOL News
+Dr. Dobb's Journal
+more tags
+Latest Book
+more books

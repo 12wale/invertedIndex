@@ -1,0 +1,247 @@
+https://doi.org/10.1038%2Fd41586-019-02874-0
+Your robot surgeon will see you now
+Skip to main content
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Advertisement
+nature
+outlook
+article
+Your robot surgeon will see you now
+Download PDF
+Email
+Bluesky
+Facebook
+LinkedIn
+Reddit
+Whatsapp
+X
+An assistant readies the Smart Tissue Autonomous Robot to perform intestinal anastomosis — an awkward surgical procedure involving intricate movements.  Credit: Michael Kam, Univ. Maryland
+You have full access to this article via your institution.
+Download PDF
+One of the most potentially disruptive innovations in medicine is a faceless white robotic cylinder about the size of a breath mint, attached to the end of a catheter. On an operating table at Boston Children’s Hospital in Massachusetts, researchers are showing how it can navigate to a patient’s leaking heart valve better than some surgeons can with years of training. First, the assembly is inserted into the base of the heart. From there, it propels itself using a motorized drive system along the pulsating ventricular wall to a damaged valve near the top of the ventricle, guided by vision and touch sensors. The robot wedges itself into position near the leaking valve. A surgeon then takes over to launch an occluder — a minuscule stopper — from the robot that plugs the leak.
+The ‘patient’ on the table is not human but a pig — the researchers behind the device say it’ll be years before their robot creation is masterminding valve repairs in people. But its abilities hint at the dawning of a new era of surgery. Intelligent surgical robots with varying degrees of autonomy are proving in early tests to be the equals of surgeons at some technical tasks, such as locating wounds, suturing and removing tumours. These tiny, precise operators promise clean results and broader access to specialized procedures — and the robots are prompting some surgeons to think what their role will be in an increasingly automated landscape.
+Cruise control
+Robotic surgery is already with us. Instruments such as the Da Vinci by Intuitive Surgical in Sunnyvale, California, and the Senhance by TransEnterix in Morrisville, North Carolina, allow surgeons to take control of multiple robotic arms through a hand-operated console, and give them greater dexterity and vision when operating in hard-to-reach areas. But devices like the capsule robot at Boston Children’s Hospital go one step further: they can operate independently, at least for part of the procedure.
+Part of Nature Outlook: Digital health
+That next level of assistance allows intricate surgical feats to be performed without the surgeon worrying that their hands might slip or their grip falter — a positive development, given that mistakes by clinicians lead to more than 200,000 US deaths each year
+1
+. “A surgeon can go click, click, click, these are the places I want a suture to happen,” says Animesh Garg, a computer scientist at the University of Toronto in Canada who has worked on surgical automation for the best part of a decade. “We wanted this to be like cruise control of surgery.”
+Not every surgical manoeuvre is a good candidate for robotic automation, according to Lennox Hoyte, an engineer and urogynaecological surgeon at the Pelvic Floor Institute in Tampa, Florida. Those that are, such as suturing and valve repair, tend to be the tasks that surgeons consider boring and repetitive, he says. The simpler a procedure is to break down into basic, specific commands, the easier it is for a smart robot to learn and execute. “The mindset is often more complex tools, but simpler motions,” says Pierre Dupont, an engineer in Boston Children’s Hospital’s robotic research team.
+One step at a time
+Suturing can be broken down into simple, easily defined movements, and so is an ideal task for independent surgical robots. A team including engineer Axel Krieger, then at Children’s National Health System in Washington DC, developed a system that uses a lightweight robotic arm to place a line of specialized sutures all by itself
+2
+. Krieger and his colleagues wanted to automate a surgical task called intestinal anastomosis, in which two segments of the intestine are stitched together after a portion of the organ is removed. The procedure typically requires awkward and intricate hand movements that even the best surgeons struggle to do perfectly. “You have to apply 20 sutures very precisely, and if you miss one, you have a leak,” says Krieger, now at the University of Maryland in College Park.
+Krieger knew that for a robot to pull off the procedure, it would have to be adept at pushing a needle through soft tissue — a challenging task because tissue can shift unpredictably as the needle pokes through it. So the team fitted their surgical robot, dubbed Smart Tissue Autonomous Robot or STAR, with a force sensor to ensure the needle does not push too hard and deform the tissue.
+A heart valve is repaired using a robot that guides itself to the surgery site. Once it arrives, a surgeon takes control with a joystick to do the final repair.
+Credit: Pierre Dupont
+The robot is guided to where to suture by dots of infrared bioglue that the researchers put on the colon tissue. These markers, Krieger says, allow the robot to “track the tissue when it moves and adjust every stitch” — even in an environment as dark and cramped as is the abdominal cavity. In a trial in living pigs, STAR placed sutures that were more evenly spaced and leak-proof than those made by specialists
+2
+. The researchers supervised the automated procedure to make sure each stitch was performed correctly, sometimes making small adjustments to the thread’s position.
+As well as refining STAR’s suturing technique, Krieger is teaching the robot another skill: tumour removal
+3
+. As before, Krieger and his colleagues use infrared markers, but this time to flag areas of cancerous tissue. The robot then selectively excises these parts with a heated electrode tip. Early testing in pig tissue has shown that STAR can remove tumours and cut tissue as precisely as surgeons can — a crucial skill because leaving even a few tumour cells behind could allow the cancer to return. “You have to be incredibly precise so you don’t leave any tumour behind [or] cut out any of the healthy tissue,” Krieger says.
+Heart-valve repair also tests the mettle of even experienced surgeons, owing in part to the challenge of positioning surgical instruments correctly in a confined space. It was that difficulty that prompted Dupont and his team to develop an autonomous robot for the task. The learning curve for the project’s engineers was steep, Dupont says. To minimize surgical risk, the team’s small robot would need to complete its precise journey from the base of the heart to the defective valve while the person’s heart was beating, which means navigating an environment that is in constant, vigorous motion.
+The team gave the robot a detailed map of a typical heart, including the locations of specific vessels and valves. The robot uses this information as a rough guide in each procedure. But the device is also highly adaptable, using input from built-in touch and vision sensors to locate valve leaks in each heart. To pinpoint its precise location, the robot makes repeated gentle tapping contact with the heart wall, “like cockroaches tapping with their antennae”, Dupont says. In animal trials this year, the robot successfully navigated from its entry point to the damaged valve area 95% of the time
+4
+.
+A slow, steady revolution
+Researchers hope that autonomous surgery will make specialized procedures available to many more people. In the United States, “the distribution of surgeons across the country is not uniform,” says urologist Kirsten Greene at the University of California, San Francisco. “There are a lot of areas where people don’t have access.” The same is true of countries around the world. Autonomous-robot assistance, she notes, could help to fill some of those gaps in surgical expertise. The technology could also reduce the time it takes for aspiring surgeons to learn their trade, says Garg. Robots could allow them to perform complex procedures with fewer years of training.
+Robot surgeons cannot yet execute a whole procedure from start to finish. “A decade down the line, certain regular procedures might be automated,” Garg says. For example, “surgeries which are very high volume — gall-bladder removal, appendectomy.” But that’s still some way away, because surgeons are still much better than robots at weighing their past experience to make complex surgical judgments, such as what to do when a blood vessel is in a different place than expected. “When you need contextual understanding, that is where robots start to falter very quickly,” Garg says.
+It is most likely that autonomous surgical devices will enter clinical practice gradually, just as features such as cruise control and, later, lane-keeping systems have made their way into cars ahead of full self-driving capabilities. In addition to well-established robotic assistants such as Da Vinci, Krieger points out that robots are also being used for procedures such as bone cuts and radiation delivery for cancer treatment.
+Self-guided robots could be built on surgical tools that some hospital systems already have, which might help to accelerate automation. Some of Garg’s designs, for instance, can be attached to the Da Vinci robotic system, which has been used for more than six million human-guided surgeries around the world. “If you have an established robotic platform,” Dupont says, “you can slowly add these layers of autonomy.” However, at each step, researchers will need to prove that their devices are ready for clinical use. It’s one thing to join up pieces of flesh inside a dish, or even in an animal on an operating table, but it’s quite another to do the same in people, Garg says — the tolerance of failure is minuscule.
+More from Nature Outlooks
+The possibility of greater automation is already raising questions about how the surgeon’s role will evolve if intelligent robots take over the trickiest manoeuvres. Most in the field still see a place for surgeons — although they will need to become consummate managers, proving their skill not just at specific procedures, but at using an array of automated tools to best effect. “I don’t think you make people obsolete. You move them to the next level where they’re acting more like a conductor,” Hoyte says. Garg agrees: “For the big picture, you need a human in control.”
+That’s their plan for now, at least. But if autonomous robot surgeons are deployed on a large scale, they could start to evolve in unexpected ways. Garg, for instance, is developing self-guided robots that learn from their failures and their successes in much the same way as do people, narrowing the human advantage. Ultimately, robots could share insights gleaned over hundreds of operations with all the other robots in a vast network, supercharging their performance. “You can connect all these systems together, so if there’s an unusual anatomy that’s treated, that case knowledge would be available elsewhere,” Dupont says. But that kind of intelligence sharing is still a long way off. For now, Dupont stresses, autonomous robots are designed to assist human surgeons, not outshine them. “If you have a system that can bring clinicians up that learning curve faster and help them do parts of the procedure, that’s going to be the real benefit.”
+Nature
+573
+, S110-S111 (2019)
+doi: https://doi.org/10.1038/d41586-019-02874-0
+This article is part of
+Nature Outlook: Digital health
+, an editorially independent supplement produced with the financial support of third parties.
+About this content
+.
+References
+Anderson, J. G. & Abrahamson, K.
+Stud.
+Health Technol. Inform.
+234
+, 13–17 (2017).
+PubMed
+Google Scholar
+Shademan, A.
+et al.
+Sci. Transl. Med.
+8
+, 337ra6 (2016).
+Article
+Google Scholar
+Opfermann, J. D.
+et al.
+in
+Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst
+. (2017).
+Fagogenis, G.
+et al.
+Sci. Robot.
+4
+, eaaw1977 (2019).
+Article
+PubMed
+Google Scholar
+Download references
+Related Articles
+Digital assistants aid disease diagnosis
+An AI boost for clinical trials
+A fairer way forward for AI in health care
+The emerging world of digital therapeutics
+An operating system for the biology lab
+The future of electronic health records
+Subjects
+Engineering
+Technology
+Health care
+Latest on:
+Engineering
+Technology
+Health care
+Robot can beat elite players at table tennis
+News & Views
+22 APR 26
+Outplaying elite table tennis players with an autonomous robot
+Article
+22 APR 26
+Triple-decker solar cells reach efficiency milestone
+News & Views
+21 APR 26
+AI data hubs in space: when will they take flight?
+News Explainer
+28 APR 26
+Space diplomacy: bridging the operating gaps between myriad missions
+Comment
+28 APR 26
+Wikipedia-based AI model reveals the 100 technologies to watch
+Nature Index
+23 APR 26
+Machine learning improves health-care access in Sierra Leone
+News & Views
+29 APR 26
+Specific combinations of human and viral genetic variants explain a cancer predisposition in southern China
+News & Views
+22 APR 26
+A bat coronavirus can enter human cells through a previously unknown gateway
+News & Views
+22 APR 26
+Jobs
+Assistant Professor
+The West Virginia University Department of Biochemistry and Molecular Medicine seeks to fill two tenure-track positions at the Assistant Professor ran
+West Virginia
+West Virginia University, Department of BMM
+Postdoctoral Fellow - Boyi Gan lab
+New postdoctoral positions are open in a cancer research laboratory located within The University of Texas MD Anderson Cancer Center. The lab curre...
+Houston, Texas (US)
+The University of Texas MD Anderson Cancer Center - Experimental Radiation Oncology
+Assistant Professor, Stanford Dermatology
+The Department of Dermatology at Stanford University is seeking an Assistant Professor...
+Stanford, California (US)
+Stanford Dermatology
+Postdoc in Computational Biology
+Postdoc in Computational Biology | Human Technopole, Milan Build the science that shapes the future of human health. Application closing date: 20.0...
+Milan (IT)
+Human Technopole
+Postdoctoral Associate: Unsupervised Learning for DNA/RNA Molecular Dynamics
+Interpretable DNA/RNA ensemble quantification with molecular dynamics, machine learning, clustering, and measurement analysis.
+Gaithersburg, Maryland
+Biophysical and Biomedical Measurement Group, National Institute of Standards and Technology
+You have full access to this article via your institution.
+Download PDF
+Related Articles
+Digital assistants aid disease diagnosis
+An AI boost for clinical trials
+A fairer way forward for AI in health care
+The emerging world of digital therapeutics
+An operating system for the biology lab
+The future of electronic health records
+Subjects
+Engineering
+Technology
+Health care
+Sign up to Nature Briefing
+An essential round-up of science news, opinion and analysis, delivered to your inbox every weekday.
+Email address
+Yes! Sign me up to receive the daily
+Nature Briefing
+email. I agree my information will be processed in accordance with the
+Nature
+and Springer Nature Limited
+Privacy Policy
+.
+Sign up
+Close banner
+Close
+Sign up for the
+Nature Briefing
+newsletter — what matters in science, free to your inbox daily.
+Email address
+Sign up
+I agree my information will be processed in accordance with the
+Nature
+and Springer Nature Limited
+Privacy Policy
+.
+Close banner
+Close
+Get the most important science stories of the day, free in your inbox.
+Sign up for Nature Briefing
+Explore content
+Research articles
+News
+Opinion
+Research Analysis
+Careers
+Books & Culture
+Podcasts
+Videos
+Current issue
+Browse issues
+Collections
+Subjects
+Follow us on Facebook
+Follow us on Bluesky
+Follow us on X
+Subscribe
+Sign up for alerts
+RSS feed
+About the journal
+Journal Staff
+About the Editors
+Journal Information
+Journal Metrics
+Our publishing models
+Editorial Values Statement
+Editorial policies
+Journalistic Principles
+History of Nature
+Awards
+Contact
+Send a news tip
+Publish with us
+For Authors
+For Referees
+Language editing services
+Open access funding
+Submit manuscript
+Search
+Search articles by subject, keyword or author
+Show results from
+All journals
+Search
+Advanced search
+Quick links
+Explore articles by subject
+Find a job
+Guide to authors
+Editorial policies

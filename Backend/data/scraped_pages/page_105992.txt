@@ -1,0 +1,100 @@
+https://id.loc.gov/authorities/sh85131750
+Systems engineering - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Systems engineering
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85131750
+http://id.loc.gov/authorities/sh85131750#concept
+Variants
+Engineering systems--Design and construction
+System engineering
+Broader Terms
+Engineering
+Industrial engineering
+System analysis
+Narrower Terms
+Aeronautics--Systems engineering
+Artificial satellites in telecommunication--Systems engineering
+Astronautics--Systems engineering
+Bionics
+Dynamic programming
+Enterprise application integration (Computer systems)
+Equipment health monitoring
+Maintainability (Engineering)
+Manned space flight--Systems engineering
+MOSEL (Performance modeling language)
+Network performance (Telecommunication)
+Peak load
+Reliability (Engineering)
+Simulation methods
+System failures (Engineering)
+System safety
+Systems availability
+Systems integration
+Systems migration
+Tracking (Engineering)
+Use cases (Systems engineering)
+Water resources development--Systems engineering
+Closely Matching Concepts from Other Schemes
+Ingegneria dei sistemi
+Ingeniería de sistemas
+Ingénierie des systèmes
+systems engineering
+Label from public data source Wikidata
+Systems engineering
+Systemtechnik
+システム工学
+Broader Concepts from Other Schemes
+Systems engineering--Computer simulation
+Systems engineering--Computer-assisted instruction
+Systems engineering--Congresses
+Systems engineering--Data processing
+Systems engineering--Evaluation
+Systems engineering--Examinations
+Systems engineering--Management
+Systems engineering--Psychological aspects
+Systems engineering--Research
+Systems engineering--Safety measures
+Systems engineering--Standards
+Systems engineering--Study and teaching
+Systems engineering--Study and teaching (Graduate)
+LC Classification
+TA168
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+2003-06-20
+:
+new
+2006-08-07
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

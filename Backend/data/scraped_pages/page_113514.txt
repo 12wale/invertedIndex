@@ -1,0 +1,45 @@
+https://web.archive.org/web/20070516135233/http://ic.arc.nasa.gov/people/filman/text/dpl/dpl.html
+Coordinated Computing: Tools and Techniques for Distributed Software
+Table of Contents
+This is the text of
+Coordinated Computing
+Tools and Techniques for Distributed
+Software
+Robert E. Filman and Daniel P. Friedman
+New York: McGraw Hill 1984
+Missing the figures (which, by the technology
+of the time, were pasted in) and in a rather
+ugly font (which is what you get when you
+convert 1983 TeX to 1999 PDF
+Front matter
+Front matter
+Contents
+Preface
+Part One: Foundations
+Computation Theory
+Programming Languages
+Concurrency
+Hardware
+Models, Languages, and Heuristics
+Part Two: Models
+Shared Variables
+Exchange Functions
+Concurrent Processes
+Petri Nets and Data Flow
+Communicating Sequential Processes
+Actors
+Indeterminate Applicative Systems
+Part Three: Languages
+Concurrent Pascal and Distributed Processes
+Ada
+Plits
+Synchronizing Resources and Cell
+Part Four: Heuristics
+Distributed Databases
+Distributed Problem Solving
+Part Five: Contrasts and Comparisons
+Contrasts and Comparisons
+End matter
+Bibliography
+Index
+Back to Filman's home page

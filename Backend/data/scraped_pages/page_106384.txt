@@ -1,0 +1,164 @@
+https://id.ndl.go.jp/auth/ndlna/00567826
+問題解決 - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動
+Skip to detailed info
+▸
+English
+ヘルプ
+Help
+問題解決
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDC9/10
+NDC9
+NDC10
+NDLC
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+NDL
+LCNAME
+KOKUSHO
+KAKEN
+NII
+ISNI
+ORCID
+LCSH
+LCGFT
+検索
+Search
+すべて
+All
+名称のみ
+Name
+普通件名のみ
+Topical Name
+ジャンルのみ
+Genre/Form Term
+詳細情報
+ID
+00567826
+典拠種別
+Type of Authority
+普通件名
+Topical Terms
+名称/タイトル
+Name / Title
+問題解決
+名称/タイトルのカナ読み
+Katakana Transcription of Name / Title
+モンダイカイケツ
+名称/タイトルのローマ字読み
+Roman Transliteration of Name / Title
+Mondaikaiketsu
+同義語
+Variant Term(s)
+Problem solving
+上位語
+Broader Term(s)
+思考
+関連語
+Related Term(s)
+ファシリテーター
+;
+ネットワーク手法
+;
+人工知能
+分類記号
+Classification Number(s)
+002.7
+(NDC10)
+;
+141.5
+(NDC10)
+;
+301
+(NDC10)
+;
+336
+(NDC10)
+;
+002.7
+(NDC9)
+;
+141.5
+(NDC9)
+;
+336
+(NDC9)
+;
+DH211
+(NDLC)
+;
+EA1
+(NDLC)
+;
+SB88
+(NDLC)
+;
+UA21
+(NDLC)
+関連リンク
+Related Links
+sh85107109
+(LCSH)
+関連リンク
+Related Links
+01018300
+(BSH4)
+出典
+Sources
+問題解決の理論 / ラナン・B. バナージ 著 ; 南雲仁一, 野崎昭弘 訳
+現代用語の基礎知識 1971
+作成日
+Date Created
+1980-06-20
+最終更新日
+Last Updated
+2017-04-06T08:00:02
+外部サイトへのリンク
+External Link
+シソーラスマップ
+Thesaurus Map
+他形式のデータ
+Other formats
+RDF/XML形式
+RDF/XML format
+,
+RDF/Turtle形式
+RDF/Turtle format
+,
+JSON-LD形式
+JSON-LD format
+国立国会図書館のサービス
+Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。
+You can search NDL bibliographic records for the following headings:
+件名検索
+Subject
+国立国会図書館ホーム
+National Diet Library Home
+国立国会図書館サーチ
+NDL Search
+Web NDL Authoritiesについて
+About Web NDL Authorities
+お問い合わせ
+Contact Us
+Copyright © National Diet Library. All Rights Reserved

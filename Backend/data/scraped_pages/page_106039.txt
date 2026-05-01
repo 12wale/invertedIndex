@@ -1,0 +1,90 @@
+https://web.archive.org/web/20191222063056/https://dl.acm.org/citation.cfm?id=157715
+The WyCash portfolio management system
+Help Design Your New ACM Digital Library
+We're upgrading the ACM DL, and would like your input.  Please sign up to review new features, functionality and page designs.
+Leave an email address:
+or
+Follow @ACMDL
+or
+[
+Not interested
+]
+SIGN IN
+SIGN UP
+Check out the beta version of the
+next
+ACM DL
+The WyCash portfolio management system
+Full Text:
+PDF
+Get this Article
+Author:
+Ward Cunningham
+Published in:
+· Proceeding
+OOPSLA '92 Addendum to the proceedings on Object-oriented programming systems, languages, and applications (Addendum)
+Pages 29-30
+Vancouver, British Columbia, Canada — October 18 - 22, 1992
+ACM
+New York, NY
+, USA
+©1992
+table of contents
+ISBN:0-89791-610-7
+doi>
+10.1145/157709.157715
+· Newsletter
+ACM SIGPLAN OOPS Messenger
+Homepage
+Volume 4 Issue 2, April 1993
+Pages 29-30
+ACM
+New York, NY
+, USA
+table of contents
+doi>
+10.1145/157710.157715
+1992 Article
+Bibliometrics
+· Citation Count: 148
+· Downloads (cumulative): 1,427
+· Downloads (12 Months): 211
+· Downloads (6 Weeks): 28
+Tools and Resources
+Buy this Article
+Recommend the ACM DL
+to your organization
+Request Permissions
+TOC Service:
+Email
+RSS
+Save to Binder
+Export Formats:
+BibTeX
+EndNote
+ACM Ref
+Upcoming Conference:
+SPLASH '20
+Share:
+|
+Author Tags
+design
+enterprise computing
+management
+object oriented languages
+project and people management
+software configuration management and version control systems
+software creation and management
+software development process management
+software management
+Contact Us
+|
+Switch to
+single page view
+(no tabs)
+Powered by
+The ACM Digital Library is published by the Association for Computing Machinery. Copyright © 2019 ACM, Inc.
+Terms of Usage
+Privacy Policy
+Code of Ethics
+Contact Us

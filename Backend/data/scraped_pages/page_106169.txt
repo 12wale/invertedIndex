@@ -1,0 +1,95 @@
+https://web.archive.org/web/20120117192422/http://www.surrey.ac.uk/computing/research/nice
+Nature Inspired Computing and Engineering - University of Surrey - Guildford
+Skip to content
+University of Surrey
+Search the University of Surrey
+Search term
+Home
+|
+Study
+|
+Research
+|
+Business
+|
+Arts
+|
+About Us
+|
+News
+|
+Alumni
+Breadcrumb navigation
+Home
+Department of Computing
+Research
+Nature Inspired Computing and Engineering
+Department of Computing
+Department of Computing
+About Us »
+News and Events »
+Study »
+Research »
+Digital Ecosystems »
+Formal Methods and Security »
+Nature Inspired Computing and Engineering »
+People »
+Projects »
+Multimedia Security and Forensics »
+Publications »
+Projects »
+Current Students »
+Schools and Colleges »
+Business »
+People »
+Contact Us »
+Nature Inspired Computing and Engineering
+Friday 12 December 2008
+The main objectives for the Nature Inspired Computing and Engineering (NICE) group are to develop computational models and algorithms inspired from natural intelligence found in physical, chemical, social and biological systems, and to solve practical problems arising from various engineering fields related to health, security, energy efficiency and environment, such as bioengineering and bioinformatics, industrial engineering, and software engineering.
+Nature presents the best example of how to solve problems efficiently and effectively. We attempt to create computational methods for addressing challenging problems by transferring knowledge from natural systems to engineered systems. We investigate in computational environments natural intelligent systems at different levels, ranging from populations and societies, to nervous systems and brains, and to genes, proteins and metabolites. We are particularly interested in neural information processing in the brain and the organizing principles of neural development from the evolutionary perspective. Examples of engineering applications include image processing and mining, information retrieval and knowledge extraction, modelling and analysis of genetic and metabolic networks for drug design and disease analysis, aerodynamic structure design, multi-criterion optimization and decision-making, and self-organization of collective systems.
+Contact
+Group Leader:
+Yaochu Jin
+Research Themes
+Developmental and Cognitive Neuroscience
+Computational Intelligence and Machine Learning
+Systems Biology and Morphogenetic Engineering
+Seminars
+Details and notes from our regular seminars
+120 Years: A history of shaping the future since 1891
+Accessibility
+|
+Contacting the University
+|
+Disclaimer
+|
+Freedom of Information
+|
+About this page
+©
+University of Surrey
+,
+Guildford
+,
+Surrey
+,
+GU2 7XH
+,
+United Kingdom
+.
++44 (0)1483 300800
+Page Owner:
+Matthew Casey,
+m.casey@surrey.ac.uk
+Page Created:
+Friday 12 December 2008 15:39:03 by mf0009
+Last Modified:
+Tuesday 17 January 2012 15:18:14 by sl0022
+Expiry Date:
+Sunday 3 October 2010 00:00:00
+Content ID:
+2380
+Revision:
+11
+Community:
+1028

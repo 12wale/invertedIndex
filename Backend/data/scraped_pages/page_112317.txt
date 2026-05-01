@@ -1,0 +1,259 @@
+https://web.archive.org/web/20081022193316/http://www.itnews.com.au:80/News/65619,green-500-list-ranks-supercomputers.aspx
+Green 500 list ranks supercomputers - Hardware - iTnews Australia
+TODAY ON iTnews.com.au:
+Vic Police BI stalls on funding shortfall
+EDS foils ATO move to on-demand DR capacity
+ICT departments will lead the way in sustainability: forum
+Dodo flies in face of Do Not Call register
+An e-postcard service to notify sexual partners of STDs
+Pirates scoff at Microsoft's anti-piracy day
+Mozilla snubs Android
+Malware attacks soar to new levels
+IBM aims z10 mainframe at mid-sized firms
+Data breaches caused by human error, hardware theft
+Panasonic shrinks next-gen batteries
+Symbian pins hopes on free, open-access future
+Apple goes after Vista in new campaign
+Intel to put HSPA in Moorestown
+Australians support HECS for businesses, survey finds
+Home
+News
+Reviews
+Features
+Events
+Whitepapers
+Jobs
+Downloads
+Breaking News
+Security
+Hardware
+Internet
+Telecommunications
+Software
+Business
+Storage
+Operating Systems
+Mobility
+Linux & Open Source
+Networking
+Briefing Centre
+Galleries
+Search:
+All iTnews
+Breaking News
+Security
+Hardware
+Internet
+Telecommunications
+Software
+Business
+Storage
+Operating Systems
+Mobility
+Linux & Open Source
+Networking
+Newsletter:
+Home
+>
+News
+>
+Hardware
+>
+Green 500 list ranks supercomputers
+Site Map
+|
+Green 500 list ranks supercomputers
+Listen Flash
+Listen MP3
+Subscribe to this Podcast
+What is this?
+powered by
+sponsored by
+23 November 2007 07:23AM
+Tags:
+green
+|
+500
+|
+list
+|
+ranks
+|
+supercomputers
+Related Articles
+New top 500 supercomputer list tips up
+IBM touts supercomputers for the enterprise
+CIOs climb the ranks
+eXeed triples vendor ranks
+Botnet ranks exploding
+Researchers at Virginia Tech have released the first Green 500 list which ranks the world's supercomputers by performance-per-watt rather than pure processing power.
+The list
+of the 500 most energy efficient supercomputers around the world is a derivative of the
+Top 500
+list, a bi-annual report of the top performing supercomputer sites.
+The project was spearheaded by Kirk Cameron and Wu Feng, associate professors at Virginia Tech's computer science department.
+"The list is meant to encourage people to develop systems that use power efficiently," said Cameron.
+"If you do that, you decrease costs, which are really high, between $800,000 and $1m a year per megawatt. It's ridiculously expensive. You're looking at $1m to $4m a year to run a mega system."
+Virginia Tech said that the Green 500 will help usher in a new era where supercomputers can be compared by performance-per-watt, rather than just computational power.
+This inaugural list uses the measured power consumed during a Linpack run, if submitted, or peak power consumption of the supercomputer otherwise.
+"While the selection of any power-performance metric will be controversial, we opt for 'flops per watt' given that it has already become a widely used metric in the community," says the Green 500 website.
+This method is under review by the researchers, and Feng hopes that the process will "evolve over time to ensure accuracy and more closely reflect energy efficiency in the fast-paced, ever-changing, high-performance community" .
+The top of the list is completely dominated by IBM's Blue Gene supercomputers, with 26 of the top 27 deployments.
+Caroline Roberts, deep computer sales manager in the UK at IBM, said that energy efficiency was a key design feature of the Blue Gene architecture.
+"Since IBM sold the first Blue Gene supercomputer in 2004, it has come along in leaps and bounds," she said.
+Roberts explained that using a large number of relatively low powered CPUs (850MHz compared to 2GHz used in most other supercomputers) meant that the Blue Gene machines are "sipping electricity but still producing massive computational power".
+Roberts concluded that "floppage-per-watt" will become an increasingly important metric for supercomputer deployments as the pressure of green issues and costs of powering these systems continues to increase.
+Copyright © 2008 vnunet.com
+Ads by Google
+Thoughts on this article? Add a comment below.
+Be the first to comment on this article.
+Report this comment as offensive:
+*
+Indicates information we require to process your submission.
+Name:
+*
+Email:
+*
+Reason for offense:
+*
+Your report will not be displayed.
+Name:
+*
+Email:
+(will not be displayed)
+*
+Comment:
+(HTML not permitted)
+*
+Validation
+*
+Enter the code you see below:
+Latest News
+Most Read
+Feedback
+Vic Police BI stalls on funding shortfall
+EDS foils ATO move to on-demand DR capacity
+Samsung Electronics drops bid for SanDisk
+Corporates failing on email security
+FBI administrated over busted online crime site
+NBN ‘critical’ to resolving State backhaul complaints
+Telstra dumps excess fees on some broadband plans
+An e-postcard service to notify sexual partners of STDs
+Inside Fujitsu's new tier-3 green data centre
+Gmail outage irks IT administrators
+[
+16
+]
+Terria confirms NBN bid without telco AAPT
+[
+11
+]
+Microsoft settles on 'Windows 7' for new OS
+[
+10
+]
+Brisbane ISP charges customers to make complaints
+[
+6
+]
+Telstra dumps excess fees on some broadband plans
+[
+5
+]
+Microsoft launches aggressive pursuit of pirates
+Tags
+architecture
+australia
+barracuda
+brbl
+building
+centre
+costs
+data
+design
+engineering
+enough
+exploding
+fujitsu
+green
+interactive
+macbooks
+reputation
+spam
+still
+tier3
+(5580)
+broadband
+(4250)
+nbn
+(3866)
+telstra
+(2016)
+microsoft
+(1985)
+terria
+(1924)
+data
+(1747)
+email
+(1285)
+centre
+(1283)
+wireless
+(1213)
+google
+(1150)
+network
+(1136)
+green
+(1134)
+mobile
+(1033)
+business
+(926)
+security
+Sponsored Links
+Your office nightmares won't come from your Brother
+PC Authority Reliability & Service Awards - Win one of 40 prizes worth over $17,000! Vote now!!!
+Need to know what’s hot? Check out the latest technology products - reviewed and rated on iTnews
+Register now for the iTnews newsletter and you could win an iPhone!
+About Us
+|
+News Archive
+|
+NewsWire Archive
+|
+Feedback
+|
+Advertise
+|
+Newsletters
+|
+Haymarket Jobs
+|
+Syndication
+|
+Contact Us
+Atomic MPC
+|
+CRN Australia
+|
+iTnews
+|
+PC Authority
+|
+PC Authority Business Centre
+|
+SC Magazine
+Copyright
+©
+2008
+Haymarket Media
+. Hosted by
+Macquarie Telecom.
+This material may not be published,
+broadcast, rewritten or redistributed in any form without prior authorisation.
+Your use of this website constitutes acceptance of Haymarket Media's
+Privacy Policy
+and
+Terms & Conditions

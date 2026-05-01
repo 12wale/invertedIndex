@@ -1,0 +1,231 @@
+https://web.archive.org/web/20160622161107/http://research.microsoft.com:80/en-us/projects/slam
+SLAM - Microsoft Research
+SLAM
+SLAM is a project for checking that software satisfies critical behavioral properties of the interfaces it uses and to aid software engineers in designing interfaces and software that ensure reliable and correct functioning.
+Static Driver Verifier is a tool in the Windows Driver Development Kit that uses the SLAM verification engine.
+What's New?
+Yogi
+is now available to plug into the Static Driver Verifier Research Platform. To install SDVRP and Yogi, see this
+README
+.
+The Summer (2011) of SLAM saw
+two awards and a retrospective article in CACM:
+Most Influential PLDI Paper award
+for
+Automatic Predicate Abstraction of C Programs
+, Thomas Ball, Rupak Majumdar, Todd D. Millstein, Sriram K. Rajamani,
+PLDI 2001
+. The first conference paper from the SLAM project.
+CAV 2011
+Award. Citation: "The 2011 CAV Award is given to Thomas Ball and Sriram Rajamani, both at Microsoft Research, for their contributions to software model checking,specifically the development of the SLAM/SDV software model checker that successfully demonstrated computer-aided verification techniques on real programs."
+A Decade of Software Model Checking with SLAM
+, T. Ball, V. Levin, S. K. Rajamani, Communications of the ACM, Vol. 54. No. 7, 2011, Pages 68-76
+Paper
+:
+SLAM2: Static Driver Verification with Under 4% False Alarms
+, T. Ball, E. Bounimova, R. Kumar, V. Levin,
+FMCAD 2010
+The Static Driver Verifier Research Platform
+(SDVRP) is a release of SDV/SLAM for academic research. It allows the creation and checking of API-specific rules and programs (for general APIs and programs, not just driver APIs and drivers) and contains a repository of Boolean programs and test results.
+To get started:
+Read the
+README
+Download/install the
+Windows 7 Driver Kit
+(you will want a
+virtual drive
+to install the download, as it is available only as a DVD ISO image)
+Download/install SDVRP
+Slide deck.
+[
+ppt
+,
+pdf
+]
+Paper
+.
+The Static Driver Verifier Research Platform
+, Thomas Ball, Ella Bounimova, Vladimir Levin, Rahul Kumar, Jakob Lichtenberg,
+CAV 2010
+tools paper
+Questions?
+E-mail us at
+sdvrpdis@microsoft.com
+Pointers in SLAM2
+.
+Efficient evaluation of pointer predicates with Z3 SMT Solver in SLAM2
+, Thomas Ball, Ella Bounimova, Vladimir Levin, Leonardo de Moura, March 2010, MSR-TR-2010-24
+Congratulations
+to the Driver Quality Team on winning a 2009 Engineering Excellence Award for "Improving Driver Quality thru Static Verification".
+Jon Hagen, Vlad Levin, Adam Shapiro, Donn Terry, Abdullah Ustuner.
+PRE
+f
+ast for Drivers
+scans the driver code for issues with concurrency, proper IRQL handling, and a host of other driver challenges. The
+Static Driver Verifier
+simulates a hostile environment and systematically tests all code paths, looking for driver model violations. These complementary tools provide both quick and deep driver testing. Both tools have been adopted broadly within Windows and with third-party developers through MSDN and the Windows Driver Kit.
+Publications
+Book Chapter
+Developing Drivers with the Windows® Driver Foundation
+, a Microsoft Press book, is now in print, including a chapter about Static Driver Verifier, which has new rules to enable analysis of drivers written against the Kernel-model Driver Framework API.
+History
+SLAM and Static Driver Verifier: Technology Transfer of Formal Methods inside Microsoft
+,
+T. Ball, B. Cook, V. Levin and S. K. Rajamani,
+Integrated Formal Methods 2004
+The SLAM Process
+Thorough Static Analysis of Device Drivers
+, T. Ball, E. Bounimova, B. Cook, V. Levin, J. Lichtenberg, C. McGarvey, B. Ondrusek, S. K. Rajamani and A. Ustuner,
+EuroSys 2006
+The SLAM Project: Debugging System Software via Static Analysis
+, T. Ball, S. K. Rajamani,
+POPL 2002
+, January 2002, pages 1-3.
+Automatically Validating Temporal Safety Properties of Interfaces
+, T. Ball, S. K. Rajamani,
+SPIN 2001 Workshop on Model Checking of Software,
+LNCS 2057, May 2001, pp. 103-122.
+Checking Temporal Properties of Software with Boolean Programs
+, T. Ball, S. K. Rajamani, Workshop on Advances in Verification (with CAV 2000)
+Boolean Programs: A Model and Process for Software Analysis
+, T. Ball, S. K. Rajamani, MSR Technical Report 2000-14.
+SLAM Specifications
+SLIC: A Specification Language for Interface Checking
+, T. Ball, S. K. Rajamani, MSR-TR-2001-21.
+Boolean Programs
+Bebop: A Path-sensitive Interprocedural Dataflow Engine
+, T. Ball, S. K. Rajamani,
+PASTE 2001
+Bebop: A Symbolic Model Checker for Boolean Programs
+, T. Ball, S. K. Rajamani,
+SPIN 2000 Workshop on Model Checking of Software
+, LNCS 1885, August/September 2000, pp. 113-130.
+Predicate Abstraction of C Programs
+Polymorphic Predicate Abstraction
+, T. Ball, T. Millstein, S. K. Rajamani,
+ACM TOPLAS Vol. 27, No. 2, March 2005, pages 314-343
+Automatic Predicate Abstraction of C Programs
+, T. Ball, R. Majumdar, T. Millstein, S. K. Rajamani,
+PLDI 2001,
+SIGPLAN Notices 36(5), pp. 203-213.
+Boolean and Cartesian Abstractions for Model Checking C Programs
+,
+T. Ball, A. Podelski, S. K. Rajamani,
+TACAS 2001
+,
+LNCS 2031, April 2001, pp. 268-283
+.
+Predicate Abstraction via Symbolic Decision Procedures
+, S. Lahiri, T. Ball, B. Cook,
+CAV 2005
+.
+Abstraction Refinement
+Refining Approximations in Software Predicate Abstraction
+, T. Ball, B. Cook, S. Das, S. K. Rajamani. TACAS 2004.
+Generating Abstract Explanations of Spurious Counterexamples in C Programs,
+T. Ball, S. K. Rajamani, MSR-TR-2002-09.
+Relative Completeness of Abstraction Refinement for Software Model Checking
+, T. Ball, A. Podelski, S. K. Rajamani,
+TACAS 2002
+,
+LNCS 2280, April 2002, pp. 158-172.
+Zapato: Automatic theorem proving for predicate abstraction refinement
+, T. Ball, B. Cook, S. K. Lahiri and L. Zhang, Tools paper in CAV 2004
+Formalizing Counterexample-driven Refinement with Weakest Preconditions
+, T. Ball,
+Proceedings of the NATO Advanced Study Institute on Engineering Theories of Software Intensive Systems Marktoberdorf,
+Germany 3–15 August 2004.
+Concurrency
+Parameterized Verification of Multithreaded Software Libraries
+, T. Ball, S. Chaki, S. K. Rajamani,
+TACAS 2001
+, LNCS 2031, April 2001, pp. 158-173.
+Miscellaneous
+From Symptom to Cause: Localizing Errors in Counterexample Traces
+, T. Ball, M. Naik, S. K. Rajamani,
+POPL 2003
+Speeding Up Dataflow Analysis Using Flow-Insensitive Pointer Analysis
+, S. Adams, T. Ball, M. Das, S. Lerner, S. K. Rajamani, M. Seigle, W. Weimer.
+SAS 2002, LNCS 2477
+Automatic Creation of Environment Models via Training
+, T. Ball, V. Levin, and F. Xie,
+TACAS 2004
+The SLAM Toolkit
+, T. Ball, S. K. Rajamani
+,
+CAV 2001
+News
+Wired News:
+Microsoft's Secret Bug Squasher
+Kampf dem Programmierfehlerteufel
+SDV and PPRC tools mentioned in
+The Economist
+From reporting of the Microsoft Research Roadshow in Silicon Valley (
+PC Magazine
+)
+SLAM and PPRC tools featured in
+Bill Gates
+'
+OOPSLA 2002
+keynote address
+Related Projects
+Yogi
+is a new abstraction-refinment engine based on test generation.
+UC Berkeley's
+BLAST 1.0
+Sagar Chaki's
+MAGIC
+Stefan Schwoon
+'s
+Moped
+Georg Weissenbacher's
+BOOP
+People
+Co-founders
+Thomas Ball
+Sriram K. Rajamani
+MSR colleagues
+Ella Bounimova
+Byron Cook
+Windows colleagues
+Nar Ganapathy
+Jakob Lichtenberg
+Rahul Kumar
+Vladimir Levin
+Con McGarvey
+Abdullah Ustuner
+Donn Terry
+Alumni
+Bohus Ondrusek
+Visitors
+Giorgio Delzanno
+Andreas Podelski
+Stefan Schwoon
+Interns
+2008:
+Edgar Pek
+2007:
+Antonios Stampoulis
+2006:
+Rahul Kumar
+2003
+Shuvendu Lahiri
+Jakob Lichtenberg
+Georg Weissenbacher
+2002
+Jakob Lichtenberg
+Mayur Naik
+2001 Interns
+Sagar Chaki
+Satyaki Das
+Robby
+Westley Weimer
+2000 Interns
+Sagar Chaki
+Rupak Majumdar
+Todd Millstein
+"Things like even software verification, this has been the Holy Grail of computer science for many decades but now in some very key areas, for example, driver verification we’re building tools that can do actual proof about the software and how it works in order to guarantee the reliability."
+Bill Gates, April 18, 2002.
+Keynote address
+at
+WinHec 2002

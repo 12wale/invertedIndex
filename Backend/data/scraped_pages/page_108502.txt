@@ -1,0 +1,99 @@
+https://id.loc.gov/authorities/sh86007174
+Social intelligence - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Social intelligence
+Here are entered works on the ability to understand and adjust to social situations and relations. Works on the skills needed by an individual to achieve social acceptance are entered under [Social skills.]
+URI(s)
+http://id.loc.gov/authorities/subjects/sh86007174
+http://id.loc.gov/authorities/sh86007174#concept
+Variants
+Intelligence, Social
+Broader Terms
+Intellect
+Social psychology
+Narrower Terms
+Personality and social intelligence
+Tact
+Closely Matching Concepts from Other Schemes
+Inteligencia social
+Intelligence sociale
+social intelligence
+Label from public data source Wikidata
+Social intelligence
+sosiaaliset taidot
+Broader Concepts from Other Schemes
+Social intelligence--Study and teaching
+Social intelligence--Testing
+Sources
+found
+:
+Work cat.: Cantor, N. Personality and social intelligence, 1987.
+found
+:
+English Comp. dict. psych.
+(effectiveness in relations w/ persons)
+found
+:
+Harriman New dict. psych.
+(Ability to deal w/ & adjust to other persons)
+found
+:
+Harriman Psych. terms
+(Ability to work in harmony w/ others, to give and accept directions tactfully in a democratic way)
+found
+:
+Chaplin Psych.
+(Ability to function effectively in one's relationships w/ others)
+found
+:
+Drever Dict. psyc.
+(... high social intelligence is almost synonymous w/ Tact)
+found
+:
+Psyc. abst.
+(social intelligence abilities)
+notfound
+:
+Eysenck encyc. psych.;Baker encyc. dict.;Harre & Lamb encyc. dict. psch.;Thesaurus psych. ind. terms
+General Notes
+Here are entered works on the ability to understand and adjust to social situations and relations. Works on the skills needed by an individual to achieve social acceptance are entered under [Social skills.]
+Example Notes
+Note under [Social skills]
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-11-05
+:
+new
+1987-01-27
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

@@ -1,0 +1,1027 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3068925
+The Roots of Bioinformatics in Theoretical Biology - PMC
+Skip to main content
+Official websites use .gov
+A
+.gov
+website belongs to an official
+government organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock
+(
+Lock
+Locked padlock icon
+) or
+https://
+means you've safely
+connected to the .gov website. Share sensitive
+information only on official, secure websites.
+Search PMC Full-Text Archive
+Search in PMC
+Journal List
+User Guide
+PERMALINK
+Copy
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,
+the contents by NLM or the National Institutes of Health.
+Learn more:
+PMC Disclaimer
+|
+PMC Copyright Notice
+PLoS Comput Biol
+. 2011 Mar 31;7(3):e1002021. doi:
+10.1371/journal.pcbi.1002021
+Search in PMC
+Search in PubMed
+View in NLM Catalog
+Add to search
+The Roots of Bioinformatics in Theoretical Biology
+Paulien Hogeweg
+Paulien Hogeweg
+1
+Theoretical Biology and Bioinformatics Group, Department of Biology, Faculty of Science, Utrecht University, Utrecht, The Netherlands
+Find articles by
+Paulien Hogeweg
+1,
+*
+Editor:
+David B Searls
+2
+Author information
+Article notes
+Copyright and License information
+1
+Theoretical Biology and Bioinformatics Group, Department of Biology, Faculty of Science, Utrecht University, Utrecht, The Netherlands
+2
+Philadelphia, United States of America
+✉
+* E-mail:
+P.Hogeweg@uu.nl
+Roles
+David B Searls
+:
+Editor
+Collection date 2011 Mar.
+Paulien Hogeweg.
+This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited.
+PMC Copyright notice
+PMCID: PMC3068925  PMID:
+21483479
+Abstract
+From the late 1980s onward, the term “bioinformatics” mostly has been used to refer to computational methods for comparative analysis of genome data. However, the term was originally more widely defined as the study of informatic processes in biotic systems. In this essay, I will trace this early history (from a personal point of view) and I will argue that the original meaning of the term is re-emerging.
+Early History: Bioinformatics, a Work Concept
+In the beginning of the 1970s, Ben Hesper and I started to use the term “bioinformatics” for the research we wanted to do, defining it as “the study of informatic processes in biotic systems”. (Although several public sources [see below] trace the origin of the term to publications by us that appeared in 1978
+[1]
+,
+[2]
+, in fact we were using it as early as 1970, proposing the definition above in an article in Dutch that is not generally accessible
+[3]
+.)
+It seemed to us that one of the defining properties of life was information processing in its various forms, e.g., information accumulation during evolution, information transmission from DNA to intra- and intercellular processes, and the interpretation of such information at multiple levels. At a minimum, we felt that that information processing could serve as a useful metaphor for understanding living systems. We therefore thought that in addition to biophysics and biochemistry, it was useful to distinguish bioinformatics as a research field (or what we termed a “work concept”).
+Indeed, at the birth of molecular biology it was recognized that a central research theme should be how living systems gather, process, store, and use information
+[4]
+. This focus on concepts related to information is, for example, reflected in the terminology “genetic code”, the central dogma as the unidirectional flow of information, etc. A nice monograph entitled “From Deoxyribonucleic Acid to Protein: Transfer of Genetic Information”
+[5]
+summarized the state of the art in molecular biology before the “sequence age”, unraveling for me the essential processes that, at the time in genetics undergraduate texts, were buried in “bead genetics”. It seems that recently, after a dormant phase, such information-centric terminology has become more prevalent again (e.g., in terms of identifying a distinct research field
+[4]
+and focusing on such processes as sensing the environment
+[6]
+and dynamic phosphorylation and methylation codes
+[7]
+,
+[8]
+).
+We were embedded then within theoretical biology. At the time, after general systems theory
+[9]
+,
+[10]
+had come and gone, theoretical biology was in a mild resurgence in acceptance. The series of books entitled “Towards a Theoretical Biology”, edited by Waddington
+[11]
+(reprints of which are underway), had appeared a few years earlier. In 1972, the main topic at a meeting organized by BSRC (Biological Science Research Council) Developmental Biology in collaboration with the Society for Experimental Biology was mathematical models of development.
+Stuart Kaufman was there, presenting his work on random Boolean networks, which introduced the concept of large-scale transcription regulation networks and viewed a cell type as an attractor in a multidimensional dynamical system
+[12]
+. It is striking that in the year 2000, Huang and Ingber reintroduced these concepts to the experimental molecular biology community
+[13]
+and later beautifully illustrated their power by demonstrating alternative trajectories to neutrophil differentiation on the basis of temporal gene expression data of 2,773 genes
+[14]
+.
+At this same meeting, models and experiments in such areas as oscillatory enzyme dynamics (e.g.,
+[15]
+,
+[16]
+), positional information
+[17]
+, and bi-stability in gene regulation
+[18]
+were presented and hotly discussed. Spatial pattern formation was one of the central topics, contrasting Turing systems
+[19]
+with gradient-based systems
+[17]
+. Francis Crick, who in that period published some papers on gradients in development
+[20]
+, attended the meeting. Skeptical about the emphasis Turing Patterns were (still) receiving, Crick quoted Turing as saying in reaction to enthusiasm about his work: “Well, the stripes are easy but what about the horse part?” To go “for the horse part”, i.e., to go beyond pattern formation to multilevel models of development and morphogenesis, became one of the long-term goals of our nascent work concept “bioinformatics”.
+Also at about that time, John Maynard Smith gave a lecture in Utrecht and posed a similar challenge with respect to evolutionary biology as Turing's challenge relative to developmental biology. While evolutionary models mainly dealt with invasion of mutants and changing allele frequencies, the question of how evolution leads to complex organisms was not addressed. As Maynard Smith expressed it: “As good evolutionary biologists we should go once a year to the zoo and visit the elephant. We should greet it and say ‘Elephant, I believe you got about by random mutation’”. To meet the challenge of a “constructive evolutionary biology” became another long-term goal of bioinformatics as we envisioned it.
+Research in artificial intelligence at this time was exploring new representations of information processing systems, often inspired by biological systems, e.g. neural network models for learning and pattern recognition
+[21]
+,
+[22]
+, genetic algorithms
+[23]
+for optimization, “actors”
+[24]
+for semi-independent parallel processing, and “turtle geometry”
+[25]
+,
+[26]
+, demonstrating the power of an individual self-centered approach to generating and/or understanding more global structures.
+We felt that the re-introduction of biologically inspired computational ideas back into biology was needed in order to begin to understand biological systems as information processing systems. In particular, a focus on local interaction leading to emergent phenomena at multiple scales seemed to be missing in most biological models.
+At the time, molecular biology was of course not a heavily “data-driven” science, as it would become with the advent of massive sequencing projects. Indeed, data-driven science was looked down upon, both in molecular biology and in theoretical biology. However, data-driven research was being done in the more traditional parts of biology, ecology, and taxonomy. I had just finished a data collection survey on water plant vegetation in India, Czechoslovakia, and The Netherlands and had become dissatisfied by the local state of the art of data processing, which comprised shuffling large tables by hand. At the same time, pattern recognition methods had already been introduced as “numerical taxonomy”
+[27]
+, as well as in ecology
+[28]
+,
+[29]
+. Although modeling and pattern analysis were (and still often are) seen as separate endeavors, we felt that for bioinformatic research they were both needed and should be combined: first, to analyze patterns of variation at multiple levels in organisms; second, to detect emergent phenomena in models; third, to compare the outcome of such models with “real” data; and finally, and most profoundly, because the relationship between genotype, phenotype, behavior, and environment itself can be seen as a type of pattern recognition or pattern transformation
+[30]
+,
+[31]
+, and understanding these processes was the core of bioinformatic research.
+In short, under the heading of bioinformatics we wanted to combine pattern analysis and dynamic modeling and apply them to the challenge of unraveling pattern generation and informatic processes in biotic systems at multiple scales.
+Bioinformatics before the Data Deluge
+But what could actually be done given the scarcity of data and paucity of computing power?
+In fact, many of the basic pattern analysis methods now used in bioinformatics were pioneered in the 1960s (for a nice historical overview see
+[32]
+) and further developed in the 1970s. However, with respect to methods and data it was still a matter of everyone for themselves, as no easy exchange was possible. A notable exception was, of course, the work of Dayhoff to make protein sequences available through the yearly printed atlases of protein sequences and structure (from
+[33]
+to
+[34]
+). Accordingly, we spent much time in developing BIOPAT, an integrated set of supervised and nonsupervised pattern analysis methods, though at the same time we strenuously argued that methods development was NOT what bioinformatics was about.
+We used the pattern analysis methods to study both “real” data and data derived from modeling studies. Our questions revolved around relating patterns of variation at different levels of organization. This included a first foray into non-linear genotype/phenotype mapping
+[35]
+, using the developmental “grammars” introduced by Lindenmayer
+[36]
+,
+[37]
+, to demonstrate that the pattern of variation at the level of the genotype (the developmental rules) and at the level of the phenotype (the generated “morphemes”) does not necessarily coincide (as implicitly assumed in phylogenetic studies based on morphological data). We developed cluster analysis methods with iterative character weighting
+[38]
+to tease apart intermingled patterns of variation. Thus we could, for example, untangle morphological variation due to lineage differences and due to polyploidy
+[38]
+. In hindsight, it is interesting to recall the surprise (and dismay of the editors) when we found that isozyme variation was not correlated with lineage but with climatic conditions
+[39]
+. The general expectation was that, the closer to the genome, the closer to the “real” evolutionary relationships.
+In the 1970s and 1980s, not only were pattern analysis methods developed, but novel modeling formalisms also were actively explored. Nonlinear systems started to become analyzable due to computer modeling, and new developments, for instance phase plain analysis, bifurcation diagrams, and deterministic chaos, were linked to biological applications (e.g., the logistic growth model is a prototype for deterministic chaos
+[40]
+).
+Moreover, event-based modeling formalisms were developed; most well-known is the Gillespie algorithm developed for simulating chemical kinetics
+[41]
+. Our interests being on information processing and micro-macro transitions (emergent phenomena), we focused on the use and development of modeling formalisms implementing local interactions. Thus, we introduced cellular automata as a modeling formalism in ecology
+[42]
+and evolution
+[43]
+, and developed event-based, individual-oriented (now usually called agent-based) simulation approaches.
+Because of the often surprising and counterintuitive results of such models, we emphasized a bottom-up modeling methodology. Instead of designing a model to explain a priori well-defined results, in such a bottom-up modeling methodology known (or assumed) basic interactions are implemented, and the resulting dynamics are analyzed in multiple ways and at multiple levels. If and only if various seemingly unrelated and unforeseen consequences of the model correspond to the modeled system, this gives truly novel insight (and confidence in the model)
+[44]
+,
+[45]
+. To analyze such models, pattern analysis methods can be indispensable to relate the outcome of the models to “real” data. For example, this allowed us to demonstrate that the behavioral patterns, division of labor, and adaptation to the environment observed in bumble bee colonies were emergent properties of local interaction of simple entities that “do what there is to do”
+[46]
+–
+[48]
+.
+Data-Driven Bioinformatics
+I recall the excitement when, in 1982, the first European Molecular Biology Laboratory sequence tape was delivered. Typing in data (on punch cards) from the Dayhoff atlases was cumbersome, even though many aligned sequences were provided. But what to do with this “mess” of data? Just for fun, we clustered species on nucleotide and dinucleotide content. To our surprise (and actually, dismay), a more or less decent classification emerged! This, in spite of our mantra that simple “amounts” would not take us very far in biology and we needed to look at patterns/information. But now we were back in the situation of almost a decade before: people trying to make sense of data by shuffling it around and finding by “eye/hand” some optimal arrangement, now with respect to aligning sets of sequences.
+By developing an iterative guide tree-based multiple alignment method
+[49]
+, we opened up this rich resource for our bioinformatic research. We pursued our earlier themes of coding structures and genotype/phenotype mapping through the study of RNA primary and secondary structure. It is gratifying that some of the multiple coding issues we studied are now being re-examined and that patterns we gleaned from the sparse data available at that time are now being verified through large-scale data analysis and direct high-throughput experiments. For example, we found that selection pressure on mRNA is not only related to protein coding but also to its secondary structure
+[50]
+,
+[51]
+, and inferred that “synonymous” mutations are therefore not necessarily neutral. Recently
+[52]
+, it was inferred that conflicting selection pressures on synonymous codon use suggest just such selection pressure on secondary structure. As another example, we showed that a common pattern in mRNA secondary structure was a loosely folded 5′end in eukaryotic mRNA
+[53]
+, apparently to facilitate translation initiation, a finding that has now been firmly established
+[54]
+–
+[56]
+.
+Propelled by the exponential increase of sequence data, the term bioinformatics became mainstream in the late 1980s, coming to mean the development and use of computational methods for data management and data analysis of sequence data, protein structure determination, homology-based function prediction, and phylogeny. But the rich insights obtained from the massive sequencing projects, and the related bioinformatic analysis to unravel function and evolution, is not really the “roots of bioinformatics”, but rather the “trunk of bioinformatics”, and not the subject of this article.
+Back to the Future
+In 2002, I received a surprising e-mail from Oxford University Press: “It appears that you may be responsible for the term ‘bioinformatics’. I am preparing an entry for the word in the Oxford English Dictionary, and in this connection am investigating its history. . .” This led to our 1978 papers on chaotic dynamics in ecological models
+[1]
+, and genotype phenotype mapping in growth models
+[2]
+being credited as the source of the term (though, as noted, our usage of it dated back to 1970). But was our definition of bioinformatics as the study of informatic processes in biotic systems at multiple levels just an historical quirk, to be superseded by the common meaning of the term as denoting the development and use of computational methods for comparative analysis of genome data?
+The set of fully sequenced genomes (including human) was expanding, and high-throughput “omics” data entered the field, adding new dimensions to data-driven comparative research. Organisms were no longer just a “bag of genes or proteins” but also, e.g., a “bag of transcriptomes”, “a bag of interactomes”, and “a bag of metabolomes”. Integrating these various data is a marvelous opportunity and great challenge for bioinformatics in whatever sense of the word!
+Indeed, the insight has again taken hold that organisms are not just a bag full of anything, but rather complex dynamical systems, and that an understanding of their functioning requires dynamical modeling. Under the heading “systems biology”, modeling efforts have been revived, and some of these efforts reflect the problems and dilemmas encountered already in the 1970s. How far can models be simplified and still be relevant? (Recall Einstein's dictum that “models should be as simple as possible but not more so”.) How can models be sensibly scaled up so as to meet the complexity revealed by the genomic data and still be manageable? As was the case in the 1970s with respect to “whole ecosystem” modeling
+[57]
+, scaling up to the “whole cell” level appears most feasible for energy flow models
+[58]
+–
+[61]
+, while large-scale kinetic models often suffer from the “parameter curse”. (The parameter curse was known in the 1970s as the “Loch Ness monster syndrome” after the existence of the creature was “proven” through population modeling showing that a large super-predator was apparently missing.) One way out of this dilemma might be to use evolutionary models
+[62]
+.
+Individual-based (agent-based) bottom-up modeling is still rare, but the detailed agent-based models of cell division
+[63]
+and locomotion
+[64]
+of Odell and coworkers are promising examples. The latter paper contains a nice discussion contrasting such detailed modeling with much simpler models that might equally fit the data (even if possibly for the wrong reasons), stressing that the power of such detailed models is to reveal novel counterintuitive consequences of the modeled interactions, as well as the surprising bonus that if detailed local interactions are modeled, robustness with respect to parameter choice often ensues.
+So what about the long-term goals we set for bioinformatics in the 1970s, i.e., what of the “horse part” and the “elephant”? Some progress has been made in modeling morphogenesis in a strict sense (the “horse part”), through the use of cell-based models that incorporate some of the physical properties of cells
+[65]
+. In particular, the simple but biophysically reasonable representation of a cell in the CPM modeling formalism
+[66]
+,
+[67]
+allows the scaling up to “computing an organism”
+[68]
+(e.g., the life cycle of
+Dictyostelium
+[69]
+,
+[70]
+). But, as Segel emphasized, “the importance of linking changing gene expression with cell movement means that this achievement (i.e., computing an organism) is not the beginning of the end but rather the end of the beginning”
+[68]
+. Indeed, there lies the current challenge.
+Constructive models of evolution (“the elephant”) have progressed from studies on the evolutionary consequences of non-linear “physical” genotype/phenotype mapping as exemplified by RNA folding
+[71]
+–
+[74]
+to the evolved genotype/phenotype mapping in the form of metabolic networks
+[75]
+,
+[76]
+, regulatory networks
+[77]
+–
+[80]
+, and chromosome organization
+[81]
+–
+[83]
+, and in “virtual cells”
+[84]
+,
+[85]
+. These models shed light on the evolution of robustness and evolvability, and the interplay between neutrality and selection. Interestingly, the surprisingly large gene content of common ancestors as inferred from phylogenetic analysis of fully sequenced genomes and the major role of gene loss in the differentiation of lineages (cf.
+[86]
+) appear to be “normal” features in constructive models of evolution (T. Cuypers and P. Hogeweg, unpublished data;
+[87]
+). A general conclusion that can be drawn from these studies is that the multi-level nature of biological systems makes the evolutionary process through mutation and selection “easier” because of self-organization at many levels. However, here again the outstanding challenge is the closer integration of what does evolve in the models to what did evolve in nature, as gleaned from the bioinformatic analysis of genomic data.
+As I am writing this, a video of Nobel laureate Paul Nurse has been posted in the science supplement of the
+Guardian
+newspaper
+[88]
+. Emphasizing self-organization and the resulting counterintuitive results, he argues that the next “quantum leap” in biology will come through studying information processing in biological systems. I conclude by asserting that, whether bioinformatics in the wider sense of studying information processing in biotic systems is a quirk or a quantum leap, it is certainly a mighty interesting quest!
+Acknowledgments
+Foremost I thank Ben Hesper for conceiving and developing with me the concept “bioinformatics”. I thank Jaap Heringa for his courage in becoming the first graduate in “bioinformatics” in 1984. I thank Rob de Boer for tackling the challenging complexity of immune systems as information processing systems, as well as all others who helped me develop bioinformatics in whatever sense of the word.
+Footnotes
+The author has declared that no competing interests exist.
+The author received no specific funding for this article.
+References
+1.
+Hogeweg P, Hesper B. Interactive instruction on population interactions. Comput Biol Med. 1978;8:319–327. doi: 10.1016/0010-4825(78)90032-x.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+2.
+Hogeweg P. Simulating the growth of cellular forms. Simulation. 1978;31:90–96.
+[
+Google Scholar
+]
+3.
+Hesper B, Hogeweg P. Bioinformatica: een werkconcept. Kameleon. 1970;1(6):28–29. (In Dutch.) Leiden: Leidse Biologen Club.
+[
+Google Scholar
+]
+4.
+Nurse P. Life, logic and information. Nature. 2008;454:424–426. doi: 10.1038/454424a.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+5.
+Szekely M. From deoxyribonucleic acid to protein: transfer of genetic information. Wiley 1980
+[
+Google Scholar
+]
+6.
+Wagner A. From bit to it: How a complex metabolic network transforms information into living matter. BMC Sys Biol. 2007;1:33. doi: 10.1186/1752-0509-1-33.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+7.
+Thomson M, Gunawardena J. Unlimited multistability in multisite phosphorylation systems. Nature. 2009;460:274–277. doi: 10.1038/nature08102.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+8.
+Turner B. Cellular memory and the histone code. Cell. 2002;111:285–291. doi: 10.1016/s0092-8674(02)01080-2.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+9.
+Von Bertalanffy L. An outline of general system theory. Br J Philos Sci. 1950;1:134–165.
+[
+Google Scholar
+]
+10.
+Von Bertalanffy L.  General system theory. New York: George Braziller; 1973.
+[
+Google Scholar
+]
+11.
+Waddington CH.  Towards a theoretical biology. Volumes 1–4. Edinburgh: Edinburgh University Press; 1968–1972.
+[
+Google Scholar
+]
+12.
+Kauffman S. Metabolic stability and epigenesis in randomly constructed genetic nets. J Theor Biol. 1969;22:437–467. doi: 10.1016/0022-5193(69)90015-0.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+13.
+Huang S, Ingber D. Shape-dependent control of cell growth, differentiation, and apoptosis: switching between attractors in cell regulatory networks. Exp Cell Res. 2000;261:91–103. doi: 10.1006/excr.2000.5044.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+14.
+Huang S, Eichler G, Bar-Yam Y, Ingber D. Cell fates as high-dimensional attractor states of a complex gene regulatory network. Phys Rev Lett. 2005;94:128701. doi: 10.1103/PhysRevLett.94.128701.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+15.
+Boiteux A, Goldbeter A, Hess B. Control of oscillating glycolysis of yeast by stochastic, periodic, and steady source of substrate: a model and experimental study. Proc Natl Acad Sci U S A. 1975;72:3829–3833. doi: 10.1073/pnas.72.10.3829.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+16.
+Goodwin B.  Temporal organization in cells: a dynamic theory of cellular control processes. London: Academic Press; 1963.
+[
+Google Scholar
+]
+17.
+Wolpert L. Positional information and the spatial pattern of cellular differentiation. J Theor Biol. 1969;25:1–47. doi: 10.1016/s0022-5193(69)80016-0.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+18.
+Griffith J. Mathematics of cellular control processes II. Positive feedback to one gene. J Theor Biol. 1968;20:209–216. doi: 10.1016/0022-5193(68)90190-2.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+19.
+Turing A. The chemical basis of morphogenesis. Philos Trans R Soc Lond B Biol Sci. 1952;237:37. doi: 10.1098/rstb.2014.0218.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+20.
+Crick F. Diffusion in embryogenesis. Nature. 1970;225:420–422. doi: 10.1038/225420a0.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+21.
+Rosenblatt F.  Principles of neurodynamics: perceptrons and the theory of brain mechanisms. Washington (D.C.): Spartan Books; 1962.
+[
+Google Scholar
+]
+22.
+Minsky M, Papert S.  Perceptrons. Cambridge (Massachusetts): MIT Press; 1969.
+[
+Google Scholar
+]
+23.
+Holland J.  Adaptation in natural and artificial system: an introduction with application to biology, control and artificial intelligence. Ann Arbor (Michigan): University of Michigan Press; 1975.
+[
+Google Scholar
+]
+24.
+Hewitt C. Viewing control structures as patterns of passing messages. Artificial Intelligence. 1977;8:323–364.
+[
+Google Scholar
+]
+25.
+Abelson H, DiSessa A.  Turtle geometry: the computer as a medium for exploring mathematics. Cambridge (Massachusetts): MIT Press; 1986.
+[
+Google Scholar
+]
+26.
+Papert S.  Mindstorms: children, computers, and powerful ideas. New York: Basic Books; 1993.
+[
+Google Scholar
+]
+27.
+Sneath P, Sokal R.  Numerical taxonomy: the principles and practice of numerical classification. San Francisco: Freeman; 1972. p. xvi, 573.
+[
+Google Scholar
+]
+28.
+Lance G, Williams W. A generalized sorting strategy for computer classifications. Nature. 1966;212:218.
+[
+Google Scholar
+]
+29.
+Macnaughton-Smith P, Williams W, Dale M, Mockett L. Dissimilarity analysis: a new technique of hierarchical sub-division. Nature. 1964;202:1034–1035. doi: 10.1038/2021034a0.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+30.
+Hogeweg P.  Topics in biological pattern analysis [PhD thesis] Faculty of Science, University of Utrecht; 1976.
+[
+Google Scholar
+]
+31.
+Rosen R.  Dynamical modelling of genetic and epigenetic control. In: Bellmann K, editor. Modelling and simulation of molecular genetic information systems. Berlin: Akademie Verlag; 1983. pp. 17–30.
+[
+Google Scholar
+]
+32.
+Hagen J. The origins of bioinformatics. Nat Rev Genet. 2000;1:231–236. doi: 10.1038/35042090.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+33.
+Dayhoff M, Eck R.  Atlas of protein sequence and structure 1967–1968. Maryland (Silver Spring): National Biomedical Research Foundation; 1968.
+[
+Google Scholar
+]
+34.
+Dayhoff M.  Atlas of protein sequence and structure. Volume 5. Washington (D.C.): National Biomedical Research Foundation; 1978.
+[
+Google Scholar
+]
+35.
+Hogeweg P, Hesper B. A model study on biomorphological description. Pattern Recognit. 1974;6:165–179.
+[
+Google Scholar
+]
+36.
+Lindenmayer A. Mathematical models for cellular interactions in development I. Filaments with one-sided inputs. J Theor Biol. 1968;18:280–299. doi: 10.1016/0022-5193(68)90079-9.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+37.
+Lindenmayer A. Mathematical models for cellular interactions in development II. Simple and branching filaments with two-sided inputs. J Theor Biol. 1968;18:300–315. doi: 10.1016/0022-5193(68)90080-5.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+38.
+Hogeweg P. Iterative character weighing in numerical taxonomy. Comput Biol Med. 1976;6:199–211. doi: 10.1016/0010-4825(76)90027-5.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+39.
+Mastenbroek O, Hogeweg P, Heringa J, Niemann G, van Nigtevecht G, et al.  Isozyme variation in Silene pratensis: a response to different environments. Biochem Syst Ecol. 1984;12:29–36.
+[
+Google Scholar
+]
+40.
+May R. Biological populations with nonoverlapping generations: stable points, stable cycles, and chaos. Science. 1974;186:645–647. doi: 10.1126/science.186.4164.645.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+41.
+Gillespie D. Exact stochastic simulation of coupled chemical reactions. J Phys Chem. 1977;81:2340–2361.
+[
+Google Scholar
+]
+42.
+Hogeweg P. Cellular automata as a paradigm for ecological modeling. Appl Math Comput. 1988;27:81–100.
+[
+Google Scholar
+]
+43.
+Boerlijst M, Hogeweg P. Spiral wave structure in pre-biotic evolution: hypercycles stable against parasites. Physica D: Nonlinear Phenomena. 1991;48:17–28.
+[
+Google Scholar
+]
+44.
+Hogeweg P, Hesper B.  Knowledge seeking in variable structure models. In: Elzas MS, Oren TI, Zeigler P, editors. Simulation in the artificial intelligence era. Amsterdam: North Holland; 1986. pp. 227–243.
+[
+Google Scholar
+]
+45.
+Hogeweg P, Hesper B.  An adaptive, selfmodifying, non goal directed modelling methodology. In: Elzas MS, Oren TI, Zeigler BP, editors. Knowledge systems paradigms. Amsterdam: North Holland; 1989. pp. 77–92.
+[
+Google Scholar
+]
+46.
+Honk C, Hogeweg P. The ontogeny of the social structure in a captive Bombus terrestris colony. Behav Ecol Sociobiol. 1981;9:111–119.
+[
+Google Scholar
+]
+47.
+Hogeweg P, Hesper B. The ontogeny of the interaction structure in bumble bee colonies: a MIRROR model. Behav Ecol Sociobiol. 1983;12:271–283.
+[
+Google Scholar
+]
+48.
+Hogeweg P, Hesper B. Socioinformatic processes: MIRROR modelling methodology. J Theor Biol. 1985;113:311–330.
+[
+Google Scholar
+]
+49.
+Hogeweg P, Hesper B. The alignment of sets of sequences and the construction of phyletic trees: an integrated method. J Mol Evol. 1984;20:175–186. doi: 10.1007/BF02257378.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+50.
+Konings D, Hogeweg P, Hesper B. Evolution of the primary and secondary structures of the E1a mRNAs of the adenovirus. Mol Biol Evol. 1987;4:300–314. doi: 10.1093/oxfordjournals.molbev.a040441.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+51.
+Huynen M, Konings D, Hogeweg P. Equal G and C contents in histone genes indicate selection pressures on mRNA secondary structure. J Mol Evol. 1992;34:280–291. doi: 10.1007/BF00160235.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+52.
+Stoletzki N. Conflicting selection pressures on synonymous codon use in yeast suggest selection on mRNA secondary structures. BMC Evol Biol. 2008;8:224. doi: 10.1186/1471-2148-8-224.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+53.
+Konings D, Van Duijn L, Voorma H, Hogeweg P. Minimal energy foldings of eukaryotic mRNAs form a separate leader domain. J Theor Biol. 1987;127:63–78. doi: 10.1016/s0022-5193(87)80161-3.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+54.
+Kozak M. Regulation of translation via mRNA structure in prokaryotes and eukaryotes. Gene. 2005;361:13–37. doi: 10.1016/j.gene.2005.06.037.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+55.
+Gu W, Zhou T, Wilke C. A universal trend of reduced mRNA stability near the translation-initiation site in prokaryotes and eukaryotes. PLoS Comput Biol. 2010;6:e1000664. doi: 10.1371/journal.pcbi.1000664. doi:
+10.1371/journal.pcbi.1000664
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+56.
+Kertesz M, Wan Y, Mazor E, Rinn J, Nutter R, et al.  Genome-wide measurement of RNA secondary structure in yeast. Nature. 467:103–107. doi: 10.1038/nature09322.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+57.
+Odum EP. Energy flow in ecosystems: a historical review. Integr Comp Biol. 1968;8:11–18.
+[
+Google Scholar
+]
+58.
+Varma A, Palsson B. Metabolic flux balancing: basic concepts, scientific and practical use. Nat Biotechnol. 1994;12:994–998.
+[
+Google Scholar
+]
+59.
+Covert M, Knight E, Reed J, Herrgard M, Palsson B. Integrating high-throughput and computational data elucidates bacterial networks. Nature. 2004;429:92–96. doi: 10.1038/nature02456.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+60.
+Pál C, Papp B, Lercher M, Csermely P, Oliver S, et al.  Chance and necessity in the evolution of minimal metabolic networks. Nature. 2006;440:667–670. doi: 10.1038/nature04568.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+61.
+Freilich S, Kreimer A, Borenstein E, Gophna U, Sharan R, et al.  Decoupling environment-dependent and independent genetic robustness across bacterial species. PLoS Comp Biol. 2010;6:e1000690. doi: 10.1371/journal.pcbi.1000690. doi:
+10.1371/journal.pcbi.1000690
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+62.
+Van Hoek M, Hogeweg P. In silico evolved lac operons exhibit bistability for artificial inducers, but not for lactose. Biophys J. 2006;91:2833–2843. doi: 10.1529/biophysj.105.077420.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+63.
+Odell G, Foe V. An agent-based model contrasts opposite effects of dynamic and stable microtubules on cleavage furrow positioning. J Cell Biol. 2008;183:471–483. doi: 10.1083/jcb.200807129.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+64.
+Rafelski S, Alberts J, Odell G, Goodson H. An experimental and computational study of the effect of ActA polarity on the speed of Listeria monocytogenes actin-based motility. PLoS Comput Biol. 2009;5:e1000434. doi: 10.1371/journal.pcbi.1000434. doi:
+10.1371/journal.pcbi.1000434
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+65.
+Anderson A, Chaplain M, Rejniak K, Fozard J.  Single-cell-based models in biology and medicine. Basel: Birkhauser Verlag; 2008.
+[
+Google Scholar
+]
+66.
+Graner F, Glazier J. Simulation of biological cell sorting using a two-dimensional extended Potts model. Phys Rev Lett. 1992;69:2013–2016. doi: 10.1103/PhysRevLett.69.2013.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+67.
+Marée A, Grieneisen V, Hogeweg P.  The Cellular Potts Model and biophysical properties of cells, tissues and morphogenesis. In: Anderson A, Rejniak K, editors. Single-cell-based models in biology and medicine. Basel: Birkhauser Verlag; 2007. pp. 107–136.
+[
+Google Scholar
+]
+68.
+Segel L. Computing an organism. Proc Natl Acad Sci U S A. 2001;98:3639–3640. doi: 10.1073/pnas.081081998.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+69.
+Savill N, Hogeweg P. Modelling morphogenesis: from single cells to crawling slugs. J Theor Biol. 1997;184:229–235. doi: 10.1006/jtbi.1996.0237.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+70.
+Marée A, Hogeweg P. How amoeboids self-organize into a fruiting body: multicellular coordination in Dictyostelium discoideum. Proc Natl Acad Sci U S A. 2001;98:3879–3883. doi: 10.1073/pnas.061535198.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+71.
+Schuster P, Fontana W, Stadler P, Hofacker I. From sequences to shapes and back: a case study in RNA secondary structures. Proc Biol Sci. 1994;255:279–284. doi: 10.1098/rspb.1994.0040.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+72.
+Huynen M, Stadler P, Fontana W. Smoothness within ruggedness: the role of neutrality in adaptation. Proc Natl Acad Sci U S A. 1996;93:397–401. doi: 10.1073/pnas.93.1.397.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+73.
+van Nimwegen E, Crutchfield J, Huynen M. Neutral evolution of mutational robustness. Proc Natl Acad Sci U S A. 1999;96:9716–9720. doi: 10.1073/pnas.96.17.9716.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+74.
+Huynen M. Exploring phenotype space through neutral evolution. J Mol Evol. 1996;43:165–169. doi: 10.1007/BF02338823.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+75.
+Kacser H, Beeby R. Evolution of catalytic proteins or on the origin of enzyme species by means of natural selection. J Mol Evol. 1984;20:38–51. doi: 10.1007/BF02101984.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+76.
+Soyer O, Pfeiffer T. Evolution under fluctuating environments explains observed robustness in metabolic networks. PLoS Comput Biol. 2010;6:e1000907. doi: 10.1371/journal.pcbi.1000907. doi:
+10.1371/journal.pcbi.1000907
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+77.
+Crombach A, Hogeweg P. Evolution of evolvability in gene regulatory networks. PLoS Comput Biol. 2008;4:e1000112. doi: 10.1371/journal.pcbi.1000112. doi:
+10.1371/journal.pcbi.1000112
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+78.
+Draghi J, Wagner G. The evolutionary dynamics of evolvability in a gene network model. J Evol Biol. 2009;22:599–611. doi: 10.1111/j.1420-9101.2008.01663.x.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+79.
+Wagner A. Robustness and evolvability: a paradox resolved. Proc Biol Sci. 2008;275:91–100. doi: 10.1098/rspb.2007.1137.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+80.
+Draghi J, Parsons T, Wagner G, Plotkin J. Mutational robustness can facilitate adaptation. Nature. 2010;463:353–355. doi: 10.1038/nature08694.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+81.
+Crombach A, Hogeweg P. Chromosome rearrangements and the evolution of genome structuring and adaptability. Mol Biol Evol. 2007;24:1130–1139. doi: 10.1093/molbev/msm033.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+82.
+Hurst L, Pál C, Lercher M. The evolutionary dynamics of eukaryotic gene order. Nat Rev Genet. 2004;5:299–310. doi: 10.1038/nrg1319.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+83.
+Batada N, Hurst L. Evolution of chromosome organization driven by selection for reduced gene expression noise. Nat Genet. 2007;39:945–949. doi: 10.1038/ng2071.
+[
+DOI
+] [
+PubMed
+] [
+Google Scholar
+]
+84.
+Neyfakh A, Baranova N, Mizrokhi L. A system for studying evolution of life-like virtual organisms. Biol Direct. 2006;1:23. doi: 10.1186/1745-6150-1-23.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+85.
+Goldstein R, Soyer O. Evolution of taxis responses in virtual bacteria: non-adaptive dynamics. PLoS Comput Biol. 2008;4:e1000084. doi: 10.1371/journal.pcbi.1000084. doi:
+10.1371/journal.pcbi.1000084
+.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+86.
+Koonin E. The Biological Big Bang model for the major transitions in evolution. Biol Direct. 2007;2:21. doi: 10.1186/1745-6150-2-21.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+87.
+de Boer FK, Hogeweg P. Eco-evolutionary dynamics, coding structure and the information threshold. BMC Evol Biol. 2010;10:361. doi: 10.1186/1471-2148-10-361.
+[
+DOI
+] [
+PMC free article
+] [
+PubMed
+] [
+Google Scholar
+]
+88.
+The Guardian. 12 November 2010.  Sir Paul Nurse: organisms are information networks
+http://www.guardian.co.uk/science/video/2010/nov/05/paul-nurse-life-information-networks
+[video]. Accessed 28 February 2011.
+ACTIONS
+View on publisher site
+PDF (90.8 KB)
+Cite
+Collections
+Permalink
+PERMALINK
+Copy
+RESOURCES
+Similar articles
+Cited by other articles
+Links to NCBI Databases
+Cite
+Copy
+Download .nbib
+.nbib
+Format:
+AMA
+APA
+MLA
+NLM
+Add to Collections
+Create a new collection
+Add to an existing collection
+Name your collection
+*
+Choose a collection
+Unable to load your collection due to an error
+Please try again
+Add
+Cancel
+Back to Top

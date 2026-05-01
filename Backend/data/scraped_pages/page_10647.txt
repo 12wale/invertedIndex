@@ -1,0 +1,35 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_ref_hide_show
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<p>Click the buttons to hide or show the element with id="London".</p>
+<button onclick="w3.hide('#London')">Hide</button>
+<button onclick="w3.show('#London')">Show</button>
+<div id="London" class="city">
+<h2>London</h2>
+<p>London is the capital city of England.</p>
+</div>
+<div id="Paris" class="city">
+<h2>Paris</h2>
+<p>Paris is the capital of France.</p>
+</div>
+</body>
+</html>

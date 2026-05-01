@@ -1,0 +1,211 @@
+https://web.archive.org/web/20051107055611/http://www.newsfactor.com/story.xhtml?story_id=30526
+NewsFactor Network - Hardware - Global PC Sales Leveling Off
+FIND:
+November 6, 2005
+Updated Daily
+Home/Top News
+Enterprise
+Hardware
+Enterprise Security
+Data Management
+Mobile Enterprise
+Mac
+Tech Trends
+E-Commerce
+Internet Life
+Personal Technology
+Science & Innovation
+Business Briefing
+NewsFactor Magazine
+Blog Bytes
+Get your complimentary issue
+See what's inside (free registration)
+Change your address
+Top Tech News
+CRM Alert
+Wireless Industry Alert
+Enterprise Security Report
+Data Storage Report
+BPM Industry Alert
+Hardware
+Ten Secrets for Successful Customer Service White Paper
+Global PC Sales Leveling Off
+By Jay Wrolstad
+February 16, 2005 4:13PM
+"Mobiles have some advantages for a broad range of users. Prices have fallen rapidly while performance has improved. The spread of wireless technology and expanded multimedia functionality in mobile machines also make them more attractive," says Gartner analyst George Shiffler.
+New White Paper:
+"How to Choose the Right Search Engine for Your Business." Serious about implementing effective site and intranet search? What critical questions should you ask a search vendor before buying? Learn what pitfalls to avoid that plague even the most seasoned technology buyers.
+Download now.
+With a major replacement cycle winding down, global
+PC
+sales are expected to show modest growth this year, according to projections from research firm
+Gartner
+, with demand for notebook machines contributing the most to the market.
+PC shipments will total 199 million machines in 2005, up just 9 percent from last year. Shipments topped 183 million units in 2004, an 11.6 percent increase over 2003. Sales of mobile computers will increase by 17.4 percent in 2005, Gartner said, while desktop machines are forecast to grow 6.1 percent.
+Mobiles Still in Demand
+"The upshot is that the market will slow down this year as consumers and professionals reach the back end of a replacement cycle that began in late 2003 and peaked in 2004," Gartner analyst George Shiffler told NewsFactor.
+Desktop PCs still drive the market, although mobile PC growth should outpace desk-based growth by a wide margin again this year, Shiffler said. "Mobiles have some advantages for a broad range of users. Prices have fallen rapidly while performance has improved. The spread of
+wireless
+technology and expanded multimedia functionality in mobile machines also make them more attractive."
+Gartner's data suggest that more desktop machines are being replaced by notebooks, and that in many cases, those purchasing second PCs in the developed markets often opt for mobile machines, Shiffler said.
+Media Hubs a Work in Progress
+The trend toward offering the PC as a digital media hub, linking computers to TVs,
+MP3
+players and other devices, could boost sales, especially with the push from Microsoft and
+Intel
+, Shiffler said.
+"But for now, most of these media hub machines are relatively expensive and have reliability issues," he pointed out. PCs also are handicapped by low interoperability with other media devices and poor aesthetics. This is hampering their ability to compete against alternative devices that are both cheaper and more readily connected to media sources.
+More on this topic...
+1.
+HP To Launch Itanium 2 Blade Servers
+2.
+Review: HP Compaq tc4200 Tablet PC
+3.
+Review: Alienware Aurora 7500
+4.
+Review: Hewlett-Packard m7100y
+5.
+Review: Symantec Mail Security 8200
+Have an informed opinion on this story?
+Send a
+Letter to the Editor
+.
+We want to know what you think.
+Send us your
+Feedback
+.
+Related Stories
+Latest News & Special Reports
+What Went Wrong with IBM PCs?
+(24-Jan-05)
+Microsoft Partners for Digital Media Push
+(6-Jan-05)
+Report: Global PC Market Surge Expected
+(15-Dec-04)
+Enterprise PC Shipments Strong in Q4
+(16-Nov-04)
+Report: PC Sales Growing as Economy Rebounds
+(27-Sep-04)
+Man Charged in Massive Botnet Scheme
+RIM Debuts BlackBerry with Intel Inside
+Cisco Patches Another IOS Flaw
+Hurd Vows Stability for HP's Core Tech
+Google Desktop 2 Moves Out of Beta
+Amazon To Offer Pay-Per-Page E-Books
+The Mobile Data Poison Pill
+Sponsored Links
+Make your ITIL implementation successful with a Malcolm Fry WP!
+See how EDS goes further to deliver effective technology service
+Experience CRM Success with Salesforce.com
+SAP NetWeaver improves analysis and accelerates decision making.
+Business Process Management Technology Audit by Butler Group.
+Gig-E Wireless Bridges. Online price estimates: www.lightpointe.com
+Free special reports about CRM from Oncontact Software.
+Pegasystems SmartBPM Suite helps you close the execution gap.
+Teleportation For The Information Age  Free Timbuktu Pro Trial!
+BZ Research names JBoss #1 for J2EE application servers.
+Register now for a free educational webinar on Collaborative BPM.
+Tame the 2 Headed Monster  Cost Efficiency & Revenue in Service.
+Lower TCO?  Get the Facts on Windows Server and Linux.
+Web threats are evolving. Is your security? Click here.
+Microsoft Free Security Tools & Updates.
+Best in class enterprise IT solutions from 3Com
+Subscribe to AT&T's Networking Exchange - the IT information source.
+Deliver measurable value now with PlanView Enterprise.
+TARGUSinfo  On Demand data about the people contacting you.
+Verity Search: A Business Search Engine for Your Business Content
+TechExcel CRM - Powerful, configurable, affordable and easy to use.
+TIBCO is a recognized leader in BPM. Find out why.
+Living in L.A.? Click here for Sales, Journalism & I.T. JOBS.
+White Papers
+Read a white paper about best in class VoIP solutions from 3Com.
+Fast Ethernet Wireless Bridges - LightPointe White Papers
+Make your ITIL implementation successful with a Malcolm Fry WP!
+Ticketmaster's World-Class Customer Solutions with TARGUSinfo®
+The Case for BPM - How BPM brings real business.
+More White Papers...
+Security Spotlight
+After Criticism, Sony Issues Fix for Hidden Rootkits
+Sony has admitted that it included a stealth rootkit on some music CDs shipped in 2005 and has issued an update to remove the hidden software one day after it was discovered.
+Review: Symantec Mail Security 8200 Appliance
+Symantec's Mail Security 8200 series is a set of hardware appliances designed for those who need reliable and efficient mail security for large networks.
+Are You Ready To Be Hacked?
+Given the reality of insecure systems, companies must look beyond standard security procedures, which means instituting contingency plans for when the inevitable hack occurs.
+Enterprise Hardware Spotlight
+HP To Launch Itanium 2 Blade Servers
+HP this week unveiled its first blade server supporting the HP-UX operating system and powered by Intel's Itanium 2 processor. The new offering targets distributed-computing networks.
+Review: HP Compaq tc4200 Tablet PC
+Tablet PCs are rivaling their notebook counterparts these days. The HP tc4200 Tablet PC is no exception, packing enough hardware to outperform many midlevel business laptops.
+Review: Alienware Aurora 7500
+Alienware is synonymous with gaming powerhouses and the company's latest creation, the Aurora 7500, does nothing to dispel this notion.
+Mobile Enterprise Spotlight
+Research In Motion Launches BlackBerry with Intel Inside
+Mobile device specialist Research In Motion has unveiled a new Intel-powered BlackBerry handheld, designed to operate on high-speed wireless networks.
+The Mobile Data Poison Pill
+It might have seemed like a harmless prank, but the hacking of Paris Hilton's smartphone underscored the need for mobile security technology that can protect sensitive corporate data.
+Nokia Offers TV, Wi-Fi on Phones
+Nokia, the world's top mobile phone maker, launched three new multimedia handsets Wednesday that let users watch TV, play music and swap content between electronic devices.
+Navigation
+NewsFactor Top Tech News
+Home/Top News
+|
+Enterprise
+|
+Hardware
+|
+Enterprise Security
+|
+Data Management
+|
+Mobile Enterprise
+|
+Mac
+Tech Trends
+|
+E-Commerce
+|
+Internet Life
+|
+Personal Technology
+|
+Science & Innovation
+|
+Business Briefing
+|
+NewsFactor Network Enterprise I.T. Sites
+NewsFactor Technology News
+|
+Data Storage Today
+|
+Wireless NewsFactor
+Enterprise Linux I.T.
+|
+Enterprise Windows I.T.
+|
+Enterprise Security Today
+NewsFactor Network Enterprise Applications Sites
+BPM Today
+|
+CRM Daily
+NewsFactor Business and Innovation Sites
+Sci-Tech Today
+|
+NewsFactor Business Report
+NewsFactor Services
+FreeNewsFeed
+|
+Free Newsletters
+|
+About NewsFactor Network
+|
+How To Contact Us
+|
+Article Reprints
+|
+Careers @ NewsFactor
+|
+How To Advertise
+Privacy Policy
+|
+Terms of Service
+© Copyright 2000-2005 NewsFactor Network. All rights reserved.

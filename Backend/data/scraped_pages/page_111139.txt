@@ -1,0 +1,80 @@
+https://id.loc.gov/authorities/sh85029479
+Computer architecture - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Computer architecture
+Here are entered works on the logical structure that determines the way a computer executes programs. Works on the way a computer is constructed to implement its architecture, including what components are used and how they are connected, are entered under [Computer organization.] Works on the design of computer hardware and circuitry are entered under [Computer engineering.]
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85029479
+http://id.loc.gov/authorities/sh85029479#concept
+Variants
+Architecture, Computer
+Narrower Terms
+COM (Computer architecture)
+Computer arithmetic
+Computer network architectures
+Computing platforms
+CORBA (Computer architecture)
+CUDA (Computer architecture)
+DCOM (Computer architecture)
+Federated Management Architecture (Computer architecture)
+IA-64 (Computer architecture)
+IBM Systems Application Architecture
+MIPS (Computer architecture)
+MMIX (Computer architecture)
+Plug and play (Computer architecture)
+RMI (Computer architecture)
+SIMD (Computer architecture)
+Closely Matching Concepts from Other Schemes
+Architecture des ordinateurs
+Architettura di elaboratori
+Arquitectura de ordenador
+computer architecture
+Label from public data source Wikidata
+Computer architecture
+Computerarchitektur
+Broader Concepts from Other Schemes
+Computer architecture--Evaluation
+Computer architecture--Examinations
+LC Classification
+QA76.9.A73 -- Assigner: DLC
+General Notes
+Here are entered works on the logical structure that determines the way a computer executes programs. Works on the way a computer is constructed to implement its architecture, including what components are used and how they are connected, are entered under [Computer organization.] Works on the design of computer hardware and circuitry are entered under [Computer engineering.]
+Example Notes
+Notes under [Computer engineering; Computer organization]
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+Change Notes
+1986-02-11
+:
+new
+1989-07-27
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

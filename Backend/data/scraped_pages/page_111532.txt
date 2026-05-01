@@ -1,0 +1,24 @@
+http://id.worldcat.org/fast/1744800
+1744800
+Microcontrollers
+Microcontrollers
+Computers on a chip
+Computers on a chip
+Embedded microcontrollers
+Embedded microcontrollers
+MCUs (Microcontrollers)
+MCUs (Microcontrollers)
+Electronic controllers
+Microprocessors
+Microcontrollers
+http://en.wikipedia.org/wiki/Microcontroller
+http://en.wikipedia.org/wiki/System_on_a_chip
+This identifier is deprecated. See the rdfs:seeAlso link for the new identifier.
+application/rdf+xml
+2010-04-28T00:00:00.0
+2022-05-11T20:21:04.0
+Cataloged by agency: OCoLC
+Transcribed by agency: OCoLC
+FAST (Faceted Application of Subject Terminology) Data
+Open Data Commons Attribution License (ODC-By) v1.0
+This is OCLC's "local copy" of the ODC-By license

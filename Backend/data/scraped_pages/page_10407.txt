@@ -1,0 +1,1652 @@
+https://www.w3schools.com/vue/ref_v-model.php
+﻿
+Vue v-model Directive
+Tutorials
+References
+Exercises
+Certificates
+Menu
+Search field
+×
+See More
+Sign In
+★
++1
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+Get Certified
+Upgrade
+Teachers
+Spaces
+Bootcamps
+
+My W3Schools
+Tutorials
+References
+Exercises
+Certificates
+Spaces
+Get Certified
+Plus
+Bootcamps
+Academy
+All our Services
+Logout
+
+
+
+
+×
+Tutorials
+Tutorials filter input
+×
+HTML and CSS
+Learn
+HTML
+Tutorial
+Reference
+Learn
+CSS
+Tutorial
+Reference
+Learn
+RWD
+Tutorial
+Learn
+Bootstrap
+Overview
+Learn
+W3.CSS
+Tutorial
+Reference
+Learn
+Sass
+Tutorial
+Reference
+Learn
+Colors
+Tutorial
+Reference
+Learn
+Icons
+Tutorial
+Reference
+Learn
+SVG
+Tutorial
+Reference
+Learn
+Canvas
+Tutorial
+Reference
+Learn
+Graphics
+Tutorial
+Learn
+UTF-8 and Emojis
+Reference
+Learn
+How To
+Tutorial
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Development Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+JavaScript
+Learn
+JavaScript
+Tutorial
+Reference
+Learn
+React
+Tutorial
+Learn
+jQuery
+Tutorial
+Reference
+Learn
+Vue
+Tutorial
+Reference
+Learn
+Angular
+Tutorial
+Learn
+AngularJS
+Tutorial
+Reference
+Learn
+JSON
+Tutorial
+Reference
+Learn
+AJAX
+Tutorial
+Learn
+AppML
+Tutorial
+Reference
+Learn
+W3.JS
+Tutorial
+Reference
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+Backend
+Learn
+Python
+Tutorial
+Reference
+Learn
+SQL
+Tutorial
+Reference
+Learn
+MySQL
+Tutorial
+Reference
+Learn
+PHP
+Tutorial
+Reference
+Learn
+Java
+Tutorial
+Reference
+Learn
+C
+Tutorial
+Reference
+Learn
+C++
+Tutorial
+Reference
+Learn
+C#
+Tutorial
+Learn
+R
+Tutorial
+Learn
+Kotlin
+Tutorial
+Learn
+Rust
+Tutorial
+Learn
+Go
+Tutorial
+Learn
+Django
+Tutorial
+Reference
+Learn
+PostgreSQL
+Tutorial
+Learn
+TypeScript
+Tutorial
+Learn
+ASP
+Tutorial
+Reference
+Learn
+Node.js
+Tutorial
+Reference
+Learn
+Raspberry Pi
+Tutorial
+Learn
+Swift
+Tutorial
+Learn
+Git
+Tutorial
+Learn
+Bash
+Tutorial
+Learn
+MongoDB
+Tutorial
+Learn
+AWS Cloud
+Tutorial
+Learn
+XML
+Tutorial
+Reference
+Data Analytics
+Learn
+AI
+Tutorial
+Learn
+Generative AI
+Tutorial
+Learn
+ChatGPT-3.5
+Tutorial
+Learn
+ChatGPT-4
+Tutorial
+Learn
+Google Bard
+Tutorial
+Learn
+Machine Learning
+Tutorial
+Learn
+DSA
+Tutorial
+Learn
+Data Science
+Tutorial
+Learn
+NumPy
+Tutorial
+Learn
+Pandas
+Tutorial
+Learn
+SciPy
+Tutorial
+Learn
+Matplotlib
+Tutorial
+Learn
+Statistics
+Tutorial
+Learn
+Excel
+Tutorial
+Learn
+Google Sheets
+Tutorial
+Web Building
+Create a Website
+Create a Server
+NEW
+Where To Start
+Web Templates
+Web Statistics
+Web Certificates
+Web Development
+Introduction to Programming
+Introduction to HTML & CSS
+Code Editor
+Test Your Typing Speed
+Play a Code Game
+Web Developer Tools
+Cyber Security
+Accessibility
+Join our Newsletter
+×
+References
+References filter input
+×
+HTML and CSS
+HTML Tags
+Reference
+CSS
+Reference
+W3.CSS
+Reference
+Bootstrap 3
+Reference
+Bootstrap 4
+Reference
+Color
+Names
+Icons
+Reference
+SVG
+Reference
+Canvas
+Reference
+Sass
+Reference
+UTF-8 Charset
+Reference
+UTF-8 Emojis
+Reference
+JavaScript
+JavaScript
+Reference
+HTML DOM
+Reference
+jQuery
+Reference
+Vue
+Reference
+Angular
+Reference
+JSON
+Reference
+AppML
+Reference
+W3.JS
+Reference
+Backend
+Python
+Reference
+SQL
+Reference
+MySQL
+Reference
+PHP
+Reference
+Java
+Reference
+C
+Reference
+C++
+Reference
+Django
+Reference
+ASP
+Reference
+Node.js
+Reference
+XML
+Reference
+×
+Exercises
+Excercises filter input
+×
+HTML and CSS
+HTML
+Exercise
+Quiz
+Challenge
+CSS
+Exercise
+Quiz
+Challenge
+Bootstrap 3
+Exercise
+Quiz
+Bootstrap 4
+Exercise
+Quiz
+Bootstrap 5
+Exercise
+Quiz
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Challenge?
+What are Practice Problems?
+JavaScript
+JavaScript
+Exercise
+Quiz
+React
+Exercise
+Quiz
+jQuery
+Exercise
+Quiz
+Vue
+Exercise
+Quiz
+Angular
+Exercise
+Quiz
+Backend
+Python
+Exercise
+Quiz
+Challenge
+Problems
+SQL
+Exercise
+Quiz
+MySQL
+Exercise
+Quiz
+PHP
+Exercise
+Quiz
+Problems
+Java
+Exercise
+Quiz
+Challenge
+Problems
+C
+Exercise
+Quiz
+Challenge
+Problems
+C++
+Exercise
+Quiz
+Challenge
+Problems
+C#
+Exercise
+Quiz
+Problems
+R
+Exercise
+Quiz
+Problems
+Kotlin
+Exercise
+Quiz
+Problems
+Django
+Exercise
+Quiz
+Node.js
+Exercise
+Quiz
+Problems
+PostgreSQL
+Exercise
+Quiz
+TypeScript
+Exercise
+Quiz
+Problems
+Git
+Exercise
+Quiz
+Bash
+Exercise
+Quiz
+Go
+Exercise
+MongoDB
+Exercise
+Swift
+Exercise
+Quiz
+Problems
+Data Analytics
+DSA
+Exercise
+Quiz
+NumPy
+Exercise
+Quiz
+Pandas
+Exercise
+Quiz
+SciPy
+Exercise
+Quiz
+Excel
+Exercise
+What is an Exercise?
+What is a Quiz?
+What is a Code Challenge?
+What is a Practice Problem?
+×
+Certificates
+Filter field for certifications
+×
+HTML and CSS
+HTML
+Certificate
+Course
+Bootcamp
+CSS
+Certificate
+Course
+Bootcamp
+Bootstrap 3
+Certificate
+Course
+Bootstrap 4
+Certificate
+Course
+Bootstrap 5
+Certificate
+Data Analytics
+DSA
+Certificate
+Data Analytics
+Course
+NumPy
+Certificate
+Course
+Pandas
+Certificate
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+What is a Bootcamp?
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Web Dev.
+Certificate
+Course
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+JavaScript
+JavaScript
+Certificate
+Course
+Bootcamp
+React
+Certificate
+Course
+Bootcamp
+jQuery
+Certificate
+Course
+Vue
+Certificate
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Programs
+Full Access
+Best Value!
+Front End
+Certificate
+Course
+Bootcamp
+Web Dev.
+Certificate
+Course
+Bootcamp
+Web App
+Certificate
+Course
+Web Design
+Certificate
+Course
+Backend
+Python
+Certificate
+Course
+Bootcamp
+SQL
+Certificate
+Course
+Bootcamp
+MySQL
+Certificate
+PHP
+Certificate
+Course
+Java
+Certificate
+Course
+C
+Certificate
+C++
+Certificate
+Course
+C#
+Certificate
+Course
+R
+Course
+Django
+Certificate
+NodeJS
+Certificate
+Bootcamp
+TypeScript
+Certificate
+Course
+XML
+Certificate
+Course
+Cyber Security
+Certificate
+Course
+Accessibility
+Certificate
+Course
+Data Analytics
+DSA
+Exam
+Data Analytics
+Course
+NumPy
+Course
+Pandas
+Course
+Excel
+Certificate
+Social Media
+Course
+What is a Certificate?
+×
+All Our Services
+Dark mode
+
+Services filter input
+×
+W3Schools offers a wide range of services and products for beginners and professionals,
+helping millions of people everyday to learn and master new skills.
+Free Tutorials
+Enjoy our free tutorials like millions of other internet users since 1999
+References
+Explore our selection of references covering all popular coding languages
+Create a Website
+Create your own website with
+W3Schools Spaces
+- no setup required
+Exercises
+Test your skills with different exercises
+Quizzes
+Test yourself with multiple choice questions
+Code Challenges
+Test your skills with interactive code challenges
+Get Certified
+Document your knowledge
+Log in / Sign Up
+Create an account to track your progress
+League
+Earn XP and climb the ranks with different challenges
+Upgrade
+Become a PLUS user and unlock powerful features (ad-free, hosting, support,..)
+Where To Start
+Not sure where you want to start? Follow our guided path
+Code Editor (Try it)
+With our online code editor, you can edit code and view the result in your browser
+Bootcamps
+Learn from passionate instructors through live online sessions
+Templates
+We have created a bunch of responsive website templates you can use - for free!
+Web Hosting
+Host your own website, and share it to the world with
+W3Schools Spaces
+Create a Server
+Create your own server using Python, PHP, React.js, Node.js, Java, C#, etc.
+How To's
+Large collection of code snippets for HTML, CSS and JavaScript
+CSS Framework
+Build fast and responsive sites using our free
+W3.CSS
+framework
+Videos
+Learn the basics of HTML in a fun and engaging video tutorial
+Browser Statistics
+Read long term trends of browser usage
+Typing Speed
+Test your typing speed
+Color Picker
+Use our color picker to find different RGB, HEX and HSL colors.
+Newsletter
+Join our newsletter and get access to exclusive content every month
+Emojis Reference
+Check out our refererence page with all the emojis supported in HTML
+😊
+Code Game
+W3Schools Coding Game! Help the lynx collect pine cones
+UTF-8 Reference
+Check out our full UTF-8 Character reference
+Community
+Chat, Learn and Connect with Us on Discord
+Teachers
+Contact us about W3Schools Academy for educational institutions
+For Businesses
+Contact us about W3Schools Academy for your organization
+Contact Us
+About sales:
+sales@w3schools.com
+About errors:
+help@w3schools.com
+Web Developer Tools
+Free online tools to help with your everyday development tasks
+
+
+
+
+×
+❮
+❯
+HTML
+CSS
+JAVASCRIPT
+SQL
+PYTHON
+JAVA
+PHP
+HOW TO
+W3.CSS
+C
+C++
+C#
+BOOTSTRAP
+REACT
+MYSQL
+JQUERY
+EXCEL
+XML
+DJANGO
+NUMPY
+PANDAS
+NODEJS
+DSA
+TYPESCRIPT
+SWIFT
+ANGULAR
+ANGULARJS
+GIT
+POSTGRESQL
+MONGODB
+ASP
+AI
+R
+GO
+KOTLIN
+SWIFT
+SASS
+VUE
+GEN AI
+SCIPY
+AWS
+CYBERSECURITY
+DATA SCIENCE
+INTRO TO PROGRAMMING
+HTML & CSS
+BASH
+RUST
+TOOLS
+Vue
+Tutorial
+Vue HOME
+Vue Intro
+Vue Directives
+Vue v-bind
+Vue v-if
+Vue v-show
+Vue v-for
+Vue Events
+Vue v-on
+Vue Methods
+Vue Event Modifiers
+Vue Forms
+Vue v-model
+Vue CSS Binding
+Vue Computed Properties
+Vue Watchers
+Vue Templates
+Scaling
+Up
+Vue Why, How and Setup
+Vue First SFC Page
+Vue Components
+Vue Props
+Vue v-for Components
+Vue $emit()
+Vue Fallthrough Attributes
+Vue Scoped Styling
+Vue Local Components
+Vue Slots
+Vue v-slot
+Vue Scoped Slots
+Vue Dynamic Components
+Vue Teleport
+Vue HTTP Request
+Vue Template Refs
+Vue Lifecycle Hooks
+Vue Provide/Inject
+Vue Routing
+Vue Form Inputs
+Vue Animations
+Vue Animations with v-for
+Vue Build
+Vue Composition API
+Vue Cert
+Vue Certificate
+Vue Reference
+Vue Built-in Attributes
+Vue Built-in Attributes
+Vue 'is' Attribute
+Vue 'key' Attribute
+Vue 'ref' Attribute
+Vue Built-in Components
+Vue Built-in Components
+<KeepAlive>
+<Teleport>
+<Transition>
+<TransitionGroup>
+Vue Built-in Elements
+Vue Built-in Elements
+<component>
+<slot>
+<template>
+Vue Component Instance
+Vue Component Instance
+$attrs
+$data
+$el
+$parent
+$props
+$refs
+$root
+$slots
+$emit()
+$forceUpdate()
+$nextTick()
+$watch()
+Vue Directives
+Vue Directives
+v-bind
+v-cloak
+v-for
+v-html
+v-if
+v-else-if
+v-else
+v-memo
+v-model
+v-on
+v-once
+v-pre
+v-show
+v-slot
+v-text
+Vue Instance Options
+Vue Instance Options
+data
+methods
+computed
+watch
+props
+emits
+expose
+Vue Lifecycle Hooks
+Vue Lifecycle Hooks
+beforeCreate
+created
+beforeMount
+mounted
+beforeUpdate
+updated
+beforeUnmount
+unmounted
+errorCaptured
+renderTracked
+renderTriggered
+activated
+deactivated
+serverPrefetch
+Vue Examples
+Vue Examples
+Vue Editor
+Vue Exercises
+Vue Quiz
+Vue Syllabus
+Vue Study Plan
+Vue Server
+Vue v-model Directive
+❮ Previous
+Vue Directives Reference
+Next ❯
+Example
+Using the
+v-model
+directive to create a two-way binding between an
+<input>
+element and a data property.
+<template>
+<h1>v-model Example</h1>
+<p>Write something, and see the 'inputValue' data property update automatically.</p>
+<input type="text" v-model="inputValue">
+<p>inputValue property: "{{ inputValue }}"</p>
+</template>
+Run Example »
+See more examples below.
+Definition and Usage
+The
+v-model
+directive is used to create a two-way binding between a form input element, or between a Vue instance property and a component.
+Form Input Elements with
+v-model
+Form input elements that can be used with
+v-model
+are
+<input>
+,
+<select>
+and
+<textarea>
+.
+Two-way binding
+with
+v-model
+on form input elements works like this:
+When Vue detects a change in the input value, it will update the corresponding data property accordingly. (HTML -> JavaScript)
+When Vue detects a change in a Vue instance property, it will update the corresponding input value accordingly. (JavaScript -> HTML)
+(See Example above, and Example 1 below.)
+Components with
+v-model
+When
+v-model
+is used on a component, the component interface must be set up properly with
+props
+and
+emits
+to achieve the two-way binding.
+Two-way binding
+with
+v-model
+on components works like this:
+When Vue detects a change in the parent instance property, the new value is sent as a prop to the component.
+When Vue detects a change in the child component, the new value is sent up to the parent as an emit event.
+When
+v-model
+is used on a component, the default prop name is 'modelValue', and the default emit event name is 'update:modelValue'. (See
+Example 2
+and
+Example 3
+.)
+When
+v-model
+is used on a component, instead of using a Vue instance data property we can use a computed property with the
+get()
+and
+set()
+methods. (
+See Example 4
+)
+Different names for props and emits than the default 'modelValue' and 'update:modelValue' can be set using
+v-model:
+. (
+See Example 5
+)
+To have more than one value connected as two-way bindings to a component, we must define each such value with its own
+v-model
+. (
+See Example 6
+)
+Modifiers
+Modifiers
+Details
+.lazy
+The
+change
+event is used by Vue instead of the
+input
+event for when to synchronize. This means that the user must first modify the input, and then switch focus away from the input element before the instance property value gets updated. (
+See Example 7
+)
+.number
+Typecasts the input to number. This is done automatically when using
+<input type="number">
+.
+.trim
+Removes white spaces at the start and end of the input. (
+See Example 8
+)
+custom
+To create a custom modifier for
+v-model
+, we first need to define a prop 'modelModifiers' to store the new modifier. The modifier functionality is written in a method. If the modifier is set, the appropriate code runs in the method before emitting the value back up to the parent component. (
+See Example 9
+)
+More Examples
+Example 1
+Using a slider (
+<input type="range">
+) to change the 'inputValue' property value. The
+<input type="text">
+element automatically updates because it is bound to the 'inputValue' property with
+v-model
+.
+<template>
+<h1>v-model Example</h1>
+<p>Drag the slider to change the 'inputValue' data property, and see the input text field update automatically because of the two-way binding from v-model.</p>
+<input type="range" min="-50" max="50" v-on:input="sliderChange" value="4">
+<p>inputValue property: "{{ inputValue }}"</p>
+<input type="text" v-model="inputValue">
+</template>
+<script>
+export default {
+data() {
+return {
+inputValue: null
+};
+},
+methods: {
+sliderChange(evt) {
+this.inputValue = evt.target.value
+}
+}
+}
+</script>
+Run Example »
+Example 2
+Using
+v-model
+on the component with
+props
+and
+emits
+so that changes in the
+<input>
+element updates the parent's 'text' property.
+App.vue
+:
+<template>
+<h2>Example v-model Directive</h2>
+<p>App.vue 'text' property: "{{ text }}"</p>
+<comp-one v-model="text"/>
+</template>
+<script>
+export default {
+data() {
+return {
+text: 'Say Cheese'
+}
+}
+}
+</script>
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Write something in the text input field below to see that changes here are emitted from the component, and the parent 'text' property gets updated by the use of v-model.</p>
+<input
+:value="modelValue"
+@input="$emit('update:modelValue', $event.target.value)"
+/>
+</div>
+</template>
+<script>
+export default {
+props: ['modelValue'],
+emits: ['update:modelValue']
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 500px;
+}
+</style>
+Run Example »
+Example 3
+Using
+v-model
+on the component to demonstrate the two-way binding more clearly. The component can update the parent 'text' property, and the component gets updated when the parent 'text' property is changed.
+App.vue
+:
+<template>
+<h2>Example v-model Directive</h2>
+<p>App.vue 'text' property: "<pre>{{ text }}</pre>"</p>
+<button v-on:click="this.text = 'Hello!'">text='Hello!'</button>
+<comp-one v-model="text"/>
+</template>
+<script>
+export default {
+data() {
+return {
+text: 'Say Cheese'
+}
+}
+}
+</script>
+<style>
+pre {
+display: inline;
+background-color: yellow;
+}
+</style>
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Two-way binding on component with v-model:</p>
+<ol>
+<li>The component can update the 'text' property (using text field).</li>
+<li>The component gets updated when the 'text' property is changed (using button).</li>
+</ol>
+<input
+:value="modelValue"
+@input="$emit('update:modelValue', $event.target.value)"
+/>
+</div>
+</template>
+<script>
+export default {
+props: ['modelValue'],
+emits: ['update:modelValue']
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 600px;
+}
+</style>
+Run Example »
+Example 4
+Using
+v-model
+with a computed value with
+get()
+and
+set()
+functions inside the component.
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Two-way binding on component with v-model:</p>
+<ol>
+<li>The component can update the 'text' property (using text field).</li>
+<li>The component gets updated when the 'text' property is changed (using button).</li>
+</ol>
+<input v-model="inpVal"/>
+</div>
+</template>
+<script>
+export default {
+props: ['modelValue'],
+emits: ['update:modelValue'],
+computed: {
+inpVal: {
+get() {
+return this.modelValue;
+},
+set(inpVal) {
+this.$emit('update:modelValue',inpVal)
+}
+}
+}
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 600px;
+}
+</style>
+Run Example »
+Example 5
+Using
+v-model:message
+on the component to rename the default prop name 'modelValue' to 'message'.
+App.vue
+:
+<template>
+<h2>Example v-model Directive</h2>
+<p>App.vue 'text' property: "<pre>{{ text }}</pre>"</p>
+<button v-on:click="this.text = 'Hello!'">text='Hello!'</button>
+<comp-one v-model:message="text"/>
+</template>
+<script>
+export default {
+data() {
+return {
+text: 'Say Cheese'
+}
+}
+}
+</script>
+<style>
+pre {
+display: inline;
+background-color: yellow;
+}
+</style>
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Two-way binding on component with v-model:</p>
+<ol>
+<li>The component can update the 'text' property (using text field).</li>
+<li>The component gets updated when the 'text' property is changed (using button).</li>
+</ol>
+<input
+:value="message"
+@input="$emit('update:message', $event.target.value)"
+/>
+</div>
+</template>
+<script>
+export default {
+props: ['message'],
+emits: ['update:message']
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 600px;
+}
+</style>
+Run Example »
+Example 6
+Using
+v-model
+two times on the component to create a two-way binding with two values.
+App.vue
+:
+<template>
+<h2>Example v-model Directive</h2>
+<p>Name: "<pre>{{ name }}</pre>"</p>
+<p>Height: <pre>{{ height }}</pre> cm</p>
+<comp-one
+v-model:name="name"
+v-model:height="height"
+/>
+</template>
+<script>
+export default {
+data() {
+return {
+name: 'Olaf',
+height: 120
+}
+}
+}
+</script>
+<style>
+pre {
+display: inline;
+background-color: yellow;
+}
+</style>
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Two inputs are bound to the component with v-model through props and emits.</p>
+<p>
+<label>
+Name:
+<input
+type="text"
+:value="name"
+@input="$emit('update:name', $event.target.value)"
+/>
+</label>
+</p>
+<p>
+<label>
+Height:
+<input
+type="range"
+:value="height"
+@input="$emit('update:height', $event.target.value)"
+min="50"
+max="200"
+/>
+{{ this.$props.height }} cm
+</label>
+</p>
+</div>
+</template>
+<script>
+export default {
+props: ['name','height'],
+emits: ['update:name','update:height']
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 300px;
+}
+</style>
+Run Example »
+Example 7
+Using the
+.lazy
+so that the user must first modify the input element, then change focus away from the input element before the property gets updated with
+v-model
+.
+<template>
+<h1>v-model Example</h1>
+<p>Using the '.lazy' modifier, you must first write something, then click somewhere else, or use the tab key to switch focus away from the input element, before the property get updated.</p>
+<input type="text" v-model.lazy="inputValue">
+<p>inputValue property: "{{ inputValue }}"</p>
+</template>
+<script>
+export default {
+data() {
+return {
+inputValue: null
+};
+}
+}
+</script>
+Run Example »
+Example 8
+Using the
+.lazy
+so that the user must first modify the input element, then change focus away from the input element before the property gets updated with
+v-model
+.
+<template>
+<h1>v-model Example</h1>
+<p>Using the '.trim' modifier will remove any white spaces at the start and end of the input.</p>
+<p>Add white spaces at the start and end in the input fields below to see the difference with or with out '.trim'.</p>
+<p>No '.trim': <input type="text" v-model="inputVal1"> "<pre>{{ inputVal1 }}</pre>"</p>
+<p>With '.trim': <input type="text" v-model.trim="inputVal2"> "<pre>{{ inputVal2 }}</pre>"</p>
+</template>
+<script>
+export default {
+data() {
+return {
+inputVal1: 'Hello',
+inputVal2: 'Hi'
+};
+}
+}
+</script>
+<style>
+pre {
+display: inline;
+background-color: lightgreen;
+}
+</style>
+Run Example »
+Example 9
+Using the custom
+.allCapital
+modifier to convert all characters in the input to upper case if the
+.allCapital
+modifier is set.
+App.vue
+:
+<template>
+<h2>Example v-model Directive</h2>
+<p>App.vue 'text' property: "{{ text }}"</p>
+<comp-one v-model.allCapital="text"/>
+</template>
+<script>
+export default {
+data() {
+return {
+text: ''
+}
+}
+}
+</script>
+CompOne.vue
+:
+<template>
+<div>
+<h3>Component</h3>
+<p>Write something in the text input field below. Click somewhere else or use the tab key to shift focus away from the input element to see the effect of the custom 'allCapital' modifier.</p>
+<input
+:value="modelValue"
+@change="this.emitVal"
+/>
+</div>
+</template>
+<script>
+export default {
+props: {
+modelValue: String,
+modelModifiers: {
+// modelModifiers is an empty object initially.
+// Modifiers set on the component will be stored here.
+default: () => ({})
+}
+},
+emits: ['update:modelValue'],
+methods: {
+emitVal(e) {
+let value = e.target.value
+if (this.modelModifiers.allCapital) {
+value = value.toUpperCase()
+}
+this.$emit('update:modelValue', value)
+}
+}
+}
+</script>
+<style scoped>
+div {
+border: solid black 1px;
+padding: 10px;
+margin: 20px 0;
+max-width: 500px;
+}
+</style>
+Run Example »
+Related Pages
+Vue Tutorial:
+Vue Components
+Vue Tutorial:
+Vue Props
+Vue Tutorial:
+Vue $emit() Method
+Vue Tutorial:
+Vue Computed Properties
+Vue Reference:
+Vue $emit() Method
+Vue Reference:
+Vue $props Object
+JavaScript Tutorial:
+JavaScript Object Accessors
+❮ Previous
+Vue Directives Reference
+Next ❯
+★
++1
+Sign in to track progress
+COLOR PICKER
+REMOVE ADS
+PLUS
+SPACES
+GET CERTIFIED
+FOR TEACHERS
+BOOTCAMPS
+CONTACT US
+×
+Contact Sales
+If you want to use W3Schools services as an educational institution, team or enterprise, send us an e-mail:
+sales@w3schools.com
+Report Error
+If you want to report an error, or if you want to make a suggestion, send us an e-mail:
+help@w3schools.com
+Top Tutorials
+HTML Tutorial
+CSS Tutorial
+JavaScript Tutorial
+How To Tutorial
+SQL Tutorial
+Python Tutorial
+W3.CSS Tutorial
+Bootstrap Tutorial
+PHP Tutorial
+Java Tutorial
+C++ Tutorial
+jQuery Tutorial
+Top References
+HTML Reference
+CSS Reference
+JavaScript Reference
+SQL Reference
+Python Reference
+W3.CSS Reference
+Bootstrap Reference
+PHP Reference
+HTML Colors
+Java Reference
+AngularJS Reference
+jQuery Reference
+Top Examples
+HTML Examples
+CSS Examples
+JavaScript Examples
+How To Examples
+SQL Examples
+Python Examples
+W3.CSS Examples
+Bootstrap Examples
+PHP Examples
+Java Examples
+XML Examples
+jQuery Examples
+Get Certified
+HTML Certificate
+CSS Certificate
+JavaScript Certificate
+Front End Certificate
+SQL Certificate
+Python Certificate
+PHP Certificate
+jQuery Certificate
+Java Certificate
+C++ Certificate
+C# Certificate
+XML Certificate
+
+
+
+
+FORUM
+ABOUT
+ACADEMY
+W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning.
+Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness
+of all content. While using W3Schools, you agree to have read and accepted our
+terms of use
+,
+cookies
+and
+privacy policy
+.
+Copyright 1999-2026
+by Refsnes Data. All Rights Reserved.
+W3Schools is Powered by W3.CSS
+.

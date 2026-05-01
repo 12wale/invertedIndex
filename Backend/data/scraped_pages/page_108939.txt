@@ -1,0 +1,140 @@
+https://web.archive.org/web/20080515015703/http://www.ri.cmu.edu/projects/project_163.html
+Robotics Institute: Dante II
+RI
+|
+Research
+|
+Projects
+| Dante II
+Text only
+version of this site
+Dante II
+This project is no longer active.
+Heads:
+John Bares
+and
+William Red L. Whittaker
+Contact:
+John Bares
+(bares@cs.cmu.edu)
+Mailing address:
+Carnegie Mellon University
+Robotics Institute
+5000 Forbes Avenue
+Pittsburgh, PA 15213
+Associated center:
+FRC
+Jump to:
+Project Description
+|
+Personnel
+|
+Publications
+Project Description
+The CMU Field Robotics Center (FRC) developed Dante II, a tethered walking robot, which explored the Mt. Spurr (Aleutian Range, Alaska) volcano in July 1994. High-temperature, fumarole gas samples are prized by volcanic science, yet their sampling poses significant challenge. In 1993, eight volcanologists were killed in two separate events while sampling and monitoring volcanoes. The use of robotic explorers, such as Dante II, opens a new era in field techniques by enabling scientists to remotely conduct research and exploration.
+Using its tether cable anchored at the crater rim, Dante II is able to descend down sheer crater walls in a rappelling-like manner to gather and analyze high temperature gasses from the crater floor. In addition to contributing to volcanic science, a primary objective of the Dante II program is to demonstrate robotic exploration of extreme (i.e., harsh, barren, steep) terrains such as those found on planetary surfaces.
+Past members
+Name
+Title
+Email Address
+John Bares
+Research Professor/Director of NREC
+bares@cs.cmu.edu
+Scott Boehmke
+NREC Commercialization Specialist
+Timothy Hegadorn
+Research Engineer
+Anthony Nolla
+Technician III, RI/ECE
+David Wettergreen
+Assoc. Research Professor
+dsw@ri.cmu.edu
+William Red L. Whittaker
+University Professor
+red@ri.cmu.edu
+Publications
+Note
+: This list may not be comprehensive.  It contains only those publications in the RI publications database.  Entries are listed in reverse chronological order.
+Dante II: Technical Description, Results and Lessons Learned
+J. Bares
+and
+D. Wettergreen
+International Journal of Robotics Research
+, Vol. 18, No. 7, July, 1999, pp. 621-649.
+[
+Abstract
+]
+Download:
+pdf
+[428 KB]
+copyrighted
+Developing Planning and Reactive Control for a Hexapod Robot
+D. Wettergreen
+and
+C. Thorpe
+Proceedings of ICRA '96
+, Vol. 3, April, 1996, pp. 2718 - 2723.
+[
+Abstract
+]
+Download:
+pdf
+[292 KB]
+copyrighted
+Behavior-based Gait Execution for the Dante II Walking Robot
+D. Wettergreen
+,
+H. Pangels
+,  and
+J. Bares
+Proceedings of IROS '95
+, Vol. 3, August, 1995, pp. 274 - 279.
+[
+Abstract
+]
+Download:
+pdf
+[161 KB]
+copyrighted
+Locomotion configuration of a robust rappelling robot
+D. Apostolopoulos
+and
+J. Bares
+Proceedings of the 1995 IEEE/RSJ
+International Conference on Intelligent Robots and Systems, Human Robot
+Interaction and Cooperative Robots (IROS '95)
+, Vol. 3, August, 1995, pp. 280 - 284.
+[
+Abstract
+]
+Download:
+pdf
+[812 KB]
+copyrighted
+Operator Interfaces and Network-Based Participation for Dante II
+T.W. Fong
+,
+H. Pangels
+,
+D. Wettergreen
+, E. Nygren, B. Hine, P. Hontalas,  and C. Fedor
+SAE 25th International Conference on Environmental Systems
+, July, 1995.
+[
+Abstract
+]
+Download:
+pdf
+[502 KB]
+copyrighted
+The
+Robotics Institute
+is part of the
+School of Computer Science
+,
+Carnegie Mellon University
+.
+For updates and comments, please see these
+instructions
+.
+This page maintained by robotwebmaster@ri.cmu.edu

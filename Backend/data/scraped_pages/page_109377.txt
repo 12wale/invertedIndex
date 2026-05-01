@@ -1,0 +1,2 @@
+https://it.wikipedia.org/wiki/Riconoscimento_dei_contorni
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

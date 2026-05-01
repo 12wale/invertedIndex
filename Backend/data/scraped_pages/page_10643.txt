@@ -1,0 +1,32 @@
+https://www.w3schools.com/w3js/tryit.asp?filename=tryw3js_style
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html>
+<title>W3.JS</title>
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<script src="https://www.w3schools.com/lib/w3.js"></script>
+<body>
+<div class="w3-container">
+<p><button class="w3-btn w3-green" onclick="w3.toggleShow('#London')">Click to Toggle Hide/Show</button></p>
+<div id="London" class="w3-panel w3-red">
+<h2>London</h2>
+<p>London is the capital city of England.</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,2 @@
+https://de.wikipedia.org/wiki/Benutzer:Thomas_003/Artikelentw%C3%BCrfe/Vorlage:Navigationsleiste_Humanoide_Roboter
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

@@ -1,0 +1,90 @@
+https://web.archive.org/web/20150318022214/http://www.incose.org/ProductsPubs/products/sehandbook.aspx
+INCOSE - SE Handbook
+Join INCOSE
+|
+Renew
+|
+Member Login
+|
+FAQs
+|
+Contact
+Us
+|
+Site
+Map
+Loading
+Home
+About INCOSE
+Membership
+Chapters
+News &
+Events
+Products &
+Publications
+Education &
+Careers
+Advancing the
+Practice
+Products & Publications
+INCOSE Products
+Overview
+SE Handbook
+Measurement Primer
+Technical Measurement Guide
+SE Primer
+Conops of SE Education Community
+SECAM
+SE Leading Indicators Guide
+SE Vision 2025
+SE Competencies Framework
+Guide for Writing Requirements
+Guide for the Application of SE in Large Infrastructure Projects
+Tools Database
+Technical Resource Center
+Periodicals
+Journal of Systems Engineering
+INSIGHT
+Editorial Guidelines
+Advertising Information
+Republishing Policy
+Copyright Assignment
+Journal of Enterprise Transformation (JET)
+Symposia
+i-Pub Publications Database
+Proceedings Library
+Symposia History
+Paper Guidelines
+Copyright Assignment
+Community Resources
+INCOSE Store
+You are:
+Home
+Products & Publications
+INCOSE Products
+SE Handbook
+SE Handbook
+Version 3 of the INCOSE Systems Engineering Handbook represents a shift in paradigm toward global industry application consistent with the Systems Engineering Vision. Developed for the new systems engineer, the engineer in another discipline who needs to perform systems engineering or the experienced systems engineer who needs a convenient reference, the handbook provides an updated description of the key process activities performed by systems engineers.
+The descriptions in this handbook show what each systems engineering process activity entails, in the context of designing for affordability and performance. On some projects, a given activity may be performed very informally (e.g., on the back of an envelope, or in an engineer’s notebook); on other projects, very formally, with interim products under formal configuration control. This document is not intended to advocate any level of formality as necessary or appropriate in all situations.
+Members may download both version 3.2.2 of the Systems Engineering Handbook from the
+product area
+of INCOSE Connect. There is no charge to members for softcopy. Members and the general public may
+purchase a hardcopy version
+from the INCOSE Office.
+Download the IS 2010 paper describing the
+SE Handbook version 3.1 and 3.2 Differences
+.
+Download the Se Handbook V2.2 Table of Contents
+SE Handbook version 3.2.2 Table of Centents
+.
+Back to the top
+Content Owner:
+Technical Leadership Team
+| Last Updated: 09 Apr 2013
+© Copyright 1996-2015 International Council on Systems Engineering. All Rights Reserved.
+Contact INCOSE:
++1 858-541-1725 or 800-366-1164 (toll-free U.S.),
+info@incose.org
+Terms of Use
+|
+Privacy Statement

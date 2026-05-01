@@ -1,0 +1,65 @@
+https://web.archive.org/web/20190519100332/https://www.idref.fr/083817581
+Informatique omniprésente
+Exporter en XML
+Exporter en RDF
+Améliorer la notice
+Signaler une erreur
+Identifiant IdRef :
+083817581
+Notice de type
+Rameau
+Point d'accès autorisé
+Informatique omniprésente
+Variantes de point d'accès
+Informatique ambiante
+[Nom commun]
+Informatique diffuse
+[Nom commun]
+Informatique disséminée
+[Nom commun]
+Informatique envahissante
+[Nom commun]
+Informatique invisible
+[Nom commun]
+Informatique pervasive
+[Nom commun]
+Informatique ubiquiste
+[Nom commun]
+Informatique ubiquitaire
+[Nom commun]
+Omniprésence  informatique
+[Nom commun]
+Ordinateurs invisibles
+[Nom commun]
+Ordinateurs omniprésents
+[Nom commun]
+Ubiquité  informatique
+[Nom commun]
+Ubiquité  numérique
+[Nom commun]
+Notices d'autorité liées
+Intelligence ambiante
+Textiles intelligents
+Internet mobile
+Objets coopérants (informatique)
+Informatique sensible au contexte
+Internet des objets
+Radio cognitive
+Systèmes embarqués (informatique)
+Traitement réparti
+Autres identifiants
+Identifiant BNF :
+FRBNF146048224
+Identifiant ARK :
+http://catalogue.bnf.fr/ark:/12148/cb146048227
+Utilisation dans Rameau
+Le point d'accès ne peut être employé que dans un point d'accès sujet
+Le point d'accès ne peut s'employer qu'en élément initial
+Informations sur la notice
+Identifiant de la notice :
+083817581
+Dernière modification :
+11-02-2019 à 17 h 35
+...
+Références liées :
+...

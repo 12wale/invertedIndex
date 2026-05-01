@@ -1,0 +1,2 @@
+https://pl.wikipedia.org/wiki/Wikiprojekt:T%C5%82umaczenie_artyku%C5%82%C3%B3w/Obliczenia_r%C3%B3wnoleg%C5%82e
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

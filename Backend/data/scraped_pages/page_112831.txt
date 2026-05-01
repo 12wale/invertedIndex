@@ -1,0 +1,2 @@
+https://en.wikibooks.org/wiki/IB/Group_4/Computer_Science/Computer_Organisation/The_Hardware_Layer
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

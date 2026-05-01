@@ -1,0 +1,2 @@
+https://en.wikipedia.org/wiki/Wikipedia:Today%27s_featured_article/July_2004
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

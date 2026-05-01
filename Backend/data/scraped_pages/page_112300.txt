@@ -1,0 +1,159 @@
+https://www.theregister.com/2011/10/11/oak_ridge_cray_nvidia_titan
+Oak Ridge changes Jaguar's spots from CPUs to GPUs • The Register
+Legal
+6
+This article is more than
+1 year old
+Oak Ridge changes Jaguar's spots from CPUs to GPUs
+6
+Nuke lab's super upgraded to a 20-petaflops Titan
+Timothy Prickett Morgan
+Tue 11 Oct 2011
+//
+15:03 UTC
+The mystery surrounding the architecture of the future "Titan" supercomputer to be installed at Oak Ridge National Laboratories and funded by the US Department of Energy is over.
+Oak Ridge, which is the US nuke lab most associated with open (rather than classified and often military) science,
+has been working with Cray and Nvidia on future hybrid CPU-GPU designs
+for several years and is Cray's keystone HPC customer. So it is no surprise that the Titan supercomputer will marry Cray's Opteron-based supers with Nvidia's GPU coprocessors to make a more energy-efficient super – weighing in at a top speed of 20 petaflops when (and if) it is fully extended with GPUs.
+Rather than just throwing out the existing "Jaguar" supercomputer, Oak Ridge is doing what it has done in the past – and what the Cray supercomputers are designed to undergo – a timely upgrade. Oak Ridge did a two-step upgrade from XT3 to Xt4 systems for around $200m to get to the initial Jaguar configuration, which was rated at 263 teraflops of sustained performance on the Linpack Fortran benchmark test commonly used to rank the performance.
+The current Jaguar machine consists of a mix of Cray XT4 and XT5 cabinets using six-core Opteron HE processors with a total of 224,256 cores and 362TB of main memory. The Jaguar server nodes are linked by the "SeaStar2+" XT interconnect and deliver 2.33 peak theoretical petaflops and 1.76 petaflops sustained on the Linpack test. This machine has 18,688 nodes, each with two Opteron processors.
+The Titan system, also known as the OLCF-3 system in Oak Ridge-ese, will be based on the Cray XK6
+ceepie-geepie
+,
+announced
+in May. The XK6 swaps out one of the Opteron processor sockets on the four-node XE system blade and puts in four of Nvidia's Tesla X2090 GPU coprocessors and a chipset that implements a PCI-Express 2.0 link between the Opteron G34 sockets and the Nvidia GPUs.
+Each Opteron socket has four memory slots sporting DDR3 main memory. (Cray currently supports 2GB and 4GB sticks, but can use fatter memory if customers wish to do so.) Cray is not shipping the XK6 machines with the existing 12-core "Magny-Cours" Opteron 6100 processors, but is rather waiting for Advanced Micro Devices to get the 16-core "Interlagos" Opteron 6200 chips out the door. AMD has begun shipping them to OEM customers (and presumably Cray is at the front of the line), but the Opteron 6200s have not been formally announced yet.
+Cray's Tesla X2090-equipped XK6 system board
+The XK6 is based on the "Gemini" XE interconnect, just like the XE6 Opteron-only supers upon which they are based. That interconnect, which debuted in May 2010, is the heart of the XE6 and XE6m supers, implemented in 3D torus and 2D torus interconnects respectively on those two families of machines.
+The Gemini interconnect has a lot more bandwidth than the SeaStar2+ interconnect and with about one-third the latency for hops between adjacent nodes, which results in the XE6 machine being able to pass about 100 times the messages between nodes. This is key for the message passing interface (MPI) protocol underlying most parallel supercomputer apps. And as you can now see, it will be key for the XK6
+ceepie-geepie
+machines, since the GPUs are going to be able to do more math than the CPUs they are lashed to. A lot more messages are going to be flying around as calculations get done more quickly.
+Under the plan Oak Ridge has put together to upgrade the Jaguar system to the Titan machine, the first thing that will be done is that all of those 18,688 two-socket nodes will be replaced with 4,672 four-socket hybrid XK6 blade servers. The net result will be a machine with 299,008 Opteron cores and – depending on the clock speeds AMD can deliver – probably somewhere between 25 and 30 per cent more raw x86 flops in the system ... and presumably better performance given the faster interconnect. The machine will also have 600TB of main memory, which will not hurt performance, either.
+Before the end of this year, 960 of the current Tesla X2090 GPUs will be added to the Titan system (in about one-twentieth of the system nodes). Eventually the future GPU coprocessors from Nvidia based on the "Kepler" GPUs – due later this year if all goes well – will also be added to the machine, according to Steve Scott, who is
+the new CTO of the Tesla GPU line
+at Nvidia.
+Next page:
+GPU will use one-eighth the juice of a CPU to deliver each flop
+Page:
+1
+2
+Next →
+Share
+More about
+Cray
+GPU
+Nvidia
+More like these
+×
+More about
+Cray
+GPU
+Nvidia
+Tesla
+Narrower topics
+Apple M1
+Autopilot
+GTC
+Omniverse
+Broader topics
+Alder Lake
+Elon Musk
+Hardware
+More about
+Share
+6
+COMMENTS
+More about
+Cray
+GPU
+Nvidia
+More like these
+×
+More about
+Cray
+GPU
+Nvidia
+Tesla
+Narrower topics
+Apple M1
+Autopilot
+GTC
+Omniverse
+Broader topics
+Alder Lake
+Elon Musk
+Hardware
+TIP US OFF
+Send us news
+Other stories you might like
+DGX Spark, Nvidia’s tiniest supercomputer, tackles large models at solid speeds
+review
+This relatively affordable AI workstation isn’t about going fast; it’s about doing everything well enough
+AI + ML
+14 Oct 2025
+|
+12
+Nvidia's GB10 workstations arrive with 1 petaFLOPS of compute, 128GB of VRAM, and a $3K+ price tag
+Systems from Nvidia, Dell, and others available starting Oct. 15
+Systems
+13 Oct 2025
+|
+13
+18 zettaFLOPS of new AI compute coming online from Oracle late next year
+New clusters to feature 800,000 Nvidia Blackwell and 50,000 AMD Instinct MI450X GPUs
+Systems
+14 Oct 2025
+|
+7
+NeuBird AI plans a bright future for incident response
+Imagine an army of AI minions handling investigations behind the scenes
+Sponsored Feature
+Stargate is nowhere near big enough to make OpenAI's tie-ups with AMD and Nvidia work
+Comment
+Since revealing Stargate in January, Altman and friends have brought about 200 MW online - they'll need at least 16 GW to claim their red and green prize
+AI + ML
+6 Oct 2025
+|
+19
+Senate says Nvidia chips are for America first as China tightens import controls
+Xi to the left of me, Trump is to the right; Huang I am, stuck in the middle with GPUs
+Public Sector
+10 Oct 2025
+|
+22
+Decomposed dinosaurs make Texas a top destination for AI bit barns
+Datacenter hopefuls looking to cash in on AI craze are setting up shop in Lone Star State in search of cheap power
+AI + ML
+16 Oct 2025
+|
+28
+Meta sends Arm a friend request asking for help with Nvidia’s Grace CPUs
+No custom Arm CPUs to speak of yet
+Systems
+16 Oct 2025
+|
+China probes Qualcomm's Autotalks deal amid rising US trade tensions
+Beijing insists it's business as usual – Washington might see it differently
+Systems
+13 Oct 2025
+|
+1
+CoreWeave bets on serverless agent builder to woo penny-pinching enterprises
+Because what enterprises really love are vague consumption-based pricing models
+AI + ML
+8 Oct 2025
+|
+2
+Bank of England smells hint of dotcom bubble 2.0 in AI froth
+UK central bank warns of 'sudden correction' in tech stocks
+AI + ML
+8 Oct 2025
+|
+55
+Alibaba unveils $53B global AI plan – but it will need GPUs to back it up
+Analysis
+Chinese giant maps out datacenters across Europe and beyond, yet US chip curbs cast a long shadow
+AI + ML
+27 Sep 2025
+|
+1

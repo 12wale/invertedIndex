@@ -1,0 +1,60 @@
+https://web.archive.org/web/20210207021747/https://www.sciencedirect.com/science/article/abs/pii/S0957415817301137
+Impedance control of series elastic actuators: Passivity and acceleration-based control - ScienceDirect
+Skip to main content
+Skip to article
+Access through
+your institution
+to view subscribed content
+from home
+Get Access
+Get Access
+Advanced
+Mechatronics
+Volume 47
+,
+November 2017
+, Pages 37-48
+Impedance control of series elastic actuators: Passivity and acceleration-based control
+☆
+Author links open overlay panel
+Andrea
+Calanca
+Riccardo
+Muradore
+Paolo
+Fiorini
+Show more
+Add to Mendeley
+Share
+Cite
+https://doi.org/10.1016/j.mechatronics.2017.08.010
+Get rights and content
+Abstract
+Series elastic joints allow force and impedance controllers to be implemented on high torque and high power density motors. Several impedance controllers have been proposed whose stability is usually analyzed by means of passivity-based tools such as the
+Z
+-width characterization. This paper proposes an overview of existing impedance control solutions for series elastic joints and derives the passivity characterizations that are still missing in the literature, thus providing a complete and coherent overview of the existing solutions. Within this overview, we highlight the advantages of impedance control based on positive acceleration feedback showing improved stability robustness and impedance accuracy with respect to existing solutions. These advantages are theoretically motivated (considering ideal conditions) and experimentally validated.
+Previous
+article
+in issue
+Next
+article
+in issue
+Keywords
+Series elastic actuators
+Impedance control
+Passivity
+Acceleration-based control
+Recommended articles
+Citing articles (0)
+Andrea Calanca
+received the Master degree in Computer Engineering cum laude from the University of Pavia in 2006. He worked in companies as Software, DSP and Control Engineer and in 2009 he joined the Altair Robotics Laboratory, University of Verona, where he received the Ph.D. in 2014 under the supervision of Prof. Paolo Fiorini. He is currently working at University of Verona as an Assistant Professor. His research interests are related to robotics, control and DSP with applications to rehabilitation robotics, physical human-robot interaction and assisted locomotion. He developed estimation and control algorithms for research and market applications. He is the winner of a national prize from the Italian Industrial Robotic Society (SIRI) and the winner of a national makers competition organized by Elettronica Open Source.
+Riccardo Muradore
+received the Laurea degree in Information Engineering in 1999 and the Ph.D. degree in Electronic and Information Engineering in 2003 both from the University of Padova (Italy). He held a post-doctoral fellowship at the Department of Chemical Engineering, Univ. of Padova, from 2003 to 2005. Then he spent three years at the European Southern Observatory in Munich (Germany) as Control Engineer working on adaptive optics systems. In 2008 he joined the ALTAIR robotics laboratory, University of Verona (Italy). Since 2013 he is an Assistant Professor. His research interests include robust control, teleoperation, robotics, networked control systems and adaptive optics.
+Paolo Fiorini
+received the Laurea degree in Electronic Engineering from the University of Padova, (Italy), the MSEE from the University of California at Irvine (USA), and the Ph.D. in ME from UCLA (USA). From 1985 to 2000, he was with NASA Jet Propulsion Laboratory, California Institute of Technology, where he worked on telerobotic and teloperated systems for space exploration. From 2000 to 2009 he was an Associate Professor of Control Systems at the School of Science of the University of Verona (Italy) where he founded the ALTAIR robotics laboratory with his students. He is currently Full Professor of Computer Science at the University of Verona. His research focuses on teleoperation for surgery, service and exploration robotics funded by several European Projects. He is an IEEE Fellow (2009).
+☆
+This paper was recommended for publication by Editor-in-Chief is Proof. Reza Moheimani.
+View full text
+© 2017 Elsevier Ltd. All rights reserved.
+No articles found.
+View article metrics

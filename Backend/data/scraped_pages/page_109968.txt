@@ -1,0 +1,2 @@
+https://bs.wikipedia.org/wiki/Tri_zakona_robotike
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

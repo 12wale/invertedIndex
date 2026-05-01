@@ -1,0 +1,2 @@
+https://en.wikiversity.org/wiki/Digital_Logic_1/Digital_Signals_and_Logic_Symbols
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

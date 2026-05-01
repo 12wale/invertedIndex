@@ -1,0 +1,2 @@
+https://zh-yue.wikipedia.org/wiki/%E7%A4%BE%E4%BA%A4%E6%99%BA%E8%83%BD
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

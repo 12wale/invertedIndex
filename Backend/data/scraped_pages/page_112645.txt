@@ -1,0 +1,85 @@
+https://id.loc.gov/authorities/sh85130580
+Supercomputers - LC Linked Data Service: Authorities and Vocabularies | Library of Congress
+skip navigation
+The Library of Congress
+>
+Linked Data Service
+>
+LC Subject Headings (LCSH)
+Supercomputers
+Here are entered works on machines capable of performing hundreds of millions of floating-point operations per second, and having word length in the order of 64 bits and main memory size measured in millions of words.
+URI(s)
+http://id.loc.gov/authorities/subjects/sh85130580
+http://id.loc.gov/authorities/sh85130580#concept
+Broader Terms
+Electronic digital computers
+Narrower Terms
+Cray computers
+CYBER 205 (Computer)
+Deep Blue (Computer)
+Deeper Blue (Computer)
+Earth Simulator (Computer)
+ETA10 (Computer)
+IBM 3090 (Computer)
+iWarp (Computer)
+K Computer
+Watson (Computer)
+Related Terms
+High performance computing
+Parallel processing (Electronic computers)
+Closely Matching Concepts from Other Schemes
+Grands ordinateurs
+supercomputer
+Label from public data source Wikidata
+Supercomputer
+Supercomputers
+Superelaboratori
+supertietokoneet
+スーパーコンピュータ
+Broader Concepts from Other Schemes
+Supercomputers--Competitions
+Supercomputers--Design and construction
+Supercomputers--Environmental aspects
+Supercomputers--Evaluation
+Supercomputers--Government policy
+Supercomputers--Industrial applications
+Supercomputers--Programming
+Supercomputers--Research
+Supercomputers--Scientific applications
+LC Classification
+QA76.88 -- Assigner: DLC
+General Notes
+Here are entered works on machines capable of performing hundreds of millions of floating-point operations per second, and having word length in the order of 64 bits and main memory size measured in millions of words.
+Instance Of
+MADS/RDF Topic
+MADS/RDF Authority
+SKOS Concept
+Scheme Membership(s)
+Library of Congress Subject Headings
+Collection Membership(s)
+LCSH Collection - Authorized Headings
+LCSH Collection - General Collection
+LCSH Collection - May Subdivide Geographically
+Change Notes
+1986-02-11
+:
+new
+1995-12-07
+:
+revised
+Alternate Formats
+RDF/XML (MADS and SKOS)
+N-Triples (MADS and SKOS)
+JSON (MADS/RDF and SKOS/RDF)
+MADS - RDF/XML
+MADS - N-Triples
+MADS/RDF - JSON
+SKOS - RDF/XML
+SKOS - N-Triples
+SKOS - JSON
+MADS/XML
+MARC/XML
+Subject Of Works
+Looking for related works...
+Contributor To Works
+Looking for related works...

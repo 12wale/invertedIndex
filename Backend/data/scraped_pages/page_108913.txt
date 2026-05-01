@@ -1,0 +1,57 @@
+http://www.swarmrobot.org
+﻿
+Swarmrobot | Open-source micro-robotic project
+Home
+|
+Publications
+|
+Images/Videos
+|
+Download
+|
+Contact
+Jasmine
+Swarm Robot Platform
+General Concept
+General Design
+Communication
+Perception
+Powering & Locomotion
+Jasmine Platform
+Main board
+Assembling of Main Board
+Assembling of Motors Board
+Assembling of Robot
+TWI Interface
+Robot' Modularity
+Ordering of Components
+Extensions Boards
+Motion Control
+GPS, Light boards
+Docking Station
+Power Management Board
+Gradient Light Board
+Color Sensing Board
+ZigBee Board
+Software & Control
+BIOS, Comm, Percep
+Autonomy Cycle
+MDL
+Simulation
+Team
+History of Development
+Workshops & Teams
+Copyrights
+Open-source micro-robotic project
+This site is devoted to  development of the open-source hardware and software micro-robotic platform in  the size of less-then-3cm-cube. The main goal of this project is to develop a  cheap, reliable and swarm-capable micro-robot that can be easily reproduced  even at home. This robot allows building a large-scale swarm system (100 and  more robots) to investigate artificial self-organization, emergent phenomena,  control in large robotic groups and so on. This research is important to  understand underlying principle of information and knowledge processing,  adaptation and learning for the design and development of very limited  autonomous systems.
+Why to use Jasmine?
+it is cheap (around 100 euro)
+it is tested in many experiments
+software (firmware) and simulation already exists
+it is described in multiple publications
+it is well-known in the community
+Since 21.11.2012 University of Stuttgart cancelled hosting of the open-source Swarmrobot Project
+(see here)
+.
+The project is moved to an independent web space.
+jkhjkhkjh

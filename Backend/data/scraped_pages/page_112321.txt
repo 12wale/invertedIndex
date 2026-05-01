@@ -1,0 +1,207 @@
+https://web.archive.org/web/20190428050757/https://www.theregister.co.uk/2010/11/22/ibm_blue_gene_q_super
+IBM uncloaks 20 petaflops BlueGene/Q super • The Register
+Serverless
+M³
+CLL
+Events
+Whitepapers
+The Next Platform
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+Lectures
+Servers
+HPC
+Cloud
+Storage
+Networks
+Virtualization
+BOFH
+Northern Virginia cements spot as bit barn capital of the world with jigawatt capacity
+Gin and bear it: Juniper Networks sales down across the board... so, er, 'better than expected'
+It's springtime for Springtown as Seagate rains nearly £50m on Northern Ireland plant
+Customers furious over days-long outage as A2 Hosting scores a D- in Windows uptime
+Ok Google, please ignore this free tax filing code so we can keep on screwing America
+The difference between October and May? About 16GB, says Microsoft: Windows 10 1903 will need 32GB of space
+Turn on, tune in, cash out: Hipster chat plat Slack whacks beardie millennials with features
+Microsoft's Edge on Apple's macOS? It's more likely than you think for new browser
+Thank you, your DNA data will help secure your… oh dear, we've lost that too
+There's NordVPN odd about this, right? Infosec types concerned over strange app traffic
+Zuck it up: Facebook hit with triple whammy of legal probes, action in Canada, US, Ireland
+NSA: That ginormous effort to slurp up Americans' phone records that Snowden exposed? Ehhh, we don't need that no more
+What happens when your legacy platforms meet DevOps, Containers and CD?
+DevOps grandpa Electric Cloud absorbed into youthful CloudBees
+We can help you get on top of DevOps, CI/CD and containers, all in one month's time...
+What exactly is everyone doing with DevOps, Containers, Kubernetes and Serverless?
+Policy
+The Channel
+A copy-paste of Europe and a '5G' hotel: El Reg's Adventures in Huawei Land were fairly wacky
+Samsung to invest $115bn in logic chip biz over next 11 years as volatile memory mart cools
+Clear Ventures does an Electric Boogaloo with sequel fund to splash $180m on 'Industry 4.0'
+High Court confirms the way UK banned GSM gateways was illegal
+And in current affairs... Apple recalls three-prong AC adapters after some shocking behavior
+Huawei P30: New No-Pro's cameras are flash ... but there are some curious bits
+ood new, fanbys. Apple spds up n-str McBook latop kyboad rpairs, ccrding t hs leakd mmo
+Facebook: Not saying we've done anything wrong but... we're just putting $3bn profit aside for an FTC privacy fine
+Geek's Guide
+Eggheads confirm it's not a bug – the universe really is expanding 9% faster than expected
+What are we more likely to see? A smooth Windows 10 May release... or a xenon-124 decay? Oh dear, bad news, IT folks
+Rising sea levels? How about the rising risk of someone using a nuke?
+Thanks to the NASA InSight probe (and British tools), you can now listen to the sound of a Martian earthquake
+Artificial Intelligence
+Internet of Things
+Bitcoin drops 7 per cent on allegations of $850m fraud by Bitfinex by New York Attorney General
+Complex automation won't make fleshbags obsolete, not when the end result is this dumb
+Boffins bring home the bacon as AI-powered robo-medic performs heart surgery on pigs
+Docker raises Arm to make itself handier for IoT edge data pushing
+Verity Stob
+Owner of Smuggler's Inn B&B ordered to put up a sign warning guests not to cross into Canada
+Jocasta? Jocasta! Don't ram that trolley into the man: New tech promises an end to this scenario
+Parents slapped with dress code after turning school grounds into a fashion crime scene
+President Trump sits down with Twitter boss for crunch talks: Why am I losing followers?
+Data Centre
+Software
+Security
+DevOps
+Business
+Personal Tech
+Science
+Emergent Tech
+Bootnotes
+BOFH
+Lectures
+Data Centre
+HPC
+IBM uncloaks 20 petaflops BlueGene/Q super
+Lilliputian cores give Brobdingnagian oomph
+By
+Timothy Prickett Morgan
+22 Nov 2010 at 04:00
+6
+SHARE
+▼
+SC10
+Although everybody seems to be excited about GPU-goosed supercomputing these days, Big Blue is sticking to its Power-based, many-cored BlueGene and Blue Waters massively parallel supers, and revving them up to bust into the 20-petaflops zone.
+The Blue Waters massively parallel Power7-based supercomputer and its funky switching and interconnect, and very dense packaging were the big iron of last year's SC09 event in Portland, Oregon, which
+El Reg
+told you all about
+here
+. And we've covered the GPU additions to the
+iDataPlex
+bladish-rackish custom servers IBM builds, as well as the forthcoming
+GPU expansion blade
+for Big Blue's BladeCenter blade servers, which are due in December and which are also special-bid products.
+But the BlueGene/Q super — made of fleets of embedded PowerPC processor cores — is still, in terms of aggregate number-crunching power, the biggest and baddest HPC box on the horizon from IBM for the next two years.
+IBM lip-smackingly
+announced
+the sale of the "Sequoia" BlueGene/Q supercomputer to the US Department of Energy back in February 2009, just as the current BlueGene/P machines were ramping up production. But the company did not provide many details about the architecture, except that it would pack 1.6 million cores into a single cabinet, would have 1.6PB of storage, a peak performance of 20 petaflops, and burn 6.6 megawatts of juice. The machine will be installed at Lawrence Livermore National Laboratory, which bought the first experimental BlueGene/L super.
+This week IBM yanked a compute node and an I/O out of the prototype portion of the future BlueGene/Q super that's installed at its Watson Research Center in New York and showcased them at the SC10 supercomputing show, the first outing of the BlueGene/Q system components.
+To understand BlueGene/Q, you have to compare it to the prior BlueGene machines and their predecessors to see how far the design has come and why IBM still believes that the BlueGene approach — small cores, and lots of them — provides the best bang for the watt.
+The original BlueGene/L machine was based on some early parallel-computing design work done in the early 1990s by IBM in conjunction with Columbia University, Brookhaven National Laboratory, and RIKEN (the big Japanese government-sponsored super lab) to make a massively parallel machine called
+QCDSP
+to do quantum chromodynamics calculations using digital signal processors.
+A follow-on machine called
+QCDOC
+replaced the DSPs with embedded PowerPC processors, putting 64 compute nodes on a single board that interconnected with a proprietary backplane.
+In December 1999, IBM ponied up $100m of its own dough to create the original BlueGene/L machine, aiming the box at massive protein-folding problems. Two years later, LLNL saw that such a machine could be used for nuclear weapons simulations and placed the first order for the prototype.
+By the fall of 2004, a prototype of the BlueGene/L machine became the fastest supercomputer in the world, using eight BlueGene/L cabinets and 1,024 compute nodes for a sustained performance of 36 teraflops. That machine has been upgraded many times, and now has reached its full system configuration, which includes 65,536 compute nodes and 1,024 I/O nodes (both based on 32-bit PowerPC processors).
+BlueGene/L held the top spot on the Top 500 ranking of supercomputers, which is based on the Linpack Fortran benchmark test, for four years. The machine is based on single-core 32-bit PowerPC 440 processors that spin at 700MHz and which are packed two cores to a die with a shared L2 and L3 cache. Each core has two floating-point units as well as memory controllers, on-chip Gigabit Ethernet interfaces, and the proprietary interconnect that implements a 3D torus interconnect (derived from the Columbia University machines) that runs the Message Passing Interface (MPI) clustering protocol to lash the nodes together like oxen pulling a cart.
+The BlueGene/L machine at LLNL, which was first installed in 2005 and which has been upgraded a number of times, has 131,072 cores, 32TB of aggregate main memory, a peak performance of 367 teraflops, a sustained performance of 280.6 teraflops on the Linpack test, and burns around 1.2 megawatts. The machine is air-cooled.
+IBM's currently selling massively parallel box is the BlueGene/P, which puts four 850MHz PowerPC 450 cores on a chip with the memory controllers, floating point unit, and BlueGene interconnect on the chips as well as a beefed-up 10 Gigabit Ethernet controller and the old Gigabit Ethernet port on the chip. Those PowerPC 450 cores are still 32-bit units, by the way.
+Each BlueGene/P node can support 2GB of main memory (512MB for each core), and the 3D torus has 5.1GB/sec of bandwidth and somewhere between 160 nanoseconds and 1.3 microseconds of MPI point-to-point latency between its nearest peers in a single node — that's a factor of 2.4 more bandwidth and about 20 per cent lower latency.
+The BlueGene/P collective network that brings the nodes together has 1.7GB/sec of bandwidth per port (2.4 times that of the BlueGene/L machine) and there are three ports per node that have a 2.5 microsecond latency talking to other nodes. In a worst-case scenario, where a node has to make 68 hops across 72 racks in the 3D torus to reach another node to get data, the latency is 5 microseconds, a big improvement over BlueGene/L, which took 7 microseconds to make the same hops.
+An optical 10 Gigabit Ethernet network links the BlueGene/P nodes to the outside world and there is a Gigabit Ethernet network for controlling the system. The BlueGene/P system puts 1,024 compute nodes in a rack and from 8 to 64 I/O nodes (which plug into the same physical boards as the compute nodes) per rack. The machine delivers 13.9 teraflops per rack and can scale up to 256 racks, for a 3.56 petaflops of peak (not sustained) number-crunching performance across more than 1 million cores.
+The BlueGene/P nodes, like their BlueGene/L predecessors, were air-cooled and put compute and I/O nodes on the same node boards. The BlueGene/P machines crammed twice as many cores onto a chip module (four cores instead of two) and twice as many compute nodes (32 instead of 16) onto a single compute drawer, basically quadrupling the cores and nearly quintupling floating-point performance.
+The power drain on BlueGene/P also went up by a factor of 1.5, with a petaflops of peak oomph burning about 2.9 megawatts. But the performance per watt increased by 9 per cent, so it was a net gain on all fronts: performance and energy efficiency.
+With the BlueGene/Q designs, IBM is doing a number of different things to boost the performance and energy efficiency of the massively parallel supers. First, the BlueGene Q processors — called BGQ for short at IBM — bear some resemblance to IBM's
+Power7
+chip used in its commercial servers, and an even stronger resemblance to the
+Power A2
+"wire-speed" processors, which
+El Reg
+discussed in detail this year as they were announced.
+Like these two commercial chips, the BlueGene/Q processor is a 64-bit chip with four threads per core. The BlueGene/Q processor module is a bit funky in that it has 17 cores on it, according to Brian Smith, a software engineer for the product who was demonstrating the compute and I/O modules at the SC10 expo. On that BGQ processor, one of the cores will run a Linux kernel and the other 16 are used for calculations, according to Smith.
+The cores used in the BlueGene/Q prototype run at 1.6GHz, compared to the 2.3GHz speed on the sixteen-core Power A2 wire-speed processor. (The cores could be the same or very similar on both chips.) With the BlueGene/Q super, not only is the BGQ chip moving to 64-bits, but it also has four threads per core to increase its efficiency.
+Sponsored:
+Becoming a Pragmatic Security Leader
+Next page:
+Oomph and gunk
+Page:
+1
+2
+Next →
+Tips and corrections
+6
+Comments
+MORE
+Linux
+Hpc
+Supercomputer
+Powerpc
+Most read
+There's NordVPN odd about this, right? Infosec types concerned over strange app traffic
+Is that a stiffy disk in your drive... or something else entirely?
+Thank you, your DNA data will help secure your… oh dear, we've lost that too
+Internet industry freaks out over proposed unlimited price hikes on .org domain names
+Owner of Smuggler's Inn B&B ordered to put up a sign warning guests not to cross into Canada
+Whitepapers
+Conquering the Brave New World of Modern, Cloud-Based Customer Communications Management
+If you're armed with the right questions and focused on what's best for your business, working toward a cloud-first strategy will be well worth it.
+Phishing in the Age of SaaS
+The proliferation of phishing attacks has been correlated with the growth in SaaS adoption.
+NVMe Storage for Dummies
+Data storage for top-tier applications is transitioning from hard disk drives (HDDs) to solid-state drives (SSDs).
+Okta + Shape Security: Building the foundation of secure web applications
+Okta and Shape Security have partnered to offer a comprehensive identity-first security strategy that is ideally suited to prevent both automated and targeted identity attacks.
+More from The Register
+Linux kernel-bypassing Quobyte plug-in goes with the TensorFlow for faster file access
+Skip it, it's a Google thing
+Hitting Microsoft's metal: SUSE flings Enterprise Linux at SAP HANA on Azure
+SUSECON '19
+Fancy a slice of SLES for SAP?
+Take your pick: Linux on Windows 10 hardware, or Windows 10 on Linux hardware
+We can't see the Arm in having a little tinker
+Open sourcerers drop sick Fedora Remix to get Windows Subsystem for Linux pumping
+You'll have to pay for the privilege, though
+Windows Subsystem for Linux distro gets a preening, updated version waddles into Microsoft's app store
+If you're feeling a little bit Linux, p-p-p-pick up a p-p-p-Pengwin...1.2
+Linux kernel 'give me root, now' security hole sighted, dubbed 'Mutagen Astronomy'
+Red Hat Enterprise and CentOS users at risk
+Linux.org domain hacked, plastered with trolling, filth and anti-transgender vandalism
+Web admin blames public Whois and lack of 2FA
+Love Microsoft Teams? Love Linux? Then you won't love this
+Updated
+Learn to love the browser instead
+Sponsored links
+Get The Register's Headlines in your inbox daily - quick signup!
+About us
+Who we are
+Under the hood
+Contact us
+Advertise with us
+More content
+Week’s headlines
+Top 20 stories
+Alerts
+Whitepapers
+Situation Publishing
+The Next Platform
+Continuous Lifecycle London
+M-cubed
+Webinars
+The Register
+- Independent news and views for the tech community. Part of Situation Publishing
+Sign up to our Newsletters
+Join our daily or weekly newsletters, subscribe to a specific section or set
+News alerts
+Subscribe
+Biting the hand that feeds IT © 1998–2019
+Cookies
+Privacy
+Ts&Cs

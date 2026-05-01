@@ -1,0 +1,43 @@
+https://www.w3schools.com/appml/tryit.asp?filename=tryappml_intro
+W3Schools Tryit Editor
+Run ❯
+Get your
+own
+website
+❯
+Run Code
+Ctrl+Alt+R
+Save Code
+Ctrl+Alt+A
+Change Orientation
+Ctrl+Alt+O
+Change Theme
+Ctrl+Alt+D
+Go to Spaces
+Ctrl+Alt+P
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>Customers</title>
+<meta content="text/html; charset=iso-8859-1" http-equiv="Content-Type">
+<link rel="stylesheet" href="style.css">
+<script src="https://www.w3schools.com/appml/2.0.3/appml.js"></script>
+</head>
+<body>
+<h1>Customers</h1>
+<div appml-data="customers.js">
+<table>
+<tr>
+<th>Customer</th>
+<th>City</th>
+<th>Country</th>
+</tr>
+<tr appml-repeat="records">
+<td>{{CustomerName}}</td>
+<td>{{City}}</td>
+<td>{{Country}}</td>
+</tr>
+</table>
+</div>
+</body>
+</html>

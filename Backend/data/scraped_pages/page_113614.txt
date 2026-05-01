@@ -1,0 +1,2 @@
+https://cs.wikipedia.org/wiki/Petriho_s%C3%AD%C5%A5
+Please set a user-agent and respect our robot policy https://w.wiki/4wJS. See also https://phabricator.wikimedia.org/T400119.

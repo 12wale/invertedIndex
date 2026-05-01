@@ -1,0 +1,159 @@
+https://web.archive.org/web/20131208075357/http://www.h-online.com/newsticker/news/item/IDF-Intel-says-Moore-s-Law-holds-until-2029-734779.html
+IDF: Intel says Moore's Law holds until 2029 - The H: Open Source, Security and Development
+Home
+Channels
+Home
+Open
+Security
+Developer
+Services
+Internet Toolkit
+Update Check
+In association with heise online
+Last 7 days
+News Archive
+Features
+«
+previous
+|
+next
+»
+04 April 2008, 09:34
+IDF: Intel says Moore's Law holds until 2029
+Pat Gelsinger, head of the Digital Enterprise Division at Intel, says that Moore's Law will continue to apply for the next few years. In his keynote address at the
+Intel Developer Forum
+in Shanghai, he said that the performance of supercomputers would be measured in zettaflops (10 to the 21st power floating-point operations) per second by around 2029. With that power, he said it would be possible to make weather forecasts that would be sufficiently accurate for 14 days. He expects by 2017 it will be possible to create a complete genetic simulation of a cell, which would require an exaflop (10 to the 18th power floating-point operations) per second.
+One petaflop (10[sup]15[/sup] power floating-point operations) per second would allow real time analysis of images taken by magnetic resonance scanners. Current systems need around two hours for such analyses. The computer that topped off the Top 500 list in November 2007 (212,992 PowerPC 440 cores clocked at 700MHz) managed 478.2 TFlops/s (trillion flops/s). Intel's fastest system consisting of 3584 quad-core Xeons (65nm Clovertown) clocked at 3GHz, came in third (126.9 TFlops/s) When asked when Intel would reach physical limits, Gelsinger compared Moore's Law to a nightly drive through fog – you can only see around 10 years into the future.
+Gelsinger also demonstrated a Dunnington processor with six cores in a Caneland system. Its flex-migration technology allowed him to hot-plug the system to a VMware cluster and move currently operating virtual machines onto it, none of which so much as noticed the switch or the new CPU.
+The Nehalem architecture expected this autumn will include a memory controller and the option of an integrated graphics core; Intel wants to use this design to break the petaflop threshold and (using other chips, but the same architecture) build systems that only consume a few (hundred) milliwatts. When discussing this topic, Gelsinger likes to refer to the Chinese fairy tale about the "Monkey King" whose magic wand is scalable from the size of a sewing needle up to a tower. By emphasizing the scalability of a single architecture, Gelsinger has his eye on AMD, which announced in mid-2007 that it would be presenting two different architectures in 2009: one for high-performance processors (Bulldozer), the other for low-power CPUs (Bobcat). A fully operational system with two Nehalem processors and a total of 16 cores was demonstrated recently.
+At the end of 2009, the next "tick" step will be the implementation of 32 nm structures. The next "tock" step will follow in 2010, when the Sandy Bridge architecture will provide a whole new array of instruction sets, including a 256-bit SSE unit called AVX (Advanced Vector Extensions) and new three-operand instructions.
+The Nehalem test system has 16 cores.
+Many visitors were interested in the new graphics architecture called Larrabee, but there was little to see of it aside from PR hype. For instance, Intel believes that conventional graphics chips with pipelines will soon (2010) be a thing of the past. Intel expects them to be replaced by such techniques as ray tracing, which will allow games to look as real as photographs. Computing tasks will be spread across a large number of small "Intel Architecture" (IA) cores; Intel's spokespeople do not describe it as x86 because the instruction sets in the upcoming architectures will be greatly expanded and hardly resemble x86. x86 commands will, however, continue to be supported to keep old software running. A new cache architecture that was not described in greater detail is also expected to provide the cores with data. A Vector Instruction Set for floating-point and integer operations feeds the cores. Intel says it will also be providing compilers, optimization tools, and probably even graphics drivers.
+More from IDF Shanghai 2008:
+IDF: Intel's atomic era
+Intel developer forum: Shanghai showcase
+IDF: portable devices steal the show
+(
+trk
+)
+«
+previous
+|
+next
+»
+Print Version
+|
+Send by email
+| Permalink:
+http://h-online.com/-734779
+Also on The H:
+Three new Intel processors
+IDF: Intel firms up Nehalem plans
+IDF: the dual-core Atom for cheap computers is on its way
+IDF: Intel closer to graphics card production
+IDF: More details on the Diamondville 4W processor
+Exploit development with metasploit
+The H is closing down
+The Final H Roundup
+Hardware Hacks: Fire, alarms, touchable boards and NFC rings
+Android and its password problems open doors for spies
+Critical vulnerabilities in numerous ASUS routers
+GitHub gets smart over open source licences
+What's new in SUSE Linux Enterprise 11 SP3
+Service Pack 3 includes numerous enhancements for virtualisation and, by adding Secure Boot support and new drivers, beefs up support for newer hardware. There are also numerous enhancements relating to server storage and networking
+more »
+What's new in Fedora 19
+In a nod to fans of classic desktop interfaces, the new Fedora includes a MATE variant and classic mode for GNOME. Systemd now takes care of containers and assigning network names. New drivers support 3D acceleration in newer Radeon graphics cards
+more »
+What's new in Linux 3.10
+A second SSD caching framework and support for the new Radeons' video decoder are two of the most important enhancements in Linux 3.10, which is now out. This version also includes several new and improved drivers and a change to the network stack to speed up HTTP connections
+more »
+Free Software post-PRISM
+The news has been full of talk of spying, whistleblowing and data mining. Glyn Moody looks at how open source has been used to threaten freedom and privacy and how it could be used to defend them
+more »
+Kernel Log: Coming in 3.10 (Part 4) - Drivers
+Linux 3.10 will be able to use the video acceleration features offered by Radeon graphics cores. Systems with Intel graphics will wake from standby faster. Linux now has an input device driver for Apple's infrared receiver
+more »
+The trouble with "Business Source"
+The problem of creating funding in a new software business is a major one, and doubly so for open source based companies. Michael Widenius recently described his solution to the problem, "Business Source", claiming it delivers "most of the benefits of open source". The H took a look to see how that held up
+more »
+Kernel Log: Coming in 3.10 (Part 3) - Infrastructure
+Kernel developers have toned down an over-eager feature for protecting against the Samsung UEFI bug and added a function for reducing timer interrupt overhead. Improvements have also been made to Hyper-V support and instructions for reporting errors
+more »
+Whatever happened to Google?
+Although Google continues to support a variety of open projects and people, Glyn Moody notes that, following recent changes to Google Code and Google Talk, concern is growing that something fundamental has changed
+more »
+Content Security Policy halts XSS in its tracks
+Cross-site scripting (XSS) is one of the biggest problems faced by webmasters. The new Content Security Policy standard should finally provide some relief
+more »
+Skype's ominous link checking: Facts and speculation
+Our associate's discovery that URLs sent through Skype are then visited by Microsoft has caused quite a stir. A little more information has now emerged and leads to even more questions
+more »
+Password protection for everyone
+Those who heed well-intentioned recommendations and use a separate password for every service either require a photographic memory or the right techniques to keep the multitude of passwords under control
+more »
+Two clicks for more privacy
+"Like" buttons for Facebook, Google+ and Twitter present a privacy problem. A 2-click concept developed by heise online addresses this problem
+more »
+Java EE 7 at a glance
+The next step for Java EE 6 was planned to be cloud support but the collapse of ambitious developer plans has meant Java EE 7 arrived with few fundamentally new aspects, representing more a consistent effort to round off existing features
+more »
+Continuous database migration with Liquibase and Flyway
+An application's version-controlled source code is stored in the repository. Why not that of the database? To reproduce arbitrary database states in development, test or production environments, two powerful Java libraries are at hand that can be seamlessly integrated into a build for an agile Continuous Delivery
+more »
+Unit testing with Node.js
+Consistent unit testing is a basic quality requirement in modern software rdevelopment. Mocha is a framework for writing and executing such tests in Node.js
+more »
+Ruby 2.0 - the 20th birthday present
+On 24 February 2013, the Ruby community celebrated the 20th birthday of its programming language. Ruby 2.0, a new major release that includes various exciting new features, was released at the same time and The H looks at some of the major changes
+more »
+Linux Mint 15: A better Ubuntu for the desktop
+The Linux Mint project has announced "the most ambitious release since the start of the project". Linux Mint 15 promises a focus on the desktop that Ubuntu has been neglecting lately. The H investigates whether the release delivers on these ambitions
+more »
+What's new in Linux 3.9
+The Linux kernel is finally able to use SSDs as hard-disk cache. Changes to the network subsystem promise to improve the way server jobs are distributed across multiple processor cores. Linux 3.9 also includes drivers for new AMD graphics chips and soon-expected Wi-Fi components from Intel
+more »
+Replacing Google Reader
+For a large number of internet users the current challenge is finding a replacement for Google Reader. The H's Fabian Scherschel has looked at the functionality that made Google Reader popular and the current best alternatives to the Reader experience
+more »
+Attacking TrueCrypt
+TrueCrypt is considered the software of choice for encrypting data. A small utility called TCHead systematically takes on this encryption
+more »
+The H
+Last 7 days
+News Archive
+Features
+The H Open
+Last 7 days
+News Archive
+Features
+The H Security
+Last 7 days
+News Archive
+Features
+The H Developer
+Last 7 days
+News Archive
+Features
+The H Internet Toolkit
+Update Check
+Anti-Virus
+Browsercheck
+Emailcheck
+Test SSL certificates
+Whois query
+My IP address
+Traceroute
+DNS query
+Subnet calculator
+MAC addresses
+RFCs
+Ping
+Bandwidth calculator
+Spam list query
+IP addresses
+Copyright © 2013
+Heise Media UK Ltd.
+About Cookies
+Privacy Policy
+Contact us
